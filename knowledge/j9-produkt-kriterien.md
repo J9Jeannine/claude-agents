@@ -293,7 +293,7 @@ Also: beim Competitor den **Stückpreis für 1x** mit der Spanne vergleichen, ni
 den Bundle-Gesamtpreis. Zwei Kandidaten wurden am 07.12.2026 zu Unrecht wegen
 eines 73-€- und eines 117-€-Bundles beanstandet.
 
-## 11. Zwei AfterLib-Fallen, die Berichte verfälschen
+## 11. Drei AfterLib-Fallen, die Berichte verfälschen
 
 Beide am 07.12.2026 von Prüfern belegt.
 
@@ -313,3 +313,30 @@ Dazu, ebenfalls belegt: der kumulierte euReach **sinkt nie**. Eine abgeschaltete
 Page sieht darüber weiter gut aus. Bei einem Kandidaten fiel die Zahl aktiver
 Ads binnen drei Tagen von 103 auf 1, während der Reach noch als steigend gelesen
 wurde. Darum bei jedem Kandidaten `get_page_ad_history` aufrufen.
+
+### Falle 3: mehrere Länder in einem Aufruf, am 07.12.2026 belegt
+
+`sortBy: audience_reach` sortiert über alle Treffer eines Aufrufs. Stehen 14
+Länder zusammen im Filter, stehen oben nur EU-weite englische Ads mit
+sechsstelligem Reach. Die lokalen Funnel von FI, NO, DK, PT und PL fallen aus
+den ersten Seiten, und der Bericht liest sich, als gäbe es sie nicht.
+
+Ich hatte Jeannine genau das berichtet. Sie hat widersprochen: es gibt zu jeder
+Sprache, die sie genannt hat, Funnelish-Ads und -Pages. Die Messung pro Land hat
+ihr recht gegeben, dieselben Filter mit `country: ["DK"]` allein liefern sofort
+einen dänischen Advertorial-Funnel, der im Sammellauf fehlte.
+
+**Regel: ein AfterLib-Aufruf pro Land, pro Sprache ein eigener Sucher.**
+Jeannines Wortlaut: "mache jede sprache einzeln, es führt zu besseren
+ergebnissen".
+
+Dazu gehört: `euReach` ist EU-kumuliert. Ein rein finnisches oder dänisches Ad
+braucht viel länger bis 10.000 Reach als eines, das in 20 Ländern läuft. In den
+kleinen Märkten muss der Durchgang ohne `reach`-Filter deshalb immer mitlaufen,
+und ein Kandidat knapp unter 10.000 wird mit seiner Zahl berichtet statt
+weggeworfen.
+
+**Und die allgemeine Lehre, zweimal an einem Tag gelernt:** liefert ein Markt
+oder eine Nische nichts, ist zuerst die Filterkombination verdächtig, nicht der
+Markt. Vorher messen, dann behaupten. Erst war es der Keywordfilter, dann die
+Ländersammlung.

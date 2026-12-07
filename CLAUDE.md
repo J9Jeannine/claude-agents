@@ -39,8 +39,10 @@ nur, wenn bei `/ads-suchen` das Produkt fehlt.
   TESTEN / NEIN / UNKLAR. Sein Hauptauftrag ist, **Brands auszusortieren**.
 
 Immer in dieser Reihenfolge, immer getrennt. Ein Agent prüft niemals seine
-eigenen Kandidaten. Bei mehreren Sprachen pro Sprachgruppe einen eigenen Sucher
-gleichzeitig starten.
+eigenen Kandidaten. **Pro Sprache einen eigenen Sucher gleichzeitig starten,
+nie Sprachen zusammenlegen.** Jeder Sucher setzt intern einen AfterLib-Aufruf
+pro Land ab. Mehrere Länder in einem Aufruf verdrängen die kleinen Märkte aus
+der Reach-Sortierung, das ist am 07.12.2026 belegt worden.
 
 ## Grundregeln
 

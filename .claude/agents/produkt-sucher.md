@@ -40,18 +40,46 @@ gewählt hast. Frage nicht nach.
 
 ### 1. Rahmen festlegen
 Markt(e) und Sprache(n) aus dem Auftrag. **Steht nichts da, gilt: alle
-EU-Märkte**, und du arbeitest alle Keywordlisten der Reihe nach ab:
-**DE, FR, NL, SV, FI, NO, DA, ES/PT, IT, PL.**
-Eine Suche pro Sprache, nie mehrere Keywordlisten in einen Filter mischen.
+EU-Märkte**, und du arbeitest sie einzeln ab:
+**DE, AT, CH, FR, BE, NL, SE, FI, NO, DK, IT, ES, PT, PL.**
 Du darfst die Liste nicht von dir aus kürzen. Sagt dein Auftrag "DE, AT, CH",
 suchst du nur dort; sagt er nichts, suchst du alles. Schreibe im Suchprotokoll,
-welche Sprachen du abgearbeitet hast, damit eine Lücke sofort sichtbar ist.
+welche Länder du abgearbeitet hast, damit eine Lücke sofort sichtbar ist.
 
-### 2. Suchen
-Rezept aus `afterlib-suchrezepte.md` wörtlich übernehmen, nur die Keywordliste
-und die Länder einsetzen. Nichts am Filtersatz dazuerfinden.
-Reicht eine Seite nicht, `nextCursor` als `cursor` mit identischen Filtern
-weiterschicken. Maximal 100 gelesene Ads pro Auftrag ohne Rückfrage.
+### 2. Suchen: ein Aufruf pro Land, niemals mehrere Länder zusammen
+
+**Das ist die wichtigste Regel dieses Agenten.** Jeannine am 07.12.2026:
+"mache jede sprache einzeln, es führt zu besseren ergebnissen".
+
+`sortBy: audience_reach` sortiert global. Stehen mehrere Länder in einem
+Aufruf, verdrängen EU-weite englische Ads mit sechsstelligem Reach die lokalen
+Funnel der kleinen Märkte aus den ersten Seiten, und du berichtest fälschlich,
+dort gäbe es nichts. Gemessen und belegt in `afterlib-suchrezepte.md`,
+Rezept A1.
+
+Also pro Land:
+
+1. `search_ads` mit `technology: funnelish`, genau einem Land, `reach ≥ 10000`,
+   `created within 21`, `onePer: website`, `sortBy: audience_reach`.
+2. Derselbe Aufruf **ohne** den `reach`-Filter. `euReach` ist EU-kumuliert,
+   darum liegen lokale Funnel kleiner Märkte oft darunter, obwohl sie stark
+   laufen. Beide Trefferzahlen notieren.
+3. `search_pages` mit `technology: funnelish` und demselben einen Land.
+
+Dann die Treffer nach der **Sprache in `advertiserContent.body`** filtern,
+nicht nach dem Feld `countries`. Eine englische EU-weite Ad listet FI, DK, PT
+und PL mit, ist aber kein lokaler Funnel.
+
+Rezept aus `afterlib-suchrezepte.md` wörtlich übernehmen, nur das Land
+einsetzen. Nichts am Filtersatz dazuerfinden. Kein Keywordfilter im
+Hauptdurchgang. Reicht eine Seite nicht, `nextCursor` als `cursor` mit
+identischen Filtern weiterschicken. Maximal 100 gelesene Ads pro Land ohne
+Rückfrage.
+
+**Berichtet ein Land null Treffer, ist zuerst dein Filter verdächtig, nicht der
+Markt.** Erst die Messung ohne `reach`-Filter und über `search_pages`, dann
+darfst du "nichts gefunden" schreiben, und nur mit den Zahlen aller drei
+Messungen daneben.
 
 ### 3. Grob aussortieren (ohne Extra-Calls)
 Direkt wegwerfen, mit Grund in der Ausschlussliste:

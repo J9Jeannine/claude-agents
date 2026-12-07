@@ -204,25 +204,57 @@ Gadgets nur mit Painpoint-Begriff kombinieren, nie allein.
 
 ## Rezept A1: der Hauptdurchgang für Modus `neu`
 
-Ein Aufruf deckt alle EU-Märkte ab. **Kein Keywordfilter.**
+**Ein Aufruf pro Land. Nie mehrere Länder in einem Aufruf. Kein Keywordfilter.**
+
+Jeannine am 07.12.2026, nachdem ich genau diesen Fehler gemacht hatte:
+"mache jede sprache einzeln, es führt zu besseren ergebnissen".
+Das ist die Regel, nicht eine Empfehlung.
 
 ```json
 {
   "filters": [
     { "field": "technology", "op": "in", "values": ["funnelish"] },
-    { "field": "country", "op": "in",
-      "values": ["DE","AT","CH","FR","BE","NL","SE","FI","NO","DK","IT","ES","PT","PL"] },
+    { "field": "country", "op": "in", "values": ["<GENAU EIN LAND>"] },
     { "field": "reach", "op": "range", "min": { "value": 10000, "inclusive": true } },
     { "field": "created", "op": "within", "days": 21 }
   ],
   "onePer": "website",
   "sortBy": "audience_reach",
-  "limit": 25
+  "limit": 50
 }
 ```
 
-Dann mit `nextCursor` weiterblättern, solange `hasMore` true ist und das
-Leselimit von 100 Ads es zulässt.
+Diesen Aufruf einmal pro Land absetzen, für jedes dieser 14 Länder:
+`DE, AT, CH, FR, BE, NL, SE, FI, NO, DK, IT, ES, PT, PL`.
+Pro Land mit `nextCursor` weiterblättern, solange `hasMore` true ist.
+
+**Warum pro Land, gemessen am 07.12.2026:**
+
+`sortBy: audience_reach` sortiert global. Packt man alle 14 Länder in einen
+Aufruf, stehen oben nur noch EU-weite englische Ads mit sechsstelligem Reach,
+und die lokalen Funnel der kleinen Märkte fallen aus den ersten Seiten.
+Derselbe Filter, nur mit `country: ["DK"]` allein, liefert sofort
+`orviene.com/cervaris-dk/advertorial`, dänischer Fibromyalgie-Advertorial,
+Image-Ad, 10.986 Reach, Page "Noel Briggs" mit 36 Likes. Im 14-Länder-Lauf
+tauchte der über zwei Ergebnisseiten nicht auf. Mit `country: ["FI"]` allein
+kommt `journal.bedground.com/fi` mit finnischem Text, 11.120 Reach.
+
+**Zweite Messung pro Land, immer dazu:** derselbe Aufruf **ohne** den
+`reach`-Filter. `euReach` ist EU-kumuliert. Ein rein finnisches oder dänisches
+Ad braucht viel länger bis 10.000 als ein Ad, das in 20 Ländern läuft. In
+kleinen Märkten liegen gute Funnel deshalb unter der Grenze, obwohl sie im
+eigenen Markt stark laufen. Beide Zahlen berichten: Treffer mit Grenze und
+Treffer ohne Grenze.
+
+**Dritte Messung pro Land:** `search_pages` mit `technology: funnelish` und dem
+einen Land. Ads und Pages sind zwei getrennte Bestände, ein Betreiber kann über
+Pages auffindbar sein, dessen Ads der Reach-Filter wegschneidet.
+
+**Sprache prüfen, nicht Land:** Das Feld `countries` einer Ad listet alle
+Länder, in denen sie läuft. Eine englische EU-weite Ad hat FI, DK, PT und PL
+mit drin, ist aber kein lokaler Funnel. Entscheidend ist die Sprache in
+`advertiserContent.body`. Nur Ads in der Landessprache zählen als Treffer für
+diesen Markt.
 
 **Bewusst NICHT im Filter, jeweils mit Grund:**
 
@@ -245,13 +277,19 @@ In dieser Reihenfolge, **`technology: funnelish` bleibt immer stehen**:
 
 | Stufe | Änderung |
 |---|---|
-| 1 | A1 unverändert, alle Seiten durchblättern |
-| 2 | `pageLikes ≤ 10000` ergänzen, um die Liste auf unser Modell zu verengen |
-| 3 | `created` auf 45 Tage |
-| 4 | Keywordliste der Zielsprache ergänzen, wenn eine **bestimmte** Nische gesucht wird |
-| 5 | Rezept D, über `pageName`-Muster statt über Ads |
+| 1 | A1 pro Land, alle Seiten durchblättern |
+| 2 | `reach`-Filter weglassen und von Hand nach Reach sortiert durchsehen. Für FI, NO, DK, PT, PL ist das kein Zusatzdurchgang, sondern Pflicht |
+| 3 | `pageLikes ≤ 10000` ergänzen, um die Liste auf unser Modell zu verengen |
+| 4 | `created` auf 45 Tage |
+| 5 | Keywordliste der Zielsprache ergänzen, wenn eine **bestimmte** Nische gesucht wird |
+| 6 | Rezept D, über `pageName`-Muster statt über Ads |
 
-Nie anfassen: das 10k-Reach-Minimum, die EU-Märkte und `technology: funnelish`.
+Nie anfassen: `technology: funnelish`, und dass jedes Land seinen eigenen
+Aufruf bekommt.
+
+Das 10k-Minimum darf in kleinen Märkten fallen, weil `euReach` EU-kumuliert
+ist. Dann aber im Bericht die Zahl nennen und als unter Kriterium markieren,
+damit Jeannine es selbst abwägen kann. Nie stillschweigend senken.
 
 ## Rezept B – Weitere Ads zu einem bestehenden Produkt
 
@@ -491,15 +529,14 @@ wenigen Likes sprechen **für** uns, nicht gegen uns.
 
 ---
 
-# Lücke, die A1 am 07.12.2026 offen gelassen hat
+# WIDERLEGT: die angebliche Lücke bei FI, NO, DK, PT, PL
 
-A1 lief über alle 14 EU-Länder, aber in den ersten zwei Ergebnisseiten tauchten
-nur deutsche, niederländische, schwedische, französische, italienische,
-spanische und englische Ads auf. **Nicht vorgekommen: finnisch, norwegisch,
-dänisch, portugiesisch, polnisch.** Das ist eine Lücke des Ergebnisses, kein
-weggelassener Filter, die Länder standen alle im Filter.
+Ich hatte hier notiert, A1 liefere keine finnischen, norwegischen, dänischen,
+portugiesischen und polnischen Ads. Jeannine hat widersprochen, und sie hatte
+recht. Die Länder fehlten nicht im Bestand, sie fehlten im Ergebnis, weil alle
+14 Länder in einem Aufruf standen und die Reach-Sortierung global greift.
+Ein Aufruf pro Land holt sie sofort. Die Regel steht jetzt in Rezept A1.
 
-Konsequenz für den nächsten Lauf: A1 **drei bis vier Seiten weit** durchblättern,
-nicht zwei, oder für die fehlenden Sprachen einen eigenen A1-Aufruf mit nur
-diesen Ländern fahren, damit die großen Märkte sie nicht aus der
-Reach-Sortierung drängen.
+Lehre für jeden künftigen Durchgang: wenn ein Markt nichts liefert, ist zuerst
+die Filterkombination verdächtig, nicht der Markt. Erst messen, dann behaupten.
+Das ist derselbe Fehler wie vorher beim Keywordfilter.

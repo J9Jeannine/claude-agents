@@ -15,17 +15,24 @@ Auftrag von Jeannine: $ARGUMENTS
    - "weitere Ads für <Produkt>" → dafür ist `/ads-suchen` zuständig, dorthin
      verweisen und hier abbrechen.
 
-2. Starte den Agenten `produkt-sucher`.
+2. Starte den Agenten `produkt-sucher`, **einen pro Sprache, gleichzeitig**.
+   Jeannine am 07.12.2026: "mache jede sprache einzeln, es führt zu besseren
+   ergebnissen". Keine Sprachgruppen, keine Sammelaufrufe.
+
    **Nennt Jeannine keinen Markt, wird über ALLE EU-Märkte gesucht**, nicht über
-   einen Teil davon. Dann startest du pro Sprachgruppe einen eigenen
-   `produkt-sucher` gleichzeitig und fasst sie am Ende zusammen:
-   **DE (DE/AT/CH), FR (FR/BE/CH), NL (NL/BE), Nordics (SE/FI/NO/DK),
-   Süd/Ost (ES/PT/IT/PL).**
+   einen Teil davon. Dann startest du diese Sucher gleichzeitig und fasst sie am
+   Ende zusammen:
+   **DE (DE/AT/CH), FR (FR), NL (NL), BE (BE), SV (SE), FI (FI), NO (NO),
+   DA (DK), IT (IT), ES (ES), PT (PT), PL (PL).**
+   Nur DE/AT/CH teilen sich einen Sucher, weil es eine Sprache ist. Jeder
+   Sucher setzt intern trotzdem einen Aufruf pro Land ab.
+
    Einen Markt weglassen ist ein Fehler, auch wenn es schneller geht. Nur wenn
    Jeannine ausdrücklich einen Markt nennt, suchst du nur dort.
-   Gib jedem Sucher mit: den Modus, seine Sprachgruppe und Länder, alles was
+   Gib jedem Sucher mit: den Modus, seine Sprache und sein Land, alles was
    Jeannine zusätzlich gesagt hat, den Auftrag von mindestens 5 Kandidaten mit
-   Belegen, und welche Sprachgruppen die anderen Sucher übernehmen.
+   Belegen, und dass er zusätzlich zum 10k-Durchgang einen Durchgang ohne
+   `reach`-Filter und einen `search_pages`-Durchgang machen muss.
 
 3. Starte danach den Agenten `produkt-pruefer` mit der vollständigen
    Kandidatenliste. Er prüft selbst nach, der Sucher-Report ist nur sein Input.

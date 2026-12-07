@@ -14,6 +14,17 @@ pro, Rechte `library:read`, `collections:write`, `history:access`.
   140 Likes). Er ersetzt aber **nicht** den Prüfer.
 - `link contains` zerlegt an `/` und `-` und matcht Tokens. `"/adv"` findet
   `/pages/adv`, `/adv-cl-invaders` und `/advertorial-personal-story`.
+  **Zwei Fallen, gemessen am 07.12.2026:**
+  1. Der Filter matcht auch **UTM-Parameter**, nicht nur den Pfad. `pullpy.nl`
+     kam durch den Pfadfilter, obwohl die URL `/products/...` ist, weil das Wort
+     "LANDER" in `utm_campaign` stand. Der Filter taugt also nicht als Beweis
+     für den Funnelaufbau, nur als Vorauswahl. Den Aufbau immer selbst auf der
+     Seite feststellen.
+  2. Die Pfadkonvention ist pro Markt verschieden. **NL-Advertorials liegen
+     unter `/pages/<sprechender-slug>`**, etwa
+     `/pages/9-redenen-waarom-nederland-massaal-naar-deze-neusstrips-grijpt`
+     oder `/pages/eyelifted`. Mit der reinen `/adv`-Liste fand Stufe 5 nur
+     2 von mindestens 6 echten Advertorials.
 - **Ohne Keyword-Filter kommt Müll, aber nur ohne `technology`-Filter.**
   Gemessen am 07.12.2026: mit `funnelish` + 10k Reach + Brand-Filter ist das
   Ergebnis auch ohne Keywords sauber **und vollständiger**. Erst wenn auf
@@ -141,7 +152,7 @@ als Ausschlussgrund, sie wird nur notiert.
 **A3 – Funnel-Pfad-Variante.** Liefern A1/A2 zu wenig, denselben Filtersatz mit
 zusätzlich:
 ```json
-{"field":"link","op":"contains","values":["/adv","/advertorial","/article","/artikel","/lander","/lp","/sp","/bericht"]}
+{"field":"link","op":"contains","values":["/adv","/advertorial","/article","/artikel","/lander","/lp","/sp","/bericht","/pages","/redenen","/listicle","/grunde","/gruende","/raisons","/skal","/syyta"]}
 ```
 Das erhöht die Trefferqualität, verringert aber die Menge. Alternativ ohne
 `technology`-Filter und dafür mit diesem `link`-Filter, dann aber Funnelish im
@@ -158,6 +169,27 @@ harte Filter gleichzeitig schneiden fast alles weg. Darum **immer die Leiter
 hochgehen**, bis genug Kandidaten da sind, und im Suchprotokoll notieren, auf
 welcher Stufe gesucht wurde.
 
+### Funnelish ist außerhalb von DE kaum erkannt
+
+Gemessen am 07.12.2026 für NL und BE: mit `technology = funnelish`, aber ohne
+Keywords und ohne Datumsgrenzen, existieren für NL/BE **insgesamt 10 Ads**, und
+keine davon ist ein frischer Painpoint-Funnel. Dieselbe Suche **ohne**
+`technology`, dafür mit Keywords und 21 Tagen, brachte 20 Treffer mit
+`hasMore: true`. Von sechs NL-Kandidaten trug nur einer das Funnelish-Tag, und
+zwar nur auf Page-Ebene, nicht in `get_ad`.
+
+AfterLib erkennt Funnelish also nur bei einem Teil der Seiten, bei
+niederländischen fast nicht. Die fünf anderen NL-Kandidaten liefen auf
+**Shopify mit PageFly** und waren strukturell genau unser Modell:
+Advertorial mit Fake-Persona-Byline, Listicle, Bundles, Geld-zurück-Garantie.
+
+**Offene Entscheidung für Jeannine** (steht auch in den Kriterien unter offene
+Punkte): Gilt Funnelish als harte Pflicht, dann liefern NL, BE und
+wahrscheinlich die Nordics nach Rezept A praktisch nichts. Gilt stattdessen der
+Funnelaufbau als Maßstab und Funnelish nur als starkes Plus, dann zählt
+Shopify + PageFly mit Advertorial mit. Bis sie entscheidet: beide Varianten
+suchen, das Tag pro Kandidat belegen und im Report klar trennen.
+
 ### Eskalationsleiter (in dieser Reihenfolge)
 
 | Stufe | Änderung gegenüber A1 | Wann |
@@ -168,6 +200,11 @@ welcher Stufe gesucht wurde.
 | 4 | `lastSeen`-Filter weglassen | unter 5 Kandidaten |
 | 5 | `created` auf 45 Tage | unter 5 Kandidaten |
 | 6 | `technology` weglassen, dafür den `link`-Pfadfilter setzen. Dann ist der Keywordfilter Pflicht | letzte Stufe |
+
+Außerhalb von DE/AT/CH lohnt es sich, **Stufe 6 früh zu testen**: in NL/BE
+blieben Stufe 1 bis 4 vollständig leer, alle sechs Kandidaten kamen ohne
+`technology`-Filter. Dann aber bei jedem Kandidaten per `get_ad` und `get_page`
+belegen, welche Technologie wirklich erkannt wurde.
 
 Die Follower-Grenze wurde am 07.12.2026 von Stufe 6 auf Stufe 3 vorgezogen:
 die beiden Kandidaten mit dem höchsten Reach (704.487 und 36.193, auf Pages mit

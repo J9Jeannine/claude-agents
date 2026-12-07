@@ -151,7 +151,7 @@ geändert wurde, und nenne im Report, welchen du genommen hast.
 
 | Titel in Drive | Was prüfen |
 |---|---|
-| `Funnel Sheet` | Alle Markt-Tabs (FI, SE, UK, NL/BE, NLBE, FRCA, ZA, Relaunch Jan, Black Friday, Iterations) plus `Winning Products`. Spalte C alter Produktname, D Competitor-URL |
+| `Funnel Sheet` | **Alle elf Tabs**, genau so geschrieben: `FI`, `ZA`, `Winning Products`, `NL/BE new`, `FRCA`, `SE`, `UK`, `NLBE`, `Relaunch Jan`, `Black Friday`, `Iterations`. Spalte C alter Produktname, D Competitor-URL. Ein Produkt kann in einem anderen Markt-Tab stehen als im gesuchten, darum nie nur den eigenen Tab lesen |
 | `J9 Success Sheet` | Spalte A Name, B Competitor-URL, C Ad-Links, D "In sheet" |
 | `Product research sheet team` | Name, Store-Link, Ad-Link, Urteil-Spalte, Kommentarspalte |
 | `Product Research-Team J9` | Name, Links, "Worth testing?" |
@@ -178,3 +178,11 @@ Eigene Domains nie als Treffer: noveliska.com, valltrexo.com, kizora.
 5. Gilt die Gadget-Öffnung nur für Dezember 2026 oder dauerhaft?
 6. Soll der Saison-Modus auch andere Saisons abdecken (Januar-Detox, Frühjahr,
    Sommer) oder bleibt es beim Rückblick auf genau vor einem Jahr?
+7. **Ist Funnelish harte Pflicht?** Gemessen: außerhalb DE erkennt AfterLib
+   Funnelish kaum, für NL/BE existieren insgesamt 10 Ads mit dem Tag. Strukturell
+   passende Advertorial-Funnels laufen dort auf Shopify + PageFly. Zählt der
+   Funnelaufbau oder das Tag?
+8. **Was heißt "haben wir schon"?** Die identische Produktkategorie (Reflux,
+   Potenz, Nagelpilz) oder der identische Competitor-Funnel? Aktuell wird nach
+   Produktname, Competitor-Domain und Ad-Link dedupliziert und eine
+   Nischenüberschneidung nur als Vorbehalt notiert.

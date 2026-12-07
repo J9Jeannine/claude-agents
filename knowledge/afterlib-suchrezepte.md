@@ -104,6 +104,51 @@ Das erhöht die Trefferqualität, verringert aber die Menge. Alternativ ohne
 `technology`-Filter und dafür mit diesem `link`-Filter, dann aber Funnelish im
 Prüfer verifizieren.
 
+## Gemessen am 07.12.2026: A1 allein reicht nicht
+
+Der strenge Satz (Funnelish + 10k Reach + 21 Tage + aktiv in 7 Tagen) über ALLE
+EU-Märkte brachte zusammen nur **10 Ads**:
+DE/AT/CH 5, FR/NL/BE/ES/PT/IT 4, SE/FI/NO/DK/PL 1. `hasMore` war überall `false`.
+
+Grund: AfterLib erkennt `funnelish` nur bei einem Teil der Seiten, und drei
+harte Filter gleichzeitig schneiden fast alles weg. Darum **immer die Leiter
+hochgehen**, bis genug Kandidaten da sind, und im Suchprotokoll notieren, auf
+welcher Stufe gesucht wurde.
+
+### Eskalationsleiter (in dieser Reihenfolge)
+
+| Stufe | Änderung gegenüber A1 | Wann |
+|---|---|---|
+| 1 | A1 unverändert, `format: image` | immer zuerst |
+| 2 | `format: video` statt image | nach Stufe 1 |
+| 3 | `lastSeen`-Filter weglassen | unter 5 Kandidaten |
+| 4 | `created` auf 45 Tage | unter 5 Kandidaten |
+| 5 | `technology` weglassen, dafür den `link`-Pfadfilter setzen | unter 5 Kandidaten |
+| 6 | `pageFollowers`-Grenze auf 20000 | nur als letzte Stufe |
+
+Nie mehrere Stufen auf einmal überspringen und **nie** das 10k-Reach-Minimum,
+die EU-Märkte oder den Brand-Filter `pageLikes ≤ 10000` anfassen. Wird auf
+Stufe 5 ohne `technology` gesucht, muss Funnelish im Prüfer über `get_ad`
+(`view: "full"`) verifiziert werden.
+
+### Was auf Stufe 1 tatsächlich kam (Qualitätsmaßstab)
+
+Treffer, die unserem Modell entsprechen:
+- `norveda.shop/nv/gummies/v1/seite` – Potenz, Page "Mann Gesundheit" mit
+  **33 Likes**, 126.107 Reach, 202 aktive Unique Ads. Lehrbuchfall.
+- `magengesund.de/sodbrennen-weg-mg` – Sodbrennen, 34.300 Reach, 2+1 gratis.
+- `gesundheitspiegel.ch/fettverbrennung` – Fake-Magazin, Fettverbrennung,
+  Page "SabineVogler.de" mit 69 Likes.
+
+Treffer, die der Prüfer aussortieren muss:
+- `tryasuno.com/lander/female-up` – Tanning Gummies. **Haben wir schon**
+  (TanLux FI, TanLuxa NLBE). Zeigt, warum die Dedupe-Prüfung Pflicht ist.
+- `rootscosmetics.nl/products/...` – Zahnpasta-Marke, Produktseite ohne
+  Advertorial. Kein Funnelaufbau, raus.
+- `zachtethee.nl/products/...` – Tee, Produktseite, kein Painpoint.
+- `solovea.com/` – Landingpage ist die nackte Startseite, Ad-Text ist
+  "Give a like and comment". Kein Funnel, raus.
+
 ## Rezept B – Weitere Ads zu einem bestehenden Produkt
 
 Alter ist egal, nur Reach zählt. Zwei Wege:

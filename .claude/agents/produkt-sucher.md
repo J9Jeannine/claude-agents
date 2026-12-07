@@ -57,18 +57,34 @@ Funnel der kleinen Märkte aus den ersten Seiten, und du berichtest fälschlich,
 dort gäbe es nichts. Gemessen und belegt in `afterlib-suchrezepte.md`,
 Rezept A1.
 
-Also pro Land:
+### Der Hauptdurchgang läuft über `language`, nicht über `country`
 
-1. `search_ads` mit `technology: funnelish`, genau einem Land, `reach ≥ 10000`,
-   `created within 21`, `onePer: website`, `sortBy: audience_reach`.
-2. Derselbe Aufruf **ohne** den `reach`-Filter. `euReach` ist EU-kumuliert,
-   darum liegen lokale Funnel kleiner Märkte oft darunter, obwohl sie stark
-   laufen. Beide Trefferzahlen notieren.
-3. `search_pages` mit `technology: funnelish` und demselben einen Land.
+Am 07.12.2026 gemessen und entschieden. Der Länderfilter holt jede englische
+EU-weite Ad mit, weil sie das Land im Feld `countries` mitführt. In DE waren
+das 25 von 25 Treffern Fehlgriffe, in PT 21 von 21, in PL 13 von 13.
+Der Sprachfilter holt nur echte lokale Funnel.
 
-Dann die Treffer nach der **Sprache in `advertiserContent.body`** filtern,
-nicht nach dem Feld `countries`. Eine englische EU-weite Ad listet FI, DK, PT
-und PL mit, ist aber kein lokaler Funnel.
+**Durchgang 1, der Hauptdurchgang:**
+`technology: funnelish` + `language: ["<Sprachcode>"]` + `created within 21`,
+`onePer: website`, `sortBy: audience_reach`, `limit: 25`. **Kein `country`,
+kein `reach`-Filter, kein Keywordfilter.** Reach liest du aus dem Ergebnis und
+sortierst von Hand aus, statt ihn wegzufiltern.
+
+`country` und `language` **nie zusammen** in einem Filter, das sagt AfterLib
+selbst. Sprachcodes: deu, fra, nld, swe, fin, nor, dan, ita, spa, por, pol.
+
+**Durchgang 2:** derselbe Aufruf ohne `created`-Grenze, wenn Durchgang 1 zu
+wenig liefert. Zeigt auch, ob es die Sprache im Bestand überhaupt gibt.
+Null Treffer hier heißt: diese Sprache hat keinen Funnelish-Bestand, und erst
+dann darf "nichts gefunden" im Bericht stehen, mit dieser Zahl daneben.
+
+**Durchgang 3:** `search_pages` mit `technology: funnelish` und dem Land.
+Achtung, die Page-Suche kennt keine Sprache, nur Länder. Eine hohe Page-Zahl
+ist deshalb **kein** Beleg für einen Sprachmarkt.
+
+Zusätzlich darfst du pro Land einen `country`-Aufruf fahren, um Ads zu finden,
+deren Sprache AfterLib falsch erkannt hat. Dann aber jede Ad am
+`advertiserContent.body` nachprüfen.
 
 Rezept aus `afterlib-suchrezepte.md` wörtlich übernehmen, nur das Land
 einsetzen. Nichts am Filtersatz dazuerfinden. Kein Keywordfilter im

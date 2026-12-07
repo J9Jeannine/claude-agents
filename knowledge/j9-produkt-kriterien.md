@@ -340,3 +340,21 @@ weggeworfen.
 oder eine Nische nichts, ist zuerst die Filterkombination verdächtig, nicht der
 Markt. Vorher messen, dann behaupten. Erst war es der Keywordfilter, dann die
 Ländersammlung.
+
+## 12. Brand-Test geschärft: der SKU-Name entscheidet, nicht der Katalog
+
+Am 07.12.2026 am deutschen Markt gelernt. "Katalog auf der Hauptdomain = Brand"
+ist zu grob. Entscheidend ist, ob die SKUs **einen** Markennamen teilen.
+
+- **Dachbrand, Nein:** fünf SKUs, alle heißen Glüna™. Sieben SKUs, alle heißen
+  Komforten, plus Kategoriemenü und Über uns. Eine Marke mit Produktlinie.
+- **Betreibernetzwerk, unser Modell:** 222 SKUs auf `vitalexperte.com`, jede mit
+  eigenem erfundenem ™-Namen quer durch alle Nischen, pro Produkt ein eigener
+  Advertorial-Funnel. Das ist genau, was J9 selbst macht.
+
+Niemand kauft "Vitalexperte", gekauft wird InhaleMax™ über ein Advertorial.
+Der Katalog ist nur das Backend. Trotzdem gilt Grundregel 3 weiter: im Zweifel
+Nein. Der Prüfer muss den Namenstest ausdrücklich durchführen und begründen.
+
+Schnelltest: `https://<domain>/products.json?limit=250` gibt bei Shopify die
+SKU-Zahl, die Namen und das Preisband in einem Aufruf.

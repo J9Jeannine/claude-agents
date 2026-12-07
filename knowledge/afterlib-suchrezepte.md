@@ -211,7 +211,33 @@ Gadgets nur mit Painpoint-Begriff kombinieren, nie allein.
 
 ## Rezept A1: der Hauptdurchgang für Modus `neu`
 
-**Ein Aufruf pro Land. Nie mehrere Länder in einem Aufruf. Kein Keywordfilter.**
+**Der Hauptdurchgang läuft über `language`, nicht über `country`. Pro Sprache
+ein eigener Aufruf. Kein Keywordfilter, kein `reach`-Filter.**
+
+```json
+{
+  "filters": [
+    { "field": "technology", "op": "in", "values": ["funnelish"] },
+    { "field": "language", "op": "in", "values": ["deu"] },
+    { "field": "created", "op": "within", "days": 21 }
+  ],
+  "onePer": "website",
+  "sortBy": "audience_reach",
+  "limit": 25
+}
+```
+
+Gemessen am 07.12.2026: dieser Aufruf liefert für `deu` **25 Treffer mit
+`hasMore: true`**, alle deutschsprachig. Derselbe Aufruf über `country` liefert
+fast nur englische EU-Ads, weil die das Land im Feld `countries` mitführen.
+Sprachcodes: deu, fra, nld, swe, fin, nor, dan, ita, spa, por, pol.
+`country` und `language` nie zusammen in einem Filter.
+
+Den Reach liest du aus dem Ergebnis und sortierst von Hand, statt ihn
+wegzufiltern. Das war der zweite Fehler: in DK schnitt `reach ≥ 10000` fünf von
+sechs dänischen Funneln weg, in NO alle, weil `euReach` dort `null` ist.
+
+Der Länder-Aufruf bleibt als Ergänzung, für Ads mit falsch erkannter Sprache:
 
 Jeannine am 07.12.2026, nachdem ich genau diesen Fehler gemacht hatte:
 "mache jede sprache einzeln, es führt zu besseren ergebnissen".
@@ -623,3 +649,39 @@ Rezept D mit PT-Mustern (saúde, revista, jornal, bem-estar, notícias, vida
 saudável, guia, instituto, portugal, mulher) fand nur zwei Pages, "Guia Vavanto"
 und "Revista Belleza Latina", beide mit 0 aktiven Ads. Es gibt also auch keine
 portugiesische Fake-Magazin-Persona als Hintertür.
+
+# Betreibernetzwerk oder Dachbrand, der Test ist der SKU-Name
+
+Am 07.12.2026 am deutschen Markt geschärft. Bis dahin stand in dieser Datei
+"Katalog auf der Hauptdomain = Brand". Das ist zu grob und hätte die zwei
+besten deutschen Funnel des Tages weggeworfen.
+
+**Der richtige Test: teilen die SKUs einen Markennamen oder hat jede ihren
+eigenen?**
+
+| Dachbrand, Nein | Betreibernetzwerk, unser Modell |
+|---|---|
+| `xn--glna-1ra.com`: fünf SKUs, alle heißen **Glüna™** | `vitalexperte.com`: 222 SKUs, jede mit eigenem Namen, Microvia™, Lunovia™, InhaleMax™, Prostavia™, quer durch alle Nischen |
+| `komforten.se`: 7 SKUs, alle **Komforten**, plus Kategoriemenü und "Om oss" | `dasgesundheitsblatt.com`: 20 SKUs, Eluvia™, Scalpira™, HearEase™, Cervira™, keine zwei gleich |
+| Eine Marke mit Produktlinie, Markenbekanntheit, oft Abo oder Apothekenvertrieb | Ein Dropshipper, der pro Produkt einen eigenen ™-Namen und einen eigenen Advertorial-Funnel baut |
+
+Ein Dropshipper mit 222 erfundenen Einzelnamen ist keine Brand, sondern genau
+das, was J9 selbst macht. Niemand kauft "Vitalexperte", gekauft wird InhaleMax™
+über ein Advertorial. Der Katalog ist nur das Backend.
+
+**Zusatzprüfung, die jetzt dazugehört:** `https://<domain>/products.json?limit=250`
+gibt bei Shopify-Shops die Produktliste mit Preisen in einem Aufruf. Damit sind
+SKU-Zahl, Namen und Preisband in zehn Sekunden belegt, statt Kategorieseiten zu
+zählen.
+
+**Belegtes Betreibernetzwerk DE, am 07.12.2026 gefunden:**
+`vitalexperte.com` (222 SKUs) und `dasgesundheitsblatt.com` (20 SKUs) gehören
+zusammen. Sie teilen die SKUs Optivara™, Cervira™, Cinnara™ und Evendra™, und
+die Page "Der Gesundheitsbote" bewirbt Funnel auf beiden Domains. Preisband
+24,95 bis 154,95 €, Schwerpunkt 29,95 €, also unser eigenes Band.
+Weitere Produkte derselben Page: PowerMax (Potenz, 38.591 Reach),
+VisionPro-Q (Augen, 24.609). Die zwei Domains sind damit auch eine Quelle für
+die nächsten Produkte, nicht nur für diese zwei.
+
+**Belegtes Betreibernetzwerk DK:** `orviene.com`, zwölf Produktfunnels in
+DE/AT und DK, Domainwurzel 404, kein Katalog. Markttabelle im DK-Teil.

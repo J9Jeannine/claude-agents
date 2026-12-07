@@ -22,3 +22,8 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | 2026-12-07 | Rotafix ThermaPulse | rotafixitalia.com | IT | NEIN, Dachmarke, Konto abgeschaltet |
 | 2026-12-07 | Kalvora Seonia | kalvoracare.com | ES | NEIN, kein Funnelish, 1 Ad über 10k |
 | 2026-12-07 | Shopplyfi Rosemary Spray | shopplyfi.com | IT | NEIN, Affiliate-Vermittler |
+| 2026-12-07 | Zenso Q, Blutzucker-Armband | shop.dasgesundheitsblatt.com | DE/AT/CH | vorgelegt, Prüfer offen |
+| 2026-12-07 | InhaleMax, Königskerzen-Inhalator | offer.vitalexperte.com | DE/AT/CH | vorgelegt, Prüfer offen |
+| 2026-12-07 | DermFrost | de.xn--glna-1ra.com | DE/AT | NEIN, Glüna ist Dachbrand mit 5 Glüna-SKUs |
+| 2026-12-07 | Cervaris, Fibromyalgie-Rotlicht | orviene.com | DK | Kandidat, Prüfer offen |
+| 2026-12-07 | Eloura, Nagelserum | lunaskadam.com | DK | Kandidat, Prüfer offen |

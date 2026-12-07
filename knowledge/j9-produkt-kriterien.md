@@ -12,7 +12,7 @@ Produktnamen mit ™** und verkaufen sie über unsere Shops.
 - Shops: **Noveliska** (FI u. a.), **Valltrexo** (ZA), KIZORA
 - Funnel-Builder: **Funnelish**
 - Märkte (Tabs im Funnel Sheet): FI, SE, UK, NL/BE, NLBE, FRCA, ZA, Relaunch Jan, Black Friday, Iterations
-- Preisrahmen belegt: 24,95 € bis 65,95 €, Bundles 1x / 2x / 3x / 5x bzw. 2+1 / 3+2 free
+- Preisrahmen belegt: 24,95 bis 65,95 € (1x-Preis, siehe Hinweis unten), Bundles 1x / 2x / 3x / 5x bzw. 2+1 / 3+2 free
 - Quelle: Funnel Sheet, Skills `ad-set-planen`, `fi-to-za-funnel`
 
 ## 2. Zwei Suchkategorien (nie vermischen)
@@ -129,6 +129,40 @@ Eine Brand ist ein Nein. Jeder Treffer braucht ein explizites Urteil
 - Bundle-Pricing 1x / 2x / 3x / 5x mit Rabattlogik, Geld-zurück-Garantie
 - Advertorial erzählt eine Geschichte/einen Painpoint, nicht die Marke
 
+### Pflichtschritte der Brand-Prüfung, am 07.12.2026 teuer gelernt
+
+Fünf Prüfläufe haben **sechs übersehene Brands** gefunden, die der Sucher als
+"kein Brand-Verdacht" geführt hatte. Jedes Mal lag es an einem dieser Punkte:
+
+1. **Die Hauptdomain öffnen, nicht nur die Advertorial-Domain.** Belegte Fälle:
+   hinter `gesundheitspiegel.ch` steckt `sandhya-natural.com` mit acht SKUs,
+   Abo, Partnerprogramm, Apotheken-Vertrieb und vier Sprachen. Hinter
+   `magengesund.de` steckt `vedanaturals.de` mit 17 SKUs, Journal und Dosha-Test.
+   Hinter `shop.rotafixitalia.com` steckt `rotafixitalia.com` mit drei
+   eingetragenen Marken. Die Advertorial-Seite sieht **immer** wie ein
+   Ein-Produkt-Funnel aus, das ist ihr Zweck. Also: Domain im Checkout und im
+   Footer öffnen, dann Kategorienavigation, "Über uns", Abo und Sortimentsbreite
+   zählen.
+2. **Das Sortiment wirklich zählen, nicht schätzen.** Zwei Sucher schrieben
+   "2 SKUs", tatsächlich waren es 15 und 20. `/collections/all` öffnen.
+3. **Niedrige Page-Likes sind nie ein Beweis.** Belegte Gegenbeispiele:
+   36 Likes mit sechs Produktkategorien und 290-€-Gerät, 32 Likes mit
+   Abo-Modell und Gründergeschichte, 230 Likes mit Dachmarkenshop. Die Likes
+   sagen nur, dass die Page neu und unbeworben ist, nicht dass der Shop klein ist.
+
+### Weitere Brand-Signale, am 07.12.2026 ergänzt
+
+- **Die Ad bewirbt die Marke und ihre Bewertung statt des Problems.** Belegter
+  Fall: alle zwölf stärksten Ads einer Page trugen denselben Markentitel mit
+  Sternen und Kundenzahl. Unsere Ads führen immer mit dem Painpoint.
+- **Abo-Modell** ("Abo verwalten", "Abonnement kündigen", abo-gebundene Geschenke)
+- **"Über uns" mit Gründergeschichte**, Karriereseite, Partnerprogramm
+- **Eigenes Wissensportal**, Blog, "Journal", "Kenniscentrum",
+  Diagnose-Tool wie Haartest oder Dosha-Test
+- **Produktversionierung** (1.0 auf 2.0), Markenzubehör, Geschenksets
+- **Event- oder Vereinspartnerschaft**, die wir nicht nachbauen können
+- **Eigene Supplement- oder Zweitlinie** neben dem Hauptprodukt
+
 ### Grenzfälle
 Wenn Likes niedrig sind, der Shop aber wie ein echter Markenshop aussieht:
 **ablehnen und Grund nennen.** Im Zweifel Nein. Lieber ein guter Treffer
@@ -139,10 +173,54 @@ Tierbedarf (Hund, Katze, Pfote, Vierbeiner), Haushalt/Reiniger, Möbel/Deko,
 Mode ohne Painpoint, Taschen, lokale Dienstleistungen (Studio, Praxis, Salon),
 Apps, Finanz, Auto, Kinderspielzeug.
 
-## 7. Dedupe-Quellen (vor jedem Report prüfen)
+## 6b. Funnelish ist Pflicht
+
+**Entschieden von Jeannine am 07.12.2026, wörtlich:** "funnelish ist pflicht
+weil gibt es unendlich, aber in der url steht kein funnelish btw, aber der
+filter setzt es voraus."
+
+Also: `technology: funnelish` steht in jedem Suchdurchgang und wird auf keiner
+Stufe weggelassen. Ein Kandidat ohne Funnelish ist ein Nein, egal wie gut der
+Funnelaufbau aussieht. Nie versuchen, Funnelish an der URL abzulesen, es steht
+dort nicht drin.
+
+Der Prüfer belegt Funnelish **zweifach**, über `get_ad` `website.technologies`
+und über `get_page` `technologies`. Gemessen am 07.12.2026: die beiden Felder
+widersprechen sich gelegentlich, bei einem Kandidaten meldete nur die
+Page-Ebene Funnelish, die Ad-Ebene nicht. Beide nennen, wenn sie abweichen.
+
+**Achtung, zwei Fälle aus demselben Lauf:** Funnelish auf der Funnel-Subdomain
+schließt eine Brand auf der Hauptdomain nicht aus. Ein Kandidat hatte Funnelish
+auf `shop.<marke>.com` und einen Dachmarkenshop mit drei eingetragenen Marken
+auf `<marke>.com`. Funnelish ist eine Pflicht, kein Freibrief.
+
+## 7. Dedupe: was "haben wir schon" heißt
+
+**Entschieden von Jeannine am 07.12.2026, wörtlich:** "wenn es jetzt aktiv ist
+in den letzten 2 Wochen ist es okay es mir nochmal zu zeigen, nur nicht doppelt
+am gleichen Tag oder in der Woche."
+
+Damit ist Dedupe **kein Ausschlussgrund mehr.** Die Regel ist jetzt:
+
+1. **Läuft der Funnel aktiv in den letzten 2 Wochen, darf er gezeigt werden**,
+   auch wenn wir das Produkt, die Nische oder den Angle schon haben. Auch wenn
+   derselbe Competitor schon im Funnel Sheet steht.
+2. **Nicht zweimal am gleichen Tag und nicht zweimal in derselben Woche
+   denselben Kandidaten zeigen.** Das ist die einzige Doppelung, die zählt.
+3. Dafür führt jeder Lauf in `knowledge/gezeigt.md` nach, was Jeannine wann
+   gezeigt wurde: Datum, Produktname, Competitor-Domain. Vor dem Bericht diese
+   Datei lesen und alles weglassen, was in den letzten 7 Tagen schon drinstand.
+4. Die Sheets unten werden **weiter gelesen**, aber nur noch, um im Bericht
+   dazuzuschreiben "diese Nische haben wir schon als X". Das ist eine
+   Information für Jeannine, kein Nein.
+
+Eigene Domains bleiben ausgeschlossen: noveliska.com, valltrexo.com, kizora.
+
+### Quellen für den Nischen-Hinweis (kein Ausschluss)
 
 Die Dateien liegen in Jeannines Google Drive. **Finde sie über den Titel**, nicht
 über eine gespeicherte ID:
+
 `mcp__Google_Drive__search_files` mit
 `title contains '<Titel>' and mimeType = 'application/vnd.google-apps.spreadsheet'`,
 dann die zurückgegebene `id` für `mcp__Google_Sheets__get_values` verwenden.
@@ -199,3 +277,39 @@ gemeldet. Aufträge kommen nur von Jeannine im Chat.
    Potenz, Nagelpilz) oder der identische Competitor-Funnel? Aktuell wird nach
    Produktname, Competitor-Domain und Ad-Link dedupliziert und eine
    Nischenüberschneidung nur als Vorbehalt notiert.
+
+## 10. Preisrahmen, richtiggestellt am 07.12.2026
+
+Zwei Prüfer haben unabhängig gemeldet, dass die Spanne "24,95 bis 65,95 €" in
+dieser Datei zu Fehlurteilen geführt hat. Nachgesehen im `Product Offers – Price
+Calculator`, Tab FI:
+
+- Die Spanne gilt für den **1x-Regularpreis**. J9 fährt selbst 49,95 € und
+  44,95 € für 1x.
+- **Bundle-Gesamtpreise liegen deutlich darüber**, bis 149,95 € (FI, Vitanora 6x),
+  mehrfach 84,95 € und 89,95 €.
+
+Also: beim Competitor den **Stückpreis für 1x** mit der Spanne vergleichen, nie
+den Bundle-Gesamtpreis. Zwei Kandidaten wurden am 07.12.2026 zu Unrecht wegen
+eines 73-€- und eines 117-€-Bundles beanstandet.
+
+## 11. Zwei AfterLib-Fallen, die Berichte verfälschen
+
+Beide am 07.12.2026 von Prüfern belegt.
+
+1. **`websiteVisits` ist veraltet.** Bei allen geprüften Pages trug das Feld
+   `websiteVisitsMonth: 2026-10-01`, der Wert stammt also aus Oktober. Für eine
+   Kampagne, die im November gestartet ist, sagt er nichts. Ein Sucher hat
+   daraus einen "unerklärten Einbruch der Besucherzahlen" gemacht, den es nicht
+   gab. Besucherzahlen nur mit dem Monat nennen, zu dem sie gehören.
+2. **Page-Reach und Ad-Reach laufen auseinander.** Dreimal hat ein Sucher eine
+   Kurve als "flach" gemeldet, während die Page weiter kräftig wuchs und nur die
+   eine Ad ausgelaufen war. Bei einem Kandidaten stieg die Page um 441.272 in
+   elf Tagen, während die Ad nur +4.209 machte. **Jede Kurvenaussage muss die
+   Ebene nennen**, Ad oder Page. `euReachChange7d` ist die Ad,
+   `get_page_reach_history` ist die Page.
+
+Dazu, ebenfalls belegt: der kumulierte euReach **sinkt nie**. Eine abgeschaltete
+Page sieht darüber weiter gut aus. Bei einem Kandidaten fiel die Zahl aktiver
+Ads binnen drei Tagen von 103 auf 1, während der Reach noch als steigend gelesen
+wurde. Darum bei jedem Kandidaten `get_page_ad_history` aufrufen.

@@ -3,6 +3,46 @@
 Alle Rezepte am 07.12.2026 gegen die echte AfterLib-API getestet. Account: Plan
 pro, Rechte `library:read`, `collections:write`, `history:access`.
 
+## KORREKTUR vom 07.12.2026, gilt vor allem anderen
+
+Jeannine hat gesagt: "du kannst bei afterlib den filter auf funnelish setzen und
+er funktioniert. funnelish ist pflicht, weil gibt es unendlich." Sie hatte recht
+und dieses Rezept hatte den Fehler.
+
+**Der Funnelish-Filter funktioniert über alle EU-Märkte.** Selbst gemessen:
+`technology funnelish` + 14 EU-Länder + `reach ≥ 10000` + `created` 21 Tage +
+`onePer website`, sortiert nach `audience_reach`, **ohne Keywordfilter**:
+25 Treffer in einem Durchgang, `hasMore: true`, verteilt über IT, DE, AT, CH,
+NL, BE, ES, FR und SE. Darunter lauter Treffer, die alle fünf Sprachsucher
+verpasst haben, zum Beispiel:
+
+| Treffer | Markt | Reach | Page |
+|---|---|---|---|
+| `shop.dasgesundheitsblatt.com/zenso-q/lander` | DE, AT, CH | 43.017, +39.348 in 7 Tagen | "Der Gesundheitsbote", 25 Likes |
+| `offer.vitalexperte.com/inhalemax-german-uk/` | DE, AT, CH | 60.065, +31.295 | "Vitalzeit Magazin", 29 Likes |
+| `glow-elle.com/MicroPulse/advertorial` | NL, BE | 47.987, Image-Ad | "Claudia Snijder", 28 Likes |
+| `meloina.com/SlemFri` | SE | 40.544, +19.382 | "Nordisk Hälsa", 74 Likes |
+| `mooinatuurlijk.com/se/.../adv` | SE | 45.700, +20.069 | "Dr. Parker", 39 Likes |
+| `de.xn--glna-1ra.com/DermFrost/a2/deg` | DE, AT | 64.715, +24.525 | "Lena Hoffmann", 7 Likes |
+| `luganoworld.com/heatglove/lander` | NL, BE | 58.064, Image-Ad | "Michael Rodriguez", 9 Likes |
+
+**Der Fehler war der Keywordfilter.** Funnelish allein liefert reichlich.
+Funnelish **zusammen mit** einer Keywordliste lief außerhalb DE leer, und ich
+habe daraus falsch geschlossen, Funnelish werde außerhalb DE nicht erkannt.
+Jeder Satz in dieser Datei, der das behauptet, ist damit widerlegt.
+
+**Darum gilt ab jetzt:**
+1. `technology: funnelish` ist **Pflicht** und steht in jedem Durchgang.
+2. **Kein Keywordfilter im Hauptdurchgang.** Sortieren nach `audience_reach`,
+   dann die Nische von Hand aussortieren. Das ist Rezept A1 unten.
+3. Die Keywordlisten bleiben als **Zusatzdurchgang** nützlich, wenn eine
+   bestimmte Nische gesucht wird. Nie als Hauptweg.
+4. Die Eskalationsleiter ist damit fast überflüssig. `technology` wird auf
+   keiner Stufe mehr weggelassen.
+
+Jeannine hat außerdem gesagt, dass **in der URL kein "funnelish" steht**, der
+Filter es aber voraussetzt. Also nie versuchen, Funnelish an der URL abzulesen.
+
 ## Grundlagen, die beim Testen rausgekommen sind
 
 - `reach` ist **euReach**, kumulierter EU+UK-Reach. Außerhalb der EU ist er
@@ -25,7 +65,7 @@ pro, Rechte `library:read`, `collections:write`, `history:access`.
      `/pages/9-redenen-waarom-nederland-massaal-naar-deze-neusstrips-grijpt`
      oder `/pages/eyelifted`. Mit der reinen `/adv`-Liste fand Stufe 5 nur
      2 von mindestens 6 echten Advertorials.
-- **Ohne Keyword-Filter kommt Müll, aber nur ohne `technology`-Filter.**
+- **Ohne Keyword-Filter kommt KEIN Müll, solange der `technology`-Filter steht.**
   Gemessen am 07.12.2026: mit `funnelish` + 10k Reach + Brand-Filter ist das
   Ergebnis auch ohne Keywords sauber **und vollständiger**. Erst wenn auf
   Stufe 5 `technology` wegfällt, kommt der Müll (Taschen, Pfannen, Gartenhaus,
@@ -162,151 +202,56 @@ Verwende die Marktsprache: Thermo, Wärme, kalte Füße, Rücken, Nacken,
 Haltung, Schnarchen, trockene Haut, Heizkosten, Geschenk.
 Gadgets nur mit Painpoint-Begriff kombinieren, nie allein.
 
-## Rezept A – Neues Produkt, frisch (Standard)
+## Rezept A1: der Hauptdurchgang für Modus `neu`
 
-Zwei Durchgänge. A1 zuerst, A2 nur wenn A1 zu wenig liefert.
+Ein Aufruf deckt alle EU-Märkte ab. **Kein Keywordfilter.**
 
-**A1 – Image, Funnelish, 1 bis 3 Wochen**
 ```json
 {
   "filters": [
-    {"field":"technology","op":"in","values":["funnelish"]},
-    {"field":"reach","op":"range","min":{"value":10000,"inclusive":true}},
-    {"field":"created","op":"within","days":21},
-    {"field":"lastSeen","op":"within","days":7},
-    {"field":"format","op":"in","values":["image","dco","carousel"]},
-    {"field":"pageLikes","op":"range","max":{"value":10000,"inclusive":true}},
-    {"field":"pageFollowers","op":"range","max":{"value":5000,"inclusive":true}},
-    {"field":"country","op":"in","values":["DE","AT","CH","FR","NL","BE","ES","PT","NO","SE","FI","DK","IT","PL"]},
-    {"field":"adText","op":"contains","values":["<KEYWORDS DER SPRACHE>"]}
+    { "field": "technology", "op": "in", "values": ["funnelish"] },
+    { "field": "country", "op": "in",
+      "values": ["DE","AT","CH","FR","BE","NL","SE","FI","NO","DK","IT","ES","PT","PL"] },
+    { "field": "reach", "op": "range", "min": { "value": 10000, "inclusive": true } },
+    { "field": "created", "op": "within", "days": 21 }
   ],
-  "sortBy": "audience_reach",
-  "sortDirection": "desc",
   "onePer": "website",
-  "limit": 20
+  "sortBy": "audience_reach",
+  "limit": 25
 }
 ```
 
-**A2 – wie A1, aber Video.** `format` auf `["video","multi_videos"]` setzen. Jeder Treffer wird
-mit "Video: Text/Sprache noch zu prüfen" markiert. Textlose Videos dürfen auch
-direkt auf eine Sales-Page führen, deshalb entfällt bei A2 die Funnel-Pfad-Prüfung
-als Ausschlussgrund, sie wird nur notiert.
+Dann mit `nextCursor` weiterblättern, solange `hasMore` true ist und das
+Leselimit von 100 Ads es zulässt.
 
-**A3 – Funnel-Pfad-Variante.** Liefern A1/A2 zu wenig, denselben Filtersatz mit
-zusätzlich:
-```json
-{"field":"link","op":"contains","values":["/adv","/advertorial","/article","/artikel","/lander","/lp","/sp","/bericht","/pages","/redenen","/listicle","/grunde","/gruende","/raisons","/skal","/syyta"]}
-```
-Das erhöht die Trefferqualität, verringert aber die Menge. Alternativ ohne
-`technology`-Filter und dafür mit diesem `link`-Filter, dann aber Funnelish im
-Prüfer verifizieren.
+**Bewusst NICHT im Filter, jeweils mit Grund:**
 
-## Gemessen am 07.12.2026: A1 allein reicht nicht
-
-Der strenge Satz (Funnelish + 10k Reach + 21 Tage + aktiv in 7 Tagen) über ALLE
-EU-Märkte brachte zusammen nur **10 Ads**:
-DE/AT/CH 5, FR/NL/BE/ES/PT/IT 4, SE/FI/NO/DK/PL 1. `hasMore` war überall `false`.
-
-Grund: AfterLib erkennt `funnelish` nur bei einem Teil der Seiten, und drei
-harte Filter gleichzeitig schneiden fast alles weg. Darum **immer die Leiter
-hochgehen**, bis genug Kandidaten da sind, und im Suchprotokoll notieren, auf
-welcher Stufe gesucht wurde.
-
-### Funnelish ist außerhalb von DE kaum erkannt
-
-Gemessen am 07.12.2026 für NL und BE: mit `technology = funnelish`, aber ohne
-Keywords und ohne Datumsgrenzen, existieren für NL/BE **insgesamt 10 Ads**, und
-keine davon ist ein frischer Painpoint-Funnel. Dieselbe Suche **ohne**
-`technology`, dafür mit Keywords und 21 Tagen, brachte 20 Treffer mit
-`hasMore: true`. Von sechs NL-Kandidaten trug nur einer das Funnelish-Tag, und
-zwar nur auf Page-Ebene, nicht in `get_ad`.
-
-AfterLib erkennt Funnelish also nur bei einem Teil der Seiten, bei
-niederländischen fast nicht. Die fünf anderen NL-Kandidaten liefen auf
-**Shopify mit PageFly** und waren strukturell genau unser Modell:
-Advertorial mit Fake-Persona-Byline, Listicle, Bundles, Geld-zurück-Garantie.
-
-**Offene Entscheidung für Jeannine** (steht auch in den Kriterien unter offene
-Punkte): Gilt Funnelish als harte Pflicht, dann liefern NL, BE und
-wahrscheinlich die Nordics nach Rezept A praktisch nichts. Gilt stattdessen der
-Funnelaufbau als Maßstab und Funnelish nur als starkes Plus, dann zählt
-Shopify + PageFly mit Advertorial mit. Bis sie entscheidet: beide Varianten
-suchen, das Tag pro Kandidat belegen und im Report klar trennen.
-
-### Pro Markt verschieden ergiebig (gemessen 07.12.2026)
-
-| Markt | Befund |
+| Weggelassen | Warum |
 |---|---|
-| DE, AT, CH | ergiebigster Markt, 6 Kandidaten. Funnelish wird hier erkannt |
-| NL, BE | 6 Kandidaten, aber nur 1 mit Funnelish-Tag. Advertorials unter `/pages/<slug>` |
-| IT | 2 Kandidaten, Video dominiert (11 von 15 Treffern) |
-| ES, PT | 1 Kandidat |
-| FR, BE, CH | 5 Kandidaten, **alle Shopify, kein einziger Funnelish.** Ein Funnelish-Treffer über sechs Stufen und fünf Keywordlisten, und der war deutschsprachig |
-| SE, DK | je 12 Treffer, aber **kein einziger mit Funnelish.** Alle Kandidaten laufen auf Shopify oder ohne erkannte Technologie |
-| FI | 10 Treffer, stärkster Markt der Nordics |
-| NO | **mit `pageLikes ≤ 10000` auf keiner Stufe ein Treffer.** Die NO-Keywordliste greift, es laufen aber ausschließlich große internationale Marken über NO mit (hears.com 5.845 Likes / 123.110 IG, bodyselect.com 24.897 Likes, hairlust.com 18.371 Likes / 122.018 IG). Aus Norwegen kommt derzeit kein Kandidat. Leer, nicht defekt |
-| PL | **bis Stufe 6 vollständig leer.** Die PL-Keywordliste greift (Validierungssuche fand Primabiotic, Nature's Finest, Pircid), aber in unserer Nische gibt es für Polen derzeit kein Inventar über 10k Reach in 45 Tagen. PL zuletzt und kurz abarbeiten |
+| Keywordfilter | Der Fehler, der diese Datei lange falsch gemacht hat. Siehe Korrektur am Anfang |
+| `pageLikes` | Kostet Treffer. Brands fliegen beim Durchsehen und im Prüfer raus. Als **zweiter** Durchgang mit `pageLikes ≤ 10000` sinnvoll, nie als einziger |
+| `format` | `image` und `video` übersehen `dco`, darunter liegen echte Treffer. Format erst beim Durchsehen bewerten |
+| `lastSeen` | `created` 21 Tage reicht. `active` steht im Ergebnis, und pro Kandidat wird ohnehin `get_page_ad_history` geprüft |
+| `performance` | Harte Filter drücken die erreichbare `performance`. Nur sortieren, nie filtern |
 
-### Eskalationsleiter (in dieser Reihenfolge)
+**Danach von Hand aussortieren**, bevor ein Kandidat in den Bericht kommt:
+Tierbedarf, Auto, Werkzeug, Mode, Deko, Spielzeug, Parfum, Möbel, Garten,
+Dienstleistungen und Abos. Dann bleibt die Gesundheits- und Beauty-Nische plus
+Gadgets mit Painpoint übrig.
 
-| Stufe | Änderung gegenüber A1 | Wann |
-|---|---|---|
-| 1 | A1 unverändert, `format: image` | immer zuerst |
-| 2 | `format: video` statt image | nach Stufe 1 |
-| 3 | **`pageFollowers`-Grenze auf 20000** | unter 5 Kandidaten |
-| 4 | `lastSeen`-Filter weglassen | unter 5 Kandidaten |
-| 5 | `created` auf 45 Tage | unter 5 Kandidaten |
-| 6 | `technology` weglassen, dafür den `link`-Pfadfilter setzen. Dann ist der Keywordfilter Pflicht | letzte Stufe |
+### Zusatzdurchgänge, wenn A1 nicht genug liefert
 
-Außerhalb von DE/AT/CH lohnt es sich, **Stufe 6 früh zu testen**: in NL/BE
-blieben Stufe 1 bis 4 vollständig leer, alle sechs Kandidaten kamen ohne
-`technology`-Filter. Dann aber bei jedem Kandidaten per `get_ad` und `get_page`
-belegen, welche Technologie wirklich erkannt wurde.
+In dieser Reihenfolge, **`technology: funnelish` bleibt immer stehen**:
 
-Die Follower-Grenze wurde am 07.12.2026 von Stufe 6 auf Stufe 3 vorgezogen:
-die beiden Kandidaten mit dem höchsten Reach (704.487 und 36.193, auf Pages mit
-Ads über 5,37 und 8,44 Millionen Reach) wurden von `pageFollowers ≤ 5000`
-weggeschnitten, weil deutsche Fake-Redaktionen 6.608 und 8.227 IG-Follower
-haben. `pageLikes ≤ 10000` bleibt dagegen unangetastet, das ist der tragende
-Brand-Filter.
+| Stufe | Änderung |
+|---|---|
+| 1 | A1 unverändert, alle Seiten durchblättern |
+| 2 | `pageLikes ≤ 10000` ergänzen, um die Liste auf unser Modell zu verengen |
+| 3 | `created` auf 45 Tage |
+| 4 | Keywordliste der Zielsprache ergänzen, wenn eine **bestimmte** Nische gesucht wird |
+| 5 | Rezept D, über `pageName`-Muster statt über Ads |
 
-Nie mehrere Stufen auf einmal überspringen und **nie** das 10k-Reach-Minimum,
-die EU-Märkte oder den Brand-Filter `pageLikes ≤ 10000` anfassen. Wird auf
-Stufe 5 ohne `technology` gesucht, muss Funnelish im Prüfer über `get_ad`
-(`view: "full"`) verifiziert werden.
-
-### Qualitätsmaßstab aus dem ersten Echtlauf (DE, 07.12.2026, 93 Ads gelesen)
-
-Stufe 1 mit der DE-Keywordliste brachte **null Treffer**, auch über alle 14
-EU-Länder. Ohne Keywords genau einen. Erwarte also nicht, auf Stufe 1 fertig zu
-sein, und notiere im Protokoll jede Stufe mit Trefferzahl.
-
-Treffer, die unserem Modell entsprechen:
-- `norveda.shop/nv/gummies/v1/seite` – Potenz-Gummies, Page "Mann Gesundheit"
-  mit **33 Likes**, 126.107 Reach, 202 aktive Unique Ads, mehrere
-  Fake-Persona-Pages auf dieselbe Domain. Lehrbuchfall.
-- `gesundheitspiegel.ch/fettverbrennung` – Advertorial mit "Anzeige"-Kennzeichen,
-  Fake-Persona plus Fake-Experteninterview, Page 69 Likes. Format `dco`.
-- `magengesund.de/sodbrennen-...` – Advertorial, Fake-Autoren, Quellenliste,
-  Image-Ad, 20.020 Reach mit 17.418 Zuwachs in 7 Tagen.
-
-Treffer, die der Prüfer aussortieren muss:
-- `tryasuno.com` – Tanning Gummies und Zahnweiß. **Haben wir schon** (TanLux,
-  TanLuxa, ValoDent, Dentora). Zeigt, warum Dedupe Pflicht ist.
-- `freisocken.de` – Zehensocken. Funnelaufbau passt perfekt, aber 2.810
-  Trustpilot-Bewertungen, "84.200 Paare verkauft", offizieller
-  Megamarsch-Partner, Produktversion "Coolmax 2.0". Nach Abschnitt 5 Grenzfälle
-  ein Nein. Genau der Fall, für den der Prüfer existiert.
-- `alexeve.de`, `livadur.com`, `joinhercules.se`, `lioran.de` – Brands.
-  joinhercules nennt sich im Ad-Text wörtlich "A Swedish Brand".
-- `lebensvital.de` – bewirbt die Fremdmarke "Glow25", kein eigener Funnel.
-- `rootscosmetics.nl`, `zachtethee.nl`, `hellohair.com` – `/products/`-Seite
-  ohne Advertorial.
-- `solovea.com` – nackte Startseite, Ad-Text "Give a like and comment".
-
-Wichtig zur Zählung von Kriterium 4: beim `search_ads` mit `pageId` **kein**
-`onePer` setzen. Mit `onePer: "website"` zählt man eine Ad pro Domain und nicht
-die Ads über 10.000 Reach, und das Kriterium ist dann nicht belegt.
+Nie anfassen: das 10k-Reach-Minimum, die EU-Märkte und `technology: funnelish`.
 
 ## Rezept B – Weitere Ads zu einem bestehenden Produkt
 

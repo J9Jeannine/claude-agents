@@ -685,3 +685,82 @@ die nächsten Produkte, nicht nur für diese zwei.
 
 **Belegtes Betreibernetzwerk DK:** `orviene.com`, zwölf Produktfunnels in
 DE/AT und DK, Domainwurzel 404, kein Katalog. Markttabelle im DK-Teil.
+
+# P6: Funnelish selbst nachzaehlen, AfterLib irrt
+
+Am 07.12.2026 belegt. AfterLib fuehrte `offer.vitalexperte.com` zweifach als
+Funnelish, in `get_ad` website.technologies und in `get_page` technologies.
+Der ausgelieferte Quelltext sagt das Gegenteil.
+
+**Der Test, schneller als jede AfterLib-Abfrage:** HTML der Advertorial- und
+der Lander-Seite laden und die Treffer zaehlen.
+
+```bash
+curl -sL -A "Mozilla/5.0" "<URL>" -o f.html
+grep -oic funnelish f.html; grep -oic shopify f.html; grep -oic gempages f.html
+```
+
+Gemessene Gegenprobe, der Test trennt sauber:
+
+| Funnel | funnelish | shopify | Urteil |
+|---|---|---|---|
+| `shop.dasgesundheitsblatt.com/zenso-q/adv` | 94 | 0 | echt Funnelish |
+| `shop.dasgesundheitsblatt.com/zenso-q/lander` | 424 | 0 | echt Funnelish |
+| `offer.vitalexperte.com/inhalemax-german-uk/` | **0** | 297 | Shopify mit GemPages |
+| `offer.vitalexperte.com/inhalemax-german-uk/sales/` | **0** | 335 | Shopify mit GemPages |
+
+Der AfterLib-Filter bleibt der Haupteinstieg, aber **das Funnelish-Tag ist eine
+Behauptung ueber die Domain, kein Beweis fuer diesen Funnel.** Vor jedem
+TESTEN zaehlen. Offen bleibt, ob AfterLib eine aeltere Fassung oder eine
+geo-abhaengige Variante gesehen hat.
+
+# P1 erweitert: die Checkout-Domain ist die Hauptdomain, nicht die Landingpage
+
+Zweimal am 07.12.2026 uebersehen, beide Male vom Pruefer gefunden. Die Domain
+der Landingpage ist oft nur die Huelle. Gekauft wird woanders.
+
+| Funnel | Landingpage-Domain | echte Checkout-Domain |
+|---|---|---|
+| Zenso | shop.dasgesundheitsblatt.com | `pureglowde.com`, Bestellbuttons `/cart/<variant-id>:1` |
+| InhaleMax | offer.vitalexperte.com | `secureorder.revair.store`, Shop `gzn104-1x.myshopify.com` |
+
+So findest du sie: im HTML des Landers nach `/cart/`, `checkout`, `Shopify.shop`
+und nach fremden Domains in den Buttons suchen. Dann **dort** die SKUs zaehlen.
+Bei Zenso war das Ergebnis entlastend, `www.pureglowde.com` ist eine geparkte
+Funnelish-Domain ohne Shop. Bei InhaleMax lag dort dasselbe Produkt unter einem
+dritten Namen, `Revair(tm) Mullein Inhaler Smokers`, 40,00 Euro, vendor
+SaffraLabs.
+
+Dasselbe Produkt kann also drei Namen tragen: InhaleMax(tm) im Hub-Shop,
+Revair(tm) im Checkout, und im Creative stand bei Zenso sogar
+`SUGARFIRM CYLANION WRISTBAND` auf der Verpackung. Der Produktname im
+Advertorial ist nur eine Textschicht.
+
+# Betreibernetzwerk DE, vollstaendig, Stand 07.12.2026
+
+Fuenf Domains, zwei Pages, drei Hub-Shops, drei Firmen.
+
+| Domain | SKUs | Rolle |
+|---|---|---|
+| `vitalexperte.com` | 222 | Hub-Shop, Impressum LOVIATOV LTD, Reg. 16774912, UK |
+| `viorita.com` | 191 | Hub-Shop, vendor Viorita UK, liefert Bilder ueber `img.viorita.com` |
+| `dasgesundheitsblatt.com` | 20 | Hub-Shop, Impressum AVELION LTD |
+| `shop.freudecare.com` | | Funnel-Domain, fuehrte Zenso schon im November 2025 |
+| `novyqentra.com`, `nora-trends.com`, `pureglowde.com`, `revair.store` | | Funnel- und Checkout-Domains, Wurzeln geparkt oder 404 |
+
+Geteilte SKU-Namen ueber die Hub-Shops: cervira, cinnara, evendra, optivara,
+vitalhair. Die Pages "Der Gesundheitsbote" und "Vitalzeit Magazin" bespielen
+beide denselben Domainsatz.
+
+**Die Impressen sind verschieden.** AVELION LTD und LOVIATOV LTD sind nicht
+dieselbe Firma. Verbunden ist das Netzwerk ueber geteilte SKUs, geteilte
+Bild-CDNs und geteilte Werbe-Pages, nicht ueber das Handelsregister. Eine
+Netzwerk-Behauptung also nie am Impressum aufhaengen.
+
+**Der Betreiber startet Produkte saisonal neu.** Zenso lief am 14.11.2025 schon
+einmal ueber `shop.freudecare.com/zenso/adv`, 14.912 euReach, DE/AT/CH, Page
+"Kit and Min". Dieser Domainsatz ist damit auch die Quelle fuer Modus `saison`.
+
+J9 hat von diesem Netzwerk bereits zweimal lokalisiert, belegt im Funnel Sheet:
+`shop.dasgesundheitsblatt.com/respiraer1/adv` (Tab FI, Zeilen 8 und 43) und
+`www.vitalexperte.com/optivara/lander` (Tab FI, Zeile 23).

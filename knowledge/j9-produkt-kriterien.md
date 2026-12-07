@@ -358,3 +358,40 @@ Nein. Der Prüfer muss den Namenstest ausdrücklich durchführen und begründen.
 
 Schnelltest: `https://<domain>/products.json?limit=250` gibt bei Shopify die
 SKU-Zahl, die Namen und das Preisband in einem Aufruf.
+
+## 13. Offene Entscheidung: gilt 6b fuer das AfterLib-Tag oder fuer die Seite?
+
+Am 07.12.2026 aufgetreten und noch nicht entschieden. Abschnitt 6b sagt,
+Funnelish ist Pflicht und ein Kandidat ohne Funnelish ist ein Nein.
+
+Bei InhaleMax(tm) sagen die beiden Quellen Gegenteiliges: AfterLib fuehrt
+`offer.vitalexperte.com` zweifach als Funnelish, der ausgelieferte Quelltext der
+Advertorial- und der Sales-Seite enthaelt **null** Funnelish-Treffer und
+297 beziehungsweise 335 Shopify-Treffer, Builder ist GemPages.
+
+Das ist keine Messluecke, sondern eine Regelauslegung, und sie entscheidet, ob
+der staerkere von zwei Kandidaten TESTEN oder NEIN ist. Bis Jeannine es
+festlegt, lautet das Urteil in so einem Fall **UNKLAR**, nicht TESTEN.
+
+Der Sinn von 6b ist, dass wir den Funnel nachbauen koennen, und unser Nachbau
+laeuft auf Funnelish. Ein Advertorial plus Lander mit Text ist auf Funnelish
+nachbaubar, auch wenn der Competitor es auf Shopify gebaut hat. Das spricht
+dafuer, 6b als Anforderung an den **Aufbau** zu lesen, nicht an den Builder des
+Competitors. Entschieden ist es nicht.
+
+## 14. Zwei Meta-Risiken, die ein Werbekonto kosten koennen
+
+Nicht die Ad, das Konto. Am 07.12.2026 an zwei Kandidaten gelernt.
+
+1. **Die Erkrankung des Lesers direkt ansprechen.** "Warum Tausende Diabetiker
+   ueber 50 dieses Armband nicht mehr abnehmen." Das ist bei Meta der Klassiker
+   fuer implying personal attributes und fuehrt zu Konto-Sperren, nicht nur zur
+   Ablehnung. Beim Nachbau umschreiben.
+2. **Inhalierbare Produkte.** Meta verbietet E-Zigaretten, Vapes und
+   Tabakprodukte kategorisch. Ein Inhalator-Pen kann falsch klassifiziert
+   werden. Der Competitor rechnet selbst damit, seine Sales-Page hat eine eigene
+   FAQ "Ist InhaleMax eine Vape? Nein."
+
+Dazu, abmahnbar statt sperrbar: ein erfundener **Hoehle der Loewen**-Auftritt im
+Advertorial. Die Marke gehoert Sony und RTL, das Muster wird in Deutschland
+aktiv abgemahnt. Nicht nachbauen.

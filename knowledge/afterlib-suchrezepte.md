@@ -71,7 +71,7 @@ Durchgänge pro Sprache.
 
 **FR (FR, BE, CH)**
 hémorroïdes, prostate, acouphènes, glycémie, articulations, collagène,
-perte de cheveux, mycose, varices, intestin, ménopause, cholestérol,
+chute de cheveux, mycose, varices, intestin, ménopause, cholestérol,
 ronflement, gencives, paupières, rides, cortisol, circulation, libido, minceur
 
 **NL (NL, BE)**
@@ -241,6 +241,7 @@ suchen, das Tag pro Kandidat belegen und im Report klar trennen.
 | NL, BE | 6 Kandidaten, aber nur 1 mit Funnelish-Tag. Advertorials unter `/pages/<slug>` |
 | IT | 2 Kandidaten, Video dominiert (11 von 15 Treffern) |
 | ES, PT | 1 Kandidat |
+| FR, BE, CH | 5 Kandidaten, **alle Shopify, kein einziger Funnelish.** Ein Funnelish-Treffer über sechs Stufen und fünf Keywordlisten, und der war deutschsprachig |
 | SE, DK | je 12 Treffer, aber **kein einziger mit Funnelish.** Alle Kandidaten laufen auf Shopify oder ohne erkannte Technologie |
 | FI | 10 Treffer, stärkster Markt der Nordics |
 | NO | **mit `pageLikes ≤ 10000` auf keiner Stufe ein Treffer.** Die NO-Keywordliste greift, es laufen aber ausschließlich große internationale Marken über NO mit (hears.com 5.845 Likes / 123.110 IG, bodyselect.com 24.897 Likes, hairlust.com 18.371 Likes / 122.018 IG). Aus Norwegen kommt derzeit kein Kandidat. Leer, nicht defekt |

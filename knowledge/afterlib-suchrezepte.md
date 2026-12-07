@@ -241,6 +241,9 @@ suchen, das Tag pro Kandidat belegen und im Report klar trennen.
 | NL, BE | 6 Kandidaten, aber nur 1 mit Funnelish-Tag. Advertorials unter `/pages/<slug>` |
 | IT | 2 Kandidaten, Video dominiert (11 von 15 Treffern) |
 | ES, PT | 1 Kandidat |
+| SE, DK | je 12 Treffer, aber **kein einziger mit Funnelish.** Alle Kandidaten laufen auf Shopify oder ohne erkannte Technologie |
+| FI | 10 Treffer, stärkster Markt der Nordics |
+| NO | **mit `pageLikes ≤ 10000` auf keiner Stufe ein Treffer.** Die NO-Keywordliste greift, es laufen aber ausschließlich große internationale Marken über NO mit (hears.com 5.845 Likes / 123.110 IG, bodyselect.com 24.897 Likes, hairlust.com 18.371 Likes / 122.018 IG). Aus Norwegen kommt derzeit kein Kandidat. Leer, nicht defekt |
 | PL | **bis Stufe 6 vollständig leer.** Die PL-Keywordliste greift (Validierungssuche fand Primabiotic, Nature's Finest, Pircid), aber in unserer Nische gibt es für Polen derzeit kein Inventar über 10k Reach in 45 Tagen. PL zuletzt und kurz abarbeiten |
 
 ### Eskalationsleiter (in dieser Reihenfolge)

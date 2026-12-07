@@ -442,3 +442,45 @@ Regeln daraus:
    eigene Spalte weit rechts oder in den Chat, nicht in die Hauptansicht.
 3. **Keine Begründungsabsätze in der Tabelle.** Ein Urteil ist ein Wort plus
    höchstens drei Wörter Grund.
+
+## 17. Die Ausgabe wird nach Produkt gebuendelt, Stand 07.12.2026
+
+Jeannine, nachdem sie eine Tabelle mit einer Zeile pro Competitor bekommen hat:
+
+> "Es ist jetzt sehr unuebersichtlich. Es bringt mir nichts, 10 verschiedene
+> URLs zu haben und dann immer jeweils einen Link zum Ad und dann Zeile fuer
+> Zeile fuer Zeile. Wie soll ich da irgendwas erkennen? Unterteile das fuer das
+> Produkt, also was das gleiche Produkt ist, und dann macht die Ad-Links, die
+> dazu passen. Die koennen auch von verschiedenen Anbietern sein. Du kannst auch
+> 2, 3 Funnel-URLs dahin packen, damit ich mir einen aussuchen kann."
+
+Und:
+
+> "Es geht auch darum, dass du fuer ein Produkt von einem Competitor-URL, dass
+> du trotzdem dazu zum Beispiel 5, 6 High-Reach-Ads findest."
+
+Daraus vier feste Regeln:
+
+1. **Eine Zeile pro Produkt.** Nicht pro Betreiber, nicht pro Persona, nicht pro
+   Sprachfassung. Dasselbe Produkt heisst bei jedem Betreiber anders, das ist
+   kein Grund fuer eine zweite Zeile.
+2. **Zwei bis drei Funnel-Links pro Zeile**, damit sie auswaehlen kann. Der
+   laufende zuerst.
+3. **Fuenf bis zehn Ad-Links pro Zeile**, quer ueber alle Betreiber, absteigend
+   nach Reach.
+4. **Die Zeile heisst nach der Nische**, nicht nach dem ™-Namen eines einzelnen
+   Betreibers. "Blutzucker-Armband, Diabetes Typ 2", nicht "Zenso Q".
+
+## 18. Was gar nicht erst in die Ausgabe darf
+
+1. **Nichts unter 10.000 Reach.** Eine Spalte "Ads ueber 10k" mit dem Wert 0 ist
+   sinnlos. Ihr Wortlaut: "warum schreibst du es ueberhaupt rein? Es ist klar
+   Sinn dahinter, dass es eben 10k hat, Minimum."
+2. **Kein Funnel, der nicht mehr laedt.** 404, 403, 406 oder Parkseite heisst
+   raus. Der Agent ruft jeden Link vor der Ausgabe selbst auf. Die Domainwurzel
+   darf 404 geben, der Funnel-Pfad nicht.
+3. **Kein Produkt doppelt.** Ein Blutzucker-Eintrag reicht, nicht zusaetzlich
+   das Messgeraet und drei Personas desselben Funnels.
+4. **Dieses Wissen gehoert in den Agenten, nicht in den Chat.** Ihr Wortlaut:
+   "das sollst du nicht nur im Chat machen, das soll der Agent alles machen.
+   Pack das ganze Wissen in den Agenten rein."

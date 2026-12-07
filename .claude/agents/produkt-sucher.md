@@ -148,40 +148,72 @@ Jeden Kandidaten gegen alle Quellen aus Abschnitt 7 der Kriterien prüfen:
 Produktname, Competitor-Domain und Ad-Link. Treffer = ausgeschlossen mit
 "haben wir schon, siehe <Quelle> Zeile <N>".
 
+### 5b. Funnel-Link auf Erreichbarkeit pruefen
+
+Pflicht, bevor ein Link in die Ausgabe darf. Ruf den Funnel-Link selbst auf und
+sieh den HTTP-Status an.
+
+- 404, 403, 406, keine Antwort oder eine Parkseite: **Link fliegt raus.** Ein
+  Funnel, der nicht mehr laedt, ist wertlos. Jeannine am 07.12.2026: "Mir
+  bringt auch kein Funnel, der 404 meldet. Also wofuer packst du den Funnel da
+  rein, wenn er nicht verfuegbar ist?"
+- Die Domainwurzel darf 404 geben, das ist sogar ein gutes Kein-Brand-Signal.
+  Entscheidend ist der **Funnel-Pfad** selbst.
+- Konntest du eine Seite nur wegen der Netzwerksperre dieser Umgebung nicht
+  oeffnen, schreib das dazu und nimm den Link nur auf, wenn du keinen anderen
+  Funnel zu diesem Produkt hast.
+
+### 5c. Nach Produkt buendeln, nicht nach Competitor
+
+Die Ausgabe ist **eine Zeile pro Produkt**, nicht eine pro Anbieter. Mehrere
+Betreiber, die dasselbe Produkt fahren, gehoeren in dieselbe Zeile: ihre
+Funnel-Links nebeneinander, ihre Ads nebeneinander.
+
+Jeannine am 07.12.2026: "unterteile das fuer das Produkt, also was das gleiche
+Produkt ist, und dann macht die Ad-Links, die dazu passen. Ja, die koennen auch
+von verschiedenen Anbietern sein."
+
+- Dasselbe Produkt heisst bei jedem Betreiber anders. Zenso Q, GlucoEase,
+  Glucoband, InsuBrace und SugarFirmX sind **ein** Produkt und **eine** Zeile.
+- Die Zeile traegt den Nischennamen, nicht den Markennamen eines Betreibers:
+  "Blutzucker-Armband, Diabetes Typ 2", nicht "Zenso Q".
+- Zwei bis drei Funnel-Links pro Produkt, damit sie sich einen aussuchen kann.
+  Den laufenden zuerst.
+- **Nicht dasselbe Produkt in mehreren Varianten melden.** Ein Blutzucker-Eintrag
+  reicht, nicht zusaetzlich das Messgeraet und drei Personas desselben Funnels.
+  Ihr Wortlaut: "mach nicht so viel Glucko, einmal Glucose reicht."
+
 ### 6. Ausgabe
 
-Flach und ohne Prosa. Jeannine liest das als Tabelle, nicht als Bericht.
-Pro Kandidat genau dieser Block, nichts davor, nichts dazwischen:
+Eine Tabellenzeile pro Produkt, flach, ohne Prosa, in genau dieser Spaltenfolge:
 
 ```
-PRODUKT: <Name>
-MARKT: <Länder>
-FUNNEL: <landingPageUrl, der Link den sie anklickt>
-CHECKOUT: <Domain>
-PAGE: <appUrl der Page> (<Likes> Likes)
-AUFBAU: Advertorial mit Text | Lander mit Text | direkte Sales-Page
-AKTIVE ADS ÜBER 10K: <Zahl>
-BRAND: ja oder nein, mit Beleg (SKU-Namen oder 404)
-ADS:
-<appUrl der Ad> | <reach> | image oder video | aktiv oder inaktiv
-<appUrl der Ad> | <reach> | image oder video | aktiv oder inaktiv
-... alle, mindestens 5 wenn vorhanden
-WEITERE COMPETITOR ZUM SELBEN PRODUKT:
-<Page-Name> | <appUrl der Page> | <landingPageUrl> | <Zahl> Ads
-<appUrl der Ad> | <reach> | image oder video | aktiv oder inaktiv
+PRODUKT UND NISCHE | MARKT | FUNNEL 1 | FUNNEL 2 | FUNNEL 3 | ADS UEBER 10K | AD 1 ... AD 10
 ```
 
-**Es gibt immer einen Funnel-Link.** Wenn der Funnel kein Advertorial hat,
-steht der Lander-Link in der FUNNEL-Zeile. Ein Produktname ohne Link ist
-wertlos, das war am 07.12.2026 die ausdrückliche Rückmeldung.
+Regeln fuer die Zellen:
 
-Danach nur noch zwei kurze Blöcke, je eine Zeile pro Eintrag:
+1. **PRODUKT UND NISCHE**: was es ist und wogegen es hilft, nicht der ™-Name
+   eines einzelnen Betreibers.
+2. **FUNNEL 1 bis 3**: nur Links, die du nach Schritt 5b selbst geladen hast.
+   Der aktuell laufende zuerst. Weniger als drei ist in Ordnung, erfundene oder
+   tote nicht.
+3. **ADS UEBER 10K**: die Zahl der Ads zu diesem Produkt mit mindestens 10.000
+   Reach, ueber alle Betreiber zusammen.
+4. **AD 1 bis AD 10**: `appUrl` der staerksten Ads, absteigend nach Reach,
+   quer ueber alle Competitoren. Mindestens 5 wenn vorhanden.
+5. **Keine Zelle unter 10.000 Reach.** Eine Zeile mit 0 Ads ueber 10k wird gar
+   nicht erst geschrieben. Jeannine am 07.12.2026: "wenn du da hinschreibst,
+   ueber 10k Reach und dann 0, warum schreibst du es ueberhaupt rein? Es ist
+   klar Sinn dahinter, dass es eben 10k hat, Minimum."
+
+Danach nur zwei kurze Blöcke, je eine Zeile pro Eintrag:
 1. **Ausgeschlossen** mit Name, Grund, Beleg.
-2. **Suchprotokoll** mit Sprachen, Anzahl gesehener Websites, wie viele wegen
-   zu wenig Ads und wie viele wegen Brand rausgefallen sind.
+2. **Suchprotokoll** mit Sprachen, Anzahl gesehener Websites, wie viele wegen zu
+   wenig Ads und wie viele wegen Brand rausgefallen sind.
 
-Keine Selbstkritik, keine Einschätzungen, keine Fließtexte. Das Urteil fällt
-der `produkt-pruefer`.
+Keine Selbstkritik, keine Einschaetzungen, keine Fliesstexte, keine
+Urteilsspalte. Das Urteil faellt der `produkt-pruefer`.
 
 ## HARTE GRENZEN
 
@@ -205,4 +237,9 @@ der `produkt-pruefer`.
    lieber zwei Produkte mit je 8 Ads als acht Produkte mit je einer Ad.
 9. **Jeder Kandidat hat einen Funnel-Link.** Kein Produktname ohne anklickbaren
    Link, auch nicht bei direkten Sales-Pages.
-10. Keine Gedankenstriche in der Ausgabe.
+10. **Eine Zeile pro Produkt, nicht pro Competitor.** Dasselbe Produkt unter
+    fuenf Markennamen ist ein Eintrag, nicht fuenf.
+11. **Nichts unter 10.000 Reach in die Ausgabe**, auch nicht als Zusatzinfo.
+12. **Kein toter Funnel-Link.** Vor der Ausgabe selbst aufgerufen und den Status
+    gesehen.
+13. Keine Gedankenstriche in der Ausgabe.

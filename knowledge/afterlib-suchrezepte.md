@@ -813,3 +813,27 @@ Sprachen, siehe die Fallen weiter oben. Reine Keywordtreffer fliegen raus.
 Mindestens 5 Ad-Links pro Produkt anstreben, Minimum sind 3 aktive Ads über
 10.000 Reach. Ein Funnel mit genau einer Ad ist kein Kandidat mehr, sondern
 fliegt schon beim groben Aussortieren raus.
+
+## Belegte Betreibernetzwerke, Stand 07.12.2026
+
+Diese Domains fahren viele Produkte unter je eigenem erfundenem ™-Namen. Kein
+Dachbrand, also genau unser Muster. Lohnen je einen eigenen Durchgang mit
+`link contains <domain>` plus `duplicates min 1` plus `reach min 10000`.
+
+| Domain | Beleg | Produkte mit aktiven Ads ueber 10k |
+|---|---|---|
+| hebratis.com | 137 SKUs in products.json, jede mit eigenem ™-Namen: Elvarune™, Arterion™, Orelvano™, Zevrano™, Neravia™, Solunea™, Veltrani™, Zevriko™, Tressora™, Vezella™ | Relmora (Beinoedeme, 3 Ads, Spitze 494.455), VitaGuard (Blasenschwaeche, 1), Velodent (Zahnluecken, 2) |
+| solovea.com | nur 8 SKUs, davon 3 TurboHeat-Bundles plus Reste eines alten Tests | TurboHeat (5 Ads, NL/SE/DK) |
+| stilso.com | Domainwurzel 403 Bot-Sperre, Funnel-Pfade 200, Funnelish 29 Treffer | UraFree (11 Ads allein auf stilso) |
+| checkout.ultradries.com | Zweitbetreiber zu UraFree, EU-weit englisch | UraFree (1 Ad, 16 Laender) |
+
+## Warnung: Berichte von Suchagenten nachpruefen
+
+Am 07.12.2026 hat der DK-Sucher `elverina.com/urafree/a1` und
+`alvenyra.com/urafree/adv` als "200 OK" gemeldet. Eigener curl in der
+Hauptsession: **beide 404**, und beide Shopify (88 bis 93 Treffer im
+Quelltext), nicht Funnelish. Die Links waeren so im Sheet gelandet.
+
+Regel: jeden Funnel-Link, den ein Subagent meldet, in der Hauptsession noch
+einmal selbst laden, bevor er ins Sheet geht. Ein Agentenbericht ist ein
+Hinweis, kein Beleg.

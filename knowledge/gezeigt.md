@@ -27,3 +27,8 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | 2026-12-07 | DermFrost | de.xn--glna-1ra.com | DE/AT | NEIN, Glüna ist Dachbrand mit 5 Glüna-SKUs |
 | 2026-12-07 | Cervaris, Fibromyalgie-Rotlicht | orviene.com | DK | Kandidat, Prüfer offen |
 | 2026-12-07 | Eloura, Nagelserum | lunaskadam.com | DK | Kandidat, Prüfer offen |
+
+## 07.12.2026, zweiter Durchgang, nach den neuen Filtern
+- UraFree Inkontinenz-Unterwaesche, stilso.com, DK/FI/EU
+- TurboHeat Heizluefter, solovea.com, NL/SE/DK
+- Relmora Beinoedeme, hebratis.com, DE/AT

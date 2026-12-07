@@ -764,3 +764,52 @@ einmal ueber `shop.freudecare.com/zenso/adv`, 14.912 euReach, DE/AT/CH, Page
 J9 hat von diesem Netzwerk bereits zweimal lokalisiert, belegt im Funnel Sheet:
 `shop.dasgesundheitsblatt.com/respiraer1/adv` (Tab FI, Zeilen 8 und 43) und
 `www.vitalexperte.com/optivara/lander` (Tab FI, Zeile 23).
+
+# Rezept C: alle Ads zu einem Produkt, auch von anderen Competitoren
+
+Am 07.12.2026 festgelegt. Jeannines Wortlaut: "wenn du mir ein Produkt findest
+und mit einem Ad, das reicht mir nicht" und "Such die Ads bitte direkt."
+
+Ein Kandidat wird nicht mehr mit einer einzelnen Ad gemeldet. Der Sucher sammelt
+sie im selben Durchgang ein, nicht erst auf Nachfrage und nicht in einem zweiten
+Agenten.
+
+## Die vier Wege, alle gehen, nicht nur einer
+
+1. **Die Page selbst leerräumen.**
+   `search_ads` mit `pageId`, `sortBy: audience_reach`, paginieren mit
+   `nextCursor` bis zum Ende oder bis 40 Ads. Inaktive mitnehmen, sie zeigen,
+   welche Angles schon durch sind.
+
+2. **Produktname als Volltext.**
+   `search_ads` mit `adText contains "<Produktname>"`. Trifft oft nur den einen
+   Betreiber, weil jeder das Ding umbenennt. Trotzdem machen, kostet einen Call.
+
+3. **Painpoint-Begriffe der Nische, pro Sprache.**
+   `search_ads` mit `adText contains "<Begriff>"` plus `language`, niemals
+   zusammen mit `country`. Das ist der Weg, der die fremden Competitor findet,
+   weil das Produkt überall anders heißt, der Painpoint aber derselbe bleibt.
+   Begriffe aus den Keywordlisten weiter oben nehmen.
+
+4. **Domainnetzwerk abklopfen.**
+   `search_ads` und `search_pages` auf die Funnel-Domain, die Checkout-Domain
+   und die Nachbardomains. Betreiber fahren dasselbe Produkt parallel auf
+   mehreren Domains und in mehreren Sprachen.
+
+## Pflicht pro gefundener Competitor-Page
+
+`get_page` für Name und Likes, `search_ads` mit deren `pageId` für die Ads,
+`landingPageUrl` für ihren eigenen Funnel-Link. Ohne diese drei Felder wird die
+Page nicht gemeldet.
+
+## Gegenprüfung
+
+Jede Ad daraufhin ansehen, ob es wirklich dasselbe Produkt ist, nicht nur
+dasselbe Keyword. `adText contains` ist akzentblind und trifft quer durch die
+Sprachen, siehe die Fallen weiter oben. Reine Keywordtreffer fliegen raus.
+
+## Schwelle
+
+Mindestens 5 Ad-Links pro Produkt anstreben, Minimum sind 3 aktive Ads über
+10.000 Reach. Ein Funnel mit genau einer Ad ist kein Kandidat mehr, sondern
+fliegt schon beim groben Aussortieren raus.

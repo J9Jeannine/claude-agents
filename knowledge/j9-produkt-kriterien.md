@@ -395,3 +395,50 @@ Nicht die Ad, das Konto. Am 07.12.2026 an zwei Kandidaten gelernt.
 Dazu, abmahnbar statt sperrbar: ein erfundener **Hoehle der Loewen**-Auftritt im
 Advertorial. Die Marke gehoert Sony und RTL, das Muster wird in Deutschland
 aktiv abgemahnt. Nicht nachbauen.
+
+## 15. Harte Schwelle ab 07.12.2026: drei aktive Ads über 10k, sonst kein Kandidat
+
+Jeannine am 07.12.2026, nach dem ersten Tabellenentwurf:
+
+> "Allerdings bringt mir das nichts, wenn du einen Adlink gibst. Also es muss
+> mehr Adlinks geben als nur einen."
+
+und
+
+> "suche mir welche mit mehreren und vielen Ads. Das reicht nicht."
+
+Daraus folgen drei Regeln, die der Sucher nicht aufweichen darf:
+
+1. **Minimum 3 aktive Ads über 10.000 Reach zum selben Produkt.** Darunter wird
+   der Funnel nicht gemeldet, auch wenn die eine Ad stark ist. Begründung: ohne
+   mehrere Creatives gibt es nichts zu vergleichen und nichts zu lokalisieren.
+2. **Ziel sind 5 und mehr Ad-Links pro Produkt**, gern von verschiedenen
+   Competitoren. Dasselbe Produkt läuft fast immer bei mehreren Betreibern unter
+   verschiedenen Namen, und genau diese Varianten sind der Wert.
+3. **Die Ads werden im selben Durchgang gesammelt**, nicht in einem zweiten
+   Auftrag. Rezept C in den Suchrezepten beschreibt die vier Wege.
+
+## 16. Ausgabeformat: Link vor Prosa
+
+Ebenfalls am 07.12.2026, zu einer Tabelle, in der die NO-Kandidaten in der
+Advertorial-Spalte leer standen, weil ihr Funnel eine direkte Sales-Page ist:
+
+> "Das sind auch mehrere Namen von Produkten ohne irgendwelche Links. Was soll
+> ich damit anfangen?"
+
+und
+
+> "Mach es auch bitte übersichtlicher, also einfach nur den Namen,
+> Advertorial-Link und dann die Ads daneben. Das war's, nicht dieses ganze
+> Rumgeschreibe."
+
+Regeln daraus:
+
+1. **Eine einzige Funnel-Spalte**, nicht Advertorial und Lander getrennt. Hat
+   der Funnel kein Advertorial, steht dort der Lander-Link. Niemals eine leere
+   Linkzelle.
+2. **Die Reihenfolge ist Name, Markt, Funnel-Link, Urteil, dann die Ads.** Alles
+   andere, also Preise, Reach-Historie, Risiken, Brandbelege, gehört in eine
+   eigene Spalte weit rechts oder in den Chat, nicht in die Hauptansicht.
+3. **Keine Begründungsabsätze in der Tabelle.** Ein Urteil ist ein Wort plus
+   höchstens drei Wörter Grund.

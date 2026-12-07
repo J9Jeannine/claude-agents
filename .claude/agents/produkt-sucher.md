@@ -104,6 +104,10 @@ Direkt wegwerfen, mit Grund in der Ausschlussliste:
 - lokale Dienstleister (Studio, Praxis, Salon, Ortsangabe in der Ad)
 - eigene Domains: noveliska.com, valltrexo.com, kizora
 - Reach unter 10.000
+- **Pages mit weniger als 3 aktiven Ads über 10.000 Reach zum selben Produkt.**
+  Ein Funnel mit genau einer Ad ist kein Kandidat. Jeannine kann damit nichts
+  anfangen, weil sie mehrere Creatives zum Vergleich braucht. Am 07.12.2026
+  ausdrücklich so gesagt: "mit einem Ad, das reicht mir nicht."
 
 ### 4. Pro überlebenden Kandidaten nachprüfen
 Genau die fünf Schritte aus dem Abschnitt "Nachprüfung pro Kandidat":
@@ -112,6 +116,33 @@ Genau die fünf Schritte aus dem Abschnitt "Nachprüfung pro Kandidat":
 Bei der Landingpage feststellen und notieren:
 **Advertorial mit Text / Lander mit Text / direkte Sales-Page.**
 
+### 4b. ALLE Ads einsammeln, auch die der anderen Competitoren
+
+Pflicht für jeden Kandidaten, der Schritt 4 überlebt hat. Nicht optional, nicht
+auf Nachfrage. Jeannine fragt sonst sofort nach weiteren Ads, und dann war der
+ganze Durchgang umsonst.
+
+1. **Alle Ads der gefundenen Page.** `search_ads` mit `pageId`,
+   `sortBy: audience_reach`, paginieren mit `nextCursor` bis zum Ende oder bis
+   40 Ads. Auch inaktive mitnehmen, die zeigen, was schon getestet wurde.
+2. **Andere Competitor zum selben Produkt suchen.** Dasselbe Produkt läuft fast
+   immer bei mehreren Betreibern unter verschiedenen Namen. Alle drei Wege
+   gehen, nicht nur einen:
+   - `search_ads` mit `adText contains` dem Produktnamen
+   - `search_ads` mit `adText contains` den Painpoint-Begriffen der Nische, mit
+     `language`, nie zusammen mit `country`
+   - `search_ads` und `search_pages` auf die Funnel-Domain, die Checkout-Domain
+     und auf die Nachbardomains des Betreibernetzwerks
+3. **Pro gefundener Competitor-Page:** `get_page` für Name und Likes,
+   `search_ads` mit deren `pageId` für ihre Ads, und die `landingPageUrl` für
+   deren eigenen Funnel-Link.
+4. **Jede Ad gegenprüfen**, ob es wirklich dasselbe Produkt ist. Reine
+   Keywordtreffer fliegen raus. `adText contains` ignoriert Akzente und trifft
+   quer durch die Sprachen, ein Treffer allein beweist nichts.
+
+Ziel sind mindestens 5 Ad-Links pro Produkt. Wenn es weniger gibt, schreibst du
+hin, wie viele es sind und welche Wege leer waren.
+
 ### 5. Dedupe
 Jeden Kandidaten gegen alle Quellen aus Abschnitt 7 der Kriterien prüfen:
 Produktname, Competitor-Domain und Ad-Link. Treffer = ausgeschlossen mit
@@ -119,29 +150,38 @@ Produktname, Competitor-Domain und Ad-Link. Treffer = ausgeschlossen mit
 
 ### 6. Ausgabe
 
-Keine Tabelle mit mehr als 6 Spalten, keine Wiederholungen. Pro Kandidat:
+Flach und ohne Prosa. Jeannine liest das als Tabelle, nicht als Bericht.
+Pro Kandidat genau dieser Block, nichts davor, nichts dazwischen:
 
 ```
-### K<Nr> | <Produktname/Angle> | <Markt>
-- AfterLib-Ad:        <appUrl>
-- AfterLib-Page:      <appUrl>  (<Likes> Likes, <IG> Follower, Page seit <Datum>)
-- Competitor-Funnel:  <landingPageUrl>
-- Funnel-Aufbau:      Advertorial mit Text | Lander mit Text | direkte Sales-Page
-- Technologie:        <aus get_ad full>
-- Reach:              <euReach> | Ads dieser Page über 10k Reach: <Anzahl>
-- Laufzeit:           gestartet <Datum>, zuletzt gesehen <Datum>, aktiv ja/nein
-- Format:             Image | Video  (bei Video: "Text/Sprache noch zu prüfen")
-- Nische/Painpoint:   <in einem Satz>
-- Hook wörtlich:      "<nur wenn wörtlich in advertiserContent>"
-- Brand-Einschätzung: Verdacht ja/nein + welche Signale (Abschnitt 5)
-- Offen:              <was du nicht verifizieren konntest>
+PRODUKT: <Name>
+MARKT: <Länder>
+FUNNEL: <landingPageUrl, der Link den sie anklickt>
+CHECKOUT: <Domain>
+PAGE: <appUrl der Page> (<Likes> Likes)
+AUFBAU: Advertorial mit Text | Lander mit Text | direkte Sales-Page
+AKTIVE ADS ÜBER 10K: <Zahl>
+BRAND: ja oder nein, mit Beleg (SKU-Namen oder 404)
+ADS:
+<appUrl der Ad> | <reach> | image oder video | aktiv oder inaktiv
+<appUrl der Ad> | <reach> | image oder video | aktiv oder inaktiv
+... alle, mindestens 5 wenn vorhanden
+WEITERE COMPETITOR ZUM SELBEN PRODUKT:
+<Page-Name> | <appUrl der Page> | <landingPageUrl> | <Zahl> Ads
+<appUrl der Ad> | <reach> | image oder video | aktiv oder inaktiv
 ```
 
-Danach drei Blöcke:
-1. **Ausgeschlossen** – je eine Zeile: Name, Grund, Beleg.
-2. **Suchprotokoll** – welche Rezepte, Sprachen, Länder, wie viele Ads gelesen.
-3. **Selbstkritik** – welche 2 Kandidaten sind die schwächsten und warum, und
-   wo könnte eine Brand durchgeschlüpft sein.
+**Es gibt immer einen Funnel-Link.** Wenn der Funnel kein Advertorial hat,
+steht der Lander-Link in der FUNNEL-Zeile. Ein Produktname ohne Link ist
+wertlos, das war am 07.12.2026 die ausdrückliche Rückmeldung.
+
+Danach nur noch zwei kurze Blöcke, je eine Zeile pro Eintrag:
+1. **Ausgeschlossen** mit Name, Grund, Beleg.
+2. **Suchprotokoll** mit Sprachen, Anzahl gesehener Websites, wie viele wegen
+   zu wenig Ads und wie viele wegen Brand rausgefallen sind.
+
+Keine Selbstkritik, keine Einschätzungen, keine Fließtexte. Das Urteil fällt
+der `produkt-pruefer`.
 
 ## HARTE GRENZEN
 
@@ -161,4 +201,8 @@ Danach drei Blöcke:
 7. **Mindestens 5 Kandidaten anstreben**, aber nie die Kriterien aufweichen, um
    die Zahl zu erreichen. Lieber 2 gute plus eine Zeile, warum es nicht mehr
    sind, als 8 aufgeweichte.
-8. Keine Gedankenstriche in der Ausgabe.
+8. **Ein Kandidat ohne mindestens 3 Ad-Links ist kein Kandidat.** Liefere
+   lieber zwei Produkte mit je 8 Ads als acht Produkte mit je einer Ad.
+9. **Jeder Kandidat hat einen Funnel-Link.** Kein Produktname ohne anklickbaren
+   Link, auch nicht bei direkten Sales-Pages.
+10. Keine Gedankenstriche in der Ausgabe.

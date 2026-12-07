@@ -88,7 +88,7 @@ Filter es aber voraussetzt. Also nie versuchen, Funnelish an der URL abzulesen.
 ## Keywordlisten pro Sprache (max. 20 Terme pro Filter)
 
 Alle Sprachgruppen abarbeiten, nie nur eine:
-**DE, FR, NL, SV, FI, NO, DA, ES/PT, IT, PL.**
+**DE, FR, NL, SV, FI, NO, DA, ES, PT, IT, PL.**
 Pro Sprache **drei Durchgänge**, weil ein Filter nur 20 Terme hält:
 Liste 1 (Diagnosen), Liste 2 (weitere Diagnosen), Liste 3 (Schmerz- und
 Symptombegriffe, siehe unten). Nie mehrere Listen in einen Filter mischen.
@@ -130,11 +130,18 @@ hiustenlähtö, kynsisieni, suonikohjut, suolisto, vaihdevuodet, kolesteroli,
 kuorsaus, ikenet, silmäluomet, ryppyjä, kortisoli, verenkierto, potenssi,
 painonpudotus
 
-**ES/PT (ES, PT)**
+**ES (ES)**
 hemorroides, próstata, tinnitus, azúcar en sangre, articulaciones, colágeno,
 caída del cabello, hongos en las uñas, varices, intestino, menopausia,
 colesterol, ronquidos, encías, párpados, arrugas, cortisol, circulación,
 potencia, adelgazar
+
+**PT (PT)** – am 07.12.2026 ergänzt, vorher stand hier nur Spanisch unter dem
+Etikett "ES/PT", Portugiesisch hatte also faktisch keine Liste
+hemorroidas, próstata, zumbido no ouvido, açúcar no sangue, articulações,
+colagénio, queda de cabelo, micose nas unhas, varizes, intestino, menopausa,
+colesterol, ronco, gengivas, pálpebras, rugas, cortisol, circulação,
+potência, emagrecer
 
 **NO (NO)**
 hemoroider, prostata, tinnitus, blodsukker, ledd, kollagen, hårtap, neglesopp,
@@ -255,6 +262,43 @@ Länder, in denen sie läuft. Eine englische EU-weite Ad hat FI, DK, PT und PL
 mit drin, ist aber kein lokaler Funnel. Entscheidend ist die Sprache in
 `advertiserContent.body`. Nur Ads in der Landessprache zählen als Treffer für
 diesen Markt.
+
+### Messung D: der Sprachtest, bevor du einen Markt leer meldest
+
+Der Länderfilter beantwortet nicht, ob es in einer Sprache überhaupt
+Funnelish-Funnel gibt, weil jede EU-weite englische Ad das Land mitführt.
+Dafür gibt es einen harten Test, **ohne Datums- und ohne Reach-Grenze**:
+
+```json
+{
+  "filters": [
+    { "field": "technology", "op": "in", "values": ["funnelish"] },
+    { "field": "language", "op": "in", "values": ["<ein Sprachcode>"] }
+  ],
+  "onePer": "website",
+  "sortBy": "audience_reach",
+  "limit": 20
+}
+```
+
+`country` und `language` **nicht** zusammen in einen Filter, das sagt AfterLib
+selbst. Der Sprachtest läuft allein.
+
+Kommt hier 0 heraus, gibt es in dieser Sprache keinen Funnelish-Bestand, und
+zwar unabhängig von Alter und Reach. Erst dann darf im Bericht "nichts
+gefunden" für diese Sprache stehen, und immer mit dieser Zahl daneben.
+Kommt mehr als 0 heraus, war der eigene Filter zu eng, und du suchst weiter.
+
+**Gemessen am 07.12.2026, Polnisch:** `funnelish` + `language: ["pol"]`, keine
+weiteren Filter: **0 Treffer**, `hasMore` false. Der Einzelland-Aufruf für PL
+liefert 13 Ads in 21 Tagen, alle englisch, alle EU-weit, davon 3 über 10.000
+Reach. Polnisch hat also derzeit keinen eigenen Funnelish-Bestand. PL lohnt als
+eigener Suchlauf nicht, solange sich das nicht ändert.
+
+**Vorsicht bei `search_pages`:** Die Page-Suche kennt keine Sprache, nur
+Länder. 50 Funnelish-Pages mit PL-Reichweite heißt nicht 50 polnische
+Betreiber, die Spitze davon waren Dachbrands wie Hume Health und Glov Beauty.
+Eine Page-Zahl ist kein Beleg für einen Sprachmarkt.
 
 **Bewusst NICHT im Filter, jeweils mit Grund:**
 
@@ -540,3 +584,42 @@ Ein Aufruf pro Land holt sie sofort. Die Regel steht jetzt in Rezept A1.
 Lehre für jeden künftigen Durchgang: wenn ein Markt nichts liefert, ist zuerst
 die Filterkombination verdächtig, nicht der Markt. Erst messen, dann behaupten.
 Das ist derselbe Fehler wie vorher beim Keywordfilter.
+
+# Zwei Fallen bei Keyworddurchgängen, am 07.12.2026 gemessen
+
+**`adText contains` ignoriert Akzente und matcht quer über Sprachen.**
+Ein PT-Keyworddurchgang mit 20 portugiesischen Termen lieferte 20 Treffer,
+davon keinen einzigen portugiesischen: "próstata" matchte dänisch "prostata",
+schwedisch "prostatan" und deutsch "Prostata". Ein Keyworddurchgang ist damit
+**kein Beleg** dafür, dass die Treffer in der gesuchten Sprache sind. Immer am
+`advertiserContent.body` nachprüfen, bevor ein Treffer als Ad dieser Sprache in
+den Bericht geht.
+
+**`advertiserContent.body` ist in der Suchvorschau fast immer
+`bodyTruncated: true`.** Für die Sprachfeststellung reicht der Anfang in der
+Regel, aber wenn alles an einem Kandidaten hängt, mit `get_ad` view full
+nachladen.
+
+# Messungen pro Sprache, Stand 07.12.2026
+
+Jeweils `technology: funnelish`, ein Land oder eine Sprache pro Aufruf,
+`onePer: website`, `sortBy: audience_reach`.
+
+| Sprache | Ads in 21 Tagen, Land allein, ohne Reach-Grenze | davon über 10k | davon in der Landessprache | Sprachtest ohne Datums- und Reach-Grenze |
+|---|---|---|---|---|
+| PL | 13, hasMore false | 3 | **0** | **0 Treffer** |
+| PT | 21, hasMore false | 8 | **0** | 0 in 21 Tagen; ohne Datumsgrenze 25, davon 18 eine einzige inaktive Boxhero-Kampagne von 03/2024, eine brasilianische, Rest falsch erkannt |
+
+Für PL und PT gibt es also derzeit keinen Competitor-Funnel in der Landessprache
+zum Abschauen. Das ist eine Aussage über den AfterLib-Bestand, nicht über die
+Märkte selbst. Beide Sprachen lohnen keinen eigenen Suchlauf, solange sich das
+nicht ändert.
+
+Nebenbefund PT, als Hypothese: Portugal wird von den beobachteten Betreibern
+nicht als eigener Sprachmarkt bespielt, sondern läuft als Restmarkt in breiten
+englischen Ländersets mit. Dasselbe Bild gilt für PL.
+
+Rezept D mit PT-Mustern (saúde, revista, jornal, bem-estar, notícias, vida
+saudável, guia, instituto, portugal, mulher) fand nur zwei Pages, "Guia Vavanto"
+und "Revista Belleza Latina", beide mit 0 aktiven Ads. Es gibt also auch keine
+portugiesische Fake-Magazin-Persona als Hintertür.

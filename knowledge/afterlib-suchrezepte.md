@@ -47,8 +47,11 @@ pro, Rechte `library:read`, `collections:write`, `history:access`.
 
 ## Keywordlisten pro Sprache (max. 20 Terme pro Filter)
 
-Eine Suche pro Sprache. Alle Sprachgruppen abarbeiten, nie nur eine:
+Alle Sprachgruppen abarbeiten, nie nur eine:
 **DE, FR, NL, SV, FI, NO, DA, ES/PT, IT, PL.**
+Pro Sprache **drei Durchgänge**, weil ein Filter nur 20 Terme hält:
+Liste 1 (Diagnosen), Liste 2 (weitere Diagnosen), Liste 3 (Schmerz- und
+Symptombegriffe, siehe unten). Nie mehrere Listen in einen Filter mischen.
 
 **DE (DE, AT, CH)** – Liste 1
 Hämorrhoiden, Prostata, Tinnitus, Blutzucker, Gelenke, Kollagen, Haarausfall,
@@ -113,6 +116,46 @@ hemoroidy, prostata, szumy uszne, cukier we krwi, stawy, kolagen,
 wypadanie włosów, grzybica paznokci, żylaki, jelita, menopauza, cholesterol,
 chrapanie, dziąsła, powieki, zmarszczki, kortyzol, krążenie, potencja,
 odchudzanie
+
+### Schmerz- und Symptombegriffe, Liste 3 pro Sprache
+
+Zweimal unabhängig belegt am 07.12.2026: die Listen oben nennen Körperteile und
+Diagnosen, aber **nicht die Worte, mit denen die Ads werben**. Dadurch gingen
+die stärksten Treffer durch. DE fand `norveda` nur über "Durchblutung" und
+verlor vier Kandidaten; IT verlor `Rotafix` (271.639 Reach), weil die Liste
+"articolazioni" kennt, aber nicht "dolore alla spalla". Darum ist dies ein
+**dritter Pflichtdurchgang pro Sprache.**
+
+**DE:** Schmerzen, Schulterschmerzen, Rückenschmerzen, Knieschmerzen,
+Nackenschmerzen, Gelenkschmerzen, Schwellung, Entzündung, Steifheit, Verspannung
+
+**FR:** douleur, douleur à l'épaule, mal de dos, douleur au genou,
+douleur cervicale, douleurs articulaires, gonflement, inflammation, raideur,
+tension
+
+**NL:** pijn, schouderpijn, rugpijn, kniepijn, nekpijn, gewrichtspijn,
+zwelling, ontsteking, stijfheid, spanning
+
+**IT:** dolore, dolore alla spalla, mal di schiena, dolore al ginocchio,
+dolore cervicale, dolore articolare, gonfiore, infiammazione, rigidità, tensione
+
+**ES:** dolor, dolor de hombro, dolor de espalda, dolor de rodilla,
+dolor cervical, dolor articular, hinchazón, inflamación, rigidez, tensión
+
+**SV:** smärta, axelsmärta, ryggsmärta, knäsmärta, nacksmärta, ledsmärta,
+svullnad, inflammation, stelhet, spänning
+
+**FI:** kipu, hartiakipu, selkäkipu, polvikipu, niskakipu, nivelkipu,
+turvotus, tulehdus, jäykkyys, jännitys
+
+**NO:** smerte, skuldersmerter, ryggsmerter, knesmerter, nakkesmerter,
+leddsmerter, hevelse, betennelse, stivhet, spenning
+
+**DA:** smerte, skuldersmerter, rygsmerter, knæsmerter, nakkesmerter,
+ledsmerter, hævelse, betændelse, stivhed, spænding
+
+**PL:** ból, ból barku, ból pleców, ból kolana, ból szyi, ból stawów,
+obrzęk, stan zapalny, sztywność, napięcie
 
 **Saisonal/Gadget (sprachübergreifend, Dezember)**
 Verwende die Marktsprache: Thermo, Wärme, kalte Füße, Rücken, Nacken,
@@ -189,6 +232,16 @@ wahrscheinlich die Nordics nach Rezept A praktisch nichts. Gilt stattdessen der
 Funnelaufbau als Maßstab und Funnelish nur als starkes Plus, dann zählt
 Shopify + PageFly mit Advertorial mit. Bis sie entscheidet: beide Varianten
 suchen, das Tag pro Kandidat belegen und im Report klar trennen.
+
+### Pro Markt verschieden ergiebig (gemessen 07.12.2026)
+
+| Markt | Befund |
+|---|---|
+| DE, AT, CH | ergiebigster Markt, 6 Kandidaten. Funnelish wird hier erkannt |
+| NL, BE | 6 Kandidaten, aber nur 1 mit Funnelish-Tag. Advertorials unter `/pages/<slug>` |
+| IT | 2 Kandidaten, Video dominiert (11 von 15 Treffern) |
+| ES, PT | 1 Kandidat |
+| PL | **bis Stufe 6 vollständig leer.** Die PL-Keywordliste greift (Validierungssuche fand Primabiotic, Nature's Finest, Pircid), aber in unserer Nische gibt es für Polen derzeit kein Inventar über 10k Reach in 45 Tagen. PL zuletzt und kurz abarbeiten |
 
 ### Eskalationsleiter (in dieser Reihenfolge)
 

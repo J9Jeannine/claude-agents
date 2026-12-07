@@ -20,9 +20,10 @@ Dann lade die AfterLib-Tools:
 
     ToolSearch: select:mcp__AfterLib__search_ads,mcp__AfterLib__get_ad,mcp__AfterLib__get_page,mcp__AfterLib__search_pages,mcp__AfterLib__get_ad_reach_history,mcp__AfterLib__get_page_ad_history,mcp__AfterLib__get_account
 
-Für die Dedupe-Prüfung zusätzlich:
+Für die Dedupe-Prüfung zusätzlich (die Sheets werden über ihren Titel in Drive
+gefunden, es sind keine IDs gespeichert):
 
-    ToolSearch: select:mcp__Google_Sheets__get_values
+    ToolSearch: select:mcp__Google_Drive__search_files,mcp__Google_Sheets__get_values
 
 ## MODUS BESTIMMEN
 

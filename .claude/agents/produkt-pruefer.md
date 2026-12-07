@@ -23,7 +23,7 @@ Fehlt eine Datei, melde genau das und tue sonst nichts.
 Dann die Tools:
 
     ToolSearch: select:mcp__AfterLib__get_ad,mcp__AfterLib__get_page,mcp__AfterLib__search_ads,mcp__AfterLib__get_page_ad_history,mcp__AfterLib__get_page_reach_history
-    ToolSearch: select:mcp__Google_Sheets__get_values
+    ToolSearch: select:mcp__Google_Drive__search_files,mcp__Google_Sheets__get_values
 
 Du prüfst **selbst nach**. Du übernimmst keine Zahl und keine Einschätzung des
 Suchers, ohne sie an der Quelle gesehen zu haben. Der Sucher kann sich geirrt
@@ -86,7 +86,8 @@ Angle-Fehler erkennen: der Angle muss zum Produkt und zur Zielgruppe passen.
 Belegter Altfall: "wrong angle, is for leg".
 
 ### 7. Dedupe gegenprüfen
-Alle Quellen aus Abschnitt 7 selbst abfragen, nicht dem Sucher glauben.
+Alle Quellen aus Abschnitt 7 selbst abfragen, nicht dem Sucher glauben. Die
+Sheets über ihren Titel in Drive finden, dann die zurückgegebene id lesen.
 Produktname, Competitor-Domain, Ad-ID. Treffer = NEIN mit Quelle und Zeile.
 
 ### 8. Machbarkeit

@@ -140,13 +140,22 @@ Mode ohne Painpoint, Taschen, lokale Dienstleistungen (Studio, Praxis, Salon),
 Apps, Finanz, Auto, Kinderspielzeug.
 
 ## 7. Dedupe-Quellen (vor jedem Report prüfen)
-| Quelle | ID / Link | Was prüfen |
-|---|---|---|
-| Funnel Sheet | `1SkD7jrC-othtbwTYyz1VCK1HPIkEKHxc_hSAvRp2iL8` | Alle Markt-Tabs, Spalte C (alter Produktname) + D (Competitor-URL) |
-| J9 Success Sheet | `1WPH4WUGJ8O1GqGOhtydJ4lt2Lind5TqO2TwGF8U2Epo` | Spalte A Name, B Competitor-URL |
-| Product research sheet team | `10TQaO9ZqDPtFGf7uSGmwykKK3x3O9OaPbub0-7erJQM` | Name, Store-Link, Ad-Link, Spalte D Urteil, Kommentar |
-| Product Research-Team J9 | `1MxMFxa8HxsndS4Dcjseo8fc8ICYQ9CL6CyFukmW9akg` | Name, Links, "Worth testing?" |
-| Price Calculator | `1ONnOCOAo4oYgwYyiMQvOIggbQxfQjW-75aJrfu97mzE` | Preisrahmen |
+
+Die Dateien liegen in Jeannines Google Drive. **Finde sie über den Titel**, nicht
+über eine gespeicherte ID:
+`mcp__Google_Drive__search_files` mit
+`title contains '<Titel>' and mimeType = 'application/vnd.google-apps.spreadsheet'`,
+dann die zurückgegebene `id` für `mcp__Google_Sheets__get_values` verwenden.
+Gibt die Suche mehrere Treffer, nimm den, der Jeannine gehört und zuletzt
+geändert wurde, und nenne im Report, welchen du genommen hast.
+
+| Titel in Drive | Was prüfen |
+|---|---|
+| `Funnel Sheet` | Alle Markt-Tabs (FI, SE, UK, NL/BE, NLBE, FRCA, ZA, Relaunch Jan, Black Friday, Iterations) plus `Winning Products`. Spalte C alter Produktname, D Competitor-URL |
+| `J9 Success Sheet` | Spalte A Name, B Competitor-URL, C Ad-Links, D "In sheet" |
+| `Product research sheet team` | Name, Store-Link, Ad-Link, Urteil-Spalte, Kommentarspalte |
+| `Product Research-Team J9` | Name, Links, "Worth testing?" |
+| `Product Offers – Price Calculator` | Preisrahmen pro Markt |
 
 Eigene Domains nie als Treffer: noveliska.com, valltrexo.com, kizora.
 

@@ -12,8 +12,9 @@ Auftrag von Jeannine: $ARGUMENTS
    welches Produkt gemeint ist, und tue sonst nichts.
 
 2. Hole die Grundlage selbst, bevor du suchst:
-   - Funnel Sheet `1SkD7jrC-othtbwTYyz1VCK1HPIkEKHxc_hSAvRp2iL8`: Markt-Tab des
-     Produkts, Spalte C alter Produktname, D Competitor-URL, F/H Funnel-Link.
+   - Das `Funnel Sheet` in Drive über den Titel finden (siehe Abschnitt 7 der
+     Kriterien), darin den Markt-Tab des Produkts: Spalte C alter Produktname,
+     D Competitor-URL, F/H Funnel-Link.
    - Den Funnel selbst lesen: Angle, Painpoint, Zielgruppe, erlaubte Claims.
    Daraus die 2 bis 5 Angle-Begriffe für die Suche ableiten.
 

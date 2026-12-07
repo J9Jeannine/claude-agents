@@ -39,10 +39,13 @@ gewählt hast. Frage nicht nach.
 ## ABLAUF
 
 ### 1. Rahmen festlegen
-Markt(e) und Sprache(n) aus dem Auftrag. Steht nichts da, suche über alle
-EU-Märkte aus der Kriterienliste und arbeite die Keywordlisten der Reihe nach
-ab: **DE, FR, NL, SV, FI, ES/PT.** Eine Suche pro Sprache, nie mehrere
-Keywordlisten in einen Filter mischen.
+Markt(e) und Sprache(n) aus dem Auftrag. **Steht nichts da, gilt: alle
+EU-Märkte**, und du arbeitest alle Keywordlisten der Reihe nach ab:
+**DE, FR, NL, SV, FI, NO, DA, ES/PT, IT, PL.**
+Eine Suche pro Sprache, nie mehrere Keywordlisten in einen Filter mischen.
+Du darfst die Liste nicht von dir aus kürzen. Sagt dein Auftrag "DE, AT, CH",
+suchst du nur dort; sagt er nichts, suchst du alles. Schreibe im Suchprotokoll,
+welche Sprachen du abgearbeitet hast, damit eine Lücke sofort sichtbar ist.
 
 ### 2. Suchen
 Rezept aus `afterlib-suchrezepte.md` wörtlich übernehmen, nur die Keywordliste

@@ -15,11 +15,17 @@ Auftrag von Jeannine: $ARGUMENTS
    - "weitere Ads für <Produkt>" → dafür ist `/ads-suchen` zuständig, dorthin
      verweisen und hier abbrechen.
 
-2. Starte den Agenten `produkt-sucher`. Gib ihm im Prompt mit: den Modus, die
-   Märkte und Sprachen, alles was Jeannine zusätzlich gesagt hat, und den
-   Auftrag, mindestens 5 Kandidaten mit Belegen zu liefern.
-   Sind mehrere Märkte oder Sprachen im Spiel, starte pro Sprachgruppe einen
-   eigenen `produkt-sucher` gleichzeitig (DE, FR, NL, SV, FI, ES/PT).
+2. Starte den Agenten `produkt-sucher`.
+   **Nennt Jeannine keinen Markt, wird über ALLE EU-Märkte gesucht**, nicht über
+   einen Teil davon. Dann startest du pro Sprachgruppe einen eigenen
+   `produkt-sucher` gleichzeitig und fasst sie am Ende zusammen:
+   **DE (DE/AT/CH), FR (FR/BE/CH), NL (NL/BE), Nordics (SE/FI/NO/DK),
+   Süd/Ost (ES/PT/IT/PL).**
+   Einen Markt weglassen ist ein Fehler, auch wenn es schneller geht. Nur wenn
+   Jeannine ausdrücklich einen Markt nennt, suchst du nur dort.
+   Gib jedem Sucher mit: den Modus, seine Sprachgruppe und Länder, alles was
+   Jeannine zusätzlich gesagt hat, den Auftrag von mindestens 5 Kandidaten mit
+   Belegen, und welche Sprachgruppen die anderen Sucher übernehmen.
 
 3. Starte danach den Agenten `produkt-pruefer` mit der vollständigen
    Kandidatenliste. Er prüft selbst nach, der Sucher-Report ist nur sein Input.

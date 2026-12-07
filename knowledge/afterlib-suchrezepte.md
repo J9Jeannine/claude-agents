@@ -28,6 +28,9 @@ pro, Rechte `library:read`, `collections:write`, `history:access`.
 
 ## Keywordlisten pro Sprache (max. 20 Terme pro Filter)
 
+Eine Suche pro Sprache. Alle Sprachgruppen abarbeiten, nie nur eine:
+**DE, FR, NL, SV, FI, NO, DA, ES/PT, IT, PL.**
+
 **DE (DE, AT, CH)**
 Hämorrhoiden, Prostata, Tinnitus, Blutzucker, Gelenke, Kollagen, Haarausfall,
 Nagelpilz, Krampfadern, Darm, Wechseljahre, Cholesterin, Schnarchen, Zahnfleisch,
@@ -59,6 +62,27 @@ hemorroides, próstata, tinnitus, azúcar en sangre, articulaciones, colágeno,
 caída del cabello, hongos en las uñas, varices, intestino, menopausia,
 colesterol, ronquidos, encías, párpados, arrugas, cortisol, circulación,
 potencia, adelgazar
+
+**NO (NO)**
+hemoroider, prostata, tinnitus, blodsukker, ledd, kollagen, hårtap, neglesopp,
+åreknuter, tarm, overgangsalder, kolesterol, snorking, tannkjøtt, øyelokk,
+rynker, kortisol, blodsirkulasjon, potens, vektnedgang
+
+**DA (DK)**
+hæmorroider, prostata, tinnitus, blodsukker, led, kollagen, hårtab, naglesvamp,
+åreknuder, tarm, overgangsalder, kolesterol, snorken, tandkød, øjenlåg,
+rynker, kortisol, blodcirkulation, potens, vægttab
+
+**IT (IT)**
+emorroidi, prostata, tinnito, glicemia, articolazioni, collagene,
+caduta dei capelli, micosi, vene varicose, intestino, menopausa, colesterolo,
+russare, gengive, palpebre, rughe, cortisolo, circolazione, potenza, dimagrire
+
+**PL (PL)**
+hemoroidy, prostata, szumy uszne, cukier we krwi, stawy, kolagen,
+wypadanie włosów, grzybica paznokci, żylaki, jelita, menopauza, cholesterol,
+chrapanie, dziąsła, powieki, zmarszczki, kortyzol, krążenie, potencja,
+odchudzanie
 
 **Saisonal/Gadget (sprachübergreifend, Dezember)**
 Verwende die Marktsprache: Thermo, Wärme, kalte Füße, Rücken, Nacken,

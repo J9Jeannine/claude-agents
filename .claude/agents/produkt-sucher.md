@@ -97,6 +97,18 @@ Markt.** Erst die Messung ohne `reach`-Filter und über `search_pages`, dann
 darfst du "nichts gefunden" schreiben, und nur mit den Zahlen aller drei
 Messungen daneben.
 
+### 2c. Gesperrte Nischen, sofort verwerfen
+
+Diese Nischen will Jeannine nicht, Stand 07.12.2026. Kein Kandidat, keine
+Erwaehnung, auch nicht als Hinweis:
+
+- **Nagelpilz** und alles Verwandte (Nagelstifte, Propolis-Sprays gegen Pilz).
+- **Potenz, Erektion, Viagra-Ersatz**, jede Form von Potenzmittel.
+- **Blutzucker und Diabetes** (Armbaender, Pflaster, Tees, Supplements).
+
+Dazu die Sperren aus den Kriterien: keine Brands, keine direkten Sales-Pages
+ohne Text.
+
 ### 3. Grob aussortieren (ohne Extra-Calls)
 Direkt wegwerfen, mit Grund in der Ausschlussliste:
 - Tierbedarf, Haushalt, Möbel, Deko, Mode ohne Painpoint, Taschen, Apps,
@@ -143,6 +155,27 @@ ganze Durchgang umsonst.
 Ziel sind mindestens 5 Ad-Links pro Produkt. Wenn es weniger gibt, schreibst du
 hin, wie viele es sind und welche Wege leer waren.
 
+### 4c. Ads filtern, bevor sie in die Ausgabe gehen
+
+Drei Filter, in dieser Reihenfolge. Was durchfaellt, kommt gar nicht erst in
+die Liste.
+
+1. **Nur aktive Ads.** `status` aktiv oder `activeDuplicates` mindestens 1.
+   Eine Ad mit 0 aktiven Kopien, 0/100 Performance und "last seen 3 months ago"
+   ist Archiv. Jeannine am 07.12.2026 ueber genau solche Ads: "die anderen Ads
+   passen nicht."
+2. **Nur Ads ueber 10.000 Reach.** Darunter gar nicht erst ansehen.
+3. **Bilder bevorzugt. Videos nur, wenn du nachweislich keinen Text im Bild
+   siehst.** Kannst du das Video nicht ansehen oder den Text nicht pruefen,
+   **gib das Video nicht aus**. Ihr Wortlaut: "ich habe gesagt keine Videos mit
+   Text, also wenn du das nicht erkennen kannst, dann mach keine Videos."
+   Ein Video-Thumbnail mit eingebranntem Text wie "Der Brustkorb" ist ein
+   Text-Video und faellt raus.
+
+Bleiben nach diesen drei Filtern weniger als drei Ads uebrig, ist das Produkt
+kein Kandidat. Lieber ein Produkt weniger als eine Zeile, mit der sie nichts
+anfangen kann.
+
 ### 5. Dedupe
 Jeden Kandidaten gegen alle Quellen aus Abschnitt 7 der Kriterien prüfen:
 Produktname, Competitor-Domain und Ad-Link. Treffer = ausgeschlossen mit
@@ -153,7 +186,12 @@ Produktname, Competitor-Domain und Ad-Link. Treffer = ausgeschlossen mit
 Pflicht, bevor ein Link in die Ausgabe darf. Ruf den Funnel-Link selbst auf und
 sieh den HTTP-Status an.
 
-- 404, 403, 406, keine Antwort oder eine Parkseite: **Link fliegt raus.** Ein
+- 404, 403, 406, **DNS-Fehler (NXDOMAIN), abgelaufenes oder falsches
+  SSL-Zertifikat**, keine Antwort oder eine Parkseite: **Link fliegt raus.**
+  Am 07.12.2026 hat Jeannine zwei Links aus dem Sheet aufgerufen:
+  philoora.com gab DNS_PROBE_FINISHED_NXDOMAIN, butik.lina-health.com gab
+  "Your connection is not private". Beides sind tote Funnel, auch wenn die
+  AfterLib-Daten den Link noch fuehren. Ein
   Funnel, der nicht mehr laedt, ist wertlos. Jeannine am 07.12.2026: "Mir
   bringt auch kein Funnel, der 404 meldet. Also wofuer packst du den Funnel da
   rein, wenn er nicht verfuegbar ist?"
@@ -242,4 +280,9 @@ Urteilsspalte. Das Urteil faellt der `produkt-pruefer`.
 11. **Nichts unter 10.000 Reach in die Ausgabe**, auch nicht als Zusatzinfo.
 12. **Kein toter Funnel-Link.** Vor der Ausgabe selbst aufgerufen und den Status
     gesehen.
-13. Keine Gedankenstriche in der Ausgabe.
+13. **Keine Ad, die du nicht gesehen hast.** Video ohne gepruefte Textfreiheit
+    kommt nicht in die Ausgabe. Im Zweifel Bild statt Video, oder gar nichts.
+14. **Keine Ad aus dem Archiv.** Inaktiv heisst raus, egal wie hoch der
+    kumulierte Reach ist.
+15. **Gesperrte Nischen**: Nagelpilz, Potenz, Blutzucker. Kein Kandidat.
+16. Keine Gedankenstriche in der Ausgabe.

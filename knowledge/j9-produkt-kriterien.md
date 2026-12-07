@@ -484,3 +484,46 @@ Daraus vier feste Regeln:
 4. **Dieses Wissen gehoert in den Agenten, nicht in den Chat.** Ihr Wortlaut:
    "das sollst du nicht nur im Chat machen, das soll der Agent alles machen.
    Pack das ganze Wissen in den Agenten rein."
+
+## 19. Gesperrte Nischen ab 07.12.2026
+
+Jeannine, im Wortlaut: "mache auch keine Produkte zu Nagelpilz und mache auch
+keine zu Viagra Produkte. Und keine zu Blutzucker."
+
+Damit sind gesperrt, bis sie das zurueckzieht:
+
+1. **Nagelpilz** und alles Verwandte: Nagelstifte, Propolis-Sprays gegen Pilz,
+   Fusspilz.
+2. **Potenz, Erektion, Viagra-Ersatz**, jede Form von Potenzmittel.
+3. **Blutzucker und Diabetes**: Armbaender, Pflaster, Tees, Supplements.
+
+Diese drei Nischen fliegen aus dem Sheet und kommen in keiner Suche mehr vor.
+
+## 20. Welche Ads ueberhaupt ausgegeben werden duerfen, Stand 07.12.2026
+
+Sie hat Ads aus dem Sheet aufgerufen und zwei Probleme gefunden: inaktive
+Archiv-Ads und Videos mit eingebranntem Text.
+
+1. **Nur aktive Ads.** Eine Ad mit 0 aktiven Kopien, 0/100 Performance und
+   "last seen 3 months ago" ist Archiv. Ihr Wortlaut: "die anderen Ads passen
+   nicht."
+2. **Nur ueber 10.000 Reach.**
+3. **Bilder bevorzugt. Videos nur ohne Text im Bild.** Und der entscheidende
+   Zusatz: "wenn du das nicht erkennen kannst, dann mach keine Videos."
+   Also: kein Video ausgeben, dessen Textfreiheit nicht geprueft ist. Ein
+   Thumbnail mit Schrift drin wie "Der Brustkorb" ist ein Text-Video.
+
+Bleiben danach weniger als drei Ads uebrig, ist das Produkt kein Kandidat.
+
+## 21. Tot heisst nicht nur 404, Stand 07.12.2026
+
+Zwei Funnel-Links aus dem Sheet im Browser aufgerufen:
+
+- `philoora.com/nl/InhaleMax/advertorial` gab **DNS_PROBE_FINISHED_NXDOMAIN**,
+  die Domain existiert nicht mehr.
+- `butik.lina-health.com/inhalemax/adv` gab **"Your connection is not private"**,
+  das SSL-Zertifikat passt nicht.
+
+Beides ist ein toter Funnel. Ihr Wortlaut: "was soll ich mit diesen Funneln
+anfangen, die ich nicht sehen kann." Der Erreichbarkeitstest prueft also auch
+DNS und Zertifikat, nicht nur den HTTP-Status.

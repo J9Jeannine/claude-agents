@@ -14,8 +14,16 @@ pro, Rechte `library:read`, `collections:write`, `history:access`.
   140 Likes). Er ersetzt aber **nicht** den Prüfer.
 - `link contains` zerlegt an `/` und `-` und matcht Tokens. `"/adv"` findet
   `/pages/adv`, `/adv-cl-invaders` und `/advertorial-personal-story`.
-- **Ohne Keyword-Filter kommt Müll**: im Test Taschen, Spiegel, Kissen,
-  Entfetter, Hundefutter. Der `adText`-Keywordfilter ist Pflicht.
+- **Ohne Keyword-Filter kommt Müll, aber nur ohne `technology`-Filter.**
+  Gemessen am 07.12.2026: mit `funnelish` + 10k Reach + Brand-Filter ist das
+  Ergebnis auch ohne Keywords sauber **und vollständiger**. Erst wenn auf
+  Stufe 5 `technology` wegfällt, kommt der Müll (Taschen, Pfannen, Gartenhaus,
+  Vogelfutter). Regel: **mit `technology`-Filter zusätzlich einen Durchgang
+  ohne Keywords fahren, ohne `technology`-Filter ist der Keywordfilter Pflicht.**
+- `format` kennt neben `image` und `video` auch **`dco`** und `carousel`. Ein
+  Filter auf `["image"]` allein schneidet `dco` weg, und darunter lagen im Test
+  echte Treffer (gesundheitspiegel.ch, marien-apotheken.de, hauchklar.de).
+  Darum immer `["image","dco","carousel"]`.
 - `performance` und `trend` sind bei **inaktiven Ads `null`**. Im Saison-Modus
   darum **nie** auf `performance` filtern, sondern nach `audience_reach`
   sortieren.
@@ -31,10 +39,21 @@ pro, Rechte `library:read`, `collections:write`, `history:access`.
 Eine Suche pro Sprache. Alle Sprachgruppen abarbeiten, nie nur eine:
 **DE, FR, NL, SV, FI, NO, DA, ES/PT, IT, PL.**
 
-**DE (DE, AT, CH)**
+**DE (DE, AT, CH)** – Liste 1
 Hämorrhoiden, Prostata, Tinnitus, Blutzucker, Gelenke, Kollagen, Haarausfall,
 Nagelpilz, Krampfadern, Darm, Wechseljahre, Cholesterin, Schnarchen, Zahnfleisch,
-Augenlider, Falten, Cortisol, Durchblutung, Potenz, Abnehmen
+Augenlider, Falten, Durchblutung, Potenz, Abnehmen, Sodbrennen
+
+**DE (DE, AT, CH)** – Liste 2, zweiter Durchgang
+Reflux, Mundgeruch, Wassereinlagerungen, Blasen, Räuspern, Lymphe, Cortisol,
+Stoffwechsel, Blähungen, Verstopfung, Rückenschmerzen, Knieschmerzen,
+Schlafstörungen, Trockene Augen, Rosacea, Schuppenflechte, Libido,
+Beckenboden, Fußpilz, Hallux
+
+Gemessen am 07.12.2026: mit Liste 1 allein wären **4 von 6 DE-Kandidaten nicht
+gefunden worden** (Sodbrennen, Reflux, Mundgeruch, Wassereinlagerungen, Blasen
+fehlten). 20 Terme sind das Maximum pro Filter, darum zwei Listen und zwei
+Durchgänge pro Sprache.
 
 **FR (FR, BE, CH)**
 hémorroïdes, prostate, acouphènes, glycémie, articulations, collagène,
@@ -101,7 +120,7 @@ Zwei Durchgänge. A1 zuerst, A2 nur wenn A1 zu wenig liefert.
     {"field":"reach","op":"range","min":{"value":10000,"inclusive":true}},
     {"field":"created","op":"within","days":21},
     {"field":"lastSeen","op":"within","days":7},
-    {"field":"format","op":"in","values":["image"]},
+    {"field":"format","op":"in","values":["image","dco","carousel"]},
     {"field":"pageLikes","op":"range","max":{"value":10000,"inclusive":true}},
     {"field":"pageFollowers","op":"range","max":{"value":5000,"inclusive":true}},
     {"field":"country","op":"in","values":["DE","AT","CH","FR","NL","BE","ES","PT","NO","SE","FI","DK","IT","PL"]},
@@ -114,7 +133,7 @@ Zwei Durchgänge. A1 zuerst, A2 nur wenn A1 zu wenig liefert.
 }
 ```
 
-**A2 – wie A1, aber Video.** `format` auf `["video"]` setzen. Jeder Treffer wird
+**A2 – wie A1, aber Video.** `format` auf `["video","multi_videos"]` setzen. Jeder Treffer wird
 mit "Video: Text/Sprache noch zu prüfen" markiert. Textlose Videos dürfen auch
 direkt auf eine Sales-Page führen, deshalb entfällt bei A2 die Funnel-Pfad-Prüfung
 als Ausschlussgrund, sie wird nur notiert.
@@ -145,33 +164,55 @@ welcher Stufe gesucht wurde.
 |---|---|---|
 | 1 | A1 unverändert, `format: image` | immer zuerst |
 | 2 | `format: video` statt image | nach Stufe 1 |
-| 3 | `lastSeen`-Filter weglassen | unter 5 Kandidaten |
-| 4 | `created` auf 45 Tage | unter 5 Kandidaten |
-| 5 | `technology` weglassen, dafür den `link`-Pfadfilter setzen | unter 5 Kandidaten |
-| 6 | `pageFollowers`-Grenze auf 20000 | nur als letzte Stufe |
+| 3 | **`pageFollowers`-Grenze auf 20000** | unter 5 Kandidaten |
+| 4 | `lastSeen`-Filter weglassen | unter 5 Kandidaten |
+| 5 | `created` auf 45 Tage | unter 5 Kandidaten |
+| 6 | `technology` weglassen, dafür den `link`-Pfadfilter setzen. Dann ist der Keywordfilter Pflicht | letzte Stufe |
+
+Die Follower-Grenze wurde am 07.12.2026 von Stufe 6 auf Stufe 3 vorgezogen:
+die beiden Kandidaten mit dem höchsten Reach (704.487 und 36.193, auf Pages mit
+Ads über 5,37 und 8,44 Millionen Reach) wurden von `pageFollowers ≤ 5000`
+weggeschnitten, weil deutsche Fake-Redaktionen 6.608 und 8.227 IG-Follower
+haben. `pageLikes ≤ 10000` bleibt dagegen unangetastet, das ist der tragende
+Brand-Filter.
 
 Nie mehrere Stufen auf einmal überspringen und **nie** das 10k-Reach-Minimum,
 die EU-Märkte oder den Brand-Filter `pageLikes ≤ 10000` anfassen. Wird auf
 Stufe 5 ohne `technology` gesucht, muss Funnelish im Prüfer über `get_ad`
 (`view: "full"`) verifiziert werden.
 
-### Was auf Stufe 1 tatsächlich kam (Qualitätsmaßstab)
+### Qualitätsmaßstab aus dem ersten Echtlauf (DE, 07.12.2026, 93 Ads gelesen)
+
+Stufe 1 mit der DE-Keywordliste brachte **null Treffer**, auch über alle 14
+EU-Länder. Ohne Keywords genau einen. Erwarte also nicht, auf Stufe 1 fertig zu
+sein, und notiere im Protokoll jede Stufe mit Trefferzahl.
 
 Treffer, die unserem Modell entsprechen:
-- `norveda.shop/nv/gummies/v1/seite` – Potenz, Page "Mann Gesundheit" mit
-  **33 Likes**, 126.107 Reach, 202 aktive Unique Ads. Lehrbuchfall.
-- `magengesund.de/sodbrennen-weg-mg` – Sodbrennen, 34.300 Reach, 2+1 gratis.
-- `gesundheitspiegel.ch/fettverbrennung` – Fake-Magazin, Fettverbrennung,
-  Page "SabineVogler.de" mit 69 Likes.
+- `norveda.shop/nv/gummies/v1/seite` – Potenz-Gummies, Page "Mann Gesundheit"
+  mit **33 Likes**, 126.107 Reach, 202 aktive Unique Ads, mehrere
+  Fake-Persona-Pages auf dieselbe Domain. Lehrbuchfall.
+- `gesundheitspiegel.ch/fettverbrennung` – Advertorial mit "Anzeige"-Kennzeichen,
+  Fake-Persona plus Fake-Experteninterview, Page 69 Likes. Format `dco`.
+- `magengesund.de/sodbrennen-...` – Advertorial, Fake-Autoren, Quellenliste,
+  Image-Ad, 20.020 Reach mit 17.418 Zuwachs in 7 Tagen.
 
 Treffer, die der Prüfer aussortieren muss:
-- `tryasuno.com/lander/female-up` – Tanning Gummies. **Haben wir schon**
-  (TanLux FI, TanLuxa NLBE). Zeigt, warum die Dedupe-Prüfung Pflicht ist.
-- `rootscosmetics.nl/products/...` – Zahnpasta-Marke, Produktseite ohne
-  Advertorial. Kein Funnelaufbau, raus.
-- `zachtethee.nl/products/...` – Tee, Produktseite, kein Painpoint.
-- `solovea.com/` – Landingpage ist die nackte Startseite, Ad-Text ist
-  "Give a like and comment". Kein Funnel, raus.
+- `tryasuno.com` – Tanning Gummies und Zahnweiß. **Haben wir schon** (TanLux,
+  TanLuxa, ValoDent, Dentora). Zeigt, warum Dedupe Pflicht ist.
+- `freisocken.de` – Zehensocken. Funnelaufbau passt perfekt, aber 2.810
+  Trustpilot-Bewertungen, "84.200 Paare verkauft", offizieller
+  Megamarsch-Partner, Produktversion "Coolmax 2.0". Nach Abschnitt 5 Grenzfälle
+  ein Nein. Genau der Fall, für den der Prüfer existiert.
+- `alexeve.de`, `livadur.com`, `joinhercules.se`, `lioran.de` – Brands.
+  joinhercules nennt sich im Ad-Text wörtlich "A Swedish Brand".
+- `lebensvital.de` – bewirbt die Fremdmarke "Glow25", kein eigener Funnel.
+- `rootscosmetics.nl`, `zachtethee.nl`, `hellohair.com` – `/products/`-Seite
+  ohne Advertorial.
+- `solovea.com` – nackte Startseite, Ad-Text "Give a like and comment".
+
+Wichtig zur Zählung von Kriterium 4: beim `search_ads` mit `pageId` **kein**
+`onePer` setzen. Mit `onePer: "website"` zählt man eine Ad pro Domain und nicht
+die Ads über 10.000 Reach, und das Kriterium ist dann nicht belegt.
 
 ## Rezept B – Weitere Ads zu einem bestehenden Produkt
 

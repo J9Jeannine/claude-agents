@@ -321,3 +321,185 @@ Für andere Saisons nur die beiden Datumsgrenzen verschieben.
 `search_ads` und `search_pages` kosten Credits pro Ergebnis, `get_account`,
 Collections und Presets sind frei. Am 07.12.2026 waren 181.453 Credits übrig.
 Vor mehr als 100 gelesenen Ads in einem Auftrag kurz Bescheid geben.
+
+---
+
+# Pflichtschritte pro Kandidat
+
+Diese vier Abschnitte sind am 07.12.2026 zweimal verloren gegangen, weil ich
+beim Umschreiben der Datei Zeilen herausgeschnitten und nicht nachgesehen habe.
+Sie stehen jetzt am Ende, wo kein Umschreiben des Rezeptteils sie mehr trifft.
+**Alle vier sind Pflicht, nicht optional.**
+
+## P1. Die Hauptdomain öffnen, zuerst und vor allen AfterLib-Zählungen
+
+Die Advertorial-Domain sieht **immer** wie ein Ein-Produkt-Funnel aus, das ist
+ihr Zweck. Die Brand steht auf der Domain im Checkout und im Footer.
+
+Belegte Fälle vom 07.12.2026:
+
+| Funnel sah aus wie | Dahinter stand |
+|---|---|
+| `shop.rotafixitalia.com`, ein Produkt, Funnelish | `rotafixitalia.com`, drei eingetragene Marken |
+| `gesundheitspiegel.ch`, Advertorial mit Fake-Persona | `sandhya-natural.com`, acht SKUs, Abo, Apotheken-Vertrieb, vier Sprachen |
+| `magengesund.de`, Advertorial mit Quellenliste | `vedanaturals.de`, 17 SKUs, Journal, Dosha-Test |
+| `de.xn--glna-1ra.com/DermFrost` | `xn--glna-1ra.com`, Marke Glüna mit fünf ™-SKUs bis 99,95 €, Katalogmenü, Über uns |
+| `meloina.com/SlemFri` | `norloina.com`, 17 SKUs, Menüpunkt "Sortiment" |
+
+**Diesen Schritt zuerst machen, nicht zuletzt.** Ein Seitenabruf ist kostenlos,
+eine produktbezogene Ad-Zählung kostet sechs Reads. Bei Glüna und Norloina
+hätte das je sechs Reads gespart. Gemessen: der Lauf vom 07.12.2026 brauchte
+94 von 100 erlaubten Reads, weil er die Brands zu spät erkannt hat.
+
+Vorgehen: `/collections/all` der Checkout-Domain öffnen und das Sortiment
+wirklich zählen. Zwei Sucher haben "2 SKUs" gemeldet, wo 15 und 20 standen.
+
+## P2. Ads über 10k pro PRODUKT zählen, nicht pro Page
+
+`search_ads` mit `pageId`, **ohne** `onePer`, dann die Treffer nach
+Landingpage-URL dem Kandidaten zuordnen und nur die zählen. Richtwert sind
+3 Ads über 10k **für dieses Produkt**.
+
+Dreimal am 07.12.2026 schiefgegangen. Der krasseste Fall: eine Page zeigte
+sechs Ads über 10k, davon gehörte **eine** zum Kandidaten, die übrigen zu einem
+Unkrautvernichter, einem Sexspielzeug und einem dritten Produkt. Ein anderer
+Fall: 38 aktive Unique Ads auf der Page, aber nur 2 Ads über 10k auf dem
+Produkt.
+
+## P3. Das Video selbst ansehen
+
+Bis zum 07.12.2026 schrieb jeder Sucher "Text/Sprache noch zu prüfen" und
+niemand sah nach. Es geht, mit Bordmitteln:
+
+1. `assetId` aus `get_ad` mit `view: "full"` holen.
+2. `mcp__AfterLib__create_ad_media_download` damit aufrufen. Der Link gilt zwei
+   Minuten, also sofort herunterladen.
+3. `ffmpeg` und `ffprobe` sind installiert. Kontaktbogen aus neun Frames:
+   `ffmpeg -i <datei> -vf "fps=1/N,scale=360:-1,tile=3x3" out.png`, wobei N die
+   Videolänge geteilt durch 9 ist. Dann das PNG ansehen. Eingebrannter Text
+   wird darauf zuverlässig sichtbar.
+4. Tonspur: `ffmpeg -i <datei> -af volumedetect -f null -`, dann auf
+   `mean_volume` und `max_volume` sehen. Kein Audiostream heißt kein Voiceover.
+
+**Maßstab aus den bisherigen Messungen: kein einziges geprüftes Video war
+sprachneutral.** Fünf von sechs NL-Creatives trugen schon im ersten Frame
+niederländischen Text. Drei IT- und ES-Videos hatten durchgehend eingebrannte
+Untertitel im Wort-für-Wort-Highlight-Stil, eines war ein Mini-Drama mit
+sprechenden Schauspielern und damit nicht einmal nachvertonbar. Auch ein Video
+mit sprachneutralem Bildmaterial, etwa 3D-Medizinanimation, ist durch seine
+Untertitelspur marktgebunden.
+
+Praktische Folge: **wir übernehmen den Funnel, nicht das Creative.** Ein Video
+ohne Text ist der Ausnahmefall. Nicht abspielbar heißt "nicht prüfbar", nie
+raten.
+
+## P4. `get_page_ad_history` aufrufen
+
+Der kumulierte euReach **sinkt nie**. Eine abgeschaltete Page sieht darüber
+weiter gut aus. Belegte Fälle vom 07.12.2026:
+
+| Page | Verlauf aktiver Ads | euReach sah aus wie |
+|---|---|---|
+| Rotafix Ufficiale | 103 am 03.12., 51 am 04.12., 1 am 06.12. | 892.902, "steigend" |
+| Michael Rodriguez (HeatGlove) | 31 am 30.11., 14 am 01.12., 0 ab 03.12. | 58.064, unauffällig |
+| Der Gesundheitsbote | 63 am 05.12., 22 am 06.12. | 43.017 mit +39.348 in 7 Tagen |
+
+Also: bei jedem Kandidaten die Zahl der aktiven Ads über die letzten Tage
+ansehen, nicht nur `active` der einen Ad.
+
+## P5. Kurvenaussagen müssen die Ebene nennen
+
+`euReachChange7d` ist die **Ad**. `get_page_reach_history` ist die **Page**.
+Dreimal am 07.12.2026 verwechselt: ein Sucher meldete "Kurve flach", während
+die Page um 441.272 in elf Tagen wuchs und nur die eine Ad ausgelaufen war.
+
+Dazu: `websiteVisits` trägt `websiteVisitsMonth: 2026-10-01`. Der Wert ist aus
+Oktober und sagt zu einer Novemberkampagne nichts. Nur mit Monat nennen.
+
+---
+
+# Rezept D: über Page-Namen suchen statt über Ad-Texte
+
+Zusatzweg, wenn A1 eine Sprache nicht abdeckt. Im FR-Lauf vom 07.12.2026 kamen
+drei von fünf Kandidaten **ausschließlich** so, weil ihre Advertorials unter
+`/products/<artikel-slug>` lagen und die Ad-Texte keinen Suchbegriff enthielten.
+
+Der Gedanke: wir suchen nicht das Produkt, sondern **die Fake-Magazin-Page**,
+also unser stärkstes Kein-Brand-Signal.
+
+Schritt 1, `search_pages`:
+
+```json
+{
+  "pageName": "<Muster, siehe unten>",
+  "likes": { "max": 10000 },
+  "followers": { "max": 5000 },
+  "ads": { "min": 3 },
+  "reach": { "min": 10000 }
+}
+```
+
+Schritt 2: pro gefundener Page `search_ads` mit `pageId` und
+`technology funnelish`, dann P1 bis P5.
+
+**Muster FR, gemessen:** santé, magazine, journal, docteur, bien-être, forme,
+vital, naturel, conseils, institut, laboratoire, actu, info, quotidien
+
+**Muster der anderen Sprachen, abgeleitet, beim ersten Einsatz prüfen:**
+
+| Sprache | Muster |
+|---|---|
+| DE | gesundheit, magazin, journal, report, portal, ratgeber, institut, labor, aktuell, info, blatt, bote, leben |
+| NL | gezond, magazine, journaal, gids, instituut, nieuws, info, leven, tips |
+| IT | salute, magazine, giornale, guida, istituto, notizie, info, benessere, vita |
+| ES | salud, revista, diario, guía, instituto, noticias, info, bienestar, vida |
+| SV | hälsa, magasin, journal, guide, institut, nyheter, info, liv, nordisk |
+| FI | terveys, lehti, journaali, opas, instituutti, uutiset, info, elämä |
+| NO | helse, magasin, journal, guide, institutt, nyheter, info, liv |
+| DA | sundhed, magasin, journal, guide, institut, nyheder, info, liv |
+| PL | zdrowie, magazyn, dziennik, poradnik, instytut, wiadomości, info, życie |
+
+**Vorsicht:** dieser Filter findet auch Betreiber, die eine echte Markenfassade
+hinter einem Magazinnamen verstecken. Die drei so gefundenen FR-Kandidaten
+waren genau die drei mit Trustpilot-Historie, Presselogos und namentlichen
+Ärzten. Kandidaten aus Rezept D brauchen P1 besonders gründlich.
+
+---
+
+# Betreibernetzwerke erkennen, und warum sie ein gutes Zeichen sind
+
+Am 07.12.2026 gefunden: die Pages "Der Gesundheitsbote" und "Vitalzeit Magazin"
+bespielen laut `get_page` `websites` **dieselben fünf Domains**
+(`vitalexperte.com`, `shop.dasgesundheitsblatt.com`, `novyqentra.com`,
+`shop.freudecare.com`, `offer.vitalexperte.com`). Das ist ein Betreiber mit
+mehreren Fake-Magazin-Personas, also genau unser eigenes Modell.
+
+**Nicht mit einer Brand verwechseln.** Der Unterschied:
+
+| Betreibernetzwerk, für uns gut | Dachmarke, für uns Nein |
+|---|---|
+| Mehrere Personas, mehrere Domains, pro Produkt ein eigener Funnel | Eine Marke, ein Shop, viele SKUs darunter |
+| Kein Shopmenü, keine Kategorien, kein "Über uns" | Kategorienavigation, "Über uns", Abo, Blog |
+| Jedes Produkt mit eigenem ™ auf eigener Landingpage | Produkte als Sortiment einer Marke gelistet |
+| Beispiel: `eldito.com` mit sieben ™-Funnels ohne Katalog | Beispiel: `xn--glna-1ra.com` mit fünf Glüna™-SKUs im Katalog |
+
+Beide Muster sehen in AfterLib gleich aus. Entschieden wird es über P1: hat die
+Checkout-Domain einen Katalog, ist es eine Marke.
+
+Also `get_page` `websites` bei jedem Kandidaten ansehen. Mehrere Domains bei
+wenigen Likes sprechen **für** uns, nicht gegen uns.
+
+---
+
+# Lücke, die A1 am 07.12.2026 offen gelassen hat
+
+A1 lief über alle 14 EU-Länder, aber in den ersten zwei Ergebnisseiten tauchten
+nur deutsche, niederländische, schwedische, französische, italienische,
+spanische und englische Ads auf. **Nicht vorgekommen: finnisch, norwegisch,
+dänisch, portugiesisch, polnisch.** Das ist eine Lücke des Ergebnisses, kein
+weggelassener Filter, die Länder standen alle im Filter.
+
+Konsequenz für den nächsten Lauf: A1 **drei bis vier Seiten weit** durchblättern,
+nicht zwei, oder für die fehlenden Sprachen einen eigenen A1-Aufruf mit nur
+diesen Ländern fahren, damit die großen Märkte sie nicht aus der
+Reach-Sortierung drängen.

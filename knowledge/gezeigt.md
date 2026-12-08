@@ -32,3 +32,31 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 - UraFree Inkontinenz-Unterwaesche, stilso.com, DK/FI/EU
 - TurboHeat Heizluefter, solovea.com, NL/SE/DK
 - Relmora Beinoedeme, hebratis.com, DE/AT
+
+## 2026-12-08
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| Elitary Derma, Creme gegen Hautreizungen in Hautfalten | derma.elitary.net | IT | ins Sheet |
+| ClearLenz, selbstanpassende Brille | levenoras.com | NL | ins Sheet |
+| Thermio, Heizgeraet | glow-elle.com | NL | ins Sheet, zum Heizgeraet-Produkt |
+| Microvia, Prothesenhaftung | tjdeals.co, castalux.com | IT, FR/BE | im Sheet, Ads erneuert |
+| Korsen, Linsentruebung beim Hund | eluricia.com | DE | ins Sheet, Nische Haustier noch nicht freigegeben |
+| Cervaris, Fibromyalgie | orviene.com, elenoura.com | DK, NL/BE | ins Sheet, NL-Ads am 01.12. gestoppt |
+| ShinyHair Haarwuchsbooster, graue Haare | de.apothekenreport.com | DE | nein, Dachmarke mit 64 SKUs und kein Funnelish im Pfad |
+| CollaGlow Kollagen-Gelenk-Kur | kollagen-vergleichsportal.de | DE | nein, nur 1 frische Ad |
+| Magengesund Sodbrennen | magengesund.de | DE | nein, Brand Veda Naturals, nur 3 frische Ads und alle Video |
+| Velodent, Zahnblende | hebratis.com, glinterra.de | DE/AT/CH | nein, frische Ads nur Text-Video, Bild-Ads vom 12.10. |
+| Marivo / KeelVrij, Schleim und Raeuspern | castalux.com, luvra.it.com | FR/BE, NL | nein, nur untertitelte VSL |
+| KlarSyn Nachtsichtbrille | stilso.com | DK | nein, 903 Reach, mehr shopify als funnelish |
+| Ozempil, Abnehmen | luvra.it.com | IT | nein, 1 Bild-Ad, 27 shopify-Treffer |
+| Silvaya, Intertrigo Hautfalten | mooinatuurlijk.com | SE | ins Sheet |
+| Elurica bzw. FloSecure, Blasenschwaeche | mooinatuurlijk.com | SE | ins Sheet |
+| KneeRevive, Kniemassagegeraet | atnoviva.com | NL/BE | nein, 5 frische Ads aber alle Video mit eingebranntem Text |
+| TheraSpine, Rueckenmassage Ischias | atnoviva.com | NL/BE | nein, 3 frische Ads alle Video |
+| Revonix, Potenzspray | mooinatuurlijk.com | SE | nein, gesperrte Nische |
+| MicroPulse, Blutzucker | glow-elle.com | NL/BE | nein, gesperrte Nische |
+| SlemFri, Schleim und Raeuspern | meloina.com | SE | nein, 2 Ads ueber 3000 |
+| Volumizer | livunea.com | NL/BE | nein, 1 Ad ueber 3000 |
+| RestUp Wolkenkussen | restup.nl | NL | nein, shopify 241 gegen funnelish 0 |
+| Asuno Zahnweiss | tryasuno.com | IT | nein, shopify 136 gegen funnelish 0, Brand |

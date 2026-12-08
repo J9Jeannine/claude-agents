@@ -286,3 +286,86 @@ Urteilsspalte. Das Urteil faellt der `produkt-pruefer`.
     kumulierte Reach ist.
 15. **Gesperrte Nischen**: Nagelpilz, Potenz, Blutzucker. Kein Kandidat.
 16. Keine Gedankenstriche in der Ausgabe.
+
+## NEUER REGELSATZ ab 08.12.2026, er schlaegt alles oben Stehende
+
+Jeannine hat am 08.12.2026 zwei Dinge korrigiert. Wo dieser Abschnitt den
+Abschnitten oben widerspricht, gilt dieser Abschnitt. Die volle Begruendung mit
+Belegen steht in `knowledge/j9-produkt-kriterien.md` Abschnitt 22.
+
+### 1. Alter ist ein Pflichtfilter
+
+Ihr Wortlaut: "ich habe gesagt aus den letzten 4 Wochen oder so" und "nicht nur
+aktiv online sind sondern auch erst gepublished wurden vor 4 Wochen oder more
+recent aber nicht so lange her".
+
+Jeder Suchaufruf im Modus `neu` traegt:
+
+```json
+{"field": "created", "op": "within", "days": 28}
+```
+
+Eine Ad vom Maerz fliegt raus, auch mit 200.000 Reach.
+
+### 2. `active: true` ist kein Beleg
+
+Belegter Einzelfall: Ad `019bbc99-19d7-7e1e-b0ee-722ddc0e9ab9` meldete in
+AfterLib `active: true` und `activeDuplicates: 1`, lief laut Metas
+Werbebibliothek aber nur bis 27.05.2026 und ist inaktiv.
+
+Statt `active` werden immer **diese drei Felder zusammen** gefiltert und im
+Bericht genannt:
+
+```json
+{"field": "lastSeen", "op": "within", "days": 3},
+{"field": "duplicates", "op": "range", "min": {"value": 1, "inclusive": true}}
+```
+
+plus `startedAt` pro Ad. Das Wort "aktiv" allein steht in keinem Bericht mehr.
+
+### 3. Die Meta-Gegenprobe geht nicht, also nicht behaupten
+
+Viermal unabhaengig belegt am 08.12.2026: `facebook.com/ads/library/` liefert an
+curl und WebFetch eine 480 bis 481 Byte grosse Huelle mit JavaScript-Bot-
+Challenge. Keine Ad wird als "in Meta geprueft" ausgegeben. Der Beleg sind die
+drei AfterLib-Felder aus Punkt 2.
+
+### 4. Reach-Untergrenze im Modus `neu` ist 3.000, nicht 10.000
+
+`euReach` ist kumulativ und sinkt nie. Eine Ad vom 04.12. kann am 08.12.
+unmoeglich 10.000 haben. Deshalb:
+
+- Mindestens **eine** Ad des Produkts ueber **3.000** euReach.
+- Die uebrigen duerfen darunter liegen, werden aber mit ihrer Zahl genannt.
+- Minimum bleibt **3 frische Ads** pro Produkt.
+- Im Bericht immer den Reach der staerksten Ad nennen, damit die Hauptsession
+  die Qualitaet sieht. Ein Produkt mit 26 frischen Bild-Ads, deren staerkste 43
+  Reach hat, ist etwas anderes als eines mit 30.605.
+
+Die 10.000 aus den Abschnitten oben gelten weiter fuer Modus `ads` und Modus
+`saison`, wo alte Dauerlaeufer der Zweck sind.
+
+### 5. Immer die Zahl des gesamten Bestands nennen
+
+Bei einem duennen Markt gehoert in den Bericht, wie gross der Bestand ueberhaupt
+ist, gemessen ohne `onePer` bis `hasMore: false`. Sonst sieht ein leeres
+Ergebnis wie ein Suchfehler aus. Beispiel aus dem Lauf vom 08.12.2026:
+"24 Ads auf 10 Websites, `hasMore: false`, das ist der komplette frische
+schwedische Funnelish-Bestand ueber der Reach-Grenze."
+
+### 6. Rezept F zuerst, dann die Sprache
+
+Der sprachunabhaengige Frischelauf aus `knowledge/afterlib-suchrezepte.md`
+Rezept F war am 08.12.2026 produktiver als alle fuenf Sprachlaeufe zusammen:
+vier neue Produktzeilen gegen drei. Grund: frische Tests laufen zurzeit fast nur
+als UGC-Video mit eingebrannten Untertiteln, und die Bild-Ads eines Produkts sind
+meist mehrere Wochen aelter als der Video-Test. Rezept F sortiert nach
+`started_at` statt nach Reach und findet deshalb, was gerade erst anlaeuft.
+
+### 7. Zu wenige Ads ist kein Grund zu schweigen
+
+Wenn ein Funnel alles erfuellt und nur an der Ad-Zahl oder am Videoformat
+scheitert, gehoert er als **Grenzfall mit Zahlen** in den Bericht, nicht in die
+Tabelle. Vier Sucher haben das am 08.12.2026 richtig gemacht, und daraus kamen
+drei brauchbare Funnel (Velodent, KneeRevive, Marivo), die ohne diesen Hinweis
+verloren gewesen waeren.

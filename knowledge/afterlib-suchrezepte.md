@@ -837,3 +837,155 @@ Quelltext), nicht Funnelish. Die Links waeren so im Sheet gelandet.
 Regel: jeden Funnel-Link, den ein Subagent meldet, in der Hauptsession noch
 einmal selbst laden, bevor er ins Sheet geht. Ein Agentenbericht ist ein
 Hinweis, kein Beleg.
+
+## Rezept F: Frischelauf ueber alle EU-Maerkte, Stand 08.12.2026
+
+Der schnellste Weg zu Produkten, die die 4-Wochen-Regel aus Abschnitt 22 der
+Kriterien halten. Ein Aufruf, kein Keyword, keine Sprache. Sortiert nach
+Startdatum, nicht nach Reach, weil Reach die Dauerlaeufer nach oben zieht.
+
+```json
+{
+  "filters": [
+    {"field": "technology", "op": "in", "values": ["funnelish"]},
+    {"field": "created", "op": "within", "days": 28},
+    {"field": "lastSeen", "op": "within", "days": 3},
+    {"field": "duplicates", "op": "range", "min": {"value": 1, "inclusive": true}},
+    {"field": "reach", "op": "range", "min": {"value": 3000, "inclusive": true}},
+    {"field": "country", "op": "in", "values": ["DE","AT","CH","FR","BE","NL","SE","FI","NO","DK","IT","ES","PT"]}
+  ],
+  "sortBy": "started_at",
+  "sortDirection": "desc",
+  "limit": 40,
+  "onePer": "website"
+}
+```
+
+Mit `onePer: "website"` ist jede Zeile ein Betreiber. Am 08.12.2026 lieferte das
+40 Websites mit `hasMore: true`, davon 12 im Bildformat. Daraus wurden nach
+Nachpruefung vier neue Produktzeilen.
+
+Danach pro aussichtsreicher Domain ein zweiter Aufruf **ohne** Reach-Grenze, um
+alle frischen Ads des Funnels zu bekommen:
+
+```json
+{
+  "filters": [
+    {"field": "link", "op": "contains", "values": ["derma.elitary.net", "levenoras.com"]},
+    {"field": "created", "op": "within", "days": 28},
+    {"field": "lastSeen", "op": "within", "days": 3},
+    {"field": "duplicates", "op": "range", "min": {"value": 1, "inclusive": true}}
+  ],
+  "sortBy": "started_at", "sortDirection": "desc", "limit": 100
+}
+```
+
+Mehrere Domains in einem `link contains` ist erlaubt und spart Credits. Das
+Ergebnis ist gross, es landet als Datei im tool-results-Verzeichnis. Auswertung
+mit jq, zum Beispiel:
+
+```
+jq -r '.items[] | [(.website.domain//"-"), .startedAt[0:10], (.lastSeenAt//"-")[0:10], (.euReach|tostring), (.activeDuplicates|tostring), .format, (.landingPageUrl//"-"), .appUrl] | @tsv' DATEI | sort
+```
+
+Achtung: `.hasMore` liegt auf der obersten Ebene, `.items[]` sind die Ads.
+
+## Betreibernetzwerke, belegt am 08.12.2026
+
+| Netzwerk | Muster | SKUs, Beispiele |
+|---|---|---|
+| `orviene.com` und `elenoura.com` | Fake-Personen-Pages mit unter 40 Likes ("Noel Briggs", "Karen Bell", "Susan Whitt", "Grietje de Haas"), Pfad `/<produkt>-<markt>/advertorial` | rund 25 eigene ™-SKUs: cervaris, breastbarrier-stick, arterion, intimelle, easevia-balm, venostra, ventixa, gumvita, ledara-jointcream, dermevia, tinnivera, pulmiva, optivara. Fast alle inaktiv mit lastSeen 17.08. oder 31.08.2026, Cervaris ist der eine frische Test |
+| `castalux.com` und `luvra.it.com` | Domainwurzel gibt eine identische 404-Seite von 180.262 Byte, `products.json` gibt 406. Kein Kategoriemenue im Funnel-HTML | Microvia™, Marivo™ (bei luvra als KeelVrij™), Ozempil™, Maxorien. Microvia™ taucht in beiden Netzwerken auf und zusaetzlich bei `tjdeals.co` (IT) und `vivealthea.com` (NL) |
+| `stilso.com` | zwei Fake-Personas, "Emma Larsen" (81 Likes) und "Dr. Nielsen", vier Produkte parallel | UraFree und RenZone und KlarSyn ueber `/‹produkt›/adv`, Lumora ueber eine Shopify-Produktseite |
+| `hebratis.com` und `glinterra.de` | 137 bzw. 250 SKUs mit je eigenem ™-Namen, sechs deutsche Betreiberpersonas | Velodent™, UraFree-Vorgaenger |
+
+Wichtig dabei, zweimal belegt: **das Funnelish-Tag von AfterLib gilt fuer die
+Domain, nicht fuer den einzelnen Pfad.** Bei `stilso.com` zaehlt
+`/renzone/adv` funnelish 5 zu shopify 1, `/products/lumora-led-fyrfadslys`
+zaehlt funnelish 0 zu shopify 126. Der curl-Test pro Pfad bleibt Pflicht.
+
+## Dachmarken fuer die Nein-Liste, belegt ueber products.json
+
+| Domain | Beleg |
+|---|---|
+| `shinyhair.de` | 64 SKUs, alle Vendor "ShinyHair", eigene eBooks, Dermastamp, Growth Elixir™, Maennerlinie. Laeuft unter mindestens drei Advertorial-Fronten: de.apothekenreport.com, apotheken.gesundheits-blatt.de, daily-living-magazin.com |
+| `trybello.com` | 29 SKUs, alle TryBello oder Bello, 39,97 bis 119,95 |
+| `myvitality.store` | 45 SKUs, alle Vitality™ oder MagicPro, 69,99 bis 287,95, plus Garantie-Upgrade |
+| `alexeve.de` | 8 SKUs Vendor "Alex&eve", Starterset und eBooks, 6.494 IG-Follower |
+| `relivex.com` | Page 40.401 Likes, 16.875 IG, 854 aktive Ads, EU-Reach 92,9 Mio. |
+
+## Metas Werbebibliothek ist aus dieser Umgebung nicht abrufbar
+
+Dreimal unabhaengig belegt am 08.12.2026: `facebook.com/ads/library/?id=...`
+liefert an curl und an WebFetch eine 480 bis 481 Byte grosse Huelle mit
+JavaScript-Bot-Challenge (`__rd_verify_...?challenge=3`), HTTP 403 oder 200 ohne
+Inhalt. Das ist Metas Bot-Sperre, nicht die Netzsperre dieser Umgebung. Ein
+Playwright-Skript waere der Weg, der Start wurde in dieser Session von der
+Rechtepruefung abgelehnt.
+
+Konsequenz: **keine Ad als "in Meta geprueft" ausgeben.** Der Aktivitaetsbeleg
+sind die drei AfterLib-Felder `startedAt`, `lastSeenAt` und `activeDuplicates`
+zusammen, siehe Kriterien Abschnitt 22.2.
+
+## Messungen zum Altersfilter, 08.12.2026
+
+Vier Sucher liefen parallel mit identischem Regelsatz, je eine Sprache:
+
+| Sprache | Funnelish-Websites mit Ad aus 28 Tagen | ausgabefaehige Produkte |
+|---|---|---|
+| deu, Maerkte DE/AT/CH | rund 65 gesehen | 0 |
+| fra, Maerkte FR/BE/CH | 32, `hasMore: false` | 0 |
+| dan, Markt DK | 35, `hasMore: false` | 0 |
+
+Begruendung aus allen drei Berichten gleichlautend: frische Tests laufen zurzeit
+fast nur als UGC-Video mit eingebrannten Untertiteln, die Bild-Ads eines Produkts
+sind meist mehrere Wochen aelter als der Video-Test. Der sprachunabhaengige
+Frischelauf (Rezept F) war deshalb produktiver als die Sprachlaeufe.
+
+Ebenfalls belegt: der Sprachbestand ist nicht leer, er ist **alt**. Starkster
+franzoesischer Funnelish-Treffer `news-cellsius.com` mit 45,2 Mio. euReach,
+gestartet 07/2025. Staerkster daenischer `vitalaura.dk/swellclear`, 1,66 Mio.
+euReach, lastSeen 10.09.2026, null aktive Kopien. Fuer DK lohnt der Modus
+`saison` mehr als der Modus `neu`.
+
+## Weitere Betreibernetzwerke, belegt am 08.12.2026
+
+| Netzwerk | Beleg | Produkte |
+|---|---|---|
+| `mooinatuurlijk.com` mit Checkout `caelawellness.com` | Domainwurzel 404, Pages "Dr. Parker", "Mr. Andersen", "Health & Me", "Dr. Carmel", "Dr. Therese", alle 32 bis 82 Likes. `caelawellness.com/products.json` **349 SKUs**, jede mit eigenem erfundenem ™-Namen, vendor durchgaengig "Caela Wellness", Preisband 24,95 bis 79,95, keine Ueber-uns-Seite, kein Abo | Silvaya™ (SE), Elurica™/FloSecure (SE), Revonix™ (SE, Potenz, gesperrt), Intiem-Prestatiespray (NL/BE, gesperrt) |
+| `atnoviva.com` | `products.json` 8 SKUs mit je eigenem ™-Namen, Page "Health Research Network" 95 Likes, skaliert von 166 auf 328 aktive Ads in 8 Tagen | KneeRevive, TheraSpine™, NeuroFlow™, RecovaWell |
+| `livunea.com` | `products.json` 75 SKUs mit je eigenem Namen, Page "Linda Vermeulen" 81 Likes | Volumizer™ |
+| `gromen.nl` | `products.json` 38 SKUs | HeatFlow, LymFlow |
+| `levenoras.com` | **reinstes Kein-Brand-Muster bisher**: Domainwurzel 404, gar kein `products.json`, nur Funnelish-CDNs im HTML, zwei Fake-Personas ("Irene Bakker" 486 Likes, "Femke de Boer" 807 Likes) auf einen Funnel | ClearLenz™ |
+| `elitary.net` | **Gegenfall, Dachmarken-Verdacht:** nur 3 SKUs, aber alle heissen Elitary, vendor ELITARY, und `elitary.net` selbst ist ein Shopify-Shop (shopify 155, funnelish 0). Nur die Funnel-Subdomain `derma.elitary.net` laeuft auf Funnelish | Elitary Derma® |
+
+**Die www-Variante kann taeuschen.** Belegt an `caelawellness.com`: `www.caelawellness.com` liefert eine geparkte Funnelish-Seite mit HTTP 404, `caelawellness.com` ohne www liefert den echten Shopify-Shop mit HTTP 200. Wer nur die www-Variante prueft, haelt eine Brand-Pruefung fuer erledigt, die nicht stattgefunden hat. Immer beide Varianten pruefen.
+
+**Dritter und vierter Beleg fuer P6** (AfterLibs Funnelish-Tag gilt der Domain, nicht dem Pfad): `tryasuno.com/lan/teeth-whitening-mt-wop` zaehlt funnelish 0 gegen shopify 136, `restup.nl/products/wolk` zaehlt funnelish 0 gegen shopify 241. Beide sind in AfterLib als funnelish getaggt. Ohne den curl-Test waeren beide als Kandidat gemeldet worden.
+
+## Messtabelle Sprachmaerkte, 08.12.2026
+
+Vollstaendiger frischer Funnelish-Bestand je Sprache, gemessen mit
+`created within 28` + `lastSeen within 3` + `duplicates min 1` + `reach min 3000`,
+ohne `onePer`, bis `hasMore: false`:
+
+| Sprache | Ads | Websites | ausgabefaehige Produkte |
+|---|---|---|---|
+| nld | **78** | 28 Landingpages | 1 (ClearLenz) |
+| swe | **24** | 10 | 2 (Silvaya, Elurica) |
+| ita | **30** | 6 | 0, Grenzfall Elitary Derma |
+| dan | **26** | 6 | 0 |
+| fra | 17 Bild-Ads, 8 davon aktiv | 32 | 0 |
+| deu | nicht erschoepfend, rund 65 Websites gesehen | | 0 |
+
+Diese Zahl im Bericht nennen, damit ein duenner Markt nicht wie ein Suchfehler
+aussieht. Zwei Sprachlaeufe haben eigens gegengeprueft, dass die Aktivitaets-
+und Reach-Filter nichts Gutes wegschneiden: ohne sie bleiben dieselben Domains.
+
+**Der italienische und der niederlaendische Markt laufen ueberwiegend auf
+Shopify, nicht auf Funnelish.** In IT wurden 11 frische Advertorial-Funnel mit
+bis zu 2.785.745 euReach gemessen, alle Shopify mit `/pages/<slug>`-Advertorials
+(serlinolab.it, getnaila.com, norudia.com, trydepura.com, get-lunora.com,
+farcelino.com, noriva.it, orasmile.it, it.prettle.com, nuclever.it, lorenge.eu).
+Solange Funnelish Pflicht ist, bleibt IT praktisch leer, obwohl der Markt stark
+bespielt wird. Das ist eine Messung, keine Empfehlung die Regel zu aendern.

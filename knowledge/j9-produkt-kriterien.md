@@ -527,3 +527,100 @@ Zwei Funnel-Links aus dem Sheet im Browser aufgerufen:
 Beides ist ein toter Funnel. Ihr Wortlaut: "was soll ich mit diesen Funneln
 anfangen, die ich nicht sehen kann." Der Erreichbarkeitstest prueft also auch
 DNS und Zertifikat, nicht nur den HTTP-Status.
+
+## 22. Alter ist ein Pflichtfilter, und AfterLibs `active` ist kein Beleg, Stand 08.12.2026
+
+Sie hat einen Screenshot aus Metas Werbebibliothek geschickt zu einer Ad, die im
+Sheet als aktiv stand. Ihr Wortlaut: "wtf, ich habe gesagt es muessen aktive ads
+sein das ist nicht mehr aktiv, ich habe gesagt aus den letzten 4 Wochen oder
+so". Und danach, praeziser: "nicht nur aktiv online sind sondern auch erst
+gepublished wurden vor 4 Wochen oder more recent aber nicht so lange her".
+
+Damit gelten zwei Regeln, beide hart, beide ueber allem anderen.
+
+### 22.1 Die Ad muss innerhalb der letzten 4 Wochen gestartet sein
+
+Filter in `search_ads`:
+
+```json
+{"field": "created", "op": "within", "days": 28}
+```
+
+Das ist kein Nice-to-have. Eine Ad vom Maerz fliegt raus, auch mit 200.000
+Reach. Gegenprobe am 08.12.2026: von den 41 Ads, die am 07.12. im Sheet standen,
+erfuellten **5** diese Regel. Sechs von sieben Produktzeilen waren Archiv, ohne
+dass es jemand gemerkt hat, weil nur auf `active` und Reach gefiltert wurde.
+
+### 22.2 `active: true` in AfterLib beweist nichts
+
+Belegter Einzelfall: Ad `019bbc99-19d7-7e1e-b0ee-722ddc0e9ab9` meldete in
+AfterLib `active: true`, `activeDuplicates: 1`, `lastSeen` 07.12.2026. Dieselbe
+Ad in Metas Werbebibliothek, Library-ID 1090992522888915: Laufzeit 24.06.2025
+bis 27.05.2026, Status **Inaktiv**. Entweder zaehlt AfterLib eine noch laufende
+Kopie unter derselben Ad-Entitaet, oder der Wert ist veraltet. Beides heisst: das
+Feld allein taugt nicht als Beweis.
+
+Statt `active` werden **drei Felder zusammen** genannt, immer alle drei:
+
+1. `startedAt`, das Startdatum. Entspricht Metas Startdatum.
+2. `lastSeenAt`, wann ein Crawl die Ad zuletzt gesehen hat. Filter:
+   `{"field": "lastSeen", "op": "within", "days": 3}`.
+3. `activeDuplicates`, die Zahl laufender Kopien. Filter:
+   `{"field": "duplicates", "op": "range", "min": {"value": 1, "inclusive": true}}`.
+
+Die Kombination dieser drei ist der Aktivitaetsbeleg. Sie ist aus AfterLib
+heraus pruefbar und reproduzierbar.
+
+### 22.3 Die Meta-Gegenprobe geht mit curl nicht
+
+Zweimal unabhaengig belegt am 08.12.2026: `facebook.com/ads/library/` liefert an
+curl eine 480 bis 481 Byte grosse Huelle mit JavaScript-Bot-Challenge,
+HTTP 403 oder 200 ohne Inhalt. Die Seite braucht einen echten Browser. Solange
+das so ist, wird **keine Ad als "in Meta geprueft" ausgegeben**, sondern mit den
+drei AfterLib-Feldern aus 22.2 belegt. Wer behauptet, Meta gegengeprueft zu
+haben, muss den Screenshot oder den Seitentext zeigen.
+
+### 22.4 Die Reach-Untergrenze sinkt fuer frische Ads auf 3.000
+
+Das folgt zwingend aus 22.1. `euReach` ist kumulativ und sinkt nie, eine Ad vom
+04.12. kann am 08.12. unmoeglich 10.000 haben. Die 10.000 aus Abschnitt 15
+waren eine Schwelle fuer Dauerlaeufer. Fuer den Modus `neu` gilt ab jetzt:
+
+- Untergrenze **3.000 euReach** fuer mindestens eine Ad des Produkts.
+- Die uebrigen Ads duerfen darunter liegen, sie werden mit ihrer Zahl genannt.
+- Minimum bleibt **3 frische Ads** pro Produkt, sonst kein Kandidat.
+
+Belegt am 08.12.2026: mit der 10.000er Grenze plus 4-Wochen-Filter liefert der
+gesamte EU-Funnelish-Bestand ueber 13 Laender eine einstellige Trefferzahl. Mit
+3.000 sind es sieben brauchbare Produkte. Die Grenze war der Engpass, nicht der
+Markt.
+
+### 22.5 Was das fuer die Modi heisst
+
+- **Modus `neu`**: 22.1 bis 22.4 gelten vollstaendig.
+- **Modus `ads`** (weitere Creatives zu einem Produkt, das wir schon haben): hier
+  galt bisher "egal wie alt". Das bleibt fuer die Creative-Sammlung richtig, aber
+  frische Ads kommen zuerst, und das Startdatum wird pro Ad genannt.
+- **Modus `saison`**: unberuehrt, dort ist alt der Zweck.
+
+## 23. Spaltenlayout des Sheets ab 08.12.2026
+
+Das Blatt `Produktfunde` hat jetzt 18 Spalten. Die drei gruenen Spalten C bis E
+stehen vorn, damit das Alter ohne Scrollen sichtbar ist.
+
+| Spalte | Inhalt |
+|---|---|
+| A | Produkt und Nische |
+| B | Markt |
+| C | Neueste Ad gestartet |
+| D | Ads zuletzt live gesehen |
+| E | Frische Ads gesamt, mit Format |
+| F bis H | Funnel 1 bis 3, als HYPERLINK mit Domain und Pfadbeschreibung |
+| I bis R | Ad 1 bis Ad 10, blanke `appUrl` |
+
+Zweites Blatt `Archiv alte Funde`: dieselbe Struktur plus eine Spalte "Warum
+archiviert". Produkte werden nicht geloescht, sie wandern dorthin. Ihr Wortlaut
+vom 07.12.: "aber lass die producte drin die du jetzt hast".
+
+Ad-Zellen bleiben blanke URLs. Sie hat HYPERLINK-Labels in den Ad-Zellen
+abgelehnt: "pack den link da rein nicht so komische zahlen".

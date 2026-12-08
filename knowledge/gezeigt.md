@@ -82,3 +82,11 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Fermea Koerperoel, schlaffe Haut | noravilo.com | NO | nein, Ads aus seit 12.11. |
 | Elvessa Glykolsaeure-Stift | revuxa.com | NO | nein, Ads aus seit 11.11. |
 | Ryggkomforten Rueckenstuetze | komforten.se | NO | nein, Ads aus seit 17.11. |
+| EcoHeat tragbares Heizgeraet | secure.curalishealth.com | IT, FR, DE, NL, BE, DK | nein, IT-Ad nur 47 Reach, nur Video, Produkt ist Haushalt |
+| Depura Haarserum gegen Haarausfall | trydepura.it | IT/CH | nein, Start 23.09.2026 ausserhalb 28 Tage, kein Gadget |
+| Panno Magico Mikrofasertuch | ecolino.it | IT | nein, Haushaltsreiniger |
+| mellow NOIR Duo Notte Antirughe | angebot.mellownoir.de | IT | nein, Brand, steht namentlich in Kriterien Abschnitt 5 |
+| Pure Biltong und Collagene | livebetter.eu | IT | nein, Page 22.857 Likes, Supplement |
+| ClearRitual | viarazen.com | IT | nein, 592 Reach, 1 Video-Ad |
+| Rotafix ThermaPulse | shop.rotafixitalia.com | IT | nein, Dachmarke, jetzt zusaetzlich inaktiv seit 01.12.2026 |
+

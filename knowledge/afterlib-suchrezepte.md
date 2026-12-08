@@ -977,6 +977,7 @@ ohne `onePer`, bis `hasMore: false`:
 | dan | **26** | 6 | 0 |
 | fra | 17 Bild-Ads, 8 davon aktiv | 32 | 0 |
 | spa | **20**, nur 2 Websites | 21 | 0 |
+| ita, Gadget-Lauf 08.12. | **23** ueber 10k | 5, ohne Reach-Grenze 9 | 0 |
 | deu | nicht erschoepfend, rund 65 Websites gesehen | | 0 |
 | fin | **2 Ads** im ganzen frischen Bestand | 3, davon 1 mit aktiven Ads | 0 |
 | nor | 8 Ads mit `country exact NO` | 12, davon 7 mit aktiven Ads | 0 |
@@ -1161,3 +1162,50 @@ einem Nachmesstermin rund 7 Tage spaeter, nicht ins Blatt `Produktfunde`.
 
 In NO und CH greift die Grenze gar nicht, dort ist `euReach` null. Diese Maerkte
 brauchen eine Parallel-Ad aus einem EU-Land als Reach-Beleg, sonst keine Zeile.
+
+## Italien, Gadget-Messung vom 08.12.2026
+
+Sieben Durchgaenge, jeder bis `hasMore: false`. **Null Gesundheits-Gadgets.**
+
+| Filtersatz | Treffer |
+|---|---|
+| ita + funnelish + created 28 + lastSeen 3 + duplicates>=1 + reach>=10000, onePer website | **5 Websites** |
+| derselbe Satz nach `audience_reach`, ohne onePer | **23 Ads** auf denselben 5 Websites, der Gegenlauf bringt keine neue |
+| derselbe Satz ohne Reach-Grenze | **9 Websites**, das ist der ganze frische IT-Bestand |
+| country IT statt language | 11 Websites, davon **6 englische EU-weite Ads** |
+| ita + lastSeen 7 + 20 Gadget-Keywords (cuscino, cervicale, massaggiatore, ginocchiera, infrarossi, russare, postura, lombare, termico, riscaldante, calore, plantare, tutore, dilatatore nasale, elettrostimolatore, udito, gengive, circolazione, schiena) | **2 Treffer**, beide schon abgelehnt |
+| ita + lastSeen 3 + reach>=10000 **ohne** `created`-Grenze | **7 Websites**, der ganze laufende IT-Bestand ueber 10k |
+
+**Der italienische Bestand ist nicht leer, er ist nischenfremd.** Die sieben
+laufenden Funnel ueber 10k sind zwei Cremes, ein Haarserum, ein
+Kollagen-Supplement, ein Zahnweiss-Pulver, ein Mikrofasertuch und
+Esoterik-Kristalle. Kein einziges Geraet.
+
+16 der 23 Treffer ueber 10k kommen von einer einzigen Page, mellow NOIR, die
+schon namentlich auf der Ablehnungsliste in Kriterien Abschnitt 5 steht.
+
+### Neues Betreibernetzwerk `secure.curalishealth.com`
+
+Page "Health News", pageId 1261808377026538, 768 Likes, kein Instagram, erstellt
+07.10.2026, 161 aktive Unique Ads (+5 in 7 Tagen), euReach 542.603 (+106.647 in
+7 Tagen), sechs Laender (BE DE DK FR IT NL) und fuenf Sprachen. Funnelish
+zweifach belegt, curl auf `secure.curalishealth.com/ecoheat-IT` gibt HTTP 200,
+941.928 Byte, funnelish 86 gegen shopify 26.
+
+Struktur einwandfrei, Produkt aber nicht: EcoHeat ist ein tragbares Heizgeraet,
+also Haushalt nach Abschnitt 6, und damit dasselbe Produkt wie Thermio.
+Die IT-Ad hat 47 euReach, die staerkste Ad ist franzoesisch mit 37.370, startet
+aber am 05.11.2026 und faellt aus der 28-Tage-Grenze. Alle drei frischen Ads
+ueber 3.000 Reach sind Video.
+
+`curalishealth.com/products.json` antwortet nur mit Bot-Challenge, der SKU-Test
+ist dort nicht moeglich. Siehe Kriterien Abschnitt 21b.
+
+### Warum IT bei 10.000 so hart einbricht
+
+Italienische Ads laufen fast nur in IT, nicht EU-weit, und `euReach` ist
+kumulativ. Die Grenze wirkt dort deshalb so scharf wie in SE oder DK. Der
+einzige frische Bild-Funnel ueber 10.000 war Elitary Derma mit 10.728, und der
+steht schon im Sheet. Dazu laufen frische IT-Tests derzeit durchgaengig als
+UGC-Video mit eingebrannten Untertiteln (curalishealth, viarazen, tryasuno).
+**Fuer IT lohnt Modus `saison` oder `ads` mehr als Modus `neu`.**

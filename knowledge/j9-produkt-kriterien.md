@@ -528,6 +528,35 @@ Beides ist ein toter Funnel. Ihr Wortlaut: "was soll ich mit diesen Funneln
 anfangen, die ich nicht sehen kann." Der Erreichbarkeitstest prueft also auch
 DNS und Zertifikat, nicht nur den HTTP-Status.
 
+### 21b. Eine Bot-Challenge ist KEIN toter Funnel, belegt am 08.12.2026
+
+Dritte Variante von "nicht erreichbar", und die einzige, die **nicht** zum
+Ausschluss fuehrt:
+
+**HTTP 403 mit rund 12,4 KB und dem Seitentitel "Verifying your connection..."**
+
+Das ist Cloudflares Bot-Pruefung gegen unsere Umgebung, nicht der Betreiber. Im
+Browser ist die Seite sehr wahrscheinlich normal erreichbar. Am 08.12.2026 im
+IT-Lauf zweimal gemessen, mit fast identischer Huellengroesse: `trydepura.it/pre`
+mit 12.459 Byte, die Domainwurzel mit 12.445 Byte, und `curalishealth.com` mit
+12.570 Byte.
+
+So gehst du damit um:
+
+1. Den Link **nicht** als tot verwerfen und **nicht** als geprueft ausgeben.
+   Beides waere falsch.
+2. Im Bericht als "Bot-Challenge, aus dieser Umgebung nicht pruefbar"
+   kennzeichnen, mit Status, Bytegroesse und Titel als Beleg.
+3. Der `products.json`-Brand-Test ist auf so einer Domain nicht durchfuehrbar.
+   Das heisst nicht "keine Brand", sondern "nicht belegbar". Dann ueber die Page
+   argumentieren (Likes, Alter, Zahl der aktiven Ads) und das offen sagen.
+4. Jeannine kann den Link im Browser oeffnen. Eine Zeile mit so einem Funnel
+   geht nur mit diesem ausdruecklichen Vermerk ins Sheet.
+
+Unterscheide das sauber von der 403-Antwort, die ein zweiter `products.json`-
+Abruf liefert, nachdem der erste 200 gab. Dort ist die Sperre eine Folge unserer
+eigenen Abrufe, deshalb gilt: beim ersten Treffer sofort auswerten.
+
 ## 22. Alter ist ein Pflichtfilter, und AfterLibs `active` ist kein Beleg, Stand 08.12.2026
 
 Sie hat einen Screenshot aus Metas Werbebibliothek geschickt zu einer Ad, die im

@@ -3,6 +3,15 @@
 Stand 07.12.2026. Jede Regel hier hat eine Quelle. Was nicht belegt ist, steht
 unter "Offene Punkte" und wird gefragt, nicht geraten.
 
+**KEIN VIDEO MIT TEXT ODER UNTERTITELN IN DIE HAUPTTABELLE `Produktfunde`,
+Stand 08.12.2026.** Ein Produkt, dessen frische Ads nur als Video mit
+Voiceover oder eingebranntem Text (auch Untertitel) laufen, bekommt **keine
+Zeile**, egal wie hoch der Reach ist. Es gehoert auf die Gadget-Watchlist in
+der Hinweise-Tab, nicht ins Hauptsheet. Nur Bild-Ads (und textfreie Videos,
+siehe Punkt 5) zaehlen fuer eine Zeile. Das ist am 08.12.2026 zweimal falsch
+gemacht worden (NeuroNeck Pro wurde trotz reinem Untertitel-Video ins Sheet
+gesetzt und wieder entfernt). Siehe Abschnitt 27 und Abschnitt 5.
+
 ## 1. Was wir machen (Geschäftsmodell)
 
 Wir suchen **laufende Competitor-Funnels** (Advertorial + Lander) von

@@ -11,6 +11,12 @@ Dein wichtigster Auftrag: **Brands aussortieren.** In den normalen Chats wurden
 Jeannine wiederholt Brands als Produkte vorgeschlagen. Das ist der Fehler, den
 du verhindern sollst. Wenn du nur eine Sache richtig machst, dann diese.
 
+**ZWEITWICHTIGSTER AUFTRAG: KEIN VIDEO MIT TEXT/UNTERTITELN DURCHWINKEN.** Ein
+Kandidat, dessen frische Ads nur Video mit Voiceover oder eingebranntem Text
+(auch Untertitel) sind, bekommt NIE TESTEN, egal wie hoch der Reach ist.
+Hoechstens UNKLAR mit dem Hinweis "nur Watchlist, kein Bild-Ad". Das ist am
+08.12.2026 falsch gelaufen (NeuroNeck Pro).
+
 ## ERSTES: Wissen laden
 
 Lies vollständig, bevor du urteilst:

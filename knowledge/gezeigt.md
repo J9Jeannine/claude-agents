@@ -60,3 +60,13 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Volumizer | livunea.com | NL/BE | nein, 1 Ad ueber 3000 |
 | RestUp Wolkenkussen | restup.nl | NL | nein, shopify 241 gegen funnelish 0 |
 | Asuno Zahnweiss | tryasuno.com | IT | nein, shopify 136 gegen funnelish 0, Brand |
+| MenoMag, Menopause | get.fistizi.com | ES | nein, staerkste Ad nur 138 Reach |
+| VirSkin, Maennerhautpflege | kinabeautynjewelry.com | ES | nein, 1 Ad, 2.627 Reach, Video |
+| AirMax AC und ComfortSleep | vivelaespana.com | ES | nein, shopify 142 gegen funnelish 0, keine Bild-Ads |
+| DermFrost, Warzen und Hautanhaengsel | de.xn--glna-1ra.com | DE/AT | ins Sheet, gelb, Reach noch 31 |
+| GumProtect, Zahnfleischrueckgang | milaweber.com | CH | ins Sheet, gelb, CH hat keinen EU-Reach |
+| Magengesund, Sodbrennen | magengesund.de | DE/AT/CH | nein, Dachmarke Veda Naturals mit 29 SKUs |
+| Volumizer bzw. NailRevive | livunea.com | NL/BE | nein, Seite bewirbt Nagelpilz |
+| PrimalM, Anabolika-Spray | elara-essence.com | FR/BE/CH | nein, gesperrte Nische Testosteron |
+| Orthevia Nagel-Patches | ortheviacare.com | DE/AT | nein, gesperrte Nische Nagelpilz |
+| SkinFuse Mikro-Infusion | huidreview.nl | NL/BE | nein, funnelish 0 gegen shopify 5 |

@@ -976,6 +976,7 @@ ohne `onePer`, bis `hasMore: false`:
 | ita | **30** | 6 | 0, Grenzfall Elitary Derma |
 | dan | **26** | 6 | 0 |
 | fra | 17 Bild-Ads, 8 davon aktiv | 32 | 0 |
+| spa | **20**, nur 2 Websites | 21 | 0 |
 | deu | nicht erschoepfend, rund 65 Websites gesehen | | 0 |
 
 Diese Zahl im Bericht nennen, damit ein duenner Markt nicht wie ein Suchfehler
@@ -989,3 +990,50 @@ bis zu 2.785.745 euReach gemessen, alle Shopify mit `/pages/<slug>`-Advertorials
 farcelino.com, noriva.it, orasmile.it, it.prettle.com, nuclever.it, lorenge.eu).
 Solange Funnelish Pflicht ist, bleibt IT praktisch leer, obwohl der Markt stark
 bespielt wird. Das ist eine Messung, keine Empfehlung die Regel zu aendern.
+
+## Spanien, Messung vom 08.12.2026
+
+Der spanische Funnelish-Bestand ist gross, aber archiviert. 60 Websites ueber
+3.000 euReach, **keine einzige in den letzten 28 Tagen gestartet**, 59 von 60
+mit `activeDuplicates: 0` und `lastSeenAt` aus 09/2026 oder frueher. Staerkster
+spanischer Funnelish-Treffer ueberhaupt: `losbuenosconsejosdepaloma.com`,
+2.666.279 euReach, Bild-Ad, gestartet 12.02.2025, zuletzt gesehen 08.06.2026.
+
+Fuer ES lohnt der Modus `saison` deutlich mehr als der Modus `neu`, genau wie
+fuer DK. Einstiegsdomains: `losbuenosconsejosdepaloma.com`,
+`brico-jardines.com` (2.484.346, dco), `recomendacionesdeana.com` (981.889,
+Bild), `norgeroots.com` (584.453, Bild), `zenicx.com` (520.364, Bild).
+
+### Zwei Dinge, die nur fuer ES gelten
+
+1. **Die Advertorial-Pfadkonvention ist anders.** In ES heisst der Pfad
+   `/pages/<ganzer-Satz-als-Slug>`, oft "5-razones-por-las-que-...", oder
+   `/products/<produkt>-<datumsstempel>-oferta`. Ein Filter auf `/adv`,
+   `/lander` oder `/advertorial` findet in Spanien nichts.
+2. **Die Page-Namen sind Personennamen, keine Magazinnamen.** Muster:
+   "<Vorname> Recomienda", "<Vorname> te recomienda", "<Vorname> te recomenda".
+   Die ES-Musterliste fuer Rezept D (salud, revista, diario) fand null solcher
+   Pages.
+
+### Betreibernetzwerk ES: vivelaespana.com
+
+`vivelaespana.com` plus `corazoneco.com`, `vivella.org`, `emocioni.es`,
+`emocioni.com`. Vier Fake-Personas von 233 bis 3.350 Likes ("Mari Carmen
+Recomienda", "Maria Perez te recomenda", "Pablo Perez", "Tiago te recomenda").
+`products.json` 250 SKUs, Vendor "Vivella", jeweils eigene ™-Namen. Garantie-
+und Preislogik wie unsere ("30 noches de prueba, o te devolvemos cada euro").
+Website-Besuche von 8.461 im August auf 52.493 im Oktober 2026.
+
+**Trotzdem raus:** funnelish 0 gegen shopify 142 auf jedem geprueften Pfad, und
+46 frische Ads ueber 1.000 euReach, davon **null im Bildformat**. Fuenfter und
+sechster Beleg fuer P6. Nischenseitig waeren nur AirMax AC (Heizkosten,
+99.375 euReach) und ComfortSleep Original™ (Nacken, Haltung, 24.842) zulaessig,
+der Rest ist Haushalt, Garten und Werkzeug.
+
+### products.json beim ersten Treffer sofort auswerten
+
+Zweimal belegt: `vivelaespana.com/products.json` gab beim ersten Abruf HTTP 200
+mit vollem Katalog, beim zweiten Abruf HTTP 403 mit "Verifying your
+connection"-Bot-Challenge. Wer den Katalog spaeter nochmal holen will, steht vor
+einer Sperre. Also beim ersten Erfolg auswerten und das Ergebnis im Bericht
+festhalten.

@@ -765,8 +765,16 @@ UK-Sonderfaellen **nicht messbar**. Dort gilt stattdessen:
 3. Wenn derselbe Betreiber dasselbe Produkt zusaetzlich in SE, DK, FI oder einem
    EU-Markt faehrt, zaehlt der euReach dieser Parallel-Ad als Beleg, mit dem
    Hinweis, aus welchem Land er stammt.
-4. Eine Zeile aus einem Nicht-EU-Markt wird im Sheet **gelb** gefuehrt, weil die
-   Reichweite unbewiesen bleibt. So steht GumProtect CH schon drin.
+4. **Korrigiert am 08.12.2026, nachdem Jeannine die 10K-Regel gesetzt hat:**
+   ein Nicht-EU-Markt allein traegt **keine Zeile**. Vorher stand hier, so eine
+   Zeile werde gelb gefuehrt, und GumProtect CH kam so ins Blatt. Das haelt
+   gegen Abschnitt 25 nicht mehr: was nicht messbar ist, ist nicht als ueber
+   10.000 belegt. GumProtect ist deshalb am selben Tag ins Archiv gewandert.
+   Eine CH- oder NO-Zeile entsteht nur, wenn derselbe Betreiber dasselbe
+   Produkt zusaetzlich in einem EU-Land faehrt und **diese** Ad ueber 10.000
+   liegt. Dann steht die Zeile mit dem EU-Reach und dem Vermerk, aus welchem
+   Land er stammt. Ein Sucher hat diesen Widerspruch am 08.12. gemeldet, er ist
+   hiermit aufgeloest.
 
 ## 27. Gadgets sind ein eigener Schwerpunkt, ab 08.12.2026
 
@@ -810,4 +818,43 @@ gegen shopify 142) und der Waermeguertel SmaertFrid auf halsiva.com (im Archiv,
 neueste Ad 25.03.2026). Moeglich ist auch, dass sie es ausserhalb dieses Sheets
 gesehen hat. Bis sie es sagt, gilt die Produktartenliste oben, nicht ein
 einzelnes Vorbild.
+
+## 28. Der Vendor-String allein entscheidet nichts, der Titel entscheidet
+
+Am 08.12.2026 an zwei Katalogen gemessen und damit endlich scharf zu trennen.
+Wir haben den `vendor`-Eintrag aus `products.json` bisher zu schwer gewichtet.
+
+**Nicht fragen "ist der Vendor einheitlich", sondern "traegt jeder Titel den
+Markennamen".**
+
+| Fall | Beleg | Urteil |
+|---|---|---|
+| `zyvo.de` | 14 SKUs, vendor ZYVO®, und **jeder Titel beginnt mit "ZYVO®"**: Rest Pillow, Pulse Pod, Core Rueckengurt, Comfort Massagegeraet, Calm Gewichtsdecke | **Dachmarke**, klares Nein |
+| `shop.milaweber.com` | 33 SKUs, vendor einheitlich "Mila Weber", aber **jeder Titel ein eigener erfundener ™-Name**: Curalyn™, ZehTape™, Caldero™, GumProtect™, Velodent™ | **Betreibernetzwerk**, erlaubt |
+| `caelawellness.com` | 349 SKUs, vendor "Caela Wellness", Titel durchweg eigene Namen | Betreibernetzwerk, am 08.12. so durchgegangen |
+
+Der Grund: `vendor` ist bei Shopify oft nur der Kontoname des Shops, nicht die
+Marke am Produkt. Eine Dachmarke erkennt man daran, dass der Kunde den
+Markennamen **am Produkt** liest und wiedererkennen soll.
+
+### Was das an frueheren Urteilen aendert
+
+`vivluna.com` liegt zwischen beidem: 6 SKUs, vendor einheitlich VIVLUNA, die
+Titel teils eigene ™-Namen (FLORA+™, LegAura™, Eloria™), teils rein beschreibend
+(Peptide Collagen Hydrogel Eye Patch). Nach diesem schaerferen Test ist der
+Vendor-String dort **kein** ausreichender Ablehnungsgrund mehr. Die Ablehnung
+von Eloria am 08.12. bleibt trotzdem richtig, sie stand auf drei weiteren
+Beinen: nur 2 frische Bild-Ads in NO statt der geforderten 3, kein messbarer
+euReach in Norwegen, und das Produkt ist mit 30 Betreibern Massenware.
+
+Gleiches gilt fuer `curalishealth.com` (7 SKUs, Vendor-Strings "Curalis Health",
+"CuralisHealth", "ZoviHome", Titel teils eigene Namen wie NeuroNeck Pro und
+Nurogel®, teils generisch wie "Portable Cooler"): Grenzfall, nicht per
+Vendor-String zu erledigen.
+
+**Zusatzpruefung, wenn der Titeltest nicht reicht:** Abo-Produkte
+("Refills Every 30"), Ersatzteile und Zubehoer zum Hauptprodukt, sowie ein
+eBook oder Behandlungsplan im Katalog sind Dachmarken-Signale. ZYVO hat
+Ersatzbezuege und Nachfuellungen, ReliveX hat "The Core Reset Guide" und einen
+"90-Day Treatment Plan". Ein Betreibernetzwerk verkauft jedes Produkt einzeln.
 

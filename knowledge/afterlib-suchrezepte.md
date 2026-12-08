@@ -982,6 +982,7 @@ ohne `onePer`, bis `hasMore: false`:
 | spa | **20**, nur 2 Websites | 21 | 0 |
 | ita, Gadget-Lauf 08.12. | **23** ueber 10k | 5, ohne Reach-Grenze 9 | 0 |
 | deu | nicht erschoepfend, rund 65 Websites gesehen | | 0 |
+| deu, Gadget-Lauf 08.12. | 19 Websites ueber 10k | 33 frisch, rund 60 ueber DE+AT+CH | 0 |
 | fin | **2 Ads** im ganzen frischen Bestand | 3, davon 1 mit aktiven Ads | 0 |
 | nor | 8 Ads mit `country exact NO` | 12, davon 7 mit aktiven Ads | 0 |
 
@@ -1429,3 +1430,125 @@ NL, IT und FR haben 23.000 bis 62.000 euReach, sind aber laengst abgeschaltet.
 **Praktische Folge fuer den Sucher:** ein Gadget mit guter Struktur und nur
 Video-Ads ist kein Nein, sondern ein Watchlist-Eintrag mit Nachmesstermin in
 rund 7 Tagen. Die Zeile entsteht, sobald der Betreiber Bild-Ads nachschiebt.
+
+## Wichtige Einschraenkung zur 180.262-Byte-Parkseite
+
+Der DE-Lauf vom 08.12.2026 hat fuenf weitere Domains mit dieser Signatur
+gefunden: `milaweber.com`, `www.mynuvira.ch`, `www.prodigyberlin.de`,
+`schlafkissen-testsieger.de`, `kompressionssocken-testsieger.de`. Bei
+prodigyberlin.de zeigt DNS zusaetzlich `funnelish.map.fastly.net`.
+
+**Aber: die Parkseite ist kein Freibrief.** Bei `schlafkissen-testsieger.de` und
+`kompressionssocken-testsieger.de` stand sie vor einer lupenreinen Dachmarke.
+Beide sind nur Advertorial-Fronten fuer `zyvo.de`. Die Signatur beweist also
+"Funnelish-Domain ohne eigenen Shop an dieser Stelle", nicht "kein Brand". Der
+`products.json`-Test auf der **Checkout-Domain** bleibt Pflicht, und die findet
+man ueber die Links im Funnel-HTML, nicht ueber die Wurzel.
+
+## Deutschland, Oesterreich, Schweiz, Gadget-Messung vom 08.12.2026
+
+Neun Durchgaenge, alle bis `hasMore: false`, rund 60 verschiedene Websites.
+**Kein einziges Gesundheitsgeraet mit frischer Bild-Ad ueber 10.000 euReach.**
+
+Der gesamte frische DE-Bestand besteht aus Supplements, Cremes, Serum,
+Zahnpflege-Tabletten, Socken, Schmuck, Heizgeraeten und Auto-Notfallhaemmern.
+
+**Der Strukturbefund:** Gesundheitsgeraete laufen in DE, AT und CH derzeit
+entweder als **Dachmarke mit Shopify-Katalog** (ZYVO, ReliveX, GroundingWell,
+myvitality) oder als **sehr junger CH-Test ohne messbaren Reach** (ZehTape,
+SnoreRelief). Der Dropshipper-Typ mit Funnelish-Advertorial und Einzelnamen
+faehrt im deutschen Markt gerade fast nur Supplements und Cremes.
+
+### Neue Dachmarke fuer die Nein-Liste: `zyvo.de`
+
+Selbst geprueft: `zyvo.de/products.json` HTTP 200, **14 SKUs, alle vendor
+ZYVO®, jeder Titel beginnt mit ZYVO®**. Shopify 229 gegen funnelish 0, mit
+Abo-Nachfuellungen und Ersatzbezuegen.
+
+Der Katalog ist genau unsere Gadget-Linie, und das macht ihn lehrreich: Rest
+Pillow Kopf- und Nackenstuetzkissen, Pulse Pod, Core Rueckengurt, Comfort
+Massagegeraet, Calm Gewichtsdecke, Recovery Kompressionsstruempfe, Base
+Kompressionssocken, dazu Barfussschuhe. **Das Nackenstuetzkissen hatte eine
+frische Bild-Ad mit 28.229 euReach und +18.836 in sieben Tagen.** Es faellt
+trotzdem dreifach durch: Start 04.11.2026 und damit 34 Tage alt, die Page hat
+genau 1 aktive Ad, und der Shop ist eine Dachmarke mit Produktlinie.
+
+Die Advertorial-Fronten dazu: `schlafkissen-testsieger.de`,
+`kompressionssocken-testsieger.de`, `meingesundheitsmagazin.de`. Namen im
+Testsieger-Stil sind also kein Kein-Brand-Signal.
+
+Ebenfalls bestaetigt: `relivex.com/products.json` zeigt **96 SKUs, alle vendor
+ReliveX**, Shopify 682 gegen funnelish 0, mit Abo und eBook. `groundingwell.com`
+hat 138.270 Likes und 105.181 Instagram-Follower.
+
+### Neues Betreibernetzwerk CH: `milaweber.com`
+
+Selbst geprueft: `shop.milaweber.com/products.json` HTTP 200, **33 SKUs, vendor
+einheitlich "Mila Weber", aber jeder Titel ein eigener erfundener ™-Name**:
+Curalyn™, Apivena™, ZehTape™, Quitora™, Caldero™, Levia™, Nervara, Violuxe™,
+Genurel™, LUNEX™, VELISSE™, Flexora™, Vareoo™, Respirae™, EDELYS™, GumProtect™,
+DermaShield™, Velodent™, Venara™ und weitere. Preisband CHF 30 bis 50.
+
+Das ist dasselbe Muster wie `caelawellness.com` mit 349 SKUs unter Vendor
+"Caela Wellness": **ein einheitlicher Vendor-String mit lauter eigenen
+Produktnamen ist Betreibernetzwerk, keine Dachmarke.** Der Vendor ist hier nur
+der Kontoname des Shops. Unterschied zu ZYVO: dort traegt jeder Titel selbst
+den Markennamen.
+
+Page "Mila Weber", 59 Likes, erstellt 09.03.2026, 70 aktive Ads mit **+37 in
+sieben Tagen**, 51 aktive Unique Ads mit +27. Der Betreiber skaliert gerade,
+nur in CH.
+
+### ZehTape™, Hallux-Valgus-Tape, der beste CH-Fund
+
+Vorgeschnittene Kinesio-Tapes gegen Hallux valgus, CHF 35 statt 70, 20 Stueck,
+haelt 3 bis 5 Tage. Painpoint woertlich: "Du hast einen Hallux valgus. Und
+ungefaehr 20 Paar Schuhe, die du nicht mehr anziehen kannst."
+
+11 frische Ads, Start 02.12. und 07.12.2026, alle lastSeen 07.12.,
+activeDuplicates 1 bis 2, davon 2 Bild.
+
+Selbst mit curl geprueft, **mit einer Abweichung zum Sucherbericht**:
+`milaweber.com/ZehTape/adv` gibt 200, 47.496 Byte, funnelish 23 gegen shopify 8.
+`milaweber.com/ZehTape/sp` gibt 200, 68.894 Byte, funnelish 38 gegen **shopify
+41**. Der Sucher hatte fuer die Sales-Seite shopify 0 gemeldet. Die
+Shopify-Treffer erklaeren sich durch den Checkout ueber `shop.milaweber.com`,
+Funnelish ist auf beiden Seiten vorhanden.
+
+**Woran es scheitert: `euReach` ist bei allen 11 Ads `null`,** die Ads laufen
+nur in CH. Nach Abschnitt 24 in der korrigierten Fassung gibt das keine Zeile,
+solange keine EU-Parallel-Ad ueber 10.000 existiert. Watchlist mit Nachmessen,
+ob der Betreiber nach DE oder AT ausrollt.
+
+### PureBreathe™, der Koenigskerzen-Inhalator endlich auf echtem Funnelish
+
+`prodigyberlin.de/purebreathe/ca`, HTTP 200, 399.540 Byte, funnelish 65 gegen
+shopify 3. Das ist derselbe Produkttyp wie InhaleMax, der am 07.12. als UNKLAR
+endete, weil `offer.vitalexperte.com` Shopify mit GemPages war (funnelish 0
+gegen shopify 297). **Hier laeuft er sauber auf Funnelish.**
+
+76 frische Ads, Start 10.11. bis 07.12.2026, alle lastSeen 07.12., davon 26 Bild
+und 50 Video. **Die staerkste frische Bild-Ad hat 44 euReach**, die staerkste
+frische Video-Ad 406. Die einzige Ad des Funnels ueber 10.000 hat 63.176, startet
+aber am 18.07.2026 und ist damit 143 Tage alt. Sie laeuft noch.
+
+Fake-Autorin "Anna Schneider", Fake-Aerztin "Dr. Lena Hoffmann". Der Brand-Test
+ist unvollstaendig: die Sales-Seite unter `/purebreathe/sp` gibt 404, die
+Checkout-Domain war nicht auffindbar, `products.json` nicht erreichbar.
+
+Der Koenigskerzen-Inhalator laeuft damit bei **drei** Betreibern gleichzeitig:
+PureBreathe, InhaleMax und Revair. Das ist das einzige echte Geraet im
+Dropshipper-Muster im deutschen Markt.
+
+### Zweites Netzwerk CH: `mynuvira.ch`
+
+Pages "Wohlzeit Schweiz", "Schweizer Lebensgefuehl", "Swiss Dermatology
+Institute" (268 Likes). Produkte SnoreRelief, DentureFit (dasselbe wie
+Microvia), LungCare, FreshHome. SnoreRelief hat nur 1 frische Ad, euReach null.
+
+### Ein Fund, der die Pflicht zum products.json-Test beweist
+
+`milaweber.com/Gelenkfit` sah nach einem Gelenk-Gadget aus und hatte 13 frische
+Ads. `products.json` sagt woertlich: **"Kollagen-Tropfen fuer Hunde mit
+Speckgeschmack"**. Tierbedarf und Supplement, also doppelt raus. Ohne den Test
+waere das als Gelenk-Kandidat durchgegangen.

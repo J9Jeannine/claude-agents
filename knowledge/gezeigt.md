@@ -111,4 +111,17 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | ReliveX NMES-Geraet | try.relivex.com, relivex.nl | NL/BE, EU | nein, Dachmarke mit 92,9 Mio. kumuliertem Reach |
 | SleepFit Houdingskussen | vivluna.com | NL | nein, Start 12.09.2026, Dachmarke |
 | LymFlow Lymph-Softgels | gromen.nl | NL | nein, Supplement |
+| ZehTape Hallux-Valgus-Tape | milaweber.com | CH | nein vorerst, 11 frische Ads aber euReach null, nur CH. Watchlist, nachmessen 15.12.2026 |
+| PureBreathe Koenigskerzen-Inhalator | prodigyberlin.de | DE/AT/CH | nein vorerst, 76 frische Ads, staerkste Bild-Ad nur 44 Reach. Watchlist |
+| SnoreRelief Schnarchhilfe | mynuvira.ch | CH | nein, 1 frische Ad, euReach null |
+| ZYVO Rest Pillow Nackenstuetzkissen | schlafkissen-testsieger.de, zyvo.de | DE | nein, Dachmarke mit 14 ZYVO-SKUs, Start 04.11.2026, Page hat 1 Ad |
+| ZYVO Kompressionssocken | kompressionssocken-testsieger.de | DE | nein, dieselbe Dachmarke, Start 22.10.2025 |
+| GroundingWell Erdungs-Bettlaken | groundingwell.com | DE/EU | nein, Page 138.270 Likes und 105.181 Instagram |
+| Vitality MagicPro 3.0 Vagus-Nackengeraet | myvitality.store | DE | nein, Dachmarke mit 45 SKUs, staerkste Ad 150 Reach |
+| Gelenkfit | milaweber.com | CH | nein, laut products.json Kollagen-Tropfen fuer Hunde |
+| Vexivo Castor-Oil-Roll-on | vexivo.store | DE | nein, Dachmarke, Oel statt Geraet |
+| LuminLife Zimmerheizung | luminlife.de | DE | nein, Haushalt |
+| Saker Outdoor-Lampe | funnel.sakerwerkzeuge.de | DE | nein, Werkzeug |
+| Belle Body Haarentfernung | test-magazine.com | DE | nein, kein Painpoint, Start 09.12.2025 |
+| Fengshui-Armband | taotempel.net | DE | nein, Esoterik |
 

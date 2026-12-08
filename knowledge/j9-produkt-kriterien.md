@@ -610,13 +610,16 @@ stehen vorn, damit das Alter ohne Scrollen sichtbar ist.
 
 | Spalte | Inhalt |
 |---|---|
-| A | Produkt und Nische |
-| B | Markt |
-| C | Neueste Ad gestartet |
-| D | Ads zuletzt live gesehen |
-| E | Frische Ads gesamt, mit Format |
-| F bis H | Funnel 1 bis 3, als HYPERLINK mit Domain und Pfadbeschreibung |
-| I bis R | Ad 1 bis Ad 10, blanke `appUrl` |
+| A | Nehmen wir, Dropdown JA / NEIN / offen, siehe Abschnitt 26 |
+| B | Produkt und Nische |
+| C | Markt |
+| D | Neueste Ad gestartet |
+| E | Ads zuletzt live gesehen |
+| F | Frische Ads gesamt, mit Format und Reach der staerksten |
+| G bis I | Funnel 1 bis 3, als HYPERLINK mit Domain und Pfadbeschreibung |
+| J bis S | Ad 1 bis Ad 10, als HYPERLINK mit Label `Ad 1` bis `Ad 10` |
+
+Stand 08.12.2026: 19 Spalten. Eingefroren sind Zeile 1 und die Spalten A und B.
 
 Zweites Blatt `Archiv alte Funde`: dieselbe Struktur plus eine Spalte "Warum
 archiviert". Produkte werden nicht geloescht, sie wandern dorthin. Ihr Wortlaut
@@ -643,6 +646,71 @@ clickable sein". Damit gilt ab sofort:
 - Spaltenbreiten danach: F bis H je 260 px, I bis R je 58 px.
 - Vor dem Eintragen jeden Funnel-Link mit curl auf HTTP 200 pruefen. Am
   08.12. alle 17 geprueft, alle 200.
+
+## 25. Reach-Untergrenze ist wieder 10.000, Entscheidung vom 08.12.2026
+
+**Diese Regel schlaegt Abschnitt 22.4.** Die dort eingefuehrte 3.000er-Grenze
+gilt nicht mehr.
+
+Jeannines Wortlaut am 08.12.2026: "ich habe zwar gesagt, du sollst mir neue Ads
+geben, die jetzt gerade frisch sind, also seit 1, 2, 3 Wochen, aber die muessen
+trotzdem ueber 10K Reach haben. Also alles, was da darunter ist, zaehlt nicht."
+
+Also:
+
+1. Eine Zeile kommt nur ins Blatt `Produktfunde`, wenn **mindestens eine frische
+   Bild-Ad des Produkts ueber 10.000 euReach** liegt.
+2. Das Alterskriterium aus Abschnitt 22 bleibt daneben bestehen: Start innerhalb
+   der letzten 4 Wochen, `lastSeen` innerhalb 3 Tagen, `activeDuplicates`>=1.
+   Beide Bedingungen gelten gleichzeitig, nicht wahlweise.
+3. Alles darunter wandert ins Blatt `Archiv alte Funde` mit dem gemessenen Wert
+   als Grund. Nicht loeschen.
+4. Im Filtersatz steht damit wieder `{"field":"reach","op":"range",
+   "min":{"value":10000,"inclusive":true}}`.
+
+### Was das messbar kostet, einmal gesagt und dann nicht mehr
+
+Ich habe ihr die Spannung am 08.12. genannt, sie hat die Regel bestaetigt, also
+gilt sie. Zur Einordnung fuer kuenftige Laeufe, damit ein duennes Ergebnis nicht
+wie ein Suchfehler aussieht:
+
+`euReach` ist kumulativ und sinkt nie. Eine Ad, die vor drei Tagen gestartet ist,
+kann rechnerisch noch keine 10.000 erreicht haben. Am 08.12.2026 gemessen: von
+den 32 frischen Bild-Ads ueber 3.000 Reach in allen 13 EU-Maerkten blieben bei
+10.000 genau **5 Produkte** uebrig. DermFrost (Start 06.12., 31 Reach) und
+GumProtect (CH, kein euReach) fielen genau daran.
+
+**Praktische Folge:** der Trichter findet verlaesslich Ads, die 2 bis 4 Wochen
+alt sind, und strukturell keine, die 2 bis 5 Tage alt sind. Sehr junge Tests
+gehoeren deshalb nicht ins Blatt, sondern auf die Watchlist im Blatt `Hinweise`,
+mit einem Nachmesstermin rund 7 Tage spaeter. So geht nichts verloren, ohne die
+10K-Regel aufzuweichen.
+
+## 26. Spalte "Nehmen wir", Jeannines Urteil pro Zeile
+
+Eingefuehrt am 08.12.2026 auf ihren Wunsch: "mach noch bitte in jede Zeile so
+rein, yes, no, ob wir das nehmen ... damit ich auch dann weiss, okay, was ich
+schon davon will und nutze und was davon ich noch nicht drin habe im Sheet. Und
+du kannst auch davon lernen, der Agent."
+
+Spalte A des Blattes `Produktfunde`, Dropdown mit **JA**, **NEIN**, **offen**.
+Vorbelegt mit `offen`. JA faerbt die Zelle gruen, NEIN rot.
+
+**Pflicht fuer den `produkt-sucher` und den `produkt-pruefer`, vor jedem Lauf:**
+
+1. Spalte A **zuerst lesen**, zusammen mit `knowledge/gezeigt.md`.
+2. Ein Produkt mit **JA** ist angenommen und laeuft schon. Nicht nochmal als
+   neuer Kandidat vorschlagen. Weitere Creatives dazu gehoeren in `/ads-suchen`.
+3. Ein Produkt mit **NEIN** ist abgelehnt. Weder das Produkt noch denselben
+   Betreiber mit demselben Angle nochmal vorschlagen, und im Bericht kurz sagen,
+   welches Muster daran abgelehnt wurde.
+4. **offen** heisst, sie hat noch nicht entschieden. Nicht nachfragen, nicht
+   drauflosinterpretieren, einfach stehen lassen.
+5. Nur Jeannine fuellt diese Spalte. Weder ein Agent noch ich tragen dort JA
+   oder NEIN ein. Wir setzen ausschliesslich `offen` bei einer neuen Zeile.
+
+Damit ist die Spalte die Rueckmeldeschleife: sie entscheidet einmal, und jeder
+spaetere Lauf liest das Urteil, statt es neu zu erraten.
 
 ## 24. Nicht-EU-Maerkte haben keinen euReach
 

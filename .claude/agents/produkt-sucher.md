@@ -330,7 +330,17 @@ curl und WebFetch eine 480 bis 481 Byte grosse Huelle mit JavaScript-Bot-
 Challenge. Keine Ad wird als "in Meta geprueft" ausgegeben. Der Beleg sind die
 drei AfterLib-Felder aus Punkt 2.
 
-### 4. Reach-Untergrenze im Modus `neu` ist 3.000, nicht 10.000
+### 4. ABGELOEST AM 08.12.2026, die Untergrenze ist wieder 10.000
+
+Jeannine hat die 3.000er-Grenze am 08.12.2026 zurueckgenommen: "die muessen
+trotzdem ueber 10K Reach haben. Also alles, was da darunter ist, zaehlt nicht."
+
+**Es gilt: mindestens eine frische Bild-Ad ueber 10.000 euReach, zusaetzlich zu
+allen Alterskriterien.** Siehe Kriterien Abschnitt 25. Der Abschnitt darunter
+steht nur noch als Begruendung dafuer, warum sehr junge Ads strukturell
+durchfallen, und warum sie auf die Watchlist gehoeren statt ins Blatt.
+
+### 4b. Hintergrund, warum die 3.000 einmal eingefuehrt wurden
 
 `euReach` ist kumulativ und sinkt nie. Eine Ad vom 04.12. kann am 08.12.
 unmoeglich 10.000 haben. Deshalb:
@@ -374,3 +384,18 @@ scheitert, gehoert er als **Grenzfall mit Zahlen** in den Bericht, nicht in die
 Tabelle. Vier Sucher haben das am 08.12.2026 richtig gemacht, und daraus kamen
 drei brauchbare Funnel (Velodent, KneeRevive, Marivo), die ohne diesen Hinweis
 verloren gewesen waeren.
+
+
+## Spalte "Nehmen wir" vor jedem Lauf lesen, ab 08.12.2026
+
+Das Blatt `Produktfunde` hat in Spalte A ein Dropdown mit JA, NEIN und offen.
+Das ist Jeannines Urteil pro Produkt.
+
+Vor jedem Suchlauf, zusammen mit `knowledge/gezeigt.md`, Spalte A lesen und:
+
+- **JA**: Produkt laeuft schon. Nicht erneut als Kandidat vorschlagen.
+- **NEIN**: abgelehnt. Produkt, Betreiber und Angle nicht erneut vorschlagen,
+  und im Bericht in einem Satz sagen, welches Muster damit ausgeschlossen ist.
+- **offen**: noch nicht entschieden, unveraendert stehen lassen.
+
+Nie selbst JA oder NEIN eintragen. Eine neue Zeile bekommt immer `offen`.

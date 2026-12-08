@@ -1134,3 +1134,30 @@ eine eigene Supplement- und Pflegelinie unter dem Hausnamen (Alvenyra Daglig
 Multivitamin, Omega-3, Vitamin C Serum, Fuktgivende Ansiktskrem). Das ist nach
 Abschnitt 5 ein Brand-Signal, also beide Netzwerke nur als Quelle fuer Angles
 nutzen, nicht als Produktzeile.
+
+
+## Reach-Filter ab 08.12.2026 wieder 10.000
+
+Der Filtersatz fuer Modus `neu` lautet damit:
+
+```json
+{"field":"technology","op":"in","values":["funnelish"]},
+{"field":"created","op":"within","days":28},
+{"field":"lastSeen","op":"within","days":3},
+{"field":"duplicates","op":"range","min":{"value":1,"inclusive":true}},
+{"field":"reach","op":"range","min":{"value":10000,"inclusive":true}}
+```
+
+mit `sortBy: "started_at"`, `sortDirection: "desc"`, `onePer: "website"`.
+
+Die 3.000 aus Rezept F sind damit erledigt. Gemessen am 08.12.2026: von 32
+frischen Bild-Ads ueber 3.000 Reach in allen 13 EU-Maerkten bleiben bei 10.000
+genau 5 Produkte uebrig (Elitary Derma 10.728, ClearLenz 33.589, Cervaris
+10.986, Silvaya 30.605, Elurica 20.983).
+
+Weil `euReach` kumulativ ist, faellt jede Ad durch, die juenger als etwa zwei
+Wochen ist. Solche Funde gehoeren auf die Watchlist im Blatt `Hinweise` mit
+einem Nachmesstermin rund 7 Tage spaeter, nicht ins Blatt `Produktfunde`.
+
+In NO und CH greift die Grenze gar nicht, dort ist `euReach` null. Diese Maerkte
+brauchen eine Parallel-Ad aus einem EU-Land als Reach-Beleg, sonst keine Zeile.

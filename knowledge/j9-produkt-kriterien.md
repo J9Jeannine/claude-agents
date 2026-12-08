@@ -823,10 +823,16 @@ Bild-Ads.
 Ihr Beispiel "Waerme-Nackenkissen-Ding" laesst sich in unseren Unterlagen nicht
 eindeutig zuordnen. In Frage kommen ComfortSleep Original™ (Nacken, Haltung,
 24.842 euReach, am 08.12.2026 auf vivelaespana.com abgelehnt wegen funnelish 0
-gegen shopify 142) und der Waermeguertel SmaertFrid auf halsiva.com (im Archiv,
-neueste Ad 25.03.2026). Moeglich ist auch, dass sie es ausserhalb dieses Sheets
-gesehen hat. Bis sie es sagt, gilt die Produktartenliste oben, nicht ein
-einzelnes Vorbild.
+gegen shopify 142) und SmaertFrid auf halsiva.com (laut Advertorial eine
+Knie-/Gelenkcreme, kein Waermeguertel, korrigiert am 08.12.2026, SE, im
+Archiv). **Starker neuer Kandidat, gemessen am 08.12.2026: Neurova
+Therapiekissen** gegen Nackenschmerzen, Schwindel und Schnarchen, CH
+(vitanelle-schweiz.ch/neurova) und DE unter anderem Namen bei pillowdaddy.de
+und fitkissen.de. Dauerläufer mit sehr hohem Reach (pillowdaddy 1,34 Mio.,
+fitkissen 2,08 Mio.), scheitert aber an reinem Video und, bei pillowdaddy, am
+fehlenden Funnelish-Tag. Moeglich ist auch, dass sie es ausserhalb dieses
+Sheets gesehen hat. Bis sie es sagt, gilt die Produktartenliste oben, nicht
+ein einzelnes Vorbild.
 
 ## 28. Der Vendor-String allein entscheidet nichts, der Titel entscheidet
 

@@ -97,7 +97,7 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Formule H, Haemorrhoiden | holystrom.com | FR | nein, Supplement und Start 10.07.2025 |
 | BetterLungsTea | secure.mecindoc.com | FR | nein, Tee, kein Geraet |
 | NeuroNeck Pro, beheiztes Nackenband gegen Tinnitus | secure.curalishealth.com | SE, frueher NL/BE, FR, IT, ES | nein vorerst, 15.689 Reach aber nur Text-Video, Page schrumpft. Watchlist, Dauerlaeufer seit 25.11.2025 |
-| SmaertFrid Gelenkcreme | halsiva.com | SE | nein, kein Geraet, 4.427 Reach, nur 2 Ads |
+| SmaertFrid Gelenkcreme (Knie/Gelenke, kein Waermeguertel) | halsiva.com | SE | nein, kein Geraet. Frisch nur 4.427 Reach/2 Ads, aber im Langlauf 10 Bild-Ads bis 70.207 (Start 05.02. bis 26.03.2026, activeDuplicates 0/aktiv je nach Messzeitpunkt widersprüchlich, Quelle am 08.12.2026 geprueft). Saison-Material |
 | Dentelux Zahnschmelz | go.wangkart.store | SE | nein, kein Geraet, 5 Ads alle Video, 4.008 Reach |
 | HairOff Haarentfernungsspray | se.varumarkesbyn.com | SE | nein, kein Geraet, Page 9.673 Likes seit 2014 |
 | Nuvello Lutein | mooinatuurlijk.com | SE | nein, Supplement, 2.115 Reach |

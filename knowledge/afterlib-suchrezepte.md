@@ -978,6 +978,8 @@ ohne `onePer`, bis `hasMore: false`:
 | fra | 17 Bild-Ads, 8 davon aktiv | 32 | 0 |
 | spa | **20**, nur 2 Websites | 21 | 0 |
 | deu | nicht erschoepfend, rund 65 Websites gesehen | | 0 |
+| fin | **2 Ads** im ganzen frischen Bestand | 3, davon 1 mit aktiven Ads | 0 |
+| nor | 8 Ads mit `country exact NO` | 12, davon 7 mit aktiven Ads | 0 |
 
 Diese Zahl im Bericht nennen, damit ein duenner Markt nicht wie ein Suchfehler
 aussieht. Zwei Sprachlaeufe haben eigens gegengeprueft, dass die Aktivitaets-
@@ -1037,3 +1039,98 @@ mit vollem Katalog, beim zweiten Abruf HTTP 403 mit "Verifying your
 connection"-Bot-Challenge. Wer den Katalog spaeter nochmal holen will, steht vor
 einer Sperre. Also beim ersten Erfolg auswerten und das Ergebnis im Bericht
 festhalten.
+
+
+## Finnland und Norwegen, Messung vom 08.12.2026
+
+### Finnland ist derzeit praktisch leer
+
+Harte Zahl: funnelish + `created within 28` + `lastSeen within 3` +
+`duplicates`>=1 + `country` **exact** FI gibt **1 Website, 1 Ad**,
+`hasMore: false`. Im ganzen finnischen Markt laeuft eine einzige frische aktive
+Funnelish-Ad, und die gehoert zu einer Dachmarke.
+
+Ohne `lastSeen` und `duplicates` zeigt `language fin` + `created within 28` drei
+Websites: journal.bedground.com, vivluna.com, nordeelabs.com. Die letzten beiden
+haben ihre Ads abgeschaltet. Der Bestand ist also nicht leer, er ist alt.
+**Fuer FI lohnt Modus `saison` mehr als weitere `neu`-Laeufe.**
+
+Der Laenderfilter taeuscht hier besonders stark: `country FI` gibt 8 Websites,
+davon 7 englischsprachige EU-weite Ads bekannter Dachmarken.
+
+### Norwegen, derselbe Befund in schwaecherer Form
+
+`language nor` + `created 28` + `lastSeen 3` + `duplicates`>=1 gibt **7
+Websites**, `hasMore: false`: drvitalex.com, mooinatuurlijk.com, alvenyra.com,
+journal.bedground.com, vivluna.com, solovea.com, crystals.turixstore.com. Ohne
+die Aktivitaetsfilter sind es 12.
+
+`country NO` bringt **keine einzige** zusaetzliche norwegischsprachige Seite,
+nur 13 englische EU-weite Ads (groundingwell, trybello, zephta, relivex,
+primal-storm, myvitality, boxhero, wellnessnest, skincu, jamesmary-jewelry).
+13 Fehlgriffe von 19 Treffern. Das ist der bisher deutlichste Beleg fuer A1.
+
+Fuenf frische norwegische Seiten haben das richtige Muster, nur abgeschaltete
+Ads (`activeDuplicates: 0`): komforten.se (Rueckenstuetze), nazarive.com/orelvia
+(Zahnblende), shopsunvesa.com (schwere Beine), noravilo.com/fermea (schlaffe
+Haut), revuxa.com/elvessa (Glykolsaeure-Stift). Alle mit Advertorial- oder
+Article-Pfad und Fake-Personas mit sehr wenigen Likes. **Auch NO gehoert damit
+in den Modus `saison`.**
+
+### Betreibernetzwerk `vivluna.com`, Grenzfall und am 08.12. abgelehnt
+
+Selbst geprueft, nicht aus dem Sucher uebernommen:
+
+| Pruefung | Ergebnis |
+|---|---|
+| `vivluna.com/products.json` | HTTP 200, **6 SKUs, alle vendor "VIVLUNA"** |
+| `https://vivluna.com` | HTTP 200, funnelish 0 gegen **shopify 219** |
+| `https://www.vivluna.com` | **HTTP 404**, 180.262 Byte, funnelish 60 |
+| `www.vivluna.com/eloria--ph-adaptiver-foundation-stick-no` | 200, funnelish 305 gegen shopify 0 |
+| `...-se` | 200, funnelish 298 gegen shopify 0 |
+| `...-fi` | 200, funnelish 305 gegen shopify 0 |
+
+Die 180.262-Byte-404 auf `www.` ist dieselbe Funnelish-Parkseiten-Signatur wie
+bei castalux.com und caelawellness.com. Siebter und achter Beleg fuer P6: die
+Technologie haengt am Pfad, nicht an der Domain.
+
+**Urteil Eloria™ pH-adaptiver Foundation-Stick: Nein.** Vier Gruende mit Zahlen:
+
+1. Sechs SKUs unter einem gemeinsamen vendor "VIVLUNA" plus ein Shopify-Shop auf
+   der Wurzel. Das ist das Kosmetikmarken-Signal aus Kriterien Abschnitt 5, nicht
+   das Betreibernetzwerk-Muster. Die eigenen ™-Namen pro SKU sprechen dagegen,
+   reichen aber nicht, solange der vendor geteilt ist.
+2. In NO laufen nur **2** frische aktive Bild-Ads. Minimum ist 3.
+3. NO hat keinen euReach. Beweisbar ueber 3.000 ist nur eine **SE-Video-Ad mit
+   4.103** und eine inzwischen gestoppte FI-Bild-Ad mit 3.419.
+4. Massenware: `adText contains "Eloria", "foundation stick", "pH-adaptive"` mit
+   `created within 28` gibt **30 Websites, `hasMore: true`**, fast alle Shopify
+   mit unter 200 euReach. Kein anderer Betreiber faehrt NO oder FI.
+
+### Zwei neue Dachmarken fuer die Nein-Liste
+
+**`drvitalex.com`**, Dr. Vitalex OrthoFlex™ Pro, Rueckenmassagegeraet. Sieben
+frische Ads, alle aktiv, staerkste 7.953 euReach (SE, Video). Trotzdem Nein:
+`drvitalex.com/catalog-no` zeigt woertlich "Katalog 4 produkter", alle vier
+teilen den Markennamen (OrthoFlex™ Pro, CushionFlex™, NeuroFlex™ Pro,
+CerviFlex™ Pro), dazu "© 2025 DR. VITALEX", eine Om-oss-Seite, 1.287 bis 1.295
+Bewertungen pro SKU, sechs Laendervarianten (DE, IT, NO, FR, ES, SE), Legal
+Entity Skybound Solutions LLC Wyoming, Pages Orthovitalis 3.676 und Orthopedis
+6.219 Likes. `products.json` gibt 404, es ist kein Shopify-Katalog.
+
+**`bedground.com`**, Erdungs-Bettlaken. `products.json` gibt 3 SKUs, alle vendor
+"Bedground". Funnelish nur auf `journal.bedground.com` (funnelish 77 gegen
+shopify 1), die Wurzel leitet auf `/en-ca` mit funnelish 0 gegen **shopify
+231**. Die Ads bewerben die Marke statt des Problems, woertlich aus
+`advertiserContent.body`: "Yli 10 000 viiden tähden arvostelua" und in der
+NO-Fassung "Se opp for kopier: Bedground selges ikke på Amazon". Laeuft in FI,
+NO und CA-FR.
+
+### `alvenyra.com` gehoert zum `stilso.com`-Netzwerk
+
+`alvenyra.com/products.json` gibt **20 SKUs**, vendors "Alvenyra" und "Lumora".
+UraFree, RenZone, KlarSyn und Lumora laufen in beiden Netzwerken parallel. Dazu
+eine eigene Supplement- und Pflegelinie unter dem Hausnamen (Alvenyra Daglig
+Multivitamin, Omega-3, Vitamin C Serum, Fuktgivende Ansiktskrem). Das ist nach
+Abschnitt 5 ein Brand-Signal, also beide Netzwerke nur als Quelle fuer Angles
+nutzen, nicht als Produktzeile.

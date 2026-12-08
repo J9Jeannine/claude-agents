@@ -336,6 +336,11 @@ drei AfterLib-Felder aus Punkt 2.
 unmoeglich 10.000 haben. Deshalb:
 
 - Mindestens **eine** Ad des Produkts ueber **3.000** euReach.
+- **Ausnahme Nicht-EU-Maerkte (NO, CH, UK-Sonderfaelle):** dort ist `euReach`
+  immer `null`, nicht 0, weil AfterLib nur EU und UK kumuliert. Am 08.12.2026 an
+  allen 8 norwegischen Ads belegt. Die 3.000er-Grenze dort nicht anwenden,
+  sondern `activeDuplicates`, `page.activeUniqueAds` und den euReach einer
+  parallel laufenden EU-Ad desselben Produkts nennen, mit Angabe des Landes.
 - Die uebrigen duerfen darunter liegen, werden aber mit ihrer Zahl genannt.
 - Minimum bleibt **3 frische Ads** pro Produkt.
 - Im Bericht immer den Reach der staerksten Ad nennen, damit die Hauptsession

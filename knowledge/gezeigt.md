@@ -70,3 +70,15 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | PrimalM, Anabolika-Spray | elara-essence.com | FR/BE/CH | nein, gesperrte Nische Testosteron |
 | Orthevia Nagel-Patches | ortheviacare.com | DE/AT | nein, gesperrte Nische Nagelpilz |
 | SkinFuse Mikro-Infusion | huidreview.nl | NL/BE | nein, funnelish 0 gegen shopify 5 |
+| Eloria pH-adaptiver Foundation-Stick | vivluna.com | NO/SE/FI | nein, 6 SKUs vendor VIVLUNA, Shopify-Wurzel, nur 2 NO-Bild-Ads |
+| Dr. Vitalex OrthoFlex Pro, Ruecken | drvitalex.com | NO/SE | nein, Dachmarke mit 4 SKUs, Katalog und Om-oss-Seite |
+| Bedground Erdungs-Bettlaken | journal.bedground.com | FI/NO | nein, 3 SKUs vendor Bedground, Markenschutz-Text in der Ad |
+| UraFree Inkontinenz-Unterwaesche | alvenyra.com | NO | nein, 20 SKUs, eigene Alvenyra-Linie, 1 Video-Ad |
+| Turix Fluorittkrystaller | crystals.turixstore.com | NO | nein, Page 35.918 Likes, Nische Esoterik |
+| Intim-Prestasjonsspray | mooinatuurlijk.com | NO | nein, gesperrte Nische Potenz |
+| NordeeLabs Lymfaturvotus, Beinoedeme | nordeelabs.com | FI | nein, Ads seit 18.11. aus, 1 Video |
+| Orelvia Zahnblende | nazarive.com | NO | nein, Ads aus seit 19.11. |
+| PrimeLabs schwere Beine | shopsunvesa.com | NO | nein, Ads aus seit 10.11. |
+| Fermea Koerperoel, schlaffe Haut | noravilo.com | NO | nein, Ads aus seit 12.11. |
+| Elvessa Glykolsaeure-Stift | revuxa.com | NO | nein, Ads aus seit 11.11. |
+| Ryggkomforten Rueckenstuetze | komforten.se | NO | nein, Ads aus seit 17.11. |

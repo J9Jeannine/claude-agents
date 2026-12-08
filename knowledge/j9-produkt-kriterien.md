@@ -622,5 +622,42 @@ Zweites Blatt `Archiv alte Funde`: dieselbe Struktur plus eine Spalte "Warum
 archiviert". Produkte werden nicht geloescht, sie wandern dorthin. Ihr Wortlaut
 vom 07.12.: "aber lass die producte drin die du jetzt hast".
 
-Ad-Zellen bleiben blanke URLs. Sie hat HYPERLINK-Labels in den Ad-Zellen
-abgelehnt: "pack den link da rein nicht so komische zahlen".
+### Korrektur am 08.12.2026, sie schlaegt die Zeile darueber
+
+Ihr Wortlaut: "es fehlend ie funnel links" und "und die afterlib linsk sollen
+clickable sein". Damit gilt ab sofort:
+
+- **F bis R sind alle HYPERLINK-Formeln.** Keine blanke URL mehr, in keiner
+  Spalte. Jede Zelle ist anklickbar.
+- **Ad-Zellen tragen das Label `Ad 1` bis `Ad 10`**, passend zur Spalte. Das ist
+  kein Widerspruch zu ihrem frueheren "pack den link da rein nicht so komische
+  zahlen": abgelehnt hatte sie kryptische Kuerzel wie Ad-ID-Fragmente, nicht die
+  laufende Nummer.
+- Die Formeln brauchen **Semikolon**, weil das Dokument auf de_DE steht:
+  `=HYPERLINK("url";"Label")`. Mit Komma schreibt Sheets die Formel als Text,
+  und genau so sind am 08.12. die Funnel-Spalten als schwarzer Text
+  erschienen statt als Link.
+- **Jede Zeile braucht mindestens einen Funnel-Link.** Am 08.12. stand ClearLenz
+  mit leeren F bis H im Sheet, weil der Link beim Korrigieren der Zeile
+  verlorengegangen war. Vor jedem Speichern pruefen: hat jede Zeile F gefuellt.
+- Spaltenbreiten danach: F bis H je 260 px, I bis R je 58 px.
+- Vor dem Eintragen jeden Funnel-Link mit curl auf HTTP 200 pruefen. Am
+  08.12. alle 17 geprueft, alle 200.
+
+## 24. Nicht-EU-Maerkte haben keinen euReach
+
+Gemessen am 08.12.2026 an allen 8 norwegischen Ads des NO-Laufs: AfterLib gibt
+bei rein norwegischen Ads `euReach: null`, nicht 0. Grund ist AfterLibs eigene
+Definition, "euReach is cumulative EU & UK reach. Outside the EU it is null".
+
+Damit ist die 3.000er-Untergrenze aus Abschnitt 22.4 in NO, CH und bei
+UK-Sonderfaellen **nicht messbar**. Dort gilt stattdessen:
+
+1. Aktivitaetsbeleg bleibt `startedAt`, `lastSeenAt` und `activeDuplicates`.
+2. Als Groessenbeleg zaehlt `page.activeUniqueAds` und die Zahl der frischen
+   aktiven Ads auf dem Funnel.
+3. Wenn derselbe Betreiber dasselbe Produkt zusaetzlich in SE, DK, FI oder einem
+   EU-Markt faehrt, zaehlt der euReach dieser Parallel-Ad als Beleg, mit dem
+   Hinweis, aus welchem Land er stammt.
+4. Eine Zeile aus einem Nicht-EU-Markt wird im Sheet **gelb** gefuehrt, weil die
+   Reichweite unbewiesen bleibt. So steht GumProtect CH schon drin.

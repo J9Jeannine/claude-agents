@@ -125,3 +125,7 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Belle Body Haarentfernung | test-magazine.com | DE | nein, kein Painpoint, Start 09.12.2025 |
 | Fengshui-Armband | taotempel.net | DE | nein, Esoterik |
 
+| HeatGlove, beheizte Handschuhe | luganoworld.com | NL/BE/FR | nein vorerst, 10 frische Bild-Ads seit 07.12.2026 aber staerkste nur 15. Vorwelle hatte 58.064 (aus seit 02.12.). Betreibernetzwerk (5 SKUs eigene TM). Watchlist, nachmessen 15.12.2026 |
+| LifeSaver/Livraddare, Sauggeraet gegen Ersticken | careteq.co | SE | nein, nur Video 33.050, Bild-Ads max 734. careteq.co ist Betreibernetzwerk, Dachseite ist Tierbedarf "TechTail" |
+| Faszienstab styleholz FLEX | styleholz.de, faszien-ratgeber.de | DE | nein, Dachmarke (17 SKUs vendor styleholz), alle Ads Video, frischste Bild-Ad 7.402 |
+| Orthopaedisches Sitzkissen Healthfix | gohealthfix.com, gesundheits-news.com | DE | nein, Dachmarke (22 SKUs Healthfix), staerkste Ad alt seit 03.12.2025 |

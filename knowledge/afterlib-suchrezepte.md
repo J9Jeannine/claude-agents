@@ -1291,7 +1291,8 @@ Bytezahl. Das ist kein Zufall und kein Einzelfall. Bis heute belegt:
 
 `castalux.com`, `luvra.it.com`, `eldito.com`, `stanlime.com`, `gezondpunt.nl`,
 `atnoviva.com`, `vivluna.com`, `caelawellness.com`, `halsiva.com` (dort die
-www-Variante).
+www-Variante), `luganoworld.com` (dort die www-Variante, ohne www Shopify),
+`careteq.co` (dort die www-Variante, ohne www Shopify-Shop "TechTail").
 
 So benutzt du das:
 

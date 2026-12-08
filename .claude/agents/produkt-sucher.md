@@ -187,6 +187,15 @@ Jeden Kandidaten gegen alle Quellen aus Abschnitt 7 der Kriterien prüfen:
 Produktname, Competitor-Domain und Ad-Link. Treffer = ausgeschlossen mit
 "haben wir schon, siehe <Quelle> Zeile <N>".
 
+**Pflicht ab 08.12.2026: auch das "J9 Success Sheet" und das "Product
+Research-Team J9"-Sheet pruefen, nicht nur Funnel Sheet und gezeigt.md.** Am
+08.12.2026 wurden im Saison-Lauf 4 von 8 Kandidaten (NicoZen, Tinniora,
+CerviPulse, EaseFlex) gemeldet, die in einem dieser beiden Sheets schon
+standen, teils mit einer ausdrücklichen Notiz wie "just tried no sales" oder
+"Worth testing? No". Beide Sheets über `Google_Drive__search_files` nach Titel
+suchen und mit `Google_Sheets__get_values` lesen, bevor ein Kandidat gemeldet
+wird.
+
 ### 5b. Funnel-Link auf Erreichbarkeit pruefen
 
 Pflicht, bevor ein Link in die Ausgabe darf. Ruf den Funnel-Link selbst auf und
@@ -206,6 +215,13 @@ sieh den HTTP-Status an.
 - Konntest du eine Seite nur wegen der Netzwerksperre dieser Umgebung nicht
   oeffnen, schreib das dazu und nimm den Link nur auf, wenn du keinen anderen
   Funnel zu diesem Produkt hast.
+- **Pflicht ab 08.12.2026: passenden `Accept-Language`-Header mitschicken,
+  bevor ein Funnel als tot gilt.** Funnelish liefert ohne diesen Header oft
+  eine falsche Sprachvariante, eine Parkseite oder eine Bot-Challenge, auch
+  wenn der echte Funnel laeuft. Belegt am 08.12.2026: dieselben Domains
+  lieferten ohne Header Fallback-Seiten, mit dem passenden Header (de-DE,
+  fr-FR, es-ES, nl-NL, it-IT) den echten Funnel mit HTTP 200. Erst nach einem
+  Versuch mit dem zur Zielsprache passenden Header gilt ein Funnel als tot.
 
 ### 5c. Nach Produkt buendeln, nicht nach Competitor
 
@@ -439,3 +455,17 @@ Gleiche Kriterien wie immer: funnelish, 10k-Grenze, keine Brand, Dedupe gegen
 `gezeigt.md`. Siehe Kriterien Abschnitt 27 fuer die Nischen-Abgrenzung
 (Waermegeraet mit Koerperbezug zaehlt, reiner Haushalts-Heizluefter nicht,
 Entscheidung bei Jeannine falls unklar).
+
+## Modus `saison`: "Launch im Fenster" ist nicht "Ad lief im Fenster", ab 08.12.2026
+
+Belegt im Saison-Lauf vom 08.12.2026: bei SnoreEase, LidLyft, Tinniora und
+EaseFlex wurden Ads als Beleg gemeldet, deren `startedAt` **ausserhalb** des
+gewaehlten Fensters lag (teils Wochen oder Monate davor oder danach), waehrend
+im Fenster selbst nur 0 bis 2 Ads lagen, unter dem Minimum.
+
+Beim Melden eines Saison-Kandidaten:
+- Nenne **getrennt**: wie viele Ads mit `startedAt` echt innerhalb des
+  gewaehlten Datumsfensters liegen, und wie viele ausserhalb liegen (mit ihrem
+  Datum). Nur die ersten zaehlen fuer das Minimum von 3 Ads.
+- Eine Ad mit hohem Reach, aber `startedAt` ausserhalb des Fensters, darf
+  genannt werden, aber nicht als Beleg fuer den Saison-Treffer selbst zaehlen.

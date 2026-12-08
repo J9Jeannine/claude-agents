@@ -38,6 +38,13 @@ nur, wenn bei `/ads-suchen` das Produkt fehlt.
 - **`produkt-pruefer`** prüft alles selbst nach und gibt pro Kandidat
   TESTEN / NEIN / UNKLAR. Sein Hauptauftrag ist, **Brands auszusortieren**.
 
+**Die Hauptsession (der Chat) ruft nie selbst ein AfterLib-Tool auf.** Jede
+Produktsuche, jede Ad-Nachsuche, jede Pruefung laeuft ueber den Agent-Start
+von `produkt-sucher` bzw. `produkt-pruefer`, auch bei einer kleinen
+Nachfrage wie "such noch mehr Ads". Vor dem Start immer eine Zeile im Chat:
+"Ich starte den Agenten [Name]". Fehlt diese Zeile, ist etwas falsch
+gelaufen.
+
 Immer in dieser Reihenfolge, immer getrennt. Ein Agent prüft niemals seine
 eigenen Kandidaten. **Pro Sprache einen eigenen Sucher gleichzeitig starten,
 nie Sprachen zusammenlegen.** Jeder Sucher setzt intern einen AfterLib-Aufruf

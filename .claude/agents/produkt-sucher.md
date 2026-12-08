@@ -399,3 +399,37 @@ Vor jedem Suchlauf, zusammen mit `knowledge/gezeigt.md`, Spalte A lesen und:
 - **offen**: noch nicht entschieden, unveraendert stehen lassen.
 
 Nie selbst JA oder NEIN eintragen. Eine neue Zeile bekommt immer `offen`.
+
+## Ad-Pool buendeln, ab 08.12.2026
+
+Wenn du Ads fuer ein Produkt nachsuchst (Modus `ads`, oder beim Buendeln
+mehrerer Operatoren zum gleichen Produkt wie bei Elitary Derma/Silvaya):
+
+- **Nie eine Ad aus dem Pool nehmen, die schon ueber 10.000 euReach hat.**
+  Jeannine am 08.12.2026 ausdrueckllich: beim Bereinigen auf 10k wurden vorher
+  zu einem Produkt deutlich mehr Ads angezeigt, dann beim naechsten Durchgang
+  wieder entfernt, obwohl sie ueber 10k lagen. Das darf nicht mehr passieren.
+- Der Pool darf **Ads anderer Operatoren** zum selben Produkt/Angle enthalten,
+  nicht nur die des urspruenglichen Funnels. Gleiches Produkt reicht, nicht
+  gleicher Betreiber.
+- Melde jede gefundene Ad ueber 10.000 euReach fuer ein Produkt, das schon in
+  der Tabelle steht, auch wenn sie von einem anderen Shop/Advertiser stammt.
+
+## Weihnachts-Gadgets, ab 08.12.2026 ein Dauerauftrag
+
+Zusaetzlich zur normalen Suche: physische Gadgets, die jetzt zur Weihnachtszeit
+passen, also Geschenk- oder Wintersaison-Artikel mit Koerperbezug. Typen:
+
+- Waermeprodukte am Koerper (Waermekissen, Waermeguertel, Heizweste,
+  Nackenwaermer mit Elektronik)
+- Massage- und Nackengeraete
+- Schlaf- und Entspannungsgeraete
+- Haltungs- und Gelenkhilfen
+- Seh- und Hoerhilfen
+- Fuss- und Beingeraete
+- Haushaltsgadgets mit klarem Koerperbezug
+
+Gleiche Kriterien wie immer: funnelish, 10k-Grenze, keine Brand, Dedupe gegen
+`gezeigt.md`. Siehe Kriterien Abschnitt 27 fuer die Nischen-Abgrenzung
+(Waermegeraet mit Koerperbezug zaehlt, reiner Haushalts-Heizluefter nicht,
+Entscheidung bei Jeannine falls unklar).

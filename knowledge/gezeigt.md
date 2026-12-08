@@ -129,3 +129,8 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | LifeSaver/Livraddare, Sauggeraet gegen Ersticken | careteq.co | SE | nein, nur Video 33.050, Bild-Ads max 734. careteq.co ist Betreibernetzwerk, Dachseite ist Tierbedarf "TechTail" |
 | Faszienstab styleholz FLEX | styleholz.de, faszien-ratgeber.de | DE | nein, Dachmarke (17 SKUs vendor styleholz), alle Ads Video, frischste Bild-Ad 7.402 |
 | Orthopaedisches Sitzkissen Healthfix | gohealthfix.com, gesundheits-news.com | DE | nein, Dachmarke (22 SKUs Healthfix), staerkste Ad alt seit 03.12.2025 |
+| Lorevane, Creme gegen Krampfadern/Besenreiser | eldito.com | FR | nein vorerst, 18.999 nur Video, staerkste Bild-Ad 686. Watchlist, nachmessen 15.12.2026 |
+| FlexiVitaal, Gelenk-Supplement | vitaliteitsmagazine.nl | NL | nein, Supplement kein Geraet, 9.399 Bild. Brand-Verdacht Cleanfit, products.json und Wurzel geben Bot-Challenge. Watchlist, nachmessen 15.12.2026 |
+| Lotgenootje Verzwaringsknuffel | lotgenootje.com, lotgenootje-magazine.com | NL | nein, Dachmarke (jeder Produktname traegt Lotgenootje), Shopify-Produktseite |
+| Uronex, naechtlicher Harndrang | digivitaly.com | DE | nein, 10 neue Bild-Ads seit 08.12.2026, staerkste nur 140 |
+| Fortivon und Elurox | vital-konzept.ch | CH | nein, nur CH ohne EU-Parallel-Ad, euReach null. Fortivon vermutlich Esoterik/Magnetschmuck, Elurox vermutlich Gadget |

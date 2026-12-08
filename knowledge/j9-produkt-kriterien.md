@@ -729,3 +729,47 @@ UK-Sonderfaellen **nicht messbar**. Dort gilt stattdessen:
    Hinweis, aus welchem Land er stammt.
 4. Eine Zeile aus einem Nicht-EU-Markt wird im Sheet **gelb** gefuehrt, weil die
    Reichweite unbewiesen bleibt. So steht GumProtect CH schon drin.
+
+## 27. Gadgets sind ein eigener Schwerpunkt, ab 08.12.2026
+
+Jeannine woertlich: "Suche auch nach mehr Gadgets. Also dieses
+Waerme-Nackenkissen-Ding ist schon mal eine gute Sache. Suche nach noch so mehr
+Sachen."
+
+Das ist keine neue Nische, sondern eine Gewichtung innerhalb der bestehenden.
+Abschnitt 4 erlaubt geraetehafte Produkte schon ("Geraetehafte Produkte sind
+erlaubt, wenn gesundheitsbezogen: Nosita, healband, Kniebandagen"). Ab jetzt
+werden sie aktiv gesucht und nicht nur mitgenommen.
+
+### Produktarten, auf die ein Gadget-Lauf zielt
+
+Waermekissen und Waermeguertel, Nackenkissen und Nackenstuetzen,
+Massagegeraete, Rotlicht und Infrarot, Kryo- und Kaeltegeraete, EMS und TENS,
+Lichttherapie, Kompressionsgeraete fuer Beine, Nasendilatatoren und
+Schnarchhilfen, Haltungskorrektoren, Bandagen und Orthesen, Fusspflege- und
+Hornhautgeraete, Sehhilfen und Lesebrillen, Hoerhilfen, Zahn- und
+Zahnfleischpflegegeraete, Durchblutungsgeraete, Gelenk- und Kniegeraete.
+
+### Die Abgrenzung, die der Sucher halten muss
+
+Ein Gadget zaehlt nur, wenn es einen **koerperlichen Painpoint** loest.
+Haushaltsgadgets, Reiniger, Werkzeug, Garten, Deko, Auto und Kinderspielzeug
+bleiben nach Abschnitt 6 draussen, auch wenn sie als Gadget stark laufen. Der
+Heizluefter aus dem Thermio-Fund ist Haushalt, kein Gesundheitsgeraet, und war
+genau deshalb immer ein Grenzfall.
+
+Alle anderen Regeln gelten unveraendert weiter: Funnelish Pflicht, keine Brand,
+Start innerhalb 4 Wochen, `lastSeen` innerhalb 3 Tagen, `activeDuplicates`>=1,
+mindestens eine frische Bild-Ad ueber 10.000 euReach, mindestens 3 frische
+Bild-Ads.
+
+### Offen: welches Nackenkissen sie meint
+
+Ihr Beispiel "Waerme-Nackenkissen-Ding" laesst sich in unseren Unterlagen nicht
+eindeutig zuordnen. In Frage kommen ComfortSleep Original™ (Nacken, Haltung,
+24.842 euReach, am 08.12.2026 auf vivelaespana.com abgelehnt wegen funnelish 0
+gegen shopify 142) und der Waermeguertel SmaertFrid auf halsiva.com (im Archiv,
+neueste Ad 25.03.2026). Moeglich ist auch, dass sie es ausserhalb dieses Sheets
+gesehen hat. Bis sie es sagt, gilt die Produktartenliste oben, nicht ein
+einzelnes Vorbild.
+

@@ -557,6 +557,15 @@ Unterscheide das sauber von der 403-Antwort, die ein zweiter `products.json`-
 Abruf liefert, nachdem der erste 200 gab. Dort ist die Sperre eine Folge unserer
 eigenen Abrufe, deshalb gilt: beim ersten Treffer sofort auswerten.
 
+**Nachtrag vom selben Tag, wichtig: die Sperre ist voruebergehend.** Der
+IT-Lauf meldete fuer `curalishealth.com/products.json` eine Bot-Challenge und
+schrieb, der SKU-Test sei dort nicht moeglich. Derselbe Abruf gab mir eine
+Stunde spaeter **HTTP 200 mit 23.811 Byte und 7 SKUs**. Eine Bot-Challenge ist
+also kein dauerhafter Befund ueber die Domain, sondern eine Momentaufnahme.
+Deshalb: niemals "nicht pruefbar" als Endergebnis stehen lassen, sondern spaeter
+im Lauf oder am naechsten Tag noch einmal abrufen. Erst wenn es mehrfach ueber
+Stunden fehlschlaegt, gilt die Domain als nicht pruefbar.
+
 ## 22. Alter ist ein Pflichtfilter, und AfterLibs `active` ist kein Beleg, Stand 08.12.2026
 
 Sie hat einen Screenshot aus Metas Werbebibliothek geschickt zu einer Ad, die im

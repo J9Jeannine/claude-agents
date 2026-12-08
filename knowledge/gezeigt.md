@@ -89,4 +89,26 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Pure Biltong und Collagene | livebetter.eu | IT | nein, Page 22.857 Likes, Supplement |
 | ClearRitual | viarazen.com | IT | nein, 592 Reach, 1 Video-Ad |
 | Rotafix ThermaPulse | shop.rotafixitalia.com | IT | nein, Dachmarke, jetzt zusaetzlich inaktiv seit 01.12.2026 |
+| Veloren Zahnblende zum Aufklipsen | eldito.com, stanlime.com | FR, CA | nein vorerst, 10 Ads alle Video, nur 1 ueber 10k. Watchlist, nachmessen 15.12.2026 |
+| Reveline Mascara | reveline.fr | FR | nein, Brand mit 3.912 Likes und 10.168 Instagram, kein Geraet |
+| Ache Breaker Kupfer-Magnetarmband | puraglory.com | FR/BE | nein, funnelish 0 gegen shopify 23, Reach 3.597 |
+| Amazon-Retourenboxen 30 Euro | lizolena.com | BE | nein, keine Nische |
+| RaciFlamme Unkrautvernichter | try.evolve-paris.fr | FR | nein, Garten |
+| Formule H, Haemorrhoiden | holystrom.com | FR | nein, Supplement und Start 10.07.2025 |
+| BetterLungsTea | secure.mecindoc.com | FR | nein, Tee, kein Geraet |
+| NeuroNeck Pro, beheiztes Nackenband gegen Tinnitus | secure.curalishealth.com | SE, frueher NL/BE, FR, IT, ES | nein vorerst, 15.689 Reach aber nur Text-Video, Page schrumpft. Watchlist, Dauerlaeufer seit 25.11.2025 |
+| SmaertFrid Gelenkcreme | halsiva.com | SE | nein, kein Geraet, 4.427 Reach, nur 2 Ads |
+| Dentelux Zahnschmelz | go.wangkart.store | SE | nein, kein Geraet, 5 Ads alle Video, 4.008 Reach |
+| HairOff Haarentfernungsspray | se.varumarkesbyn.com | SE | nein, kein Geraet, Page 9.673 Likes seit 2014 |
+| Nuvello Lutein | mooinatuurlijk.com | SE | nein, Supplement, 2.115 Reach |
+| Velodent NL, Aufsteck-Gebit | gezondpunt.nl | NL/BE | nein vorerst, 5 Bild-Ads aber staerkste nur 4.602. Watchlist, neuer Betreiber |
+| HeatFlow Zimmerheizung | gromen.nl | NL | nein, Haushalt |
+| EcoWarmte Heizgeraet | brammt.com | NL | nein, Haushalt |
+| WellHeater | gezondpunt.nl | NL | nein, Haushalt |
+| SafePro X Auto-Notfallwerkzeug | safetyblog.safe-pro.co | NL, SE | nein, Nische Auto, Page 131.470 Likes |
+| ROOTS Zahnpasta | rootscosmetics.nl | NL | nein, Brand, Shopify-Produktseite |
+| Rote-Bete-Latte | zachtethee.nl | NL | nein, Lebensmittel |
+| ReliveX NMES-Geraet | try.relivex.com, relivex.nl | NL/BE, EU | nein, Dachmarke mit 92,9 Mio. kumuliertem Reach |
+| SleepFit Houdingskussen | vivluna.com | NL | nein, Start 12.09.2026, Dachmarke |
+| LymFlow Lymph-Softgels | gromen.nl | NL | nein, Supplement |
 

@@ -973,9 +973,12 @@ ohne `onePer`, bis `hasMore: false`:
 |---|---|---|---|
 | nld | **78** | 28 Landingpages | 1 (ClearLenz) |
 | swe | **24** | 10 | 2 (Silvaya, Elurica) |
+| swe, Gadget-Lauf 08.12. | 49 Bild-Ads frisch, **3 ueber 10k** | 8 Bild-Domains, 4 ueber 10k | 0 |
+| nld, Gadget-Lauf 08.12. | 27 Bild-Ads ueber 10k, 17 davon von einer Page | **32 frisch gesamt**, 11 ueber 10k | 0 |
 | ita | **30** | 6 | 0, Grenzfall Elitary Derma |
 | dan | **26** | 6 | 0 |
 | fra | 17 Bild-Ads, 8 davon aktiv | 32 | 0 |
+| fra, Gadget-Lauf 08.12. | 5 Websites ueber 10k | 17 frisch gesamt, 11 live ueber 10k ohne Altersgrenze | 0 |
 | spa | **20**, nur 2 Websites | 21 | 0 |
 | ita, Gadget-Lauf 08.12. | **23** ueber 10k | 5, ohne Reach-Grenze 9 | 0 |
 | deu | nicht erschoepfend, rund 65 Websites gesehen | | 0 |
@@ -1209,3 +1212,220 @@ einzige frische Bild-Funnel ueber 10.000 war Elitary Derma mit 10.728, und der
 steht schon im Sheet. Dazu laufen frische IT-Tests derzeit durchgaengig als
 UGC-Video mit eingebrannten Untertiteln (curalishealth, viarazen, tryasuno).
 **Fuer IT lohnt Modus `saison` oder `ads` mehr als Modus `neu`.**
+
+## Frankreich, Gadget-Messung vom 08.12.2026
+
+Sieben Durchgaenge, drei davon bis `hasMore: false`.
+
+| Filtersatz | Treffer |
+|---|---|
+| fra + funnelish + created 28 + lastSeen 3 + duplicates>=1 + reach>=10000, onePer website | **5 Websites** |
+| derselbe Satz nach `audience_reach` | **dieselben 5**, der Gegenlauf bringt nichts Neues |
+| derselbe Satz ohne Reach-Grenze | **17 Websites**, der ganze frische fra-Bestand |
+| fra + lastSeen 3 + reach>=10000, **ohne** Altersgrenze | **11 Websites**, alles was in FR gerade live ist |
+| country FR | 25 Websites, `hasMore: true`, **null** neue franzoesischsprachige Funnel |
+
+Die fuenf ueber 10.000: Microvia (schon im Sheet), Reveline Mascara (Brand,
+3.912 Likes plus 10.168 Instagram), Veloren Zahnblende (Grenzfall, siehe unten),
+Amazon-Retourenboxen (keine Nische), Turix Kristalle (schon abgelehnt).
+
+Der franzoesische Bestand ist der duennste aller bisher gemessenen
+Sprachmaerkte, und es liegt **nicht** an den Aktivitaetsfiltern: auch ohne
+Alters- und ohne Reach-Grenze bleiben es dieselben Domains.
+
+### Betreibernetzwerk `castalux.com` reicht weiter als gedacht
+
+Dazu gehoeren jetzt belegt auch `eldito.com` und `stanlime.com`. Am 08.12.2026
+selbst nachgemessen, Wurzel ohne Pfad:
+
+| Domain | Status | Byte | md5 (erste 12) |
+|---|---|---|---|
+| www.eldito.com | 404 | 180.262 | 36c7c4440a38 |
+| www.castalux.com | 404 | 180.262 | a659385a29d3 |
+| www.stanlime.com | 404 | 180.262 | a659385a29d3 |
+
+**Achtung, hier hat der Sucher sich vertan und behauptet, eldito und castalux
+seien pruefsummengleich.** Gemessen ist: castalux und stanlime sind identisch,
+eldito weicht ab. Gleich sind bei allen dreien die **180.262 Byte**, und das
+ist die bekannte Funnelish-Parkseiten-Signatur. Die md5-Abweichung kommt
+vermutlich von einem eingebetteten Domainnamen. Als Netzwerkbeleg zaehlt also
+die Bytegroesse, nicht die Pruefsumme. `products.json` gibt bei allen drei 406,
+der SKU-Test ist dort nicht durchfuehrbar.
+
+SKUs auf eldito.com und stanlime.com: Veloren™ und Lorevane™, also je ein
+eigener erfundener Name, das Betreibernetzwerk-Muster.
+
+### Zahnblenden laufen derzeit in JEDEM Markt nur als untertiteltes Video
+
+Drei unabhaengige Betreiber, drei Maerkte, dreimal dasselbe Ergebnis am
+08.12.2026:
+
+| Produkt | Betreiber | Markt | Ads |
+|---|---|---|---|
+| Velodent | hebratis.com, glinterra.de | DE/AT/CH | nur Video |
+| Orelvia | nazarive.com | NO | nur Video |
+| Veloren | eldito.com, stanlime.com | FR, CA | 10 Ads, **alle Video** |
+
+Bei Veloren selbst nachgeprueft: `www.eldito.com/velorenV1/advertorial` gibt
+HTTP 200, 473.244 Byte, funnelish 367 gegen shopify 0; `www.eldito.com/veloren/
+lander` gibt 200, 602.187 Byte, funnelish 455 gegen shopify 0. Der Funnel ist
+also einwandfrei, das Advertorial ist echter Fliesstext mit Fake-Redaktion
+("Par la rédaction beauté"), Preise 29,95 / 34,95 / 54,95 Euro. Nur eine Ad
+liegt ueber 10.000 (31.266), und sie ist Video mit eingebrannten franzoesischen
+Untertiteln, per ffprobe und Kontaktbogen belegt.
+
+**Das ist kein Zufall, sondern die Testphase der Nische.** Wenn ein Betreiber
+nach dem Video-Test Bild-Ads nachschiebt, ist das sofort eine Zeile. Deshalb
+gehoeren alle drei auf die Watchlist statt in die Ablehnung.
+
+## Die 180.262-Byte-404 ist ein Netzwerk-Fingerabdruck, Stand 08.12.2026
+
+Die wichtigste wiederverwendbare Erkenntnis dieses Tages. Ruft man die
+**Domainwurzel** eines Funnelish-Funnels ohne Pfad auf und bekommt
+
+**HTTP 404 mit exakt 180.262 Byte** (Titel oft "Parked Domain"),
+
+dann liegt die Domain auf demselben Funnelish-Host wie alle anderen mit dieser
+Bytezahl. Das ist kein Zufall und kein Einzelfall. Bis heute belegt:
+
+`castalux.com`, `luvra.it.com`, `eldito.com`, `stanlime.com`, `gezondpunt.nl`,
+`atnoviva.com`, `vivluna.com`, `caelawellness.com`, `halsiva.com` (dort die
+www-Variante).
+
+So benutzt du das:
+
+1. **Als Netzwerkbeleg.** Zwei Domains mit dieser 404 und je eigenen
+   ™-Produktnamen sind mit hoher Wahrscheinlichkeit derselbe Betreiber. Das
+   stuetzt das Urteil "Betreibernetzwerk, keine Dachmarke".
+2. **Nicht die md5-Pruefsumme vergleichen, sondern die Bytezahl.** Am 08.12.
+   gemessen: castalux und stanlime haben dieselbe Pruefsumme, eldito weicht ab,
+   obwohl alle drei 180.262 Byte haben. Vermutlich steckt der Domainname in der
+   Seite. Ein Sucher hat an dieser Stelle falsch berichtet, die Bytezahl ist das
+   belastbare Merkmal.
+3. **Als www-Falle-Warnung.** Diese 404 heisst nicht, dass der Funnel tot ist.
+   Sie heisst nur, dass die Wurzel geparkt ist. Der Pfad kann 200 geben.
+   Umgekehrt kann die Wurzel ohne www ein echter Shopify-Shop sein.
+
+## Schweden, Gadget-Messung vom 08.12.2026
+
+Acht Durchgaenge. **Die entscheidende Zahl:** im gesamten frischen schwedischen
+Funnelish-Bestand gibt es **drei** Bild-Ads ueber 10.000 euReach, und alle drei
+gehoeren zu Silvaya (30.605 und 29.710) und Elurica (20.983), also zu zwei
+Produkten, die schon im Sheet stehen. Der komplette frische Bild-Bestand sind
+49 Ads auf 8 Websites, `hasMore: false`. Formatverteilung im Gesamtbestand:
+**72 Video gegen 27 Bild**.
+
+### NeuroNeck Pro, das Produkt, das ihrem Nackenkissen am naechsten kommt
+
+Beheiztes Nackenband mit Vibration gegen Tinnitus und Nackenverspannung, auf
+`secure.curalishealth.com/neuroneck-pro/artikel-1782`. Selbst geprueft: HTTP
+200, 130.702 Byte, funnelish 69 gegen shopify 0. Painpoint woertlich aus der
+Ad-Copy: "Jag hade haft ett konstant pipande ljud i örat i över två år och hade
+verkligen provat allt…"
+
+Starke Ad: 15.689 euReach (+7.326 in 7 Tagen), Start 24.11.2026, lastSeen
+07.12.2026, activeDuplicates 1. **Aber Video**, mit eingebrannten schwedischen
+Untertiteln, per ffprobe und Kontaktbogen belegt. Alle drei frischen SE-Ads sind
+Video, **null Bild**.
+
+**Das Entscheidende fuer uns:** NeuroNeck Pro ist kein neues Produkt, sondern
+ein Dauerlaeufer. Ueber `link contains neuroneck` ohne Datumsfilter: 60 Ads auf
+Seite 1, `hasMore: true`, laeuft seit 25.11.2025 in NL/BE, FR, IT, ES und SE,
+staerkste Ad **410.106 euReach**. Formatverteilung dieser 60: 55 Video, 5 Bild.
+**Die Bild-Ads existieren also, sie sind nur alt und abgeschaltet:** 62.734 (IT,
+02.02.2026), 40.893 (NL, 02.12.2025), 32.808 (NL, 09.02.2026), 23.446 (FR,
+16.05.2026), 23.381 (IT, 03.07.2026).
+
+Fuer Modus `neu` faellt das Produkt durch den Altersfilter. Fuer Modus `ads`
+oder `saison` ist es ein sehr ergiebiger Fundus. Warnsignal: die Page "Health
+Council" (6.042 Likes, erstellt 20.05.2026) **schrumpft**, von 29 auf 21 aktive
+Unique Ads in acht Tagen. Der SE-Test wird eher zurueckgefahren als skaliert.
+
+Brand-Test selbst nachgeholt: `curalishealth.com/products.json` gibt HTTP 200
+mit **7 SKUs**, Vendor-Strings "Curalis Health", "CuralisHealth" und "ZoviHome":
+NeuroNeck Pro 74,95, Nurogel®, NeuroNeck-Pro (Dublette), UV Insect Trap, UV
+Mosquito Killer, Portable Cooler, MozzGuard. Die Wurzel ist mit und ohne www ein
+Shopify-Shop, HTTP 200, 204.269 Byte, shopify 181 gegen funnelish 0. Das ist
+weder sauberes Netzwerk noch klassische Dachmarke: ein kleiner Dropship-Katalog
+mit gemischten Kategorien. Grenzfall, nicht entschieden.
+
+### Neues Betreibernetzwerk `halsiva.com`, mit einer Geraeteliste
+
+Wurzel ohne www HTTP 200, **mit www HTTP 404 bei 180.262 Byte**.
+`halsiva.com/products.json` gibt **30 SKUs, Vendor durchgehend "Hälsiva"**,
+Preise 349 bis 799 SEK. 30 SKUs unter einem Vendor ist nach Abschnitt 5 ein
+Dachmarken-Signal, der Betreiber faehrt seine Funnel aber daneben: SmaertFrid
+steht gar nicht im Katalog.
+
+**Wertvoll fuer kuenftige Gadget-Laeufe sind die Geraetenamen im Katalog:**
+NackLyft 349, VarmVaegg 699, ArtroTerm 349, KopparLind 399, MagneRo 399,
+CoreWrap 799. Das sind Nackenstuetze, Waermewand, Waermetherapie fuer Gelenke,
+Kupferarmband, Magnetprodukt und Koerperwickel, also genau unsere Gadget-Linie.
+Zweite Domain derselben Page: `mypurecosmetica.com`.
+
+## Niederlande und Belgien, Gadget-Messung vom 08.12.2026
+
+Der vollstaendige frische nld-Funnelish-Bestand sind **32 Websites**,
+`hasMore: false`. 11 davon haben eine Ad ueber 10.000. Von diesen 11: 6 gesperrt
+oder nicht unsere Nische, 2 stehen schon im Sheet, 3 sind Heizgeraete.
+**Kein Gesundheits-Gadget mit frischer Bild-Ad ueber 10.000.**
+
+17 der 27 Bild-Ads ueber 10k kommen von mellow NOIR allein, einer Marke, die
+schon namentlich auf der Ablehnungsliste steht.
+
+### Der niederlaendische Dezember laeuft auf Heizgeraeten
+
+Fuenf Betreiber fahren dasselbe Geraet unter fuenf Namen: HeatFlow 83.015
+(gromen.nl), TurboHeat 64.294 (solovea.com), EcoWarmte 27.014 (brammt.com),
+EcoHeat 14.261 (curalishealth.com), WellHeater 7.553 (gezondpunt.nl), dazu
+Thermio. Das ist die Produktart, die dort gerade Reichweite erzeugt, und sie
+faellt bei uns an Abschnitt 6 durch.
+
+**Offene Frage an Jeannine, am 08.12. gestellt:** ein Heizluefter ist Haushalt.
+Ein **Waermeguertel, ein Waermekissen oder eine Heizweste gegen Rueckenschmerz**
+waere Gesundheit. Wo genau die Grenze liegt, entscheidet sie, nicht der Sucher.
+
+### Neues Betreibernetzwerk `gezondpunt.nl`
+
+Fake-Persona "Joke de Wit", pageId 240908071156331, **22 Likes**, 80 aktive
+Unique Ads. Fake-Zeitung "De Streekkoerier". Vier Produkte parallel unter
+Kuerzelpfaden: `/vld299-r2/adv` Velodent, `/wlh349/adv` WellHeater,
+`/akk392/adv` Akka Leber, `/tbr405/adv` Darm. Funnel HTTP 200, 271.588 Byte,
+funnelish 46 gegen shopify 4 (nur cdn.shopify.com als Bildhoster). Wurzel mit
+www 404 bei 180.262 Byte, ohne www 403 Bot-Challenge.
+
+Velodent dort: staerkste frische Bild-Ad 4.602 euReach, fuenf Bild-Ads
+insgesamt. Unter der Grenze, aber es ist der einzige frische Gadget-Funnel in
+NL/BE mit **mehreren aktiven Bild-Ads**. Watchlist.
+
+### ReliveX gehoert auf die Nein-Liste
+
+Dachmarke. Page 257853604084056, 226 aktive Unique Ads, kumulierter euReach
+92.910.983, eigene `.nl`-Seite mit 6.353 Likes, 1.763.352 Website-Besuche im
+Monat, Shopify-Produktseiten unter `/products/`.
+
+## Der eine Befund, der ueber alle vier Maerkte gleich ist
+
+**Frische Gesundheits-Gadgets werden derzeit ueberall ausschliesslich als
+untertiteltes UGC-Video getestet.** Am 08.12.2026 unabhaengig in vier
+Sprachlaeufen gemessen:
+
+| Produkt | Betreiber | Markt | frische Ads |
+|---|---|---|---|
+| Veloren Zahnblende | eldito.com | FR | 10, alle Video |
+| Velodent | hebratis.com, glinterra.de | DE/AT/CH | nur Video |
+| Velodent | gezondpunt.nl | NL/BE | 5 Bild, aber staerkste nur 4.602 |
+| Orelvia Zahnblende | nazarive.com | NO | nur Video |
+| NeuroNeck Pro | curalishealth.com | SE | 3, alle Video |
+| KneeRevive | atnoviva.com | NL/BE, SE | 26 von 27 Video, Bild-Ad 1.196 |
+| TheraSpine | atnoviva.com | NL/BE, SE | staerkste Bild-Ad 80 |
+| Dentelux | wangkart.store | SE | 5, alle Video |
+
+**Das ist kein Zufall, das ist die Testphase der Geraete-Nische.** Die
+Betreiber starten mit Video und schieben Bild-Creatives erst nach, wenn das
+Produkt traegt. Bei NeuroNeck Pro ist genau das belegt: die alten Bild-Ads aus
+NL, IT und FR haben 23.000 bis 62.000 euReach, sind aber laengst abgeschaltet.
+
+**Praktische Folge fuer den Sucher:** ein Gadget mit guter Struktur und nur
+Video-Ads ist kein Nein, sondern ein Watchlist-Eintrag mit Nachmesstermin in
+rund 7 Tagen. Die Zeile entsteht, sobald der Betreiber Bild-Ads nachschiebt.

@@ -7825,3 +7825,66 @@ keinen eigensprachigen Funnelish-Bestand (Linie Welle 24/25/26 fortgesetzt).
 Naechste Pruefung dieser Nische nicht vor Mitte Januar 2027 (Detox/Neujahr-
 Saison), dabei gezielt "link contains bodynity.com, serenwell.com" mit
 lastSeen 14 auf Neustart pruefen. PT/PL/EL/RO/CZ/HU dabei nicht einplanen.
+
+### Welle 145 (09.12.2026): Psoriasis/Schuppenflechte EU-weit, 0 Kandidaten
+
+Erstmals dediziert gesucht (bisher nur als Listenbegriff erwaehnt, nie als
+eigene Welle). Abgrenzung zu Welle 130 (Ekzem/Neurodermitis) und Welle 135
+(Schuppen/Kopfhautjucken) beachtet, dort nur Nachmessen.
+
+**Kernbefund:** Psoriasis hatte Ende 2025 einen Funnelish-Bestand (hudro.dk,
+azaral, Psorelle/Glüna-Netzwerk, PsoriaFix/zenicx, SoothePure/vibric), der
+komplett inaktiv ist, grossteils seit 08/09 2026. Aktuell laeuft die Nische
+EU-weit nur noch als Ekzem/Psoriasis-Kombi-Angle (mecindoc, SereniSkin,
+ItchAway) oder als reiner Juckreiz-Sammelbegriff (azaralofficial), nie als
+eigenstaendiger frischer Psoriasis-Funnel ueber 10k im Fenster.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer in allen drei Fenstern.
+Staerkster Einzelfund Psorelle (Glüna-Netzwerk, DE, 24.313, Start
+27.10.2026) seit über 5 Wochen beendet und unter 30k, faellt aus Fenster 1+2.
+CalmCure (kelia.nl, NL, 71.527) Start 04.08.2025, also ausserhalb des
+Saisonfensters Nov/Dez 2025.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer. Auf
+Koordinator-Hinweis zusaetzlich geprueft: hverdagskomfort.dk/hudro (DK,
+9.065, unter 10k), saventiq.com/sereniskin (SE, staerkste Ad 23.236, aelteste
+vor 01.11., B3 scheitert), azaralofficial.com/rdfri (SE, Funnel tot/404,
+Psoriasis nur in Linkbeschreibung neben Ekzem/Akne/Intiminfektionen). Alle
+drei raus. PT/PL/EL/RO/CZ/HU bestaetigen erneut 0 eigensprachigen
+Psoriasis-Funnelish-Bestand.
+
+**Watchlist:**
+- Sootheva (bluout.com/sootheva/281, NL/BE), Page "Marjolein van der Velde",
+  bisher nur Video (80/33 Reach), Start 09.12.2026, Angle eher Ekzem/Psoriasis-
+  Mischung ohne das Wort "psoriasis" im Text. Nachmessen ca. 16.12.2026 auf
+  Bild-Ads.
+- CamoActive (saldiumitalia.com, bionaturecure.com, scontoaffare.com, IT),
+  Rissige-Haende-Fuesse-Creme mit Psoriasis/Ekzem-Angle, Bild-Ads bis 797.637
+  Reach, aber kein Funnelish (WordPress + Zahlung bei Lieferung) und alle
+  Ads inaktiv seit 07/2026, aelteste Ad 07/2025 vor dem Fenster. Nur relevant,
+  falls Jeannine auch Nicht-Funnelish-COD-Funnel zulaesst, offene Frage.
+- mecindoc (Kraeutercreme Ekzem+Psoriasis), Page mit 73 aktiven Ads, bisher
+  nur Video (ES 39.224, IT 19.242). Nachmessen, sobald Bild-Ads laufen.
+- hverdagskomfort.dk/hudro: bei Neustart erneut pruefen.
+
+**Keyword-Fallen:**
+- "Plaques"/"plaque" zieht Arterien-Claims (castalux) und Zahnbelag (wohlia,
+  GumFix).
+- "squames"/"schilfers"/"schilferige huid"/"squame"/"desquamazione"/"piel
+  escamosa"/"escamas" ziehen Kopfhaut-/Pilz-Angles (Welle 135) oder OceAura
+  (Keratosis pilaris).
+- "jeuk"/"Juckreiz"/"klåda"/"kløe"/"prurito"/"picor" ziehen Hunde-Probiotika
+  (vetnoms, mijngezondehond), Intertrigo (Silvaya, Elitary Derma) und
+  Haarentfernung (HairOff).
+- "eczema"/"eksem" zieht fast immer den Ekzem-Psoriasis-Kombi-Angle
+  (mecindoc, SereniSkin, ItchAway, looro, bodynity dermaflora).
+- "hudpletter" zieht Warzen/Hautflecken (renhud, tagaway). "fjällig" zieht
+  Tallow-Balsam-Brands.
+- "psoriasis" ohne Funnelish-Filter liefert fast nur Apotheken-/Pharmabrands
+  (BIOpH+, J&J, UCB, Daxxin, Dermovitamina, Oasis Biolabs).
+- Finnisch "hilseily" zieht Tierfutter/Pferdepflege.
+
+Saisonfenster 25.10.2025 bis 10.01.2026 EU-weit ueberprueft: keine einzige
+Psoriasis-Bild-Ad ueber 50k in den Zielmaerkten. Naechste Pruefung dieser
+Nische nicht vor Ende Januar 2027, dann gezielt Sootheva und mecindoc auf
+Bild-Ads pruefen.

@@ -3308,3 +3308,43 @@ ein Ad-Pool fuer unser eigenes Elyra, kein neuer Sheet-Kandidat.
 
 **Fazit NL/BE:** Fuer Abschnitt 29.6 bleibt NL/BE duenn und sollte im
 Auftrag "20 Produkte" nicht weiter beansprucht werden.
+
+## Ad-Nachsuche Frimod (Produktfunde Zeile 16), 09.12.2026: Soberra/Frimond identifiziert, DrankVrij-Dedupe geklaert
+
+Auf Jeannines Wunsch weitere Ads zu Frimod (hverdagskomfort.dk/frimod,
+Pflaster gegen Alkoholverlangen) gesucht. 24 weitere Bild-Ads ueber 10k
+gefunden und per get_ad bestaetigt, 6 davon (121.822/101.458/56.096/
+43.447/37.138/23.010) als Ad5-Ad10 ins Sheet aufgenommen, 10 weitere als
+Reserve in Spalte T.
+
+**Dasselbe Pflaster laeuft EU-weit vor allem als Soberra ueber rund 30
+Domains** (elyma.de, bodynity.com, revuxa.com, sorialy.com, elissium.com,
+flowwearing.com, tjdeals.co, go.wangkart.store, thriftyoutlet.shop,
+veluvia-vital.ch, liodall.com, nuvia.dk, belifier.com, treduce.com u.a.),
+dazu ein Nachfolge-Netzwerk **Frimond™** (Pfadmuster `/<LAND>/frimond-20|30`
+auf zynvannahalsa.com, ariovala.com, valavana.com, elavenzi.com,
+vivealthea.com, altheavive.com, sunvanna.com, biovanna.com). Belege: gleicher
+Hook EU-weit uebersetzt, gleiche Wirkstoffe (Kudzu, Magnesium, B-Vitamine,
+Mariendistel), identisches White-Label-Packungsdesign "ANTI ALCOHOL PATCH"
+nur mit getauschtem Logo, und die eigene Frimod-Bestands-Ad nennt im Bild
+selbst "Soberra-plasteret". **Keine Brand:** soberra.com leitet auf einen
+Domain-Marktplatz (zum Verkauf), ueber 40 Pages mit 9 bis 900 Likes teilen
+den Namen, zwei Ads mit ®/™ sind kein Beleg fuer eine Registrierung.
+
+**DrankVrij-Dedupe geklaert (war in Zeile 16 als offene Frage vermerkt):**
+Kein Dedupe. DrankVrij/AlkoStop (puraglory.com, Funnel Sheet NLBE Zeile 122
+lfd. Nr. 120, Winning Products Zeile 27) ist eine **Tropfflasche**,
+argumentiert mit GABA/Dopamin und Melatonin, hat ein eigenes Advertorial
+("7 klare Gruende", Garantie 60 Tage). Frimod/Soberra ist ein **Pflaster**,
+transdermal, mit Kudzu/Magnesium/B-Vitaminen/Mariendistel, eigene
+Ich-Geschichte, Garantie 30 Tage. Nur die Nische (Alkoholverlangen) ist
+gleich, Produkt und Darreichungsform nicht.
+
+**Wichtiger Meta-Risiko-Fund:** Mehrere Ads und sogar die H1 unseres
+EIGENEN Frimod-Funnels nennen woertlich einen Todeswunsch ("ønskede at
+dø"/"wollte nur noch sterben"). Das steckt also schon im lebenden Funnel,
+nicht nur in Competitor-Ads. Bei Nachbau/Relaunch pruefen. Ausgeschlossene
+Ads: 2 Motiv-Dopplungen zur Bestands-Ad, 1 fremder Abnehm-Claim (22,5 kg),
+2 Ads mit explizitem Todeswunsch im Haupttext (nicht nur linkDescription),
+2 Frimond-Ads mit Leber-Umgehungs-Angle und Harvard/McLean-Studien-Claim
+(vom Frimod-Funnel nicht gedeckt).

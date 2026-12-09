@@ -150,3 +150,4 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | KurvenLift (hebratis.com, Anti-Cellulite-Leggings) | hebratis.com | DE/AT | NEIN, toter Funnel (404), kein Ersatz, offene Frage Mode-ohne-Painpoint |
 | Soleva (trysoleva.co, Fusschmerz-Geraet) | trysoleva.co | EU-weit EN | NEIN, toter Funnel (402), kein Ersatz-Betreiber |
 | Wellness Nest/ShilaSource (wellnessnest.co, Shilajit) | wellnessnest.co | EU-weit EN | NEIN, Marke (18 SKUs, Abo-Reserve), Potenz-Angle |
+| Silkara (stilso.com, beheizte Stylingbuerste kurzes Haar) | stilso.com | DK | NEIN, Dedupe = FrizzVrij (Funnel Sheet NLBE Z.143, QuickStyle/treduce.com, Launched), 4 DK-Bild-Ads 12k-47k bis 28.11. als Ad-Pool fuer FrizzVrij geeignet |

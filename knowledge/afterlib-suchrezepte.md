@@ -2752,3 +2752,22 @@ Suchtipp: glowyft-Produkte ueber das Code-Token im Pfad finden (z.B.
 dazu (Rugbrace).
 
 glowyft.co/.com fuer alle drei Bedingungen erschoepft.
+
+## Sheet-Schreibfehler korrigiert, 09.12.2026: Funnel-Links waren reiner Text, nicht klickbar
+
+Jeannine hat es im Sheet gemeldet: "die links sind nicht klickbar im sheet
+von den neuen produkten." Pruefung ergab: in allen 10 neuen Zeilen (Z.12-21)
+standen die FUNNEL-Links (Spalten G-I) als reiner Text drin, z.B.
+`shopmanura.com/clario-air-ionizer-sp/advert-2 SE Advertorial`, ohne
+`HYPERLINK()`. Nur die AD-Links (Spalten J-S) waren korrekt als
+`=HYPERLINK("https://...";"Ad 1")` geschrieben.
+
+**Pflicht ab jetzt: jeder Funnel-Link in Spalte G, H oder I ist eine
+`HYPERLINK()`-Formel**, genauso wie die Ad-Links, nie reiner Text mit der
+URL drin. Format: `=HYPERLINK("https://domain.com/pfad";"Sprache Typ")`,
+Trennzeichen Semikolon (diese Spreadsheet-Locale nutzt `;`, nicht `,`).
+
+Zusaetzlich gefunden: Zeile 17 (EELHOE) hatte einen Spaltenversatz, die
+Beschreibung stand in Spalte I (Funnel 3) statt in Spalte F (Beschreibung).
+Immer pruefen, dass F die Beschreibung traegt und G-I nur Funnel-Links oder
+leer sind, bevor eine Zeile als fertig gilt.

@@ -88,7 +88,7 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | mellow NOIR Duo Notte Antirughe | angebot.mellownoir.de | IT | nein, Brand, steht namentlich in Kriterien Abschnitt 5 |
 | Pure Biltong und Collagene | livebetter.eu | IT | nein, Page 22.857 Likes, Supplement |
 | ClearRitual | viarazen.com | IT | nein, 592 Reach, 1 Video-Ad |
-| Rotafix ThermaPulse | shop.rotafixitalia.com | IT | nein, Dachmarke, jetzt zusaetzlich inaktiv seit 01.12.2026 |
+| Rotafix ThermaPulse | shop.rotafixitalia.com | IT | nein, Dachmarke. Laeuft seit 09.12.2026 wieder frisch (95 aktive Ads), der Inaktiv-Stand vom 01.12. ist ueberholt |
 | Veloren Zahnblende zum Aufklipsen | eldito.com, stanlime.com | FR, CA | nein vorerst, 10 Ads alle Video, nur 1 ueber 10k. Watchlist, nachmessen 15.12.2026 |
 | Reveline Mascara | reveline.fr | FR | nein, Brand mit 3.912 Likes und 10.168 Instagram, kein Geraet |
 | Ache Breaker Kupfer-Magnetarmband | puraglory.com | FR/BE | nein, funnelish 0 gegen shopify 23, Reach 3.597 |

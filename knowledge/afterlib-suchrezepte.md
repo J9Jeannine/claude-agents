@@ -5045,3 +5045,41 @@ kleinen Maerkte, 9 Supplement-Nischen-Sweeps, einem nischenfreien B3-Sweep
 und einem Gadgets-Refresh ist das Funnelish-Inventar EU-weit durchgehend
 erschoepft. Weitere B1-Rotationen lohnen erst mit zeitlichem Abstand
 (fruehestens 15.12. bzw. 09.01.2027 je Marktgruppe).
+
+### Welle 70 (09.12.2026): Nischen-Sweep Pigmentflecken/Altersflecken EU-weit
+
+Diese Nische tauchte in mehreren frueheren Wellen als Nebenfund mit
+mehreren Betreibern auf, war aber noch nie als eigener Schwerpunkt
+durchsucht. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES,
+FI), beide 0 Kandidaten.
+
+**Ergebnis: Die Nische liegt EU-weit seit dem 10.09.2026 still.** Jeder
+Betreiber mit Bild-Ads ueber 10.000 ist inaktiv, keiner startete innerhalb
+eines erlaubten Fensters mit genug Bild-Ads. SkinErase (NL, revitasana.com)
+ist die einzige Ad mit Start im B3-Fenster (16.12.2025), scheitert aber mit
+nur 1 Bild-Ad an der 3-Bild-Ads-Regel.
+
+**Watchlist-Kandidat SteelWeg (Warzen+Altersflecken, Dedupe-Verdacht zu
+DermFrost/SkinSwift):** frisch angelaufen in ES (vitalia-lab.com/steelweg,
+11 aktive Ads, staerkste 3.872) und BE (shoptuca.com/SteelWeg). Am
+15.12.2026 pruefen, ob die ES-Bild-Ads ueber 10.000 wachsen.
+
+**Netzwerk-Hypothesen (nicht abschliessend belegt):**
+- Evendra(TM) laeuft ueber mindestens 3 Betreiber mit gleicher Pfadform
+  `/evendra/adv`: vitalexperte.com (DE), luvra.it.com (FR, castalux-
+  Verbund), bodynity.com/Evendra-SW (SE). Geteilte SKUs, kein belegter
+  gemeinsamer Betreiber.
+- Spotelle (luminlife.nl, NL) und Pletera (hverdagskomfort.dk, DK)
+  vermutlich dasselbe Produkt, gleiche Claims ("72 Stunden", Gaenseblue-
+  menextrakt).
+- SkinErase/revitasana.com: Page "Johnnie Keller" angelegt 24.10.2025 um
+  10:34:25, exakt die Page-Fabrik-Signatur des orviene-Netzes aus Welle 66.
+  Hypothese: revitasana.com gehoert zum orviene-Netz.
+
+**Methodik-Lehre:** Generische Keywords ("Flecken", "taches", "manchas",
+"macchie") ziehen Selbstbraeuner, Foundation und Reiniger mit. Treffsicherer
+sind Wortgruppen wie "Altersflecken", "donkere vlekken", "mörka fläckar",
+"manchas de la edad". Fuer ES ist "manchas" allein unbrauchbar.
+
+Damit sind jetzt neben den 9 Supplement-Subnischen auch die erste Beauty-
+Subnische (Pigmentflecken) dediziert durchsucht, ebenfalls erschoepft.

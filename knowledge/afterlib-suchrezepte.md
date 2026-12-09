@@ -4271,3 +4271,21 @@ Jeannine: die FI-Ad-Copy "AD 4" enthaelt die Heilaussage "pyyhkisi pois
 fibroni 4 viikossa" (loescht meine Fibromyalgie in 4 Wochen) und
 "Suunniteltu reumatologin kanssa" (mit einer Rheumatologin entwickelt),
 beides vom eigenen Funnel nicht gedeckt, hohes Meta-Risiko.
+
+**Welle 49 Teil 2, Supplements-Sweep IT/ES (09.12.2026): 0 Kandidaten.
+SE und UK/IE noch offen.** IT in allen drei Bedingungen erschoepft (11,
+7 und 19 Websites, jeweils hasMore false, dazu ein Supplement-
+Keywordlauf mit 5 Websites). Der italienische Supplement-Bestand auf
+Funnelish besteht nur aus toten Netzen (nuovomedica, medinuovo,
+medinovashop, bienetreslim, thebioedge), Brands (livebetter.eu,
+organic-ceutical.com) und gesperrten Nischen (glamova GlucoBalance,
+nordicbewell Blood Sugar Tea). Folixan (chiaraliguori.com, Haarwuchs-
+Serum) ist Dauerlaeufer seit 30.05.2025 und seit 26.10.2026 aus, zudem
+Serum statt Supplement mit ®-Namen, kein Kandidat. ES: Bedingung 1 und
+2 zusammen nur 2 Bild-Websites ueber 10.000 (morgeskin, nordicbewell,
+beide schon NEIN), Bedingung 3 Seite 1 ohne Supplement-Kandidat,
+vetnoms.com ist Hunde-Probiotika (Tierbedarf), Seite 2 noch offen
+(Cursor eyJncCI6MTV9). Notiz zur Marktbreite (29.6): Supplement-Funnel
+auf Funnelish ohne Brand sind nach Teil 1 und 2 in DE, NL, FR, IT und
+ES jeweils fast leer, der Supplement-Schwerpunkt bringt das 20er-Ziel
+voraussichtlich kaum voran.

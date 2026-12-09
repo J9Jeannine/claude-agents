@@ -2195,3 +2195,32 @@ entreggaimportaciones.es (Parfum, Netzwerk aus Pages wie "Riley Thomas Tommy").
 ES ist damit fuer Bedingung 1 und 2 erschoepft (Bedingung 3 schon vorher
 erschoepft, siehe ES-Saison-Vertiefung). ES hat im Auftrag "20 Produkte" aktuell
 keinen weiteren Kandidaten zu liefern, bis sich der Bestand aendert.
+
+# UK/GB Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, erschoepft
+
+Hauptaufruf GB (funnelish, country exact GB, lastSeen within 14, created
+before 18.11.2026, nur Bild-Formate, onePer website): 27 Websites, hasMore
+false, das ist der komplette rein britische Bestand fuer Bedingung 2, alle mit
+euReach null. Gegenprobe GB+IE mit language eng und Reach ab 10k: 23 Websites,
+hasMore false, nur EU-weite Markenware, kein Ein-Produkt-Funnel.
+
+Grenzfall SnoreFree-Armband (allyourvitals.com/snorefree, Page "Dr. Fiona
+McAllister"): 12 GB-Bild-Ads, Zeitmuster passt zu Bedingung 2, aber nach
+Abschnitt 24 Punkt 4 braucht ein Nicht-EU-Markt eine parallele EU-Ad im
+gleichen Fenster. Die FI-Parallel-Ad (mira-andersson.com) lief zuletzt am
+10.09.2026, also ausserhalb des 14-Tage-Fensters. Deshalb keine Tabellenzeile.
+Nische ohnehin mehrfach belegt (SnoreGone, SnurkStop, SnoreEase).
+
+Neues Netzwerk: allyourvitals.com und london-vitality.com teilen sich dieselbe
+Page "Dr. Fiona McAllister" (665966199940442), Verbund mit prodigyberlin/
+mira-andersson/philoora/dublin-vitals/prodigy-stockholm (gleiche /ca-Pfade,
+gleiche Produkte LiverBoost und SnoreFree). Seit 08.12.2026 0 aktive Ads,
+sieht nach Netzwerk-Abschaltung aus.
+
+UK-Listicle-Fronten mit Funnelish-Tag, aber Affiliate fuer Marken, gehoeren auf
+link notContains: womenshealthguide.co.uk (verlinkt loeah.co.uk),
+wellness-informed.co.uk (verlinkt optimiise.com), healthtrendsmagazine.co.uk
+(verlinkt tryswissclear.com).
+
+UK ist damit fuer Bedingung 1 und 2 erschoepft (Bedingung 3 fuer UK noch nicht
+gesondert geprueft).

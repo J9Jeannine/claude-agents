@@ -2915,3 +2915,35 @@ OptiRoll (3 Bild-Ads bis 43.289, Start 11.12.2025) und Haemorfrei (14
 Bild-Ads bis 372.961, Start ab 21.11.2025, vermutlich Dauerlaeufer, da
 nordfarsk haemorfrei schon seit Mai 2025 laeuft). Haemorfrei ist bereits als
 HaemorFrei (Produktfunde Zeile 19) im Sheet, dies waere ein Pool-Hinweis.
+
+## Welle 24 Teil 1, PL, 09.12.2026: 0 Kandidaten, Markt ohne Funnelish-Bestand
+
+**PL hat derzeit gar keinen polnischsprachigen Funnelish-Bestand, unabhaengig
+von Alter, Reach und Format.** `funnelish + language pol` liefert komplett
+ohne Datums- und Reach-Grenze 0 Ads. Auch `country exact PL` hat nur 11
+Funnelish-Websites ueber alle Zeiten, keine ueber 1.456 euReach (nordicbewell
+Glowly CC-Cream, Make-up, Dachmarken-Tendenz, bereits abgelehnt). Alle drei
+Bedingungen aus Abschnitt 29.1 sind damit leer. Das ist keine Tag-Verzoegerung
+(fruehere Annahme), sondern tatsaechlich kein Bestand.
+
+**Selbst ohne Funnelish-Pflicht bleibt PL fast leer:** mit language pol,
+lastSeen 14 Tage, Reach ab 10k, Bildformate und 20 Painpoint-Begriffen bleibt
+genau 1 Website (petformed.com, Tierbedarf, keine Gesundheitsnische). Die
+Annahme, polnische Health-Funnel liefen auf Shopify statt Funnelish, ist damit
+fuer das aktuelle Fenster nicht belegbar.
+
+**Polnische Painpoint-Keywords als Sprachfilter unbrauchbar:** prostata,
+kolagen, cholesterol, menopauza, stawy sind in mehreren Sprachen gleich und
+ziehen DK/SE/DE/FR-Ads. Nur Woerter, die es ausschliesslich im Polnischen
+gibt (bolu, stawow, kregoslupa, zamow, lysienie, nietrzymanie moczu),
+funktionieren als Filter, aber `adText contains` ignoriert Akzente.
+
+**Empfehlung:** PL bei kuenftigen "20 Produkte"-Wellen nicht mehr als eigenen
+Sucher starten, hoechstens einmal pro Monat eine einzelne Wachposten-Messung
+(funnelish + language pol, ohne weitere Filter).
+
+**Hinweis ausserhalb des PL-Auftrags, nicht geprueft:** hairlossproductreview.com/css-advertorial
+(englisch, EU-weit, DCO, 1.001.479 euReach, Start 14.10.2025, Page 682 Likes,
+nur 2 aktive Ads auf der Page). Fuer die Tabelle untauglich (kein PL-Funnel,
+Start vor dem Saisonfenster, nur 2 Ads), aber relevant falls ein kuenftiger
+EN/IE-Lauf ihn noch nicht kennt.

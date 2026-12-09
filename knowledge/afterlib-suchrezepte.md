@@ -4401,3 +4401,48 @@ durch Dauerlaeufer, Brands und eigene Produkte (Hyaflexa, Mobilixa)
 belegt, frische Bild-Tests ueber 10k gibt es in keinem der 10 Maerkte.
 Neuer Grenzfall zum Nachmessen ab 15.12.2026: metalkneees/shopchillvio
 (ES), falls die Page wieder Ads schaltet.
+
+**Welle 52, Nischen-Sweep "Haar/Nagel/Haut von innen" (Supplements,
+keine aeusserlichen Seren/Shampoos/Cremes), alle 10 Sprachmaerkte
+(09.12.2026): 0 Kandidaten.** Methodik wie Welle 49/51: funnelish, je
+Markt ein eigener `language`-Filter (nie mit `country` kombiniert,
+UK/IE nur `eng` ohne Laenderfilter), 15 bis 20 Nischenbegriffe,
+Format image/dco/carousel/multi_images, euReach ab 10.000, Start nach
+31.10.2025 (B1), dazu je Markt ein B2-Lauf (`lastSeen within 14`, ohne
+Startgrenze), in IT/ES/FI zusaetzlich ein gelockerter Frischlauf
+(Start innerhalb 28 Tagen, kein Reach-Filter, alle Formate) nach
+Abschnitt 29.5. Ergebnisse:
+- DE/AT/CH: haarausfallhilfe.com und drbalwi-hairscience.com (beide
+  Shampoo/Spray, aeusserlich, Dauerlaeufer seit 2024/2025, inaktiv
+  seit 09/2026), alexeve.de "Hormon Harmonie" (Akne von innen, B2,
+  151.014, Brand-Verdacht, seit 2019 auf Shopify). sunuris HairRevive
+  DE bestaetigt als Dauerlaeufer (bekannt).
+- NL/BE: degezondheidgids.nl und zelfzorgmagazine.nl (Minoxidil-
+  Alternative bzw. Haarausfall-Portale, hohe Likes, Brand-Verdacht,
+  beide inaktiv), bylinora.com (Spray, aeusserlich).
+- FR: holystrom.com "Optimal Collagen Plus" (Kollagen von innen,
+  Eigenmarke, Dauerlaeufer seit 10.07.2025, 14 aktive Ads aber alle
+  Kollagen-Ads inaktiv seit spaetestens 19.11.2026), sunuris HairRevive
+  FR (Dauerlaeufer, bekannt).
+- SE/DK: nur sunuris/essentell HairRevive-Kopien (Dauerlaeufer) und
+  gesperrtes Nagelpilz-Material (halsiva, beaunelle, sundhedsblog),
+  sonst fachfremd.
+- UK/IE: hairlossproductreview.com/AlphaInfuse "Hair Regrowth System"
+  (1.001.479 Reach, aktiv, Start 14.10.2025 also vor dem Fenster,
+  vermutlich aeusserliches System nicht Supplement, Shopify-Brand mit
+  Affiliate-Parametern). Trybello und Zephta bekannte Brands.
+- IT: Folixan und Depura Haarserum (aeusserlich), Live Better Collagene
+  (Brand, bekannt NEIN), HairBoost Shampoo (inaktiv).
+- ES: GlowTan (Braeunung von innen, Kapseln, Kopie von glowyft
+  InnerGlow, inaktiv seit 09/2026), VitalCabello (bekannt NEIN).
+- FI: phavocare th841 (Schilddruese/Haarausfall, inaktiv seit 24.02.),
+  ultryxis HairRevive (= sunuris HairRevive, inaktiv seit 02.09.),
+  glowyft InnerGlow (Braeunung von innen, Netzwerk schon abgegrast).
+Fazit Welle 52: Nische ist EU-weit durch aeusserliche Produkte
+(Shampoo/Spray/Serum/Creme), Dauerlaeufer (HairRevive-Netzwerk,
+Optimal Collagen Plus, GlowTan/InnerGlow) und gesperrtes Nagelpilz-
+Material belegt. Kein Supplement-Treffer erfuellt eines der drei
+Fenster mit mindestens 3 Bild-Ads ueber 10k. Bestaetigt Welle 49:
+Supplement-Funnelish ist EU-weit fast leer. Nebenbefund: lorenge.eu
+(Root-Activator-Shampoo, aeusserlich, nur Video 194 bis 259 Sek.,
+laeuft frisch an seit 17.11.2026, kein Kandidat).

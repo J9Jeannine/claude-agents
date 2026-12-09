@@ -3760,3 +3760,18 @@ Eintrag pruefen): sunuris.com/fr/dermazone/sp (FR/BE, 4 Ads 11k-57k),
 vevaro.nl/dermease/adv45 (NL, 3 Ads 14k-99k), zusaetzlich uppercure
 ComfortStick, elenoura BreastBarrier, lumonarr DermaUnder (NL). Dedupe-
 Ziel: EELHOE (Zeile 17)/Silvaya (Zeile 5)/Elitary Derma (Zeile 2).
+
+**Welle 37 Teil 1, Gadgets-Refresh DE/NL/EN (09.12.2026): 0 neue
+Kandidaten.** Seit Welle 20/21 ist in DE, NL und EN kein neues
+Gesundheits-Gadget dazugekommen, das Fenster + 3-Ad-Minimum + lebender
+Funnel + Dedupe gleichzeitig schafft. Rund 220 Websites gesehen, B1/B2
+in allen drei Sprachen hasMore false und nichts Neues gegenueber Welle
+29-31, B3-Gadget-Treffer fast alle Dauerlaeufer/Marke/Haushalt.
+
+Zwei Watchlist-Faelle: **HeatGlove** (beheizte Handschuhe, luganoworld.com,
+NL/BE/FR) weiter nur 1 Bild-Ad im Fenster (58.064, seit 02.12. aus),
+Termin 15.12.2026 bleibt. **PostureToe** (Hallux, ylvis.shop, DE) nur 2
+Ads und Funnel tot (404, 96.749-Byte-Fingerprint), faktisch NEIN.
+
+Neue tote Funnel/Domains: ylvis.shop/posturetoe (404-Fingerprint),
+medinityrelief.com (Proxy 502/NXDOMAIN-Verdacht).

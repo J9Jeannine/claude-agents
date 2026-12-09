@@ -4788,3 +4788,24 @@ Bezug auf "diabetische Neuropathie" in der Copy unter die Diabetes-
 Sperre aus Abschnitt 19, auch wenn keine Ad Diabetiker direkt
 anspricht? Bis zur Entscheidung werden solche Faelle als Grenzfall an
 den Pruefer gegeben statt automatisch gesperrt.
+
+**Welle 62, Nischen-Sweep "Immunsystem" (Vitamin-C/D/Zink, natuerliche
+Abwehrstaerkung, keine Diagnose-/Heilversprechen bei Autoimmun/Krebs),
+alle 10 Sprachmaerkte (09.12.2026): 0 Kandidaten, kein Grenzfall.** Die
+Nische ist auf Funnelish EU-weit komplett leer, B1 und B2 ueberall 0
+echte Treffer. Die Keywords ziehen durchweg Fremdnischen heran: Haut/
+Hautfalten, Lunge, Hals/Raeuspern, Nase, Pilz, Hund, Prostata,
+Gelenke, Hormone, Reflux, Schilddruese. Echte Vitamin-C-/Oregano-
+Funnels (naturatrends.co, clicmarket.co, upperwayy.com) laufen nur in
+Lateinamerika mit euReach null, keine Zeile moeglich (Abschnitt
+24/25). Keyword-Lehre: "zink/zinc", "virus", "infectie/infezioni",
+"propoli/propolis" und "Holunder/elderberry/sureau/Echinacea" ziehen
+fast nur Fremdnischen an, treffsicherer waeren "sistema immunitario",
+"vitamina C liposomal" und "flunssa". ES-Ausschlussliste um
+naturatrends.co, clicmarket.co, upperwayy.com, mexselect.store
+ergaenzt. Neue Domains ohne Kandidatenstatus notiert: nourifine.com/
+mytamra (Ayurveda NL), gromen.nl/LymFlow (Lymphe NL, Page "Alvero" 189
+aktive Ads, nur Video), castalux.com/fr-mrv (Hals FR/BE, nur Video).
+Bestaetigt Welle 49/52/55/56/58/60/61: Supplement-Funnelish ist
+EU-weit fast leer. Wiedervorlage fruehestens Januar 2027 bei einer
+Erkaeltungswelle.

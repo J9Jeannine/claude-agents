@@ -5253,3 +5253,34 @@ EU mit messbarem Reach startet.
 Damit sind jetzt vier Beauty-Subnischen (Pigmentflecken, Cellulite,
 Dehnungsstreifen/Narben, Haarausfall) dediziert durchsucht, alle
 erschoepft fuer die aktuellen Fenster.
+
+### Welle 76 (09.12.2026): Nischen-Sweep Zahnweiss/Zahnpflege EU-weit
+
+Fuenfte Beauty-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und
+Teil 2 (IT, ES, FI), beide **0 Kandidaten**. Die Nische "Zahn" ist im
+Bestand fast ausschliesslich Zahnfleischrueckgang, Prothesenhaftung und
+Zahnblende (Microvia-Dedupe-Familie), kaum echtes Bleaching.
+
+**Konkretes Beispiel fuer die offene Bedingung-3-Methodikfrage: Dentora
+(elyma.de/oravive).** 3 Bild-Ads ueber 10.000 im B3-Fenster (16.12., 04.11.,
+13.11.2025), aber die aelteste Ad des Produkts ist vom 19.10.2025, also 12
+Tage vor dem Fenster. Nach strenger Lesart NEIN, waere aber TESTEN/UNKLAR
+wenn Jeannine B3 pro Ad statt pro Produkt entscheidet. Diese Frage steht
+bereits seit Welle 57 offen, hier der naechste konkrete Beleg dafuer.
+
+**Netzwerk-Erweiterungen:**
+- elyma.de ist eine Soberra-Domain (faehrt auch das bestehende JA-Produkt
+  Frimod). 4 weitere Bild-Ads fuer den Soberra-Ad-Pool notiert (bis 121.822
+  euReach).
+- GumEase laeuft ueber mindestens 3 Betreiber: bewegungsmeister.de (DE),
+  kayafeel.com (FR), curavel.dk (SE), dieselbe "WARNUNG: Dein Zahnarzt"-
+  Copy auch bei vita-trends.com/gumtrophen und prodigyberlin.de/gumvital.
+- Velodent/Zahnblende-Verbund (Welle 43) erweitert um lutanova.com und
+  ultryxis.com (beide FI, nur Video).
+- allurenia.com (SE) zeigt denselben 96.749-Byte-404-Fingerabdruck wie
+  hildas-waren.de. Hypothese: gehoert zum glamova-Netz.
+- ceravix.com/Polymira (ES) und eudala.com/Dentivra (FI) vermutlich
+  dasselbe Produkt (wortgleiche Copy ueber Kieferknochen-Abbau).
+
+Fuenf Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
+Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss), alle erschoepft.

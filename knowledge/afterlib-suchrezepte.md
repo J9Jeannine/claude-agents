@@ -7548,3 +7548,53 @@ nur 3.872 Reach, Watchlist bestaetigt. PT/PL/EL/RO/CZ/HU bestaetigen erneut
 
 Naechste Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/CZ/HU
 dabei nicht einplanen.
+
+### Welle 139 (09.12.2026): trockene Augen/Augenbrennen EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Abgrenzung zu Welle 55 (Augen/Sehkraft-von-innen) und
+Welle 136 (Lider/Traenensaecke) beachtet.
+
+**Kernbefund:** Trockene/brennende Augen sind EU-weit praktisch kein eigener
+Funnelish-Markt. Augen-Copy laeuft fast ueberall in die Nischen Sehkraft
+(Optivara, BrightVue, VisionPro Q, OptiRoll, Oculen, Zichthelder, alle
+Welle 55) oder Lider/Traenensaecke (morgeskin = Brand, FreshGaze, clevyva
+puff, luvra eyeglow, brenoro, norgeroots, GlödBlick, alle Welle 136) ab,
+nicht in die eigentliche Trockenheits-/Brenn-Thematik. Der einzige
+EU-relevante Treffer mit Bild-Ads und Reach, Lunei (shop.lunei.co, NL/BE),
+steht bereits als NEIN (Dachmarke, 149,95 EUR). Alle anderen echten
+Trockene-Augen-Funnel liegen EU-weit unter 7.100 euReach und sind inaktiv
+seit dem Netzwerk-Stillstand Ende August bis 10.09.2026.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** einziges echtes Produkt mit Saisonstart ist
+HydraRest (acoryn.com, CH-only), 22 Ads Start 06./07.12.2025, aber euReach
+null (nur CH, Abschnitt 24.4) und Funnel heute tot. Ocuklar (DE,
+hildas-waren.de) ausserhalb des Fensters, Funnel 404. Sonst nur Video
+(LumiSight, ClearSight, ZichtPlus) unter 15k.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** staerkster echter
+Meibom/Trockene-Augen-Funnel ist blisslins.com/EyeReliefFL (FI), aber nur
+1.615 euReach, inaktiv. Opti-Nano (vitahavn.dk, DK) 7.049 Reach, Brand-
+Verdacht (Page 5.808 Likes). PT/PL/EL/RO/CZ/HU bestaetigen erneut keinen
+eigensprachigen Funnelish-Bestand (Linie Welle 24/25/98 fortgesetzt).
+
+**Watchlist:** blisslins.com/EyeReliefFL (FI), kein fester Termin, bei
+Netzwerk-Neustart mit "link contains blisslins.com" nachmessen.
+
+**Keyword-Fallen:**
+- "müde Augen"/"yeux fatigués"/"vermoeide ogen"/"trötta ögon"/"väsyneet
+  silmät"/"trætte øjne"/"occhi stanchi" ziehen fast nur Traenensaecke- und
+  Augenringe-Beauty (Welle 136).
+- "rote Augen"/"Sandkorn"/"grain de sable"/"Augen brennen"/"brûlures"
+  (FR) ziehen Fremdnischen, u.a. Neuropathie (nervebright, purishe).
+- "Augentropfen"/"oogdruppels"/"gouttes"/"øjne" laufen fast immer in die
+  Lutein-/Sehkraft-Familie (Welle 55), nicht in Trockenheit.
+- "Klarøje" (DK) klingt nach Sehen, ist aber eine Lidcreme (Welle 136).
+- Englische Begriffe im Laenderfilter ("eye mask", "burning eyes") treffen
+  nur die Brand groundingwell, weil die Woerter irgendwo im Ad-Text stehen.
+- Italienische dco-Ads mit leerem Text ziehen ueber den Kartentext
+  Fremdnischen (z.B. EarPeace/Tinnitus) mit.
+
+Naechste Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/CZ/HU
+dabei nicht einplanen. Eine Wiederholung lohnt eher bei einem Shopify-
+statt Funnelish-Sweep.

@@ -5479,3 +5479,33 @@ Beide Gadgets-Sweeps (Welle 80, 81) zeigen dasselbe Muster wie die
 Beauty-Subnischen: der Grossteil des Funnelish-Bestands ist seit
 Fruehjahr/Sommer/10.09.2026 inaktiv, aktuell aktiv ist fast nur
 Dachmarken-Material.
+
+### Welle 82 (09.12.2026): Supplements-Subnische Leber/Entgiftung EU-weit
+
+Zehnte Supplements-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE)
+und Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide
+**0 Kandidaten**, je Land einzeln. Leber ist wie Rotlicht/EMS aktuell
+leer: in keinem der 20 Maerkte liegt eine frische Bild-Ad ueber 10k im
+Fenster.
+
+**Zwei grosse Produktfamilien bestaetigt, beide Dedupe/Dauerlaeufer:**
+- **Reinova/LiverShield**-Familie ("95% in 7 Tagen/1 uge"-Copy):
+  hebratis.com/reinova, vitalaura.dk/livershield, amaliablog.com/led
+  (GB). Aelteste Ad 23.10. bzw. 14.08.2025, vor dem B3-Fenster.
+- **Livion/PureLiver**-Familie ("Alcohol, stress or heavy meals ... 3
+  days"-Copy): glowyft.co, bodynity, eirevita (IE), valentique-shop,
+  breathaze (NL). Bereits Research-Team Z.54 "No".
+- **LiverBoost**-Familie (NAFLD/Fettleber-Copy): prodigyberlin.de,
+  prodigy-stockholm, nervena.com, pharmaxtra.com, philoora.com,
+  london-vitality, allyourvitals, dublin-vitals.com. Dauerlaeufer seit
+  06.09.2025, Netz seit 30.11./08.12.2026 abgeschaltet.
+
+**Watchlist:** balensa.co (DE), neuer Leber-Listicle seit 30.11.2026,
+2 Pages, ueber 65 aktive Unique Ads, aber bisher nur Video unter 10k.
+Resurgen (ES, tryvitaflex.com), schwach, 3.555 Reach. Beide in 1 bis 2
+Wochen erneut pruefen.
+
+Zehn Supplements-Subnischen jetzt dediziert durchsucht (Gelenke/Knie/
+Ruecken, Haar/Nagel/Haut, Augen/Sehkraft, Schlaf, Gewichtsmanagement,
+Verdauung/Darm, Energie/Fokus, Immunsystem, Nervensystem/Stress, Leber/
+Entgiftung), alle erschoepft fuer die aktuellen Fenster.

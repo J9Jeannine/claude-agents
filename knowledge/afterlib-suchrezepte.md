@@ -2224,3 +2224,48 @@ wellness-informed.co.uk (verlinkt optimiise.com), healthtrendsmagazine.co.uk
 
 UK ist damit fuer Bedingung 1 und 2 erschoepft (Bedingung 3 fuer UK noch nicht
 gesondert geprueft).
+
+# SE/NO/DK Bedingung-3-Saison, 09.12.2026: 0 Tabellenkandidaten
+
+SE (funnelish, country SE, reach ab 10k, created 01.11. bis 31.12.2025, nur
+Bildformate, onePer website): 80 Websites gelesen (2 Seiten), hasMore true,
+Seite 3 ungelesen, bleibt als Lead fuer einen Nachlauf. Die meisten Top-
+Websites im Fenster sind Dauerlaeufer mit aeltester Ad vor dem 01.11.2025
+(OxiPure, serivanna, unamae, sunuris, zynvora, tanvanna/zynvanna, halsiva
+SnarkStopp, Roekstopp, Staa fast, ThyroWell/salovio, FirmGlow/alluria,
+VertiClear, Glidea, Velvaerelift, Sensavie), Ausschlussliste fuer kuenftige
+SE-Saisonlaeufe.
+
+NO: 50 Websites, hasMore true, euReach bei allen null (Abschnitt 24), kein
+Produkt hat eine EU-Parallel-Ad ueber 10k, die nicht Dauerlaeufer oder Dedupe
+ist. Strukturell 0, solange keine EU-Parallel-Ad existiert.
+
+DK: 21 nicht-englische Websites, hasMore false, Bestand vollstaendig und klein.
+
+Vier Grenzfaelle mit erfuelltem Fenster und Ad-Zahl, aber totem Funnel, keiner
+mit Ersatz-Betreiber:
+- Vascora (Blutdruck, SE, 4 Ads bis 29.906): revuxa 404, flowwearing Proxy
+  502, vitalaura NXDOMAIN.
+- Glosella StepFlow (geschwollene Beine, SE, 6 Ads 12.924-43.062): 404
+  (funnelish-404-Signatur 96.749 Byte).
+- Halsiva Alkostoppa (Alkohol, SE, 6 Ads bis 97.770): 404, zusaetzlich
+  Dedupe-Verdacht mit DrankVrij/AlkoStop.
+- TheraPulse (Schmerz-Pen, DK, 3 Ads 10.099-28.758 plus eine 45.195 von Jan
+  2026, aelteste Ad ceravix 12.11.2025): blisslins/castalux/ceravix alle 404,
+  vitalaura.dk NXDOMAIN. Nachsuche ohne diese Domains fand nur andere
+  Produkte, alles Video/inaktiv.
+
+Ad-Pool-Hinweise fuer bestehende Zeilen, appUrls noch NICHT per get_ad
+bestaetigt, vor Eintrag pruefen:
+- Nexiva Nackengeraet (gleiches Geraet wie ReliVia/CerviPulse/NeuroNeck): 4
+  SE-Ads 32.146/24.942/20.676/10.168, lebender Funnel ceriluna.com/Nexiva (NO).
+- ZeroSmoke (Research-Team Z.14): SE 98.047+18.436+17.212, DK bis 105.273, NL
+  48.713, FI 14.548, lebender Funnel virtuousbeauty.net/zerosmoke/adv, aber
+  Dauerlaeufer-Verdacht ueber zerofumeit.com (IT) seit Maerz 2025, strenge
+  Lesart pruefen bevor Pool erweitert wird.
+
+Weitere tote-Funnel-Signaturen bestaetigt: vitalaura.dk NXDOMAIN, Proxy-502
+beim CONNECT heisst Host nicht erreichbar.
+
+Hinweis: "adText contains" fuer Produktnamen ist unzuverlaessig, "TheraPulse"
+trifft acht verschiedene Produkte.

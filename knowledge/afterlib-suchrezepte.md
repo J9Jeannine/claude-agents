@@ -3096,3 +3096,55 @@ calevina.com/.de.
 **Empfehlung:** EL kuenftig nicht mehr mit eigenem Sucher einplanen, hoechstens
 eine monatliche Wachposten-Messung `funnelish + country exact GR` mit
 Body-Text-Pruefung, nicht ueber `language ell`.
+
+## Welle 25 Teil 2, RO, 09.12.2026: 0 Kandidaten, Indexierungsluecke seit 08/2026
+
+**AfterLib nimmt seit Ende August 2026 keine neuen reinen RO-Ads mehr auf.**
+Die neueste Ad mit Tag `ron` startete am 01.08.2026, die neueste mit `country
+exact RO` am 28.08.2026 (sie wird aber weiter gecrawlt, lastSeenAt aktuell).
+Zum Vergleich hat `country exact HU` eine Ad mit Start 08.12.2026. Fuer RO
+sind Bedingung 1 und 2 aus 29.1 damit strukturell nicht messbar, "0 frische
+Treffer" sagt nichts ueber den echten Markt. Bedingung 3 (Saison) ist aber
+vollstaendig gemessen (31 Websites, hasMore false): genau 1 rumaenischer
+Funnelish-Treffer (top.ofertemag.ro, Heissluftfritteuse, keine Nische).
+
+**Sonderzeichen-Pruefung braucht ș, ț und ă, nicht â und î** (letztere kommen
+auch im Franzoesischen vor und fuehrten im Test zu Fehltreffern wie
+qartel.co, castalux.com, veraholm.com).
+
+**Rumaenische adText-Begriffe taugen kaum als Filter** wegen Akzent-Ignoranz:
+"reducere" trifft Daenisch, "vedere"/"spate" Italienisch, "varice" Franzoesisch
+und Italienisch. Brauchbar nur echte Grammatik (pentru, plata la livrare,
+dumneavoastra), bringt aber im Funnelish-Bestand nur 4 bekannte Shop-Domains
+ohne Nische (preturiwow.ro, zazza.ro, produstop.ro, pheromoneperfume.co).
+
+**Der rumaenische Markt laeuft sichtbar ueber eigene Shops mit /cumpara/ bzw.
+/produs/ ohne Advertorial** (ortopedio.ro, magazinultuturor.ro, ledcorp.ro),
+bestaetigt das bekannte Muster oestlicher EU-Maerkte ohne Funnelish-Bestand.
+
+**Empfehlung:** RO erst wieder einplanen, wenn `country exact RO` sortiert
+nach started_at wieder Starts nach dem 28.08.2026 zeigt (Kontrollaufruf mit
+limit 1 reicht).
+
+## Welle 25 Teil 3, CZ, 09.12.2026: 0 Kandidaten, Bestand ist echt leer
+
+**Anders als bei PL/RO hinkt bei CZ das Sprach-Tag nicht nach.** `country
+exact CZ` zeigt frische tschechische Ads bis zum 08.12.2026 (Allegro,
+Lancome, Dr. Max, Sephora, GymBeam, Pandora), nur keine einzige auf
+Funnelish. Der leere Bestand ist also echt, kein Tag-Fehler. Alle drei
+Bedingungen aus 29.1 sind leer, auch mit neuen Painpoint-Begriffen und
+Body-Check auf č/ř/š/ž/ů/ě.
+
+**Der gesamte tschechische Funnelish-Bestand ist abgeschlossen und alt:**
+15 Websites mit Tag ces, 28 mit country exact CZ, ueber alle Zeiten. Die
+letzte tschechische Funnelish-Ad startete am 26.02.2025. Bekannte Betreiber
+(MedCare/SafeCare/BeCare CZ und SK-Zwillinge, evinedobreplany) sind alle tot.
+
+**Hinweis fuer einen kuenftigen DE-Lauf, nicht geprueft:** vaerm.de
+(elektrische Waermflasche) faehrt in CZ eine Bild-Ad mit 128.406 euReach,
+Start 30.11.2026, fuehrt aber auf eine Shopify-/products/-Seite, Funnelish
+nicht belegt (vermutlich NEIN), Dachmarken-Verdacht.
+
+**Empfehlung:** CZ kuenftig nicht mehr mit eigenem Sucher einplanen, hoechstens
+eine monatliche Wachposten-Messung `funnelish + language ces` ohne weitere
+Filter, wie bei PL.

@@ -6831,3 +6831,22 @@ Kandidaten. Watchlist: mein-vitalmagazin.de (Page Vital Magazin, Copy
 identisch mit Brand marien-apotheken.de, neue Video-Welle seit 27.11.2026,
 noch keine Bild-Ad). Nachmessung erst bei einer neuen Start-Welle, nicht
 vor Januar 2027.
+
+**Welle 119 (09.12.2026): Sechste Rotation Bedingung-1-Refresh EU-weit,
+0 Kandidaten.** Lief am selben Tag wie Welle 97/98 (fuenfte Rotation),
+misst also keine echte Veraenderung, bestaetigt nur den bekannten Stand.
+In DE/AT/CH, NL/BE, FR, UK/IE, SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ,
+HU kein neuer Funnelish-Funnel und kein Produkt, dessen Bild-Ads jetzt
+erstmals ueber 10k liegen. Neue Domain fuer die Nein-Liste:
+gesundimaltermagazin.de (COPD/Kurzatmigkeit "Vitalung", Page seit 2023,
+1.354 Likes, Dauerlaeufer seit 25.07.2025, aktuelle Ads 09.09.2026,
+ausserhalb aller drei Fenster, Brand-Verdacht "Hergestellt in
+Deutschland"), snoli.it (Seiden-Kissenbezug, Shopify, Textil ohne
+Painpoint) und vallera.store (Schmuck, Shopify, kein Painpoint).
+Methodenhinweis: der Filter "ended within 14" liefert in AfterLib auch
+noch aktive Ads, ein Bedingung-2-Lauf muss lastSeen/activeDuplicates
+zusaetzlich pro Ad pruefen, reicht als alleiniger Filter nicht.
+PT/PL/EL/RO/CZ/HU weiterhin ohne eigensprachigen Funnelish-Bestand.
+Naechster Refresh dieser Maerkte erst zu den bereits gesetzten
+Watchlist-Terminen (grosse Maerkte ab 15./16.12.2026, kleine Maerkte
+nicht vor Januar 2027), nicht als eigene Welle am selben Tag wiederholen.

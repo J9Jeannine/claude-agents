@@ -7132,3 +7132,25 @@ einer Ad kann Monate nach dem page-weiten Stopp liegen (Recrawl-
 Artefakt), vor Laufzeitaussagen immer get_page_ad_history pruefen.
 Oestliche Maerkte (PL/EL/RO/CZ/HU) weiterhin ohne eigensprachigen
 Ekzem-Bestand. Naechste Welle dieser Nische nicht vor Januar 2027.
+
+**Welle 131 (09.12.2026): Vitiligo/Pigmentverlust-Nische EU-weit, 0
+Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU, jedes Land einzeln. Vitiligo laeuft EU-weit nicht
+als lokalisierter Funnelish-Funnel, sondern nur als englische Shopify-
+Produktseiten mit Persona-Pages ("Dr. ..."), fast nur Video: Herbal
+Vitiligo Cream-Familie (Ceoerty/Tiworld, selyneslab.com, genevamd.com,
+trygenevamd.com = Dachmarke Welle 117, barebeau.com), Viticlear Pro,
+VitiCalm, Cvreoz/LOVILDS (alle inaktiv, teils 6-stellige Reach-Spitzen
+bis 565.929, aber Video/Shopify ohne Funnelish). Einziger echter
+Funnelish-Vitiligo-Funnel EU-weit ist Elanora (orviene.com/elanora-dk,
+DK, nur 1 Bild-Ad, 1.730 Reach) und Toneva (mynuvira.ch, CH, euReach
+dort immer null, ueberwiegend Video, Variante auch FI via vorr.nl).
+Vitiligo-Organics ist Brand (28.363 Likes). AfterLib vergibt das
+Funnelish-Tag laut Welle 87/101 oft erst 3-4 Wochen verzoegert, daher
+erst nach Wartezeit erneut pruefen. Keyword-Fallen: "weisse/helle
+Flecken" zieht Zahnaufhellung/Zahnspangen/Selbstbraeuner, "Pigment-
+stoerung" zieht Pigmentflecken (Welle 70, falsche Richtung), "witte
+plekken" zieht Unkrautmittel, "plaques blanches" zieht Schuppen/
+Mauersalpeter. Brauchbar nur: Vitiligo, Weissfleckenkrankheit,
+Repigmentierung, Depigmentierung, Melanozyten, leucodermie. Naechste
+Welle dieser Nische nicht vor Januar 2027.

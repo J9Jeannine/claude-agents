@@ -7027,3 +7027,21 @@ Ungarische Suchbegriffe hőhögyás/hőhömrohamok waren fehlerhaft
 geschrieben (korrekt hőhullám), HU-Nullbefund daher etwas weniger
 belastbar. Watchlist: MenoBelly, falls neue Bild-Ads mit Reach auftauchen.
 Naechste Welle dieser Nische nicht vor 09.01.2027.
+
+**Welle 126 (09.12.2026): Fersensporn/Plantarfasziitis-Nische EU-weit,
+0 Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU, jedes Land einzeln, Nische zuvor nie gesucht. Fast
+der gesamte Funnelish-Bestand ist Video. Aktive Brands (nicht Kandidat):
+Koprez (EU-weit englisch, 137.563 Likes, 4+ Mio. Reach, NL-Kopie
+thedutchglow.com/voetgemak 129.556 Reach inaktiv seit 09.09.), ReliveX
+(NL/BE, magnetische Einlagen, Dachmarke), PodoFlex/ouramend.es (ES,
+Page "Marta Fernandez" 11.618 Likes, 37 von 39 Ads Video). PL, GR, RO und
+HU haben selbst ohne Datumsgrenze 0 Funnelish-Treffer, bestaetigt
+Wellen 24-26. CZ nur 1 Treffer aus 2024. FR hat mit lastSeen-14 exakt 0
+Treffer. Keyword-Fallen: "voeten"/"Füße"/"pieds"/"plantar fasciitis
+(englisch)"/"heel pain"/"foot pain" ziehen Neuropathie-, Nagelpilz- und
+EU-weite Brand-Ads herein, "inlägg" (SE) und "jalkasi" (FI) ziehen
+fremde Nischen. Watchlist: thedutchglow.com/voetgemak (Koprez-NL-Kopie,
+falls Betreiber neu startet), asphea.com/FootRevive (CH, Copy-Vorlage,
+euReach null), trynorva.com (FI/SE, nur 2 Bild-Ads, unter Minimum).
+Naechste Welle dieser Nische nicht vor Januar 2027.

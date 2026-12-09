@@ -5509,3 +5509,28 @@ Zehn Supplements-Subnischen jetzt dediziert durchsucht (Gelenke/Knie/
 Ruecken, Haar/Nagel/Haut, Augen/Sehkraft, Schlaf, Gewichtsmanagement,
 Verdauung/Darm, Energie/Fokus, Immunsystem, Nervensystem/Stress, Leber/
 Entgiftung), alle erschoepft fuer die aktuellen Fenster.
+
+### Welle 83 (09.12.2026): Gadgets-Subnische Fusspflege-Geraete EU-weit
+
+Dritte dedizierte Gadgets-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK,
+UK/IE) und Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide
+**0 Kandidaten**, je Land einzeln. Fusspilz-Laser/-Geraete wurden gar
+nicht gesucht, da Fusspilz unter die Nagelpilz-Sperre (Abschnitt 19,
+"alles Verwandte") faellt. Elektrische Hornhautentferner lieferten in
+keinem der 20 Maerkte auch nur eine inaktive Funnelish-Ad. Hallux-
+Valgus-Geraete laufen nur bei Brands (ortolex.com, treatmedy.com,
+koprez.com).
+
+**Neue Betreiber fuer die ZehenFit-Kopie-Familie gefunden** (bereits
+NEIN, Dedupe): plutovisa.com (SE, als tform), evolve-paris.fr/orthotoe
+(FR). Beide Start Januar 2026, inaktiv.
+
+**Neuer CH-Betreiber ayazure-vital.ch** (Valgora, Kinesio-Tape statt
+Geraet, 83 aktive Ads seit 07.11.2026, euReach null weil CH-only).
+Ayazure Vital stand schon auf der Watchlist fuer eine andere Nische
+(Flussklar, 15.12.2026 pruefen), jetzt auch als Fusspflege-Betreiber
+bekannt.
+
+Gadgets-Subnischen jetzt dediziert durchsucht: Rotlicht/Infrarot (Welle
+80), EMS (Welle 81), Fusspflege-Geraete (Welle 83), alle erschoepft fuer
+die aktuellen Fenster.

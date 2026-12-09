@@ -3980,3 +3980,33 @@ naechsten IT-Refresh 15.12.2026.
 
 DK/ES-Bestand fuer Bedingung 1 und 2 damit erneut erschoepft.
 Naechster DK/ES-Refresh fruehestens 15.12.2026.
+
+**Welle 42 Teil 1, zweite Rotation UK/IE (09.12.2026): 0 neue
+Kandidaten.** `country GB` mit Reach ab 10k ist strukturell eine Abfrage
+nach EU-weiten englischen Ads, nicht nach UK-Funnels: rein britische
+Ads haben euReach null. Der komplette frische UK/IE-Bildbestand ohne
+Reach-Grenze hat 26 Websites, alle unter 1.400 oder null, also kein
+Kandidat ueber die Reach-Schwelle moeglich ohne eine neue EU-weite
+englische Welle. Bedingung-2-Filterkombination (lastSeen 14 +
+duplicates max 0 + created-Grenze) erneut bestaetigt, eng damit fuer
+Bedingung 2 erschoepft.
+
+Neue Domain im Velodent-Zahnblenden-Netz gefunden: eternicals.com
+(Orelisse IE, Elvori NL/BE), gleiche Page "Active Wellness" wie
+hebratis.com und eldito.com. Neue Nein-Domain try.allfeams.com
+(Intim-Trockenheit nach Menopause, Brand-Signal "AllFeams 3.0",
+alles Video). Fuer kuenftige GB/IE-Laeufe als Ausschluss vormerken:
+selenepets.com, allfeams.com, eternicals.com, memoryvaultbox.com,
+artuvate.co, betterdoglife.com, dynomuscle.com, trysculptique.com,
+tryvasocore.com. Watchlist-Update: Velodent DE und KneeRevive SE haben
+neue Video-Ads (28.663 bzw. 13.687), bleiben aber nach Abschnitt 29.3
+ohne Zeile, solange nur Video.
+
+UK/IE-Bestand fuer Bedingung 1 und 2 damit erneut erschoepft. Lohnt
+erst wieder mit einer neuen EU-weiten englischen Welle, fruehestens
+15.12.2026.
+
+**Welle 42 damit abgeschlossen: UK/IE und DK/ES zweite Rotation, beide
+0 Kandidaten. Damit ist die gesamte zweite Rotation des
+Bedingung-1-Refresh (DE/AT/CH, NL/BE, SE/FI, FR/IT, UK/IE, DK, ES)
+durch, ueberall 0 neue Kandidaten.**

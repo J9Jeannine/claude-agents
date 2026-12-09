@@ -2057,3 +2057,18 @@ circulibre, smoothix, regardlift, peauclair, tinnirelief, maxerec u.a.). Seit
 in einem String (z.B. "evolve-paris.fr/flexisoin") gab 0 Treffer, obwohl Ads
 existierten. Funktioniert hat die Kombination aus zwei separaten `link`-
 Filtern (Domain UND Pfad-Token als getrennte contains-Bedingungen).
+
+# DK Bedingung-1-Refresh, 09.12.2026: 0 Kandidaten, erschoepft wie SE/FI/FR/DE/AT/CH/IT
+
+Frischer aktiver daenischer Bild-Bestand ueber 10k (21 Tage): nur 1 Treffer
+(Cervaris, orviene.com), schon im Sheet. Das Fenster ist nicht die Ursache
+(auch mit 35 Tagen kommt nur ein Haushaltsgeraet dazu). Der Laenderfilter
+bringt sonst nur englische EU-weite Marken-Ads.
+
+**dan-Sprach-Tag haengt nicht nach** (anders als PL): `language dan` und
+`country exact DK` liefern im 21-Tage-Fenster dieselben Domains.
+
+Fuer DK bleiben nur noch Bedingung 2 und 3 offen, Seite 2 der Messung D ist
+ungelesen (Spitze vitalaura 1,66 Mio., healio, emiliakollektiv, komforten,
+vistella, sundhedsblog, hverdagskomfort, alle inaktiv seit 10.09.2026 oder
+frueher).

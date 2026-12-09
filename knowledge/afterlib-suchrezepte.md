@@ -4446,3 +4446,32 @@ Fenster mit mindestens 3 Bild-Ads ueber 10k. Bestaetigt Welle 49:
 Supplement-Funnelish ist EU-weit fast leer. Nebenbefund: lorenge.eu
 (Root-Activator-Shampoo, aeusserlich, nur Video 194 bis 259 Sek.,
 laeuft frisch an seit 17.11.2026, kein Kandidat).
+
+**Welle 53, dritte Rotation Bedingung-1-Refresh (reiner Grundfilter,
+ohne Nischen-Keywords), alle 8 Marktgruppen (09.12.2026): 0 neue
+Kandidaten.** Methodik wie im Grundrezept: `technology funnelish` +
+`language` (ein Aufruf je Markt, nie mit `country` kombiniert, UK/IE
+nur `eng`) + `reach >= 10000` + `created within 21` (ab ca.
+18.11.2026) + `onePer website`, Format image/dco/carousel/
+multi_images, ohne Keywordfilter, dazu je eine Laender-Gegenprobe
+(CH ohne Reach-Grenze, euReach dort null) und eine Page-Gegenprobe
+(`search_pages`). Ergebnis: der frische Bildbestand ueber 10k ist in
+DE/AT/CH, NL/BE, FR und SE/FI identisch mit der zweiten Rotation
+(Welle 40/41), keine neue Website seitdem ueber der Schwelle. In DK,
+UK/IE, IT und ES ebenfalls nur Bekanntes (orviene/Cervaris, Brands wie
+Ultradries, HERCULES, Zapply/mensperformanceguide, mellow NOIR,
+rotafixitalia, Elitary Derma). ES-Bestand ohne Reach-Grenze besteht
+fast nur aus lateinamerikanischen Shops mit `euReach null`, neue
+Ausschlussliste fuer kuenftige ES-Laeufe: entreggaimportaciones.es,
+serenivida.co/.mx, colbewell.com, cazapedidos.co,
+entregascolombia.co, nutrividaonline.shop, ecowash.com.co,
+comprasdehoy.com, boxhero.co, shopdogynow.com. Neu gesehen, kein
+Kandidat: velvata.com/Heizora (beheizte Handschuhe CH, 1.096 Reach,
+inaktiv, dasselbe Produkt wie HeatGlove, gehoert auf dessen
+Watchlist-Zeile), vital-konzept.ch/balancia (Zahnfleisch-Mundspuelung
+CH, euReach null). Tryggid (careteq.co, SE) lebt weiter, Reach von
+20.068 auf +16.101 in 7 Tagen gestiegen, Watchlist-Termin 15.12.2026
+bleibt. Neuer Netzwerk-Mining-Lead, noch nicht geprueft: Page "FGN"
+(DE, Page-ID 104413404688141, 46 aktive Ads, +2,48 Mio. Reach in 7
+Tagen), steht in keiner Wissensdatei. Naechster Refresh dieser
+Maerkte fruehestens 15.12.2026.

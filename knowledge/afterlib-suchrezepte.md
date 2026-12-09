@@ -8387,3 +8387,39 @@ Lieferanten-Copy, kein Funnelish, kein Kandidat.
 **Wiedervorlage:** hildas-waren.de nur erneut ansehen, wenn `lastSeen
 within 14` neue Pfade ausser ozemplus liefert. karlundlina.de als
 Schwesterdomain als naechstes Netzwerk-Mining-Ziel vormerken.
+
+### Welle 155 (09.12.2026): Netzwerk-Mining karlundlina.de/meinkarlundlina.de komplett, 0 Kandidaten
+
+Vollkatalog (rund 800 Ad-IDs, 132 Pfade karlundlina.de, 10 Pfade
+meinkarlundlina.de, 171 Funnel-URLs geprueft).
+
+**Wichtiger Befund:** karlundlina.de ist NXDOMAIN (dns.google Status 3).
+Lueckenloser Nachfolger ist **meinkarlundlina.de** ab 13.09.2025 (letzte
+Ad auf karlundlina.de: 11.09.2025). Funnel laufen nur unter www., die
+www-Wurzel ist die bekannte 180.262-Byte-Funnelish-Parkseite, ohne www
+liegt ein Shopify-Shop (IP 23.227.38.32, identisch mit hildas-waren.de).
+
+**Netzwerk-Struktur:** Betreibernetzwerk wie hildas-waren.de, keine
+Dachmarke, Pages geben sich als Arztpraxen/Kliniken aus. 22 Pages warben
+fuer karlundlina.de. NEUER Page-Batch gefunden (createdAt 2022-09-23,
+Uhrzeiten 07:11 bis 16:36), verbindet drei Laendernetze als Hypothese:
+DACH (karlundlina/hildas-waren, u.a. Klinik Sonnenblick Berlin, Praxis
+Dr. Julia Hartmann), DK (hverdagskomfort.dk, voxosa.dk, Dr. Lars Nielsen/
+Ella Sørensen) und NL/BE (medischkompas.com, Medischadviesblog). Zusammen
+mit dem 2021-08-09-Batch aus Welle 154 (castalux/hildas-waren) ist das
+der zweite dokumentierte Page-Batch dieses moeglichen Verbunds. NAECHSTE
+MINING-ZIELE: medischkompas.com (NL) und lucylene.com (SE-Variante,
+bereits in Welle 154 als Link im GrinEase-Advertorial aufgefallen).
+
+**Ergebnis:** 0 Kandidaten. Potenz/Diabetes/Nagelpilz tauchen erneut mit
+ueber 20 Pfaden auf (gesperrt). Alle anderen Pfade (VitaSchlank, GlowStraff,
+SunKiss, LidVive, PlantarStuetze, LungenFrei, BuestenForm, HaemorFrei,
+ProstataSchub u.v.a.) sind auf karlundlina.de seit 09.2025 tot (NXDOMAIN).
+Auf dem Nachfolger meinkarlundlina.de leben die Funnel zwar, aber
+lastSeen maximal 08.09.2026, kein Fenster erfuellt (IntimaCare/MaxLoad/
+LiverCleanse/Ozempil alle nur dco weit unter 50k). HaemorFrei bereits
+Produktfunde Zeile 19 (Dauerlaeufer), Dentora bereits gezeigt.md Zeile 179
+(NEIN), Ozempil bereits laut Welle 154 bei J9.
+
+**Wiedervorlage:** nur wenn `link contains meinkarlundlina.de` oder
+`karlundlina.de` mit lastSeen within 14 wieder Treffer bringt.

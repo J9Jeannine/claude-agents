@@ -4492,3 +4492,30 @@ search_pages mit funnelish-Tag ist kein Netzwerk-Signal, das Tag kann
 ueber die Shopify-Domain mitkommen. FGN/FITGUN/TUNNELBLICK
 endgueltig als Brand in gezeigt.md eingetragen, nicht mehr als Lead
 fuehren.
+
+**Welle 55, Nischen-Sweep "Augen/Sehkraft von innen" (Supplements zum
+Einnehmen, keine aeusserlichen Tropfen/Sprays/Roller/Cremes und keine
+Brillen-Gadgets), alle 10 Sprachmaerkte (09.12.2026): 0 Kandidaten.**
+Methodik wie Welle 49/51/52: funnelish, je Markt ein eigener
+`language`-Filter (UK/IE nur `eng` ohne Laenderfilter), 15 bis 20
+Nischenbegriffe, Format image/dco/carousel/multi_images, euReach ab
+10.000, Start nach 31.10.2025 (B1), je Markt ein B2-Lauf (`lastSeen
+within 14`), zusaetzlich ein EU-weiter gelockerter Gegenlauf (alle
+Sprachen, `created within 45`, kein Reach-/Formatfilter) nach
+Abschnitt 29.5. Kernbefund: die Augen-Nische ist auf Funnelish EU-weit
+fast nur mit aeusserlichen Lutein-Sprays, Lipofuszin-Rollern und
+Augentropfen sowie mit Brillen-Gadgets besetzt, nicht mit Kapseln.
+Dasselbe Lutein-Spray-Muster (unser eigenes Optivara) laeuft bei
+vielen Betreibern parallel: vitalexperte (VisionPro Q, Watchlist
+15.12.), trenvit, raskfit, treduce, sundhedsblog (Pemiera), halsovinster
+(VitaSight), gezondpunt, bewegungsmeister (BrightVue, EyeCare,
+Dauerlaeufer seit 17.10.2025), mooinatuurlijk (Nuvello, NEIN, seit
+04.12.2026 wieder aktiv aber nur Video), zenivacare. Echte Kapseln
+zum Einnehmen (Visionel bei biopicklabo.com FR, Katarakt-Supplement)
+sind tot (Funnel 404/keine Antwort) und faellt zudem am 3-Ad-Minimum.
+US-Kapsel-Funnels (neuro-bella.com Visiovance, visionclaritylab.com,
+masadena.com) haben keinen EU-Reach. Neuer Namens-Hinweis:
+lumidam-beauty.com/de/b169vsrv2 heisst "Visora", sehr nah am eigenen
+FI-Produkt Visiora, Verwechslungsgefahr in kuenftigen Berichten.
+Bestaetigt Welle 49/52: Supplement-Funnelish ist EU-weit fast leer,
+Sehkraft-Nachfrage wird ueber Gadgets/aeusserliche Produkte bedient.

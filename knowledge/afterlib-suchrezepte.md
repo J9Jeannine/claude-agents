@@ -6758,3 +6758,28 @@ dokumentiert: "knirschen" holt Knie-Ads, "Kiefer" holt Akne-Ads
 Watchlist: Nattelyst Grind Guard DK (+42.712 Reach in 7 Tagen, falls als
 Funnelish-Klon nachgebaut), Jawrest Daily DE (neue Bild-Tests seit
 22.10./06.11.2026, noch unter 5k). Nachmessung 16./23.12.2026.
+
+**Welle 116 (09.12.2026): Migraene/Kopfschmerzen-Nische EU-weit, 0
+Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, UK/IE, DK, ES, IT,
+PT, PL, EL, RO, CZ, HU, je Markt einzeln, dazu Geraetetyp-Keywords in 11
+Sprachen, ein Lauf ohne Funnelish-Filter und ein Saisonfenster-Lauf.
+Alle bisher bekannten Funnelish-Migraene-Funnel (Otizen/otizen.it,
+Neurva/sundhedsblog.com, NeuroEase/stilso.com, Sienara, NeckEase/
+vitaloreal.com, HeadHush-MigraCool/urban-lovelle.com, migracalm/
+rubelena.com) sind seit 05. bis 14.09.2026 inaktiv und liegen unter
+3.000 euReach, passt zum bekannten September-Stillstand. Was es sonst
+in der Nische gibt, ist Brand/Shopify ohne Funnelish: Soemni Ring
+(somni-ring.com, Dauerlaeufer seit 13.02.2025), Filtervision Migraene-
+brille (filtervision.nl, Shopify-Produktseite, staerkste Ads nur knapp
+ueber 10k aber ausserhalb Fenster), Sister Feel Kuehlstirnband (fr,
+Brand), moyumiaa.com Akupressur-Kopfmassierer (185.409 Reach, Shopify,
+nur Video, inaktiv), Zeniva Migraenring (mirano.se, unter 10k). ReliVia/
+maicona.com ist Dupe, steht laut Welle 111 schon in Produktfunde.
+Keyword-Fallen: "Kopfschmerz"/"huvudvärk" ohne Funnelish-Filter ziehen
+vor allem Potenz-Ads (Nebenwirkung) und Nackenkissen-/Brillen-Brands an,
+kein brauchbarer alleiniger Suchweg. Watchlist: Otizen (otizen.it, IT,
+einziges Funnelish-Produkt mit passendem Geraetetyp, pruefen sobald das
+Netzwerk wieder anlaeuft), Filtervision (filtervision.nl, NL, falls
+Bild-Ads vom 04.11. ueber 10k steigen oder ein Funnelish-Betreiber
+nachzieht), moyumiaa.com (belegt Nachfrage mit 185k Reach, aber kein
+Funnel). Nachmessung 16.12.2026.

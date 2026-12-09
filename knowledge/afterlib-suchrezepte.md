@@ -3795,3 +3795,21 @@ Markenshop seit 11/2023, 5.338 Likes), ortolex.com (IT/CH, Hallux-Schiene
 Valgux, 16.063 Likes). CalmiFresh (SE, Juckreiz, svenska-reliving.com)
 hatte 4 Bild-Ads im Saisonfenster, aber Funnel tot (404, 96.749-Byte-
 Fingerprint), kein Ersatzbetreiber gefunden.
+
+**Welle 38 Teil 1, Hoerverstaerker-Mining UK/DK/NO/PL/CZ/HU/EL
+(09.12.2026): 0 neue Kandidaten.** Die Hoergeraete-Nische (echtes Geraet,
+keine Sprays/Tinnitus-Mittel) hat aktuell in EN, DK, NO, PL, CZ, HU und
+EL keinen frischen Funnelish-Betreiber. PL/CZ/HU/EL bestaetigt: kein
+landessprachiger Funnelish-Bestand (passt zur bekannten Tag-Problematik).
+
+Ein Grenzfall: **Audiora** (unsichtbares Hoergeraet, kamillu.com, IE/UK,
+Dachmarke-Netzwerk mit vielen Pfaden: sleep-pulse, nexora, prost-end,
+hear-xtreme, sensora, eyeglow, mannpulse). 3 Bild-Ads ueber 10k
+(81.939/46.266/21.460), aber aelteste Ad vom 07.10.2025, also VOR dem
+Saisonfenster (Dauerlaeufer nach strenger Lesart), und alle Ads seit
+Juni/September 2026 inaktiv. Scheitert an Bedingung 1/2/3 gleichzeitig.
+Claim-Risiko "HSE/NHS approved" vermerkt. Dedupe/Funnel-Status nicht
+geprueft, da schon am Fenster gescheitert.
+
+Offene Luecken (nicht kritisch, nachrangige Zusatzsuchen): DK Seite 2 und
+die Namensquerpruefung Seite 2 wurden nicht gelesen.

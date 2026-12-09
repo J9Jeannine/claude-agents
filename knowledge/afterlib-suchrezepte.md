@@ -7045,3 +7045,22 @@ fremde Nischen. Watchlist: thedutchglow.com/voetgemak (Koprez-NL-Kopie,
 falls Betreiber neu startet), asphea.com/FootRevive (CH, Copy-Vorlage,
 euReach null), trynorva.com (FI/SE, nur 2 Bild-Ads, unter Minimum).
 Naechste Welle dieser Nische nicht vor Januar 2027.
+
+**Welle 127 (09.12.2026): Tennisarm/Golferarm/Epicondylitis-Nische
+EU-weit, 0 Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES,
+IT, PT, PL, EL, RO, CZ, HU, jedes Land einzeln, ohne Datums- und Reach-
+Grenze (gesamter Funnelish-Bestand). Es existiert in keinem Markt ein
+einziger Funnelish-Funnel zu dieser Nische. Sie laeuft ausschliesslich
+ueber Shopify-Sportmarken, fast nur Video: Jumperband (DE/AT/CH, 2,1
+Mio.), Floky NO STRAIN/Elbow Support (ES/IT, 265-326k), PadelGuard Elbow
+Brace (NL/BE/EU, 10.074 Likes, Bild-Ad 76.653 ausserhalb aller Fenster),
+CourtX Coudière Padel (FR/BE/CH), Vamos Strap, Bauerfeind, RocketGrip,
+Kensui. Der einzige EU-weite Funnelish-Treffer ist GroundingWell
+(Erdungsmatte, Brand, Start 19.01.2026, ausserhalb aller Fenster).
+Keyword-Fallen: "Ellenbogen"/"elleboog"/"coude"/"gomito"/"codo" ziehen
+Psoriasis, Wollläden, Restaurants und Behoerden-Pages; "Unterarm"/
+"onderarm"/"avant-bras" ziehen Haarentfernung; "RSI" und "tendinite"
+unbrauchbar; "elbow" (englisch) zieht Nagelknipser-Produkte. Muster
+passt zu Welle 113 (Karpaltunnel). Watchlist: Padel-Ellenbogenbandage,
+falls ein Funnelish-Betreiber den Angle mit Bild-Ads nachbaut. Naechste
+Welle dieser Nische nicht vor Januar 2027.

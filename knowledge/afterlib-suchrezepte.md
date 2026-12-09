@@ -3873,3 +3873,41 @@ Ad bei 37.210 Reach (noch nicht per get_ad bestaetigt). Watchlist-Zusatz:
 careteq.co/velluna (NL/BE, 3.771 Reach, waechst, Nische ungeklaert),
 wohlseinmarkt.de/otv414 (Tinnitus, 2.198, inaktiv). Naechster Refresh
 fruehestens 15.12.2026, zusammen mit den bestehenden Watchlist-Terminen.
+
+**Welle 40 Teil 2, zweite Rotation DE/AT/CH (09.12.2026): 0 neue
+Kandidaten.** deu-Hauptlauf (created 21 Tage, Reach ab 10k) nur noch
+11 Websites, hasMore false, kompletter frischer Bestand, alle schon
+bekannt oder Brand/Haushalt (ahead-nutrition.com, kuechen-check24.de,
+landing.alexeve.de, magengesund.de, gesundheits-redaktion.de,
+femdisc.de, eluricia.com, vallera.store,
+heilpraktikerzentrum-berlin.de, de.apothekenreport.com, shop2cen.com).
+Bedingung-2-Varianten (lastSeen 5 Tage, 15 Websites; `ended within 5`,
+17 Websites) brachten nur Dauerlaeufer oder Bekanntes. Gegenprobe
+country DE/AT/CH: DE und AT 0 verpasste deutsche Ads, CH 18 Websites
+aber keine ueber 8.703 Reach (euReach bei CH-only-Ads oft null).
+
+**Methodik-Korrektur, in diesem Lauf gemessen:** der Filter `ended
+within N` ist **kein** sauberer Bedingung-2-Filter. Er lieferte auch
+Ads mit `activeDuplicates` 1 bis 3, also noch aktive. Fuer Bedingung 2
+`lastSeen` nehmen und `activeDuplicates 0` von Hand nachpruefen.
+
+`link notContains` fuer DE-Bildlaeufe ergaenzt um: ahead-nutrition.com,
+femdisc.de, vallera.store, smarttrinken.com, messer-kenner.de,
+deutschland-wandert24.de, growies-kids.de, hellohair.com,
+freisocken.de, safe-pro.co.
+
+Watchlist-Zusatz aus dem vitalexperte/dasgesundheitsblatt-Netzwerk,
+deutlich unter 10k: Nodulief (Heberden-Knoten,
+shop.dasgesundheitsblatt.com/nodulief/adv, 1.472 Reach, Start
+04.12.2026) und CircuPure Q (Blutdruck-Tropfen,
+vitalexperte.com/circupure-q/adv, 929 Reach, Start 26.11.2026).
+Nachmessen um den 15.12.2026, ein Durchbruch ueber 10k ist nach den
+jetzigen Zahlen unwahrscheinlich.
+
+deu-Bestand fuer Bedingung 1 und 2 damit erneut erschoepft (hasMore
+false in allen Durchgaengen). Naechster DE-Refresh fruehestens
+15.12.2026.
+
+**Welle 40 damit abgeschlossen: NL/BE und DE/AT/CH zweite Rotation,
+beide 0 Kandidaten.** Zweite Rotation des Bedingung-1-Refresh noch
+offen fuer SE/FI, FR/IT, UK/IE, DK, ES.

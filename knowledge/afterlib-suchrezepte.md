@@ -6975,6 +6975,28 @@ Kriterien erfuellt. Dedupe-Notiz: Noova Triple RedLight Pro (Page-ID
 1278971891969466) als GB/US-Klon desselben Geraets vormerken, falls dort
 spaeter EU-Reach messbar wird.
 
+**Welle 125 (09.12.2026): Lipoedem-Nische EU-weit, 0 Kandidaten.** Gesucht
+in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU, jedes
+Land einzeln, Nische zuvor nie gesucht. Lipoedem im engen Sinn laeuft EU-
+weit fast nur ueber Shopify-Leggings-/Kompressions-Brands (getjolt.fr,
+Caprienne, Gymfit, Loods CelluFit, Cellumove, Lipoelastic) und ueber
+IT-Pharma-Arbitrage-Supplement-Domains (pharmacyherb, herblabpharma,
+herbalyvenza, herbenthesia), nicht ueber Funnelish. Die Funnelish-
+Nachbarnische "geschwollene Beine/Lymphe" besteht aus zwei toten
+Familien: StepFlow/CircuLind/SwellClear/SwellFree/SwellEase (glosella.com
+und nevygalleria.com beide 404, Dauerlaeufer seit 06.05.2025) und Lymfera
+(lushid, berkina, serenwell, evia-uk, oroheal, Original nuflos.com,
+inaktiv seit 08/2026). Mehrere Saisonstarts (revitasana LymphaFlow 03.01.,
+velvata Lymphora 01.01., clevyva swell 09.01., ceralia Legging 02.01.2026)
+fallen knapp aus dem strengen Nov/Dez-Fenster, zwei davon zusaetzlich mit
+totem Funnel (velvata, clevyva beide 404). Offene Frage an Jeannine, noch
+unbeantwortet: zaehlt ein Start in der ersten Januarwoche noch als Saison-
+fenster? Keyword-Falle: "lymfödem"/"edem"/"oedem" trifft oft fremde
+Nischen (Schilddruese, Prostata, Neuropathie). RO wird von AfterLib seit
+Ende 08/2026 nicht mehr erfasst, HU-Sprachtag seit 02/2025 eingefroren.
+Watchlist: Lymfera-Copy-Vorlage und StepFlow-Familie, falls frische Ads
+auftauchen. Naechste Welle dieser Nische nicht vor Januar 2027.
+
 **Welle 124 (09.12.2026): Wechseljahre/Menopause EU-weit, 0 Kandidaten.**
 Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ,
 HU, jedes Land einzeln. Bestaetigt und vertieft das Nullergebnis aus

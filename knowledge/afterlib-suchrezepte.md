@@ -4116,3 +4116,77 @@ fuer Bedingung 1, 2 und 3 als ausgeschoepft, Nachmessen fruehestens am
 Ad-Pool fuer die Hautfalten-Zeilen Silvaya/Elitary Derma, die Ads sind
 aber nicht per get_ad bestaetigt und nicht ohne Nachpruefung zu
 verwenden.
+
+**Welle 46 Teil 2, zweite Rotation PL (09.12.2026): 0 Kandidaten.**
+PL bleibt nach der zweiten Rotation unveraendert leer: `language pol`
+liefert ueber alle Fenster 0 Treffer, `country exact PL` hat nur 11
+Funnelish-Websites insgesamt, hoechster Reach 1.456 (nordicbewell,
+schon abgelehnt), keine aktive Ad. Die Kontrolle ohne Funnelish-Filter
+(Shopify/GemPages/PageFly/WooCommerce/Zipify, Bild, lastSeen 14,
+Reach ab 10k) zeigt nur Mode, Schmuck und Markenkosmetik, kein
+polnischer Health-Advertorial. Empfehlung aus Wellen 24/39 bestaetigt:
+PL nicht mehr als eigene Welle, hoechstens monatlicher Wachposten-Check
+ueber `funnelish` + `country exact PL`. Neu: Page "Kiki Sport" ist mit
+`pol` getaggt, wirbt aber auf Spanisch, weiterer Beleg dass das
+Sprach-Tag auf Page-Ebene unzuverlaessig ist.
+
+**Welle 46 Teil 1, zweite Rotation PT (09.12.2026): 0 Kandidaten.**
+Bestaetigt Welle 24/39 unveraendert: 0 portugiesischsprachige
+Funnelish-Ads in allen drei Bedingungen, `language por` liefert 0,
+`country exact PT` hat 21 Websites mit maximal 441 euReach. Die
+Bedingung-2-Filterkombination trennt auch in PT sauber. Offene Frage
+an Jeannine (Abschnitt 13): gilt die Funnelish-Pflicht fuer den
+Funnel-Aufbau oder fuer das AfterLib-Tag, da die PT-Painpoint-Funnel
+laut Welle 24 nur als Shopify-Produktseiten laufen. PT nur noch
+monatlicher Wachposten ueber `country exact PT`, keine eigene Welle
+mehr.
+
+**Welle 46 Teil 3, zweite Rotation EL (09.12.2026): 0 Kandidaten.**
+`language ell` ist fuer Funnelish jetzt auch ohne Datumsgrenze komplett
+leer (0). `country exact GR` hat 15 Websites, alle inaktiv, hoechster
+Reach 10. Griechischsprachige Ads mit Reach ab 1.000 in den letzten 28
+Tagen gibt es auch ohne Funnelish-Pflicht nur von Modemarken (z.B.
+projectshops.gr), der griechische Health-Funnel-Bestand fehlt also
+wirklich. EL nur noch monatlicher Wachposten ueber `country exact GR`
+mit Textpruefung, keine eigene Welle mehr.
+
+**Welle 46 Teil 4, zweite Rotation RO (09.12.2026): 0 Kandidaten.**
+Der Index-Kontrollaufruf `country exact RO` zeigt weiterhin den
+neuesten Start am 29.08.2026, der RO-Index bleibt also eingefroren
+(wie Welle 25/39). Bedingung 1 bleibt auch mit `created within 28`
+ohne Aktivitaetsfilter leer. Bedingung 2 bringt nur EU-weite englische
+Marken (cupids, koprez, skincu, groundingwell, tryasuno), Bedingung 3
+nur Marken, Video und Haushaltsgeraete (ofertemag.ro). `language ron`
+liefert insgesamt nur 6 Websites, alle Haushalt/Marke/inaktiv seit
+05.02.2025. Neu: HairOff-Page hat +6 aktive Ads in 7 Tagen, aendert
+nichts am Brand-Urteil. RO erst wieder voll pruefen, wenn
+`country exact RO` Starts nach dem 29.08.2026 zeigt.
+
+**Welle 46 Teil 5, zweite Rotation CZ (09.12.2026): 0 Kandidaten.**
+Bestaetigt Welle 25/39: kein tschechischsprachiger Funnelish-Bestand.
+`language ces` liefert 15 Websites, alle inaktiv seit 26.02.2025 oder
+frueher. `country exact CZ` nur 1 Website (Brand, Video). Nebenfund,
+nicht verifiziert: mb.olavita.co ("Mature Beauty Magazine", schlaffe
+Haut nach Gewichtsverlust) mit 35 aktiven Unique Ads, 26.527 euReach,
+aber nur englisches Video, waere hoechstens ein UK/IE-Lead, erst Brand-
+Test und Bild-Ad-Suche noetig. CZ nur noch monatlicher Wachposten.
+
+**Welle 46 Teil 6, zweite Rotation HU (09.12.2026): 0 Kandidaten.**
+Bestaetigt Welle 26/39: HU ist strukturell leer, nicht durch einen
+Filterfehler. `country exact HU` hat 15 Websites, einzige aktive
+HU-exklusive Ad ist eine GroundingWell-Brand-Ad mit 1.178 Reach. Auch
+die Kontrolle ohne Funnelish-Pflicht zeigt nur 3 frische HU-Bild-
+Websites ueber 3.000 Reach, alle ausserhalb der Nische. Ungarischer
+Funktionswort-Filter traf ohne Funnelish eine englische Beauty-of-
+Joseon-Ad, also auch hier kein sicherer Sprachbeleg, immer auf oe/ue
+pruefen. HU nur noch monatlicher Wachposten, naechster fruehestens
+09.01.2027.
+
+**Welle 46 damit abgeschlossen: PT, PL, EL, RO, CZ, HU, alle 0
+Kandidaten.** Alle sechs Kleinmaerkte sind nach der zweiten Rotation
+strukturell leer bestaetigt, nicht durch einen Suchfehler. Die Pflicht
+zur Marktbreite aus Abschnitt 29.6 kann fuer diese sechs Maerkte
+derzeit nicht erfuellt werden, der Ausgleich muss ueber DE/AT/CH,
+NL/BE, SE/FI, FR/IT, UK/IE, DK, ES und Netzwerk-Mining kommen. Alle
+sechs nur noch als monatlicher Wachposten, keine eigenen Wellen mehr
+vor dem 09.01.2027 (RO: erst wenn der Index neue Starts zeigt).

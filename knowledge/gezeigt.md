@@ -152,3 +152,8 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Wellness Nest/ShilaSource (wellnessnest.co, Shilajit) | wellnessnest.co | EU-weit EN | NEIN, Marke (18 SKUs, Abo-Reserve), Potenz-Angle |
 | Silkara (stilso.com, beheizte Stylingbuerste kurzes Haar) | stilso.com | DK | NEIN, Dedupe = FrizzVrij (Funnel Sheet NLBE Z.143, QuickStyle/treduce.com, Launched), 4 DK-Bild-Ads 12k-47k bis 28.11. als Ad-Pool fuer FrizzVrij geeignet |
 | Lunei (Dampf-/Massagebrille trockene Augen/Meibom) | shop.lunei.co, lunei.co | NL/BE | NEIN, Dachmarke (alle SKU-Titel Lunei, Gruendergeschichte), Relaunch seit 18.09.2025, 1x 149,95 Euro |
+| ProstaGuard, Kuerbiskernoel/Saegepalme Prostata | elvagrace.com | NL/BE | NEIN, kein neues Produkt, ist unser eigenes NLBE-Produkt "prostaquard" (Funnel Sheet lfd. Nr. 84), nicht ProstaVita |
+| Elyra Anti-Falten-Creme | nativa-glow.com, zenicx.com | NL/BE, ES | NEIN, Dedupe = unser eigenes NLBE-Produkt "retinol"/bluout.com/elyra (lfd. Nr. 114), hoechstens Ad-Pool |
+| mannenmind.com Testo-Top-5-Listicle | mannenmind.com | NL/BE | NEIN, Listicle nahe Potenz-Nische |
+| femabel.com AeroFresh Geruchsneutralisierer | femabel.com | NL/BE | NEIN, Haushalt |
+| HairOff Intim-Haarentfernung (hun) | hu.hairoff.co | HU | NEIN, Brand (bereits als SE-Eintrag varumarkesbyn.com im Bestand), Video |

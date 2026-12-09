@@ -2839,10 +2839,10 @@ ES (spa) und NL (nld) sind nach dem Painpoint-Nachtrag und dem Saisonfenster
 unter dem Ad-Minimum bzw. ausserhalb des Fensters, noch kein get_ad-Beleg.
 Vor Aufnahme ins Sheet: 3-Ads-Minimum und Fenster-Lesart pruefen.
 
-**NL, Pool-Hinweis fuer bestehende Sheet-Zeile:** elvagrace.com/prostaguard,
-30 Bild/DCO-Ads ueber 10k, moeglicher Pool-Treffer fuer ProstaVita (Produktfunde
-Zeile 20, bisher NL/BE+ES). Noch nicht per get_ad bestaetigt oder als Ad-Pool
-eingetragen.
+**NL, Pool-Hinweis fuer bestehende Sheet-Zeile (KORRIGIERT, siehe Welle 26
+Teil 2):** Dieser Hinweis war falsch. elvagrace.com/prostaguard ist NICHT
+ProstaVita, sondern unser eigenes NLBE-Produkt "prostaquard" (Funnel Sheet
+NLBE lfd. Nr. 84). Nicht fuer Zeile 20 verwenden.
 
 **NL, bereits ausgeschlossen:** DryControl, Dedupe-Ausschluss aus frueherer
 Welle, kein neuer Fund.
@@ -3216,3 +3216,95 @@ Z.3) sind Dauerlaeufer seit 28.09. bzw. 06.08.2025. zelevoria.com/optw2
 Funnel-Pfade auf den Subdomains `rabatt.` und `secure.` laden aber weiter
 mit HTTP 200. Der bisherige Wissensbasis-Eintrag "Korrektur zu
 vita-trends.com" war fuer die Funnel-Pfade zu eng formuliert.
+
+## Welle 26 Teil 1, HU (hun), 09.12.2026: 0 Kandidaten
+
+Kombiniertes Fenster aus 29.1, alle drei Bedingungen, nur HU, kein anderer
+Markt im selben Aufruf.
+
+**Das Sprach-Tag `hun` ist seit 27.02.2025 fuer den ganzen Index eingefroren.**
+`language hun` ist fuer jede Messung nach diesem Datum wertlos, egal welches
+Fenster. Belastbar ist nur `country exact HU` bzw. `country in HU` plus eine
+Pruefung des Anzeigentexts. Gegenprobe: ungarischer Text (nicht Funnelish)
+ist im Index bis Anfang Dezember 2026 vorhanden, die Tag-Verzoegerung ist
+also real und betrifft nur das Tag, nicht den Index.
+
+**Bester tag-unabhaengiger Sprachtest fuer Ungarisch:** `adText contains` mit
+Funktionswoertern, die es nur im Ungarischen gibt (hogy, csak, minden,
+nagyon, utánvét, rendelje, szállítás). Painpoint-Begriffe wie fájdalom, bőr,
+nyak oder térd taugen wegen der Akzent-Ignoranz der Suche NICHT, sie trafen
+nur SE-, NO- und DK-Ads. Beim Pruefen eines gefundenen Texts sind ő und ű
+eindeutig ungarisch, á, é und ö dagegen mehrdeutig.
+
+**Ergebnis:** Der ungarische Funnelish-Bestand ist echt leer, nicht nur
+tag-verzoegert: ueber alle Zeiten nur 4 Websites, die juengste Ad vom
+14.02.2025 (lastminutedealzz.com Laufband, zincrc.com Minibohrer,
+hu.hairoff.co Haarentfernung, officialpsychicmarie.com/hu Hellseherin, alle
+inaktiv, keine davon unsere Nische). Auch mit Bedingung 1/2/3 ueber
+`country in HU` plus Pruefung auf ő/ű: 0 ungarische Treffer, nur EU-weite
+englische (teils deutsche/spanische) Ads ohne Landessprache. Painpoint-
+Nachtrag (20 neue Begriffe, Funnelish-Pflicht fallen gelassen) findet nur
+search.zenspotter.com (Suchmaschinen-Arbitrage, kein Funnel) und
+plant-immortelle.com/hu-hu (slowenische Shopify-Kosmetikmarke, Video). Damit
+gilt fuer HU dasselbe wie fuer CZ: kein Tag-Fehler, sondern kein Bestand.
+
+**HU vs. RO, Kontrollwert:** RO bleibt eingefroren, neuester
+`country exact RO`-Start jetzt 29.08.2026 (vorher 28.08.2026, praktisch
+unveraendert). HU hat ein anderes Problem als RO: die Erfassung ueber das
+Land laeuft normal weiter (Starts bis 08.12.2026), nur das Sprach-Tag `hun`
+ist eingefroren. Fuer RO sind Bedingung 1 und 2 strukturell nicht messbar,
+fuer HU sind alle drei Bedingungen messbar, aber nur ueber `country`, nie
+ueber `language hun`.
+
+**Empfehlung:** HU kuenftig nicht mehr mit einem eigenen Sucher einplanen.
+Hoechstens einmal im Monat als Wachposten Funnelish mit
+`adText contains [hogy, csak, minden, nagyon]` pruefen, nicht ueber
+`language hun`.
+
+## Welle 26 Teil 2, NL/BE (nld) ProstaGuard-Pool-Verifizierung, 09.12.2026: Hinweis aus Welle 23 widerlegt, 0 neue Kandidaten
+
+**ProstaGuard (elvagrace.com/prostaguard) ist NICHT ProstaVita (Produktfunde
+Zeile 20).** Beide Advertorials selbst geladen (HTTP 200, nl-NL):
+ProstaGuard ist kaltgepresstes Kuerbiskernoel plus Saegepalme, Ich-Erzaehler
+"Matthias Chevalier", Angle Inkontinenz/zwei Mechanismen (DHT + Blasenmuskel).
+ProstaVita ist Kuerbiskernextrakt, Afrikanische Pflaume, Kupfer, Zink,
+Interview-Angle mit erfundener Aerztin "Dr. Anna de Vries", mit Libido-
+Anteil. Gemeinsam ist nur die Prostata-Nische, nicht Rezeptur, Story,
+Persona oder Produktname. **Wichtiger:** ProstaGuard ist unser eigenes
+NLBE-Produkt "prostaquard" (Funnel Sheet NLBE lfd. Nr. 84, 22.01.2026,
+Erika). Der fruehere Pool-Hinweis aus Welle 23 Teil 3 war falsch und ist
+oben korrigiert. Zusaetzlich sind alle elvagrace.com-Ads laut get_ad seit
+06.08.2026 inaktiv (0 activeDuplicates, Page "BeautyFuel" 0 aktive Ads) und
+liegen nur ueber Bedingung 3 im Fenster, nicht ueber 1 oder 2.
+
+**elvagrace.com-Netzwerk ausgeschoepft:** nur 3 Pfade ueberhaupt,
+`/prostaguard` und `/tanluxe` schon als eigene NLBE-Produkte gebaut
+(lfd. Nr. 84 und 83), `/rejuvatex` (Anti-Falten) mit staerkster Ad nur 5.974
+euReach, unter der Grenze.
+
+**Zusatzdurchgang NL/BE Bedingung 1/2/3: 0 neue Kandidaten.** Bedingung 1
+(28 Tage, onePer website, 40 Websites, hasMore true): alle Bild-Ads ueber
+10k bekannt, gesperrt oder Brand (rootscosmetics Brand, luganoworld
+HeatGlove Watchlist, glow-elle MicroPulse Blutzucker gesperrt, levenoras
+ClearLenz schon Zeile 3, livunea Volumizer schon abgelehnt), Rest Videos.
+Bedingung 2 (14 Tage, 30 Websites, hasMore false, Bestand vollstaendig):
+Ahead/ReliveX/mellow NOIR Brands, Heizgeraete/vivluna/mooinatuurlijk/PuurSkin
+Dedupe, neu aber raus: mannenmind.com (Testo-Listicle, nahe Potenz-Nische,
+NEIN), blog.mijngezondehond.nl (Tierbedarf). Bedingung 3 (Saison, 50
+Websites, hasMore true): beautefix/cleanfitmagazine/glowfem/trymori sind
+Dauerlaeufer (Start Juli bis Sept. 2025, scheitert an strenger Lesart),
+femabel.com/AeroFresh und luvaur.com/blitz sind Haushalt/Tierbedarf,
+heallure.com/snorelab nur 1 Ad ueber 10k, bellablaine.com/candidarein nur 2
+Ads im Fenster und nahe Pilz-Nische, medicarestore.nl/Ozempil ist Dedupe
+(NLBE lfd. Nr. 58/155), tijdomloslaten.nl/loslatenboek.nl/lichaamstaalbijbel.nl
+sind Buecher.
+
+**Grenzfall Elyra (nativa-glow.com/elyra-adv), kein neues Produkt:** 7
+Bild-Ads im Fenster, staerkste 81.482, aelteste Ad 16.12.2025, Funnel lebt.
+Dasselbe Produkt laeuft aber schon als eigenes NLBE-Produkt "retinol" auf
+bluout.com/elyra (Funnel Sheet NLBE lfd. Nr. 114, 18.02.2026) und zusaetzlich
+auf zenicx.com/NL-elyra/artikel (263.782 Reach, Start 08.02.2026). Hoechstens
+ein Ad-Pool fuer unser eigenes Elyra, kein neuer Sheet-Kandidat.
+
+**Fazit NL/BE:** Fuer Abschnitt 29.6 bleibt NL/BE duenn und sollte im
+Auftrag "20 Produkte" nicht weiter beansprucht werden.

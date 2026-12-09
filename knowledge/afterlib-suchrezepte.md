@@ -2656,3 +2656,20 @@ Link-Pfad-Token suchen (hier LVF1115225).
 
 OFFEN: GB Seite 2 fuer Bedingung 3 noch nicht gelesen, sonst sind SE/FI/DK/NO/
 GB jetzt fuer den Gadget-Fokus in Bedingung 3 korrekt einzeln gemessen.
+
+# Gadgets Bedingung-3 DE/NL/ES komplett (Seite 2 nachgeholt), 09.12.2026: 1 Grenzfall an Pruefer
+
+DE 38, NL 48, ES 8 Websites, alle hasMore false, Gadget-Fokus damit in allen
+drei Laendern vollstaendig gelesen. Grenzfall Lunei (Augenmassagebrille,
+NL/BE) geht an den produkt-pruefer, siehe eigener Pruefer-Lauf.
+
+Neue tote Domains: fitalflex.com (NXDOMAIN), glamova-shop.com (SSL passt nicht
+zur Domain). NovaSpine Pro (gesundheit-ratgeber.info) bestaetigt tot, kein
+Ersatzbetreiber gefunden trotz eigener Suche. favelins.com/sng ist SnoreGone
+(NLBE Z.118). maicona.com: Wurzel ist Shopify-Merch-Dummy, NL-Pfad ReliVia
+lebt (Produktfunde Z.10).
+
+Zwei ungeprüfte Leads auf glowyft.co (FI), nicht Teil des Gadget-Fokus,
+fuer einen eigenen Lauf vormerken: Reviora (Anti-Aging, 5 Ads ab 04.11.2025,
+staerkste 53.578) und Livion (Leber-Supplement, bereits als Dedupe Research-
+Team Z.54 "No" bekannt, siehe SE/FI/DK/NO/GB-Lauf von heute).

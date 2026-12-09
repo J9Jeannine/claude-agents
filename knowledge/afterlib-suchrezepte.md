@@ -1697,3 +1697,15 @@ laeuft dort als Pfad `b497hrngspry` und parallel bei **eluricia.com** (DE/CH,
 Page "Dr. Rein") unter demselben Pfad-Code. eluricia.com gehoert damit zum
 mooinatuurlijk-Netzwerk. Aqeron ist Watchlist (beide Maerkte seit Ende
 Oktober/Anfang Dezember 2026 aus, kein euReach ueber 10k).
+
+## rubelena.com komplett abgeschaltet, gemessen 09.12.2026
+
+rubelena.com ist ein DE/AT/CH-Netzwerk mit rund 34 eigenen ™-SKUs (OxiPure,
+ArthroFix, PlaqueFree, ClearSpot, NervaCure, CardioFlow, CortiFix,
+LymphFlow, VenoFree, EarFree, ThroatFix, CollaFirm, CandiBalance, GumGuard,
+DermaFirm, OralFresh, HeelGuard, BreathFresh, UroFree, FlexiFree, migracalm,
+DermaLift u.a.) und ueber 29 Fake-Pages. Seit 05. bis 14.09.2026 komplett
+aus (0 aktive Ads, passt zum Stichtag 10.09.2026). www-Zertifikat passt
+nicht zur Domain (SSL-Fehler wie bodynity.com), ohne www 404 auf allen
+Pfaden, products.json gibt eine Bot-Challenge. Als Quelle fuer Modus `neu`
+abgegrast, nur noch fuer Modus `ads` (Creative-Archiv) nutzbar.

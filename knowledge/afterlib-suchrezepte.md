@@ -6627,3 +6627,57 @@ Fazit: Tinnitus/Ohrgeraeusche ist EU-weit vollstaendig dedupe-abgedeckt
 (bekannte Familien) oder durch den Netzwerk-Stillstand seit September
 2026 lahmgelegt, frischer Traffic laeuft nur noch ueber Shopify/Brand/
 Pharma.
+
+### Welle 112 (09.12.2026): Reaktivierungs-Check der Stillstand-Netzwerke
+
+**0 Kandidaten**, aber wichtige Korrektur am "netzwerkweiten Stillstand
+ab 05.-10.09.2026" aus den Wellen 104/106/108/111: **er ist nicht
+einheitlich.** Gezieltes Domain-Mining (nicht Land/Keyword) auf allen
+bekannten Netzwerken ergab drei verschiedene Muster:
+
+1. **Echt tot, keine Reaktivierung:** hverdagskomfort.dk/skandilivsstil.
+   dk/voxosa.dk (DK, Page-Reach flach seit 30.11.), serenwell.com (SE/FI,
+   0 aktive Ads seit 11.08.), travkko.com/novak-solution.com/
+   aman-natural.com (NL/BE, alle drei Domains teilen dieselben Pages
+   "Prostaat Gezondheid"/"Travkko Espresso"/"Travkko Coffee", geben
+   502 ueber den Proxy), rubelena.com und ceravix.com. Alle mit
+   `get_page_ad_history` auf 0 aktive Ads seit mindestens 30.11.2026
+   belegt.
+2. **Umzug statt Stillstand, dann zweites Abschalten:** das Soberra/
+   Frimond-Whitelabel-Netzwerk (vanna-Familie: lunavasa/biovanna/
+   valavana/zifanna/biovesa/vivealthea/altheavive/elavenzi/ariovala) ist
+   NICHT im September gestorben, sondern auf neue Pages umgezogen
+   (angelegt 07.-14.09.2026: Isla Mae, Elodie Beaumont, Adrien Morel,
+   Dr. Vincent Wallace, Dylan Cooper, Blair William), hat Okt./Nov. eine
+   grosse Testwelle gefahren (staerkste nur 5.861 euReach, nichts ueber
+   10k), und ist dann am 10./11.11.2026 ein zweites Mal gemeinsam
+   abgeschaltet. Seit 01.-05.12.2026 laeuft nur noch vivealthea.com NL/BE
+   mit Mundgeruch-Gel (5.861) und Magnesium-Kniecreme (3.659), beide
+   unter 10k. **Wichtiger Lead:** Page "Isla Mae" wirbt jetzt nur noch
+   fuer za.dailywellnesssa.com/thyrovia (Suedafrika, kein euReach) -
+   das Netzwerk verlagert Volumen nach ZA, interessant fuer Valltrexo,
+   nicht fuer die EU-Suche.
+3. **Teilweise reaktiviert, aber ohne Treffer ueber 10k:** welnessafit.
+   com (NL/BE, testet seit 08.09.2026 laufend neue Produkte ueber die
+   Pages Ans & Piet/Joke & Willem/Het Klinisch Welzijnsrapport/
+   Nederlands Gezondheidsportaal, u.a. Ableger prostavita-q/inhalemax-r2/
+   uronex-r2/arterion-w3/optivara-q/cardiflow-q/voltaris, alles sehr
+   wenig Reach, nur Dentelle und Pulmora-Q als Videos ueber 10k),
+   castalux.com (FR, Page "Prévention avec Carole" mit 50 aktiven Ads,
+   aber nur Microvia/Marivo, beide schon bekannt), zenicx.com (testet
+   jetzt vorwiegend in den USA, fuer EU-Suchen nicht mehr relevant).
+
+**Dedupe/Ausschluss-Ergaenzung:** Enodent (ceravix.com, IT/ES, bis
+35.881) ist Prothesenhaftung, dieselbe Produktart wie Microvia/Dentelle/
+DentuLock/Affinera, eigener Funnel 404, damit der offene Watchlist-Punkt
+erledigt. bodynity.com/"Svensk Hälsoshop" erneut als Zombie-Ad bestaetigt
+(250 "aktive" Ads, aber 0 Reach-Zuwachs in 7 Tagen, Abschnitt 22.2).
+
+**Fuer kuenftige Wellen:** Ein "Stillstand" in diesen Netzwerken ist ab
+jetzt nicht mehr blind als tot zu behandeln, sondern per Domain/Page-
+Mining zu pruefen, ob eine Page-Migration stattfand (neue Pages ab
+September 2026 anlegen-Datum pruefen, nicht nur alte Page-IDs).
+
+Watchlist: vivealthea.com NL/BE (Dulcie/Hypatia/Dr. Willem de Groot) am
+16.12.2026 nachmessen, neue vanna-Pages auf weitere EU-Neustarts am
+16./23.12.2026 pruefen, welnessafit-Ableger ebenfalls am 16.12.2026.

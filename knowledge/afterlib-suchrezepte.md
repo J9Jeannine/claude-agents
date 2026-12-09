@@ -1976,3 +1976,19 @@ Oktober (27.10.2025, Ambra d'Oliva) zu "November/Dezember 2025"? Fuer dieses
 Produkt aendert die Antwort nichts (scheitert ohnehin am Ad-Minimum und am
 toten Funnel), aber die Frage kann bei einem kuenftigen Kandidaten relevant
 werden.
+
+# zenicx.com NL/BE Saison-Pool, 09.12.2026: fuer Modus saison erschoepft
+
+Gesamter Fensterbestand (67 Ads, hasMore false, Start 25.10.2025 bis
+10.01.2026, Reach ab 10k): alle Produkte sind entweder Dauerlaeufer (Pulmovita,
+Breathease, HerbaflexNL, Nicora, NicoZen), haben zu wenig Ads (zenic-patches)
+oder sind Dedupe (Thyroherb, Arterion). Die Leads Pulmovita/Breathease/
+zenic-patches aus dem vorherigen Eintrag sind damit erledigt.
+
+**Netzwerk-Beleg zenicx/viorita:** Pulmovita laeuft parallel bei ariqora.com,
+viorita.com, zenicx.com (404), lonetela.com (GB) und sevenonsix.com (CA).
+Nicora laeuft parallel bei uk.buvela.com, lonetela.com, shopbiocure.com
+(DE/AT) und zenicx.com.
+
+**Zu pruefen:** moegliche Zeilenzaehlungs-Abweichung im Funnel Sheet Tab FI
+(Optivara laut diesem Lauf Zeile 25, Suchrezepte nennen frueher Zeile 23).

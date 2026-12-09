@@ -4903,3 +4903,51 @@ gepruefte Maerkten erschoepft. Kein neuer Weg hat bisher einen TESTEN/UNKLAR-
 Kandidaten ergeben. Naechster Schritt: Gadgets-Refresh (letzter dedizierter
 Lauf war Welle 37) oder weiteres Netzwerk-Mining der hier neu gefundenen
 Leads (Page-Fabrik 24.10., faera.it, /lan-Netz), siehe Welle 65.
+
+### Welle 65 (09.12.2026): Gadgets-Nischen-Refresh EU-weit (B1/B2 und B3)
+
+Letzter dedizierter Gadgets-Sweep war Welle 37. Teil 1 (DE/AT/CH, NL/BE, FR,
+SE, DK, UK/IE) und Teil 2 (IT, ES, FI), je getrennt fuer B1/B2 (14-Tage-
+Fenster) und B3 (Launch Nov/Dez 2025) durchsucht.
+
+**Ergebnis: 0 neue Kandidaten in allen 6+3 Maerkten, in beiden Fenstern.**
+Jeder Gadget-Treffer mit hoher Reach im Fenster ist entweder schon bekannt,
+eine Brand, ein toter Funnel oder faellt bei strenger B3-Lesart als
+Dauerlaeufer raus. Die Gadgets-Nische ist seit Welle 37 nicht neu
+aufgefuellt worden, die Erschoepfung ist bestaetigt, keine neue Luecke.
+
+**Grenzfall SleepPulse (Schnarchband, glamova-Netz, IT/ES), kein Kandidat:**
+5 Bild-Ads ueber 10.000 im B3-Fenster (2 in IT, 3 in ES, alle 14. bis
+19.12.2025), wuerde die 3-Bild-Ads-Schwelle erfuellen. Aber alle 4 geprueften
+Funnel sind tot (glamova-shop.com SSL-Fehler, hildas-waren.de 404 mit dem
+bekannten 96.749-Byte-Fingerabdruck, vitaalio.com SSL-Fehler, kamillu.com
+NXDOMAIN). Aelteste Ads vom 21.08. und 12.09.2025, also ohnehin Dauerlaeufer
+nach strenger Lesart. Page "Dr. Emily Boyer" gehoert zu glamova, das laut
+Welle 21 auch NerveBright und GlucoBalance faehrt.
+
+**Nicht nachgeprueft, als Hypothese vermerkt:** kayafeel.com/ClairVue (FR,
+Auto-Anpass-Brille) koennte dasselbe Produkt wie clevyva.com sein
+(VisionPro-Q-Nische, moeglicher Dedupe), noch nicht bestaetigt.
+
+**Methodik-Lehren:**
+- `anywhere contains` mit Produktnamen in mehreren Wortteilen (z.B. "Sleep
+  Pulse") trifft Woerter in beliebiger Reihenfolge und liefert Falschtreffer
+  (hier 20 verschwendete Reads auf die Brand Nurosym). Produktnamen immer
+  ueber `link contains "/<Produktpfad>"` suchen, wie schon bei Livion
+  gelernt.
+- Daenische Gadget-Keywords mit ae/oe-Schreibweise liefern bei `adText
+  contains` 0 Treffer. Fuer DK entweder mit æ/ø suchen oder ganz ohne
+  Keyword, nur ueber Reach/Format/Datum filtern.
+- ZYVO-Front schlafkissen-testsieger.de waechst schnell (+21.550 Reach in 7
+  Tagen am 04.11., auf 1,72 Mio bis 17.11.2025 im B3-Fenster), aber immer nur
+  1 Ad auf der Page, bleibt unter der 3-Bild-Ads-Schwelle. Zur Wiedervorlage,
+  falls weitere Ads dazukommen.
+
+Fazit: nach 3 Geo-Rotationen, 9 Supplement-Nischen-Sweeps, einem
+nischenfreien B3-Sweep (Welle 64) und jetzt dem Gadgets-Refresh (Welle 65)
+ist das Funnelish-Inventar EU-weit in allen bisher durchsuchten Wegen
+erschoepft. Offene Leads fuer kuenftige Wellen: Netzwerk-Mining der Welle-
+64-Funde (Page-Fabrik 24.10.2025, faera.it, /lan-Pfad-Netz orviana/velonaya/
+molivena), kayafeel.com/ClairVue-Dedupe-Verdacht nachpruefen, oder eine neue
+Suchmethode (z.B. weitere Page-Gegenproben wie Welle 59, diesmal mit anderem
+Sortierkriterium).

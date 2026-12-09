@@ -121,6 +121,10 @@ Eine Brand ist ein Nein. Jeder Treffer braucht ein explizites Urteil
 - Pharma- oder Kosmetikmarke, auch kleine (Beispiele aus unseren eigenen
   Ablehnungen: prostagenix, Plantur, Voy, flowlife, mitolight, vegetology,
   mellow noir, Lioran, Heel-Vital)
+- Erdungslaken-Nische hat gleich drei Brands, alle Nein: Bedground, GroundingWell,
+  Grounding of Sweden (Front sleepwellnessreviews.com, Page "Grounding of
+  Sweden" 5.563 Likes, 469 Ads, Markenschutz-Text gegen Amazon-Kopien,
+  belegt 09.12.2026)
 - Markenname wird in der Ad als Marke beworben, nicht das Problem
 - Trustpilot/Reviews in echter Größenordnung mit langer Historie
 

@@ -2463,3 +2463,43 @@ products.json 200" galt nur fuer den Moment des ersten Abrufs.
 
 stilso.com/alvenyra.com fuer Modus neu und das kombinierte Fenster damit
 abgegrast (ausser Silkara, bereits NEIN).
+
+# azeluna.com/fioraluna.com/veloruna.com vollstaendig gemined, 09.12.2026: 0 Kandidaten
+
+Gesamtbestand azeluna ueber 10k: 72 Ads, hasMore false, vollstaendig. Kein
+Produkt erfuellt Bedingung 1 oder 2 (juengstes lastSeen 10.09.2026). Fuer
+Bedingung 3: dermaunder/respiclear/movivra bereits Dubletten, freshzone
+(Haushalt), radarguard (Auto/Blitzer, rechtlich heikel), booststick (USB-Stick,
+kein Koerper-Painpoint), firmglow/verycalm (je unter 3 Ads), luvie/dermaease/
+rockthrust (toter Funnel oder Potenz), ozempatch (Dauerlaeufer), clearlenz/
+tanluxe (Dubletten zu eigenen Produkten).
+
+fioraluna.com/veloruna.com (Nachbardomains derselben Page "Catherine
+Cuvillier"): 39 Bild-Ads ueber 10k, hasMore false, keine im Fenster, keine
+aktiv. 0 Kandidaten.
+
+azeluna.com ist Betreibernetzwerk (products.json ohne www 200, 250+ SKUs,
+Vendor "Azeluna IL", jeder Titel eigener Name). Katalog enthaelt gesperrte
+SKUs (PrimeErect, ErectaBoost, Nailpure/Nailvera, FungiMist) und viele bereits
+bekannte (Ozempil, Microvia, PureBreathe, Arterion, JoyPretty, Affinera,
+Korsen, Liftara, Nicora, ProstaVita, SnoreEase). Hypothese, nicht belegt:
+Verbund mit castalux/luvaluxe (gemeinsame SKUs dermaunder, radarguard,
+ozempil, affinera, microvia).
+
+www-Korrektur: OHNE www ist azeluna.com der Shopify-Katalog (Wurzel 200,
+products.json 200). MIT www ist es Funnelish (Wurzel 404 mit 180.262 Byte
+Netzwerk-Parkseite, Funnel-Pfade 200). Katalog immer ohne www lesen, Funnel
+immer mit www pruefen. CTA ist per JavaScript gesteuert, Lander liegt unter
+/<sku>/salespage, /sp und /lander geben 404.
+
+Netzwerk fuer alle drei Bedingungen erschoepft, Stand 09.12.2026.
+
+AD-POOL-ERGAENZUNG fuer Produktfunde Zeile 8 (LungClear/Respira): EasyBreath
+(azeluna.com) ist dasselbe Produkt, liefert den fehlenden DE-Funnel plus 7
+Bild-Ads. Details siehe Sheet-Eintrag.
+- Funnel DE: https://www.azeluna.com/easybreath/article (Advertorial, 200),
+  https://www.azeluna.com/easybreath/salespage (200)
+- Ads, alle per get_ad bestaetigt, AT/DE, Start Dezember 2025, inaktiv:
+  019bbd77-fc05 (33.728), 019bbd77-9242 (23.967, nur AT), 019bbce7-c64c-7560
+  (22.239), 019bbd77-fb34 (15.935), 019bbd77-9240 (15.294), 019bbce7-5e16
+  (12.435), 019bbce7-c64c-75ee (12.278)

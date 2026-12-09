@@ -5888,3 +5888,50 @@ SE Selvora, beide Nachmessen 16.12.2026. Funnelish-Tag fuer
 selvoralux.com erneut abfragen am 16.12. und 30.12.2026. Page Selvora
 testet laufend neue Produkte (60 auf 135 auf 87 aktive Ads innerhalb
 von 2 Wochen), Nachmessen per `pageId`-Abfrage am 16.12.2026.
+
+### Welle 95 (09.12.2026): Jungpage-Sweep v2 mit Seitenquelltext-Methode
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**. `pageCreated`-Filter
+der letzten 2-4 Wochen OHNE technology-Filter, dann Seitenquelltext
+jedes interessanten Treffers per curl auf "funnelish" geprueft (Methode
+aus Welle 94).
+
+**Methodenbewertung, Teil 1:** 26 Landingpages geprueft, 3 davon echtes
+Funnelish (rootregrowth.com/Avelu-Kinder-Gummies/luvra.it.com), aber
+alle drei scheiterten an Brand, Reach oder gesperrter Nische (Potenz).
+Trefferquote 11,5%, Methode funktioniert, aber Jungpage-Ansatz bleibt
+strukturell schwach (junge Betreiber laufen zu ~90% auf reinem Shopify,
+nicht Funnelish; Avelu schaltete alle Ads binnen 10 Tagen ab).
+
+**Methodenbewertung, Teil 2 und WICHTIGE PRAEZISIERUNG zu Welle 94:**
+20 Domains geprueft, 0 echtes Funnelish. rootregrowth.com/try-forge.com
+zeigte nur ein Funnelish-Favicon (images.funnelish.com) und einen
+Entwurfs-Kommentar im HTML, lief aber tatsaechlich auf reinem Shopify
+(Headless-Theme). **Ein blosses Funnelish-Favicon allein ist KEIN
+Funnelish-Beleg, es braucht mehrere echte Spuren wie bei der Kalibrierung
+(derma.elitary.net/LISTICLE_1: 127 Treffer, shopify nur 2).** Zusaetzlich:
+die selvoralux.com-Pfade aus Welle 94 (bis zu 59 Funnelish-Treffer)
+liessen sich am 09.12. auf denselben Pfaden NICHT mehr reproduzieren
+(funnelish 0, shopify 187) -- moeglicherweise haeufiger technischer
+Wechsel oder A/B-Test der Seiten-Engine, noch ungeklaert.
+
+**Datenbefund:** `page.createdAt` ist bei Instagram-only-Pages
+unzuverlaessig, Pages mit Ads seit 2024/2025 zeigen ein Anlagedatum im
+Dezember 2026 (picoline.store, frantisekjungvirt u.a.). Das verschmutzt
+jeden pageCreated-Sweep.
+
+**Empfehlung:** Jungpage-Sweep v2 nicht als Hauptmethode, nur gezielt in
+Maerkten mit Funnelish-Bestand (DE/NL/BE/SE/DK/FR) und mit mehrfacher
+Quelltext-Verifikation (nicht nur Favicon). Ostmaerkte PT/PL/EL/RO/CZ/HU
+aus dieser Methode ausnehmen (bestaetigt erneut 0 Funnelish-Bestand).
+
+**Ausgeschlossen als gesperrte Nische:** luvra.it.com/maxorien,
+testorush.eu/trytestorush.com, nord-vig.co (alle Potenz/Testosteron).
+Als Brand/Dachmarke: FORGEHAIR/try-forge.com (190 SKUs), vitalea.it
+OrmoSana™, earsy.co Earsy™ Lift.
+
+**Watchlist:** getavelu.de (Avelu, Kinder-Wachstums-Gummies, bei
+Neustart mit 3+ Bild-Ads Kandidat, Nische heikel wegen Kinder,
+Nachmessen 16./30.12.2026), earsy.co (nur falls Abschnitt-13-Lesart
+sich aendert), erneuter Sweep nur DE/NL/BE/SE/DK/FR am 30.12.2026.

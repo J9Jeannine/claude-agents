@@ -1934,3 +1934,22 @@ orthotal.com/Orthocintura (Ischias, nur Video, 793.596, Start 05.12.2025,
 Page "Beschwerdelos" 7.197 Likes), fioreluxe.com/Elycura (Sehkraft, Bild,
 657.732, aber Start 07.2025, vor dem Fenster), ortolex.com (dco, 1.134.508,
 Start 09.2025 vor dem Fenster, Page 16.063 Likes, Brand-Verdacht).
+
+# ES-Saison-Vertiefung zenicx/norgeroots/recomendacionesdeana, 09.12.2026: 0 Kandidaten
+
+recomendacionesdeana.com ist NXDOMAIN. norgeroots.com ist bis auf /NicoZen
+komplett tot (einheitliche 404-Seite, 96.749 Byte). zenicx.com/lidlyft/adv und
+zenicx.com/HerbaflexNL/adv1 leben noch. zenicx.com/products.json gibt eine
+Bot-Challenge (403).
+
+**Grenzfall LidLyft** (Creme gegen haengende Augenlider, zenicx.com/lidlyft/adv,
+ES): nur 2 Bild-Ads ueber 10k im Fenster (29.690 und 21.641, Start 07.12.2025),
+unter dem Minimum von 3. Dauerlaeufer-Verdacht: Advertorial trägt ein Datum
+04.08.2025 und einen deutschen Template-Rest im Titel, vermutlich gab es eine
+fruehere DE-Fassung. Noch nicht per get_ad bestaetigt (Lesegrenze erreicht).
+Fuer einen Folgelauf: link contains lidlyft ohne Datumsgrenze, um Dauerlaeufer
+und dritte Ad zu pruefen.
+
+**Lead fuer einen kuenftigen NL-Sucher:** im zenicx-NL-Bestand liegen
+ungeprüfte Saison-Bild-Pools: Pulmovita (29.132), Breathease (29.172),
+zenic-patches (19.464). Noch nicht einzeln auf Dedupe/Fenster geprueft.

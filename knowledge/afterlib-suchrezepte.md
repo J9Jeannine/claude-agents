@@ -6204,3 +6204,55 @@ weiteren Venen-Dropshipping-Kandidaten ueber 10k.
 Fazit: die Venen-Produktfamilie ist aktuell komplett inaktiv und liegt
 ausserhalb aller drei Fenster. VeinHeal/Ventixa sind bereits bekannte
 J9-Dupes, keine neuen Kandidaten.
+
+### Welle 103 (09.12.2026): Schwangerschafts-/Postpartum-Pflege EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Keine
+Ueberschneidung mit der allgemeinen Dehnungsstreifen/Narben-Subnische
+(Welle 73) ausser bereits bekannten Treffern (qartel/NO, Ambra d'Oliva/
+Dott.ssa-Netz IT).
+
+Die Nische ist EU-weit stark nachgefragt (mehrere Ads zwischen 200k und
+2,6 Mio. euReach), aber **fast ausschliesslich Eigenmarken auf Shopify**
+mit gemeinsamer Copy-Vorlage, kein einziger Funnelish-Funnel in 20
+Maerkten. Zentrale Produktfamilie: Diastase-/Postpartum-Kompressions-
+Slip nach dem Bengkung-Prinzip, laeuft parallel unter Donnea Milano
+(IT, 549.124), Velyforme (ES, 330.270), ShapeLab/try-shapelab (EN,
+211.412 bzw. 194k), velt-ro.com (FR/BE/CH, 209.431), soheve.com/
+doucelya.com/ovaniaco.com (424k/181k/455k, alle Video) und isella.se
+(FI, Video). Alle per curl gegen Funnelish/Shopify geprueft (0
+Funnelish-Treffer, 194 bis 430 Shopify-Treffer je Domain), also
+zweifelsfrei Shopify statt Funnelish (Kriterium 6b).
+
+Inkontinenz nach der Schwangerschaft laeuft vereinzelt als Funnelish-
+Advertorial (stilso.com/urafree DK, zynvora, velvata, freudecare/
+pelviflex, GB/IE-Beckenboden-Familie pelvitone/pelvidex/femelsa), aber
+aktuell entweder unter 10k (stilso: 6.229 euReach) oder inaktiv seit
+Sept. 2026.
+
+**Nebenfund mit Relevanz fuer eine spaetere Welle:** OrmoSana
+(vitalea.it, Persona-Seite "Dr.ssa Martina De Luca - Ginecologa",
+2.600.493 euReach, Start 12.12.2025, inaktiv seit 03.12.2026, also
+noch im B2-Zeitraum von max. 2 Wochen). Thema ist Wechseljahre/
+Abnehmen, nicht Schwangerschaft, der Treffer kam nur ueber das Wort
+"incinta". Persona-Muster passt zum Dott.ssa-Netz (Welle 72), laeuft
+aber auf Shopify. Pruefen bei einer Wechseljahre-Vertiefung (Bezug zu
+Welle 86), nicht hier gewertet.
+
+**Keyword-Warnungen (neu):** HU "strip" matcht englische Ads, IT
+"incinta" matcht Menopause-Ads, ES "suelo pélvico" matcht Vibrator-Ads.
+Treffsichere Begriffe ohne Rauschen: "Kaiserschnitt"/"keizersnede"/
+"césarienne"/"diastase"/"c-section". "Geburt", "Mama" und "gravid"
+ziehen nur Brand-Rauschen.
+
+**Watchlist:** stilso.com/urafree (DK) und freudecare/pelviflex:
+Nachmessen 23.12.2026. IT/ES allgemein: Nachmessen 23.12.2026.
+Diastase-Slip-Familie (velt-ro, Donnea, Velyforme, ShapeLab, Formslip-
+Trio): Nachmessen 30.12.2026, ob ein Funnelish-Klon auftaucht
+(Tag-Verzoegerung Welle 87). Ostmaerkte PL/EL/RO/CZ/HU: nicht vor
+09.01.2027.
+
+Fazit: Schwangerschafts-/Postpartum-Pflege ist EU-weit aktuell eine
+reine Shopify-Eigenmarken-Nische ohne Funnelish-Dropshipping-Funnel
+ueber 10.000 euReach.

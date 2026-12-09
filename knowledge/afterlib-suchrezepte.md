@@ -3383,3 +3383,27 @@ also kein Dauerlaeufer), aber alle 4 Betreiberdomains heute 404/502/
 Parkseite. Kein lebender Funnel, daher kein Kandidat trotz erfuelltem
 Fenster. Bereits Dedupe-Verdacht gegen B12/vitanerv (Success Sheet Z.81/90,
 Funnel Sheet FI Z.91) ohnehin vorhanden.
+
+**Pruefung KneeNetic/SpineBuzz (09.12.2026): beide NEIN, kein Funnelish.**
+techfibrr.com gehoert zu Agile Tech, UAB (Vilnius), rund 150 Artikel mit
+eigenen TM-Namen, Advertorials als statische Bunny-CDN-Seiten auf
+get<produkt>.com, Checkout Next.js, KEIN Funnelish, KEIN Shopify (get_ad,
+get_page und Quelltext aller Seiten geprueft, products.json 404). Nach
+Abschnitt 6b ist ein Kandidat ohne Funnelish ein Nein, auch wenn Tag und
+Seite sich hier einig sind (die UNKLAR-Ausnahme aus Abschnitt 13 gilt nur
+bei Widerspruch zwischen Tag und Seite). KneeNetic war sonst der staerkste
+Fund der Welle (keine Brand, 8 Bild-Ads ueber 10k, Page waechst), scheitert
+aber klar an 6b. SpineBuzz zusaetzlich: nur 3 Ads ohne Puffer, Reach seit
+Wochen tot. Dedupe: KneeNetic-Produktart laeuft bereits als KnieSteun™
+(Funnel Sheet NLBE Zeile 160, orthotal.com, anderes Design).
+
+**Offene Methodikfrage fuer Jeannine (keine Blockade, nur Vormerkung):**
+Der Pruefer wirft erneut die Frage aus Abschnitt 13 auf, ob 6b den
+Technologie-Stack des Competitors meint oder nur die Nachbaubarkeit auf
+Funnelish (Abschnitt 13 selbst sagt, der Sinn von 6b sei Nachbaubarkeit).
+Bei techfibrr.com waeren beide Lesarten gegensaetzlich moeglich, hier aber
+nicht blockierend, weil Tag und Seite sich einig sind (NEIN bleibt nach
+aktueller Regel bestehen). Nur falls Jeannine 6b kuenftig als
+Nachbaubarkeits-Test statt Tech-Stack-Test lesen will, wuerden Netzwerke
+wie techfibrr.com (viele TM-Namen, kein Funnelish/Shopify, aber textbasiertes
+Advertorial) zu Kandidaten.

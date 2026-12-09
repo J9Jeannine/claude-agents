@@ -160,3 +160,5 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | VitalCabello Haaroel Haarausfall | articulo.cojiline.com | ES | NEIN, nur 2 Ads ueber 10k, ausserhalb Fenster, Shop 402 "Tienda no disponible" |
 | supporx.com Hallux-Korrektor | supporx.com | ES/FR | NEIN, Dauerlaeufer seit 03.09.2025 (FR), Page nach Shop benannt (Brand-Verdacht) |
 | offer.ouramend.com Podoflex/Schnarchen | offer.ouramend.com | ES | NEIN, Page ueber 10k Likes (Brand-Verdacht), Podoflex fast nur Video seit 26.09.2025 |
+| KneeNetic Kompressions-Kniebandage | getkneenetic.com, techfibrr.com | FI, DK, NL/BE, FR/BE | NEIN, kein Funnelish (Tag und Seite stimmen ueberein), zusaetzlich Dedupe-Hinweis KnieSteun (Funnel Sheet NLBE Z.160) |
+| SpineBuzz Vibrations-Haltungstrainer | getspinebuzz.com, techfibrr.com | FI, SE | NEIN, kein Funnelish, nur 3 Ads ohne Puffer, Reach seit Wochen tot (+0 in 7 Tagen) |

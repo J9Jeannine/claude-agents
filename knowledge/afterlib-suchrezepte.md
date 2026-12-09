@@ -4951,3 +4951,34 @@ erschoepft. Offene Leads fuer kuenftige Wellen: Netzwerk-Mining der Welle-
 molivena), kayafeel.com/ClairVue-Dedupe-Verdacht nachpruefen, oder eine neue
 Suchmethode (z.B. weitere Page-Gegenproben wie Welle 59, diesmal mit anderem
 Sortierkriterium).
+
+### Welle 66 (09.12.2026): Netzwerk-Mining der Welle-64/65-Leads
+
+Vier offene Leads einzeln nachgeprueft, alle vier ohne neuen Kandidaten:
+
+1. **Page-Fabrik 24.10.2025 ~10:34 Uhr gehoert zum orviene-Netz.** Insgesamt
+   mindestens 34 Pages in 31 Sekunden angelegt (NL/BE, SE, DE/AT, DK, NO).
+   Noel Briggs (Cervaris-DK) und Karen Bell (Proveris-DK) aus dem orviene-Netz
+   sind in dieser Gruppe. Nur 4 der 34 Pages haben noch aktive Ads, alle
+   bekannt (Cervaris-Dedupe, Proveris und Noctiva unter 10k). Offener Lead
+   fuer naechste Welle: Page "Gut Wellness Report" (836688216196176, 42
+   aktive Unique Ads, 10.220 euReach, selber Anlagetag aber nicht dieselbe
+   Minute).
+2. **faera.it ist eine Dachmarke "Faera"**, Markenname direkt in der Copy
+   quer ueber Inkontinenz-, Haarausfall- und Pigmentflecken-Linien.
+   Endgueltig NEIN, siehe gezeigt.md.
+3. **/lan-Pfad-Netz (orviana/velonaya/molivena):** gemeinsamer Betreiber
+   teilweise belegt (Page-Fabrik-Signatur 09.07.2025 00:48 Uhr bei molivena
+   und orviana). Erlaubte Nischen (Haemorrhoiden, Pigmentflecken, Ischias)
+   alle inaktiv seit 10.09.2026 mit zu wenig Bild-Ads oder tot. Rest des
+   Netzes sitzt in gesperrten Nischen (Blutzucker, Potenz, Tinnitus). Netz
+   erschoepft.
+4. **kayafeel.com/ClairVue ist Dedupe zu ClearLenz (levenoras.com,
+   Produktfunde Z.3), NICHT zu VisionPro Q/clevyva wie in Welle 65
+   vermutet.** ClairVue ist eine selbstanpassende Brille, keine Sehkraft-
+   Supplement-Verwechslung. Hypothese aus Welle 65 damit korrigiert. 5
+   Bild-Ads der Domain (nicht per get_ad bestaetigt) als moeglicher Zusatz
+   fuer den ClearLenz-Ad-Pool vermerkt, falls spaeter gebraucht.
+
+Fazit: alle vier Wiedervorlage-Leads aus Welle 64/65 sind jetzt abschliessend
+geklaert. Einziger neuer offener Faden ist die Page "Gut Wellness Report".

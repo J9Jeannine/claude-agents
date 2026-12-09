@@ -7208,3 +7208,58 @@ SoreFix bleibt reiner Nachfrage-Beleg (kein Kandidat, nur Hinweis auf
 moegliche Marktluecke). Naechste Pruefung nicht vor Februar 2027
 (Fruehjahrs-Saison fuer Lippenherpes, Sonne), nicht nach dem sonst
 ueblichen Januar-Muster.
+
+### Welle 133 (09.12.2026): Doppelkinn/Halsstraffung-Geraete EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Ueberschneidung mit Welle 88 (Mikrostrom-Gesichtsgeraete)
+beachtet, kein doppelter Treffer gezaehlt.
+
+**Kernbefund:** Die Nische ist EU-weit komplett ohne lebenden Funnelish-
+Bestand. Die letzten Funnelish-Laeufer (RF-Geraete ueber lifetrendingdaily.com
+u.a., Olavita Neck Lift, robertolabs.com Roberto LED+Mikrostrom) endeten alle
+am 10.09.2026. Die Nachfrage selbst ist hoch, laeuft aber ausschliesslich ueber
+etablierte Dachmarken auf Shopify, nicht ueber Dropshipping-Advertorials:
+Masderm (ES, 7,1 Mio. Reach), Lico Cosmetics Neck Slim Cream (ES, 1,63 Mio.),
+Nature's Finest "Hormone Fat Reset" (IT/ES/DE/SE), Chinology Kinnmaske
+(248 aktive Unique Ads EU-weit), Akika V-line (IT), Soluna EMS-Halsgeraet,
+Aera/Rituéa Drainage-Tools (FR), INIA Mikrostrom (ES).
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** DE von einer Supplement-Brand besetzt
+(essentialbeautydeals.de "Harmony Balance", Hormon-Kapseln, Page
+Essential.beauty, 3.048 Likes/15.921 IG, seit 2021, "150.000+ zufriedene
+Kundinnen"; frische Bild-Ads inaktiv, nur ein Video mit 280.078 Reach aktiv
+seit 23.11.2026). AT ohne eigenen Funnelish-Bestand (nur derselbe DE-Funnel).
+CH nur ein Video (mynuvira.ch/liftiva, euReach null, inaktiv seit 10.10.2026).
+NL/BE/FR ohne aktuellen Funnelish-Treffer zur Nische, nur Fremdnischen
+(Nackenschmerz, Ohrenschmalz, Hautanhaengsel, Armhaut-Straffung).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** in 9 von 11 Maerkten
+war der einzige Treffer im aktiven Fenster eine fremde Anti-Aging-Ad
+(skincu.com) ohne activeDuplicates. IT/PT/PL nur Keyword-Fehltreffer von
+Brands (Koprez, GroundingWell, ReliveX). RO weiterhin unmessbar (AfterLib
+nimmt seit 08/2026 keine neuen RO-Ads an, Welle 25). PL/EL/CZ/HU bestaetigen
+erneut keinen eigensprachigen Funnelish-Bestand (Linie Welle 24/25
+fortgesetzt). Eine EU-weite Nachfrage-Gegenprobe ohne Funnelish-Filter (als
+reine Marktmessung, nicht als Kandidatensuche) zeigte die oben genannten
+Dachmarken.
+
+**Watchlist:** essentialbeautydeals.de "Harmony Balance" (DE/AT) nur als
+Beobachtungspunkt, falls dort je eine Bild-Ad aktiv wird: aktuell reine
+Video-Nische, Brand-Verdacht (eigene Kundenzahl-Behauptung, seit 2021), daher
+kein Kandidat.
+
+**Keyword-Fallen:**
+- "Kinn"/"kin"/"menton" ziehen Gesichtshaarentfernung.
+- "mâchoire" (FR), "mentón"/"mandíbula" (ES), "mento" (IT) ziehen
+  Zahnprothesen-Funnel bzw. generische Fremdtreffer.
+- "Kieferlinie" zieht Kinnpickel/Hormon-Themen.
+- "cou"/"Hals"/"neck" ziehen Nackenschmerz- und Schnarch-Geraete.
+- "hakan"/"hagen"/"haka" (SE/DK) ziehen Haarentfernung am Kinn.
+- "slap hud … hals" (DK/SE) zieht die Koerperoel-Familie Liftara/OceAura
+  (schon in Welle 71 dedupliziert).
+- "papada" (ES) zieht Hormon-Supplements.
+- "Liftiva" ist ein von mehreren fremden Betreibern parallel genutzter Name
+  (Serum, BH, Creme, Hundebedarf), kein Hinweis auf ein echtes Produkt.
+
+Naechste Pruefung dieser Nische nicht vor Januar 2027.

@@ -146,3 +146,5 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Bellavren Bienengift-Falten-Serum | caelawellness.com/sophie-wellness.com, luminor-beauty.com, femilins-uk.com | SE, FI, GB/US | nein, Dedupe = HuidVast (Funnel Sheet NLBE Z.155), Ad-Bild zeigt echte Marke "bedrop BEAUTY" |
 | FreshHush Intim-Juckreiz/Brennen | elara-essence.com, spreach.de, zoharit-shop.com, luminlife.nl, zynvora-shop.com | DE, FR, SE, NL/BE | NEIN, alle Funnel tot/404, keine Ad seit 10.09.2026 aktiv, keine Ad nennt Pilz |
 | DentuLock Prothesenhaftstreifen thermoplastisch | xn--glna-1ra.com/Glüna, norgeroots.com, zenicx.com | DE, AT, NL/BE, ES | NEIN, Dedupe = Microvia/Oralhoe/Protara (Produktfunde Z.18), Bestell-Links alle 404 |
+| ZehenFit (hebratis.com, Hallux-Korrektor) | hebratis.com | DE/AT | NEIN, toter Funnel (404), 4 andere Betreiber ohne Ersatz geprueft |
+| KurvenLift (hebratis.com, Anti-Cellulite-Leggings) | hebratis.com | DE/AT | NEIN, toter Funnel (404), kein Ersatz, offene Frage Mode-ohne-Painpoint |

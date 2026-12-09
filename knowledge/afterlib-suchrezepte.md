@@ -2137,3 +2137,36 @@ Zwei englische Bild-Ads mit Saisonstart ohne lokalen Funnel fuer diese vier
 Maerkte, als Hinweis fuer einen EN/EU-Lauf: trysoleva.co (Fusschmerz, 17.752,
 Start 13.11.2025) und wellnessnest.co (Energie Ü40, 34.319, Start 27.12.2025).
 Nicht per get_ad nachgeprueft, nicht deduplizert.
+
+# hebratis.com/norgeroots.com/lismontano.com-Netzwerk-Mining, 09.12.2026: 0 Kandidaten fuer die Tabelle
+
+Alle drei Betreibernetzwerke (Titeltest Abschnitt 28 bestaetigt: keine Dachmarke)
+durchsucht fuer Bedingung 1 bis 3. Kein Produkt erfuellt gleichzeitig Fenster,
+Bild-Ads ueber 10k, lebender Funnel und Dedupe-Freiheit.
+
+Zwei Grenzfaelle mit starken Bild-Ads im Saisonfenster, aber totem Funnel und
+ohne gefundenen Ersatz-Funnel bei anderen Betreibern, deshalb NEIN:
+- ZehenFit (hebratis, Hallux-Korrektor, 6 Bild-Ads bis 130.579, Start
+  16.12.2025). hebratis.com/zehenfit/adv ist 404, Produktseite lebt aber ohne
+  Advertorial. 4 andere Hallux-Betreiber geprueft (doktoreins/orthotal/
+  podoback/bergxperten), keiner liefert einen lebenden Funnel im Fenster.
+- KurvenLift (hebratis, Anti-Cellulite-Leggings, 4 Bild-Ads bis 200.983, Start
+  12.12.2025). Gleiches 404-Muster. Markt ist fast nur direkter Shopify-Sale
+  ohne Advertorial, kein Ersatz gefunden. Offene Frage: faellt das unter
+  "Mode ohne Painpoint" und damit aus den Kriterien, siehe j9-produkt-
+  kriterien.md.
+
+Tote-Funnel-Signatur bei hebratis/norgeroots: 404 mit 96.749 Byte (www) oder
+270.293 Byte (ohne www), waehrend die Shopify-Produktseite /products/<handle>
+derselben Domain weiter 200 liefert. Gleiche Abschaltwelle lastSeen 07.09.2026
+bei allen drei hebratis-Pages (Lebensharmonie, Active Wellness, NaturaFlow).
+
+lismontano.com: nur "STORE 3" und VeloriaVibe, keine Ad ueber 10k, Katalog kann
+kuenftig uebersprungen werden. norgeroots.com: 12 SKUs, bis auf Einzelfaelle
+tot, NicoZen/Tinniora/HerbaFlex/GlucoEase/Nicora/LungClear bereits bekannt oder
+gesperrt.
+
+Hypothese, noch nicht per get_ad/Dedupe bestaetigt: VitaGuard-Bild-Ads auf
+hebratis (245.470 aktiv, 77.328, 10.734) koennten Ad-Pool-Material fuer
+Vatyla oder fuer UrinaFix (Produktfunde Z.12) sein, beides Harninkontinenz-
+Cremes. Vor Eintrag pruefen.

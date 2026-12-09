@@ -6932,3 +6932,22 @@ unter die Diabetes-Sperre oder liegen ausserhalb des Fensters.
 ES-Treffer mit lastSeen 21 Tage sind fast nur Lateinamerika (MX/CO,
 euReach null). Naechste Welle dieser Nische nicht vor Januar 2027,
 HeatGlove-Nachmessung bleibt beim bestehenden Termin 15.12.2026.
+
+**Ads-Nachsuche Cervaris/NiskaVire (09.12.2026), Jeannines Wunsch nach
+10 Ads insgesamt, Ergebnis negativ.** Auftrag: 4 weitere Ads (Ad7-Ad10)
+ueber 10.000 euReach finden, zusaetzlich zu den bereits im Sheet
+stehenden Ad1-Ad6 (Zeile 4). 9 Suchwege ausgeschoepft: Page-Historie
+(Confort Fibromyalgie France/Auvane), Domain-Varianten, Copy-Klon-Suche,
+Painpoint-Keywords mehrsprachig (DE/FR/NL/DK/FI), Rotlicht/Schaedelbasis-
+spezifische Begriffe, Page-Namen-Suche. Jede Suche hasMore false. Es
+existieren aktuell nur die bereits bekannten 6 Ads ueber 10.000 euReach
+fuer dieses Produkt in AfterLib, keine weiteren, nichts nachgebaut (Regel
+2). Copy-Klone fuer kuenftiges Dedupe notiert: flu-via.com, de.flu-via.com,
+fluvora.de, vitalae-health.com, fasciane.com, evoraly.co (Fibromyalgie-
+Klone), gezondpunt.nl/auv365 (Auvane-Klon). Page Confort Fibromyalgie
+France ist eine umgewidmete Page (lief vorher unrelated elvamode.nl
+Fashion-Ads), kein Brand. Zwei wachsende Ads unter 10k (2.413 Reach,
+Start 23.11., und niedriger) koennten die Schwelle bei Nachmessung
+reissen, Nachmessung 23.12.2026. Unbestaetigte Zusatzidee, noch nicht
+verifiziert: dasselbe Geraet laeuft auch als Balveris mit Tinnitus-Angle
+ueber elenoura.com, dort bisher keine Ads ueber 10k gefunden.

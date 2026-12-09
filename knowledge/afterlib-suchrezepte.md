@@ -5335,3 +5335,60 @@ Serum-Advertorials sind selten, alt oder unter 10k:
 Sechs Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
 Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss, Wimpern/Brauen),
 alle erschoepft fuer die aktuellen Fenster.
+
+### Welle 78 (09.12.2026): Netzwerk-Mining von vier offenen Spuren, 0 Kandidaten
+
+GumEase-Netz, allurenia/ceravix-Fingerabdruck-Hypothese, Polymira/
+Dentivra-Hypothese und hellointima/livunea-Reveling-Klon aus Welle 76/77
+erneut geprueft. Keine der vier Spuren hat eine aktive Bild-Ad ueber
+10.000 euReach mit lebendem Funnel.
+
+**Korrektur einer frueheren Hypothese, wichtig fuer alle kuenftigen
+Laeufe:** Der "96.749-Byte-404-Fingerabdruck" (zuletzt in Welle 76,
+SleepPulse-Grenzfall, hildas-waren.de u.a.) ist **kein Netzwerk-Merkmal**,
+sondern die generische Funnelish-Standard-404-Seite. Welle 78 hat
+MD5-Gleichheit (`eb0bcadcf1b19e390c86f0f46970c280`) ueber sieben Domains
+aus fuenf verschiedenen, unabhaengigen Netzwerken gemessen (allurenia,
+hildas-waren, eudala, kayafeel, prodigyberlin, spreach). Dasselbe gilt
+fuer die 180.262-Byte-Parkseite der Domainwurzel. **Jede fruehere und
+kuenftige Dedupe-/Netzwerk-Zuordnung, die sich allein auf diese Byte-
+Groesse stuetzt, ist nicht belegt** und braucht einen anderen Beleg
+(gleiche Page, gleiche Copy, gleiches SKU-Set).
+
+**Spur 1, GumEase:** netzwerkweit seit 10./11.09.2026 still, aelteste Ad
+07.01.2025, Bild-Ads vor November 2025. Mehrere unabhaengige Betreiber
+(bewegungsmeister.de, kayafeel.com, curavel.dk, vita-trends.com,
+prodigyberlin.de, spreach.de, viveluxe.fr), keine gemeinsame Page
+gefunden. Dedupe: Zahnfleisch-Nische schon mehrfach belegt (NLBE Z.16
+gumprotect, Z.183 Dentavie, Research-Team Z.314 GumRestore).
+
+**Spur 2, allurenia/ceravix:** Fingerabdruck-Hypothese widerlegt (siehe
+oben). allurenia.com bleibt trotzdem NEIN (Teil des prodigyberlin/mira-
+andersson-Netzes, alle Ads inaktiv seit 05.08.2026). ceravix.com/Polymira
+lebt (200), aber keine Bild-Ad ueber 1.784, nur Videos ueber 10k.
+
+**Spur 3, Polymira = Dentivra: bestaetigt dasselbe Produkt**
+(Prothesen-Unterfuetterung, Copy wortgleich IT/FI/NL uebersetzt, dritter
+Betreiber beter-leven.com dazugefunden). Research-Team Z.303 bereits
+"No". Gehoert zur Microvia/DentuLock/Protara-Dedupe-Familie (Produktfunde
+Z.18). Endgueltig als Dedupe fuehren, nicht mehr als Lead melden.
+
+**Spur 4, hellointima/livunea: hellointima.com ist Front der Marke
+Nuvaskin** (nuvaskin.co, Shopify-Produktseite, "2x Victoires de la
+Beauté", Trustpilot 3000+ Bewertungen). Endgueltig NEIN. livunea.com/
+blushe weiterhin nur 3 Videos unter 100 Reach, Test nach einem Tag
+gestoppt, von der Watchlist streichen.
+
+**Nebenbefund:** prodigyberlin.de (PureBreathe/SnoreFree) war zwischen
+26.11. und 07.12.2026 kurz wieder aktiv (staerkste Bild-Ad nur 3.627),
+am 09.12.2026 wieder bei 0 aktiven Ads. Das Netz schaltet in Wellen,
+nicht endgueltig ab. Bei kuenftigen Checks dieses Netzes immer das
+aktuelle Tagesdatum pruefen, nicht den letzten dokumentierten Stand
+uebernehmen.
+
+**livunea.com/volumizer, Nebenfund ohne Meldung:** neue Ad-Welle seit
+26.11.2026 bewirbt eine Volumen-Buerste (Dedupe Silkara/FrizzVrij,
+Funnel Sheet NLBE Z.143), aber der verlinkte Funnel zeigt weiterhin das
+alte Nagelpilz-Advertorial (gesperrte Nische). Ad und Funnel passen
+nicht zusammen, nur 1 Bild-Ad ueber 10k (25.683). Nur als moeglicher
+Ad-Pool fuer FrizzVrij interessant, kein neues Produkt.

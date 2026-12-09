@@ -2385,3 +2385,26 @@ Technischer Hinweis: link contains matcht ganze Pfad-Tokens, "vitalring"
 trifft "vitalring12" nicht, Domain-Filter und Token-Varianten getrennt setzen.
 
 DE/AT/CH ist damit fuer alle drei Bedingungen erschoepft (Stand 09.12.2026).
+
+# stilso.com korrigiert und P6-Zaehlfehler, 09.12.2026 (Pruefer Silkara)
+
+stilso.com (ohne www, mit www 406) hat **452 SKUs** (zwei products.json-Seiten
+zu je 250), nicht 250+ mit Limit. Vendoren StilSø 285 und Stilso 160. 0 von
+452 Titeln enthalten den Shopnamen, 329 tragen einen eigenen TM-Namen. Kein
+Abo (requires_selling_plan bei 0 SKUs), keine "Om os"-Seite. Nach Abschnitt 28
+ist das ein Betreibernetzwerk bzw. Gemischtwarenshop, keine Dachmarke. Der
+Hinweis "stilso/alvenyra nur als Quelle fuer Angles nutzen, nicht als
+Produktzeile" (aeltere Rezept-Notiz) gilt NUR fuer alvenyra.com (eigene
+Alvenyra-Hauslinie), nicht fuer stilso.com.
+
+P6-Zaehlfehler: `grep -oic` zaehlt Zeilen, nicht Treffer, das verzerrt das
+Ergebnis. Richtig ist `grep -oi … | wc -l`. Ausserdem muessen Shopify-Treffer,
+die nur `cdn.shopify.com`-Bild-URLs sind, getrennt von echten Shopify-
+Plattform-Treffern ausgewiesen werden: ein Funnel kann Shopify nur als
+Bildhoster nutzen und trotzdem vollstaendig auf Funnelish laufen (gleiches
+Muster wie in den NL/BE-Rezepten).
+
+Dedupe-Lehre: Sheets nicht nur nach dem gefundenen TM-Namen durchsuchen,
+sondern nach dem Produkttyp/Advertorial-Geruest, weil der urspruengliche
+Competitor-Name (z.B. "QuickStyle") mit unserem eigenen lokalisierten Namen
+(FrizzVrij) nichts gemein hat.

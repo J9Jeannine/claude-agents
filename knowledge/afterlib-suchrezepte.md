@@ -8063,3 +8063,60 @@ Bestand, aber keinen einzigen Zahn-Funnel darin.
 Empfehlung: diese Nische wie Welle 92 (Zahnaufhellungs-Geraete) als "ueber
 Funnelish nicht erneut suchen" fuehren. Naechster Blick fruehestens Januar
 2027, nur bei einem konkreten DE/FR/NL-Nebenfund.
+
+### Welle 149 (09.12.2026): Maennlicher Haarausfall/Glatzenbildung EU-weit, 0 Kandidaten
+
+Erstmals gezielt nach dem maennlichen Angle gesucht (Abgrenzung zu Welle 75,
+die ueberwiegend weiblich gepraegte Funnel fand), mit Dedupe gegen Welle 75
+und Welle 52 (AlphaInfuse/hairlossproductreview/Zephta/Trybello bereits dort
+als Brand bekannt).
+
+**Kernbefund:** Maennlicher Haarausfall laeuft EU-weit praktisch nur ueber
+Brands (AlphaInfuse, Depura/IT, Zephta, Trybello) oder als Dauerlaeufer
+(haarausfallhilfe.com seit 2023). Ein frischer Dropshipping-Funnel mit
+Maenner-Angle und Bild-Ads im Fenster existiert in keinem der 11 Maerkte.
+IT hat den staerksten lokalen Bestand (Depura, Folixan), aber Depura ist
+bereits als Brand/NEIN bekannt und Folixan liegt ausserhalb aller drei
+Fenster.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer. Staerkster Grenzfall
+tipps.haarausfallhilfe.com (Procapil-Set), 3 Ads im B3-Fenster (10.11.2025),
+aber aelteste Ad bereits von 2023 (Dauerlaeufer-Frage offen fuer Jeannine),
+seit 11.09.2026 komplett inaktiv. Gesundheits Kompass/Welza-Netzwerk
+(trywelza.de, degezondheidgids.nl, Maenner-Angle "Geheimratsecken") Brand-
+Signal (9.336 bis 36.789 Likes), ueberwiegend Video.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer.
+AlphaInfuse (EU-weit englisch) klares Brand-Signal (49.039 Likes, 185 aktive
+Ads, 247.344 Visits/Monat), staerkste Ads ausserhalb aller drei Fenster.
+PT/PL/EL/RO/CZ/HU bestaetigen 0 Haar-Bestand, sowohl per Sprache als auch
+per Land doppelt gemessen.
+
+**Watchlist:**
+- tipps.haarausfallhilfe.com: offene Frage fuer Jeannine, ob ein Saisonstart
+  Nov 2025 fuer B3 zaehlt, obwohl derselbe Funnel schon seit 2023 laeuft.
+  Funnel aktuell inaktiv seit 11.09.2026.
+- Folixan (silvialocatelli.com, chiaraliguori.com, IT): Maenner-Glatzen-
+  Angle mit Vorher/Nachher, bisher ausserhalb des Fensters. Beobachten bei
+  neuen Bild-Ads.
+- mynuvira.ch/hairboost-adv, swiss-biolabs.com: DHT-Blocker Maenner-Angle,
+  bisher nur Video/nur CH (euReach null). Beobachten auf EU-Ableger.
+- liveheaven.se ReGrowth, mirano.se Scaluna: einzige maennliche SE-Funnel,
+  nur Video, inaktiv.
+
+**Keyword-Fallen:**
+- "Haarwuchs"/"haargroei"/"repousse" ziehen Damenbart-/Enthaarungs-Funnel.
+- "Kopfhaut" zieht Schuppen-/Pilz-Funnel (Welle 135).
+- "haaruitval"/"hiustenlähtö" ziehen Schilddruesen-Funnel (ThyroHerb/
+  ThyroWell).
+- "man"/"hij" ziehen Prothesen- und Intimrasur-Funnel.
+- FR "cheveux" ist zu breit, trifft Kollagen, Foehn-Vergleiche und Potenz
+  (gesperrte Nische).
+- SE "flint"/"vikar"/"keps" und DA "vige"/"kasket" ziehen fremde Nischen
+  (Potenz, Ozempic-Ersatz, Inkontinenz).
+- ES "entradas"/"caída del cabello" ziehen LatAm-Shops und Duschfilter.
+- IT "Turchia"/"trapianto" liefern fast nur Depura (Brand).
+- "adText contains hair" ohne Sprachfilter wird von AlphaInfuse/Zephta
+  dominiert.
+
+Naechste Pruefung dieser Nische nicht vor Mitte Januar 2027.

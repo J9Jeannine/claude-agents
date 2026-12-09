@@ -134,3 +134,4 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Lotgenootje Verzwaringsknuffel | lotgenootje.com, lotgenootje-magazine.com | NL | nein, Dachmarke (jeder Produktname traegt Lotgenootje), Shopify-Produktseite |
 | Uronex, naechtlicher Harndrang | digivitaly.com | DE | nein, 10 neue Bild-Ads seit 08.12.2026, staerkste nur 140 |
 | Fortivon und Elurox | vital-konzept.ch | CH | nein, nur CH ohne EU-Parallel-Ad, euReach null. Fortivon vermutlich Esoterik/Magnetschmuck, Elurox vermutlich Gadget |
+| PerfectLine Eyeliner reife Augen | secure.nordicbewell.com, shop.thenordicstandards.com | IT, SE | nein, Dachmarken-Tendenz (Abo Health Rewards, Shopmarke an Hausprodukten), Make-up ohne Painpoint, nur Sales-Lander |

@@ -851,6 +851,7 @@ Markennamen".**
 | `zyvo.de` | 14 SKUs, vendor ZYVO®, und **jeder Titel beginnt mit "ZYVO®"**: Rest Pillow, Pulse Pod, Core Rueckengurt, Comfort Massagegeraet, Calm Gewichtsdecke | **Dachmarke**, klares Nein |
 | `shop.milaweber.com` | 33 SKUs, vendor einheitlich "Mila Weber", aber **jeder Titel ein eigener erfundener ™-Name**: Curalyn™, ZehTape™, Caldero™, GumProtect™, Velodent™ | **Betreibernetzwerk**, erlaubt |
 | `caelawellness.com` | 349 SKUs, vendor "Caela Wellness", Titel durchweg eigene Namen | Betreibernetzwerk, am 08.12. so durchgegangen |
+| `nordicbewell.com` / `thenordicstandards.com` | 17 bzw. 8 SKUs, Titel generisch ("Sleep Tea", "Blood Sugar Tea"), aber jede **Beschreibung** nennt die Shopmarke ("Nordicbewell Sleep Tea", "NordicStandards™ Pressure Balance Tea"). Dazu ein Abo "Nordicbewell Health Rewards" (AGB 10.2/10.3). Das geprüfte Produkt selbst (Eyeliner) trägt einen eigenen Namen, PerfectLine™ | Patt, am 09.12.2026 NEIN nach "im Zweifel Nein". **Offene Frage an Jeannine:** zählt Markennennung in der Produkt**beschreibung** (nicht im Titel) als Dachmarken-Signal, wenn das getestete Produkt selbst einen eigenen ™-Namen trägt? |
 
 Der Grund: `vendor` ist bei Shopify oft nur der Kontoname des Shops, nicht die
 Marke am Produkt. Eine Dachmarke erkennt man daran, dass der Kunde den

@@ -6783,3 +6783,28 @@ Netzwerk wieder anlaeuft), Filtervision (filtervision.nl, NL, falls
 Bild-Ads vom 04.11. ueber 10k steigen oder ein Funnelish-Betreiber
 nachzieht), moyumiaa.com (belegt Nachfrage mit 185k Reach, aber kein
 Funnel). Nachmessung 16.12.2026.
+
+**Welle 117 (09.12.2026): Page-Gegenprobe v5 EU-weit, 0 Kandidaten.**
+Vier Durchgaenge je Markt (Pages nach Technologie funnelish sortiert
+nach Reach-Zuwachs/Anlagedatum, Jungpage-Sweep wie Welle 74, Pages ohne
+Technologiefilter als Umweg um die Funnelish-Tag-Verzoegerung) in
+DE/AT/CH, NL/BE, FR, UK/IE, SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU.
+Bestaetigt wie Wellen 59/74/87/107: neu angelegte Pages mit starkem
+Reach-Zuwachs sind durchweg Shopify/WooCommerce-Brand-Fronten oder
+gesperrte Nischen, kein neuer Funnelish-Betreiber mit Bild-Ad in
+erlaubter Nische. Neue Page-Ableger bekannter Netze zum Wiedererkennen:
+"Ganzheitliche Hautpflege 50+" (1267087526477443, mellow NOIR-Front),
+"Der Stoffwechselratgeber" (1441272629071098, tryteravia.de, Blutzucker
+gesperrt), "Vorsorge Ratgeber" (1493427113853521, vusilia.de/Knovita,
+Potenz-Angle), "Dr. Evelyn Hartwell" (1462022340325135, trygenevamd.com
+Dachmarke), "Dr. Allan Whitaker" (1323644204176030, getvoana.com, nur
+Nicht-EU), "Rotafix Ufficiale" (1410435512155379, Rotafix-Dachmarke),
+"Dr. Michele Verdi" (1409976875528431, vertaline.it/SleepRest+AirVex,
+Brand und nur Video), "Leven met een hoge bloeddruk" (1311783875340514,
+go.thyrawell.com, Brand-Verdacht, nur Video), "Nuvivorio" (1424563030735825,
+try.nuvivor.com/Arthyra, Gicht, unter 10k und inaktiv). PT/PL/EL/RO/CZ/HU
+weiterhin ohne jeden eigensprachigen Funnelish-Bestand, auch ohne
+Reach-/Format-/Datumsfilter, diese sechs Maerkte vor Januar 2027 nicht
+erneut per Page-Gegenprobe pruefen. Watchlist: Thyrawell Blutdruck-
+Hibiscus (NL/BE), Arthyra Gicht (FR), vertaline SleepRest/AirVex (IT,
+falls Bild-Ads mit EU-Reach nachkommen). Nachmessung 16.12.2026.

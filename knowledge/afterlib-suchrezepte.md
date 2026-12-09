@@ -4190,3 +4190,48 @@ derzeit nicht erfuellt werden, der Ausgleich muss ueber DE/AT/CH,
 NL/BE, SE/FI, FR/IT, UK/IE, DK, ES und Netzwerk-Mining kommen. Alle
 sechs nur noch als monatlicher Wachposten, keine eigenen Wellen mehr
 vor dem 09.01.2027 (RO: erst wenn der Index neue Starts zeigt).
+
+**Welle 48, Netzwerk-Mining Page "The Wellness Blog" (09.12.2026): 0
+Kandidaten. Spur ist abgeschlossen, nicht erneut als Nebenfund fuehren.**
+Page-ID 100721355970334, 1.518 Likes, angelegt 26.04.2022, 116 aktive
+Ads / 83 unique, 601 Ads in AfterLib. Die Page gehoert zum
+nordicbewell-Netzwerk, nicht zu einem neuen Betreiber: Domains
+secure.nordicbewell.com (Hauptdomain), secure.mecindoc.com,
+checkout.nordicbewell.com, nordicbewell.com, secure.natygold.com, dazu
+shop.thenordicstandards.com ueber Schwester-Pages. Weitere Pages
+desselben Netzes: Linda Martinson (872388742840007), Natural Wellness
+(743936378812248 und 1038430969357889), Natural Wellness Blog
+(1262506783611370), Nordic Wellness Trend(s) (1038066036059075,
+723129980893560), Mecindoc Wellness Trend (1115520158320641), Mecindoc
+Beauty Trends (1385266668003558), William Ericson, Positive atitude /
+Positive Attitude.
+
+Ergebnis der Page selbst: alle Ads ueber 10k euReach (100+, hasMore true,
+nur BetterLungsTea-Pfade) und alle Ads ohne Reach-Grenze ausserhalb der
+BetterLungsTea-Pfade (11 Ads, hasMore false) sind **ausschliesslich
+BetterLungsTea / Easy Air Tea** (Koenigskerzen-Lungentee, gezeigt.md NEIN),
+plus drei Platzhalter-Ads (Orangensaft, ohne Link). Kein zweites Produkt
+ueber diese Page.
+
+Netzwerkweit (link-Filter auf alle 4 Domains, ohne BetterLungsTea, ab 10k:
+250 Ads, hasMore false) laufen: Blood Sugar Tea (gesperrt), Healthy Tea /
+Pressure Balance Tea (Blutdruck-Tee), PerfectLine Eyeliner (gezeigt.md
+NEIN), Longlash Mascara, Nail Fungus Gel / NutraBoost (gesperrt, zudem US-
+Marke NutraBoost), Intimate Care Cream (FreshHush-Angle, NEIN), CC Cream,
+CandiClean / CandiFresh, Reminalizing Gum, Smiles and Joy, Detox Tea,
+Good Sleep Tea, Bloodpressure Drops, Neck Brace SE (Funnel 404), Frosty
+Ice Ring, DermaPro. **Keine einzige Bild-Ad ueber 10k erfuellt Bedingung 1
+oder 2** (letzte Bild-Ad ueber 10k mit lastSeen nach 25.11.2026: keine).
+Bedingung 3 nur bei gesperrten Nischen (Nagelpilz, Blutzucker), bei
+PerfectLine (schon NEIN) und bei Healthy Tea, das seit 2024 als
+Dauerlaeufer laeuft und die strenge Lesart aus 29.1 nicht erfuellt.
+Frischer Bestand (Start 28 Tage, 88 Ads, hasMore false): fast nur GB/US,
+staerkster EU-Reach 3.439.
+
+Brand-Urteil bestaetigt: Dachmarken-Tendenz. nordicbewell.com/products.json
+17 SKUs, 14 mit vendor "Nordicbewell", dazu Tee-Zubehoer (Teesieb,
+Teebeutelhalter) und fremde Unterwaesche-SKUs, Advertorial nennt
+"nordicbewell" sichtbar mehrfach. Funnel leben (HTTP 200 mit passendem
+Accept-Language), ausser shop.thenordicstandards.com/neck-brace-SE/ (404).
+Hinweis: der Verweis in Welle 46 Teil 5 auf diese Page stand nicht in
+dieser Datei, dort ist nur mb.olavita.co notiert.

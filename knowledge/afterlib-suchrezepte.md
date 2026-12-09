@@ -2605,3 +2605,27 @@ Johnson, Mature Queens Magazine, Glowing over 40, Timeless Beauty Secrets)
 sind Fronten dieser Marke, alle verweisen auf secure.skincu.com. Kuenftig per
 link notContains skincu.com ausschliessen. Die zuvor genannten "35.000 Likes"
 liessen sich nicht bestaetigen (hoechster Wert 3.718 bei der Skincu-Page).
+
+# Gadgets-Schwerpunkt-Sweep EU-weit, 09.12.2026: 0 Kandidaten, Lauf unvollstaendig
+
+Dedizierter Gadget-Fokus (Formate statt Painpoint-Woerter) findet in DE, NL
+und FR neue Domains gegenueber den Health-Laeufen, aber alle sind Dauerlaeufer
+mit Start vor dem Fenster: KneeEase (atnoviva/orthosana.nl seit 24.07.2025),
+InfraBeam (zenicx/buyinfrabeam.com seit 24.06.2025), SnurkStop
+(trynexio/zenicx seit 14.03.2025, Dedupe mit SnoreGone NLBE Z.118), Santevo
+NMES Fussmassage (bienetrefacile.com seit 05.08.2025, Page "Santevo"
+Brand-Signal), tryelissor.com Zahnschiene (seit 09.09.2025), OrthoDirect
+(neuro-fachwelt.de/ortho-magazin.de, Brand-Verdacht, Dauerlaeufer seit
+2023/24). elyma.de faehrt Erevia (Potenz, gesperrt) plus Soberra/Oravive/
+Vision Pro, fuer Gadget-Laeufe ignorieren.
+
+NerveBright (larana-life.com/sunuris.com/glamova-shop.com, aelteste Ad
+24.10.2025, eine Woche vor dem Fenster) ist ein Grenzfall, Produkttyp unklar,
+offene Frage ob Ende Oktober noch zu Bedingung 3 zaehlt (siehe Kriterien).
+
+WICHTIG, LAUF UNVOLLSTAENDIG: Dieser Lauf hat gegen die Ein-Land-Regel
+verstossen (SE/FI/DK/NO in einem Aufruf kombiniert, auch wenn hasMore false
+war) und mehrere Teile offen gelassen: Seite 2 der Bedingung-3-Suche fuer DE,
+NL und ES (jeweils hasMore true bei Seite 1), Bedingung 3 komplett fehlend
+fuer FI, DK, NO, SE und UK, sowie search_pages nach Gadget-Shopnamen. Vor
+einem Nein-Urteil zum Gadget-Fokus muss das nachgeholt werden.

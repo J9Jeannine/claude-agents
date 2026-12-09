@@ -2546,3 +2546,41 @@ keines im Fenster mit 3+ Ads.
 
 Der Lead "SE Seite 3 ungelesen" ist damit erledigt, SE ist fuer alle drei
 Bedingungen vollstaendig erschoepft.
+
+# prodigyberlin/mira-andersson/Dr.-Fiona-McAllister-Netzwerk vollstaendig gemined, 09.12.2026: 0 Kandidaten
+
+9 Domains gefunden: allyourvitals.com, london-vitality.com, glownord.com
+(alle drei derselbe Shopify-Shop, Sitemap leitet auf allyourvitals.com um),
+prodigyberlin.de, philoora.com, mira-andersson.com, allurenia.com,
+dublin-vitals.com, prodigy-stockholm.com. Alle 9 haben 0 Ads mit
+activeDuplicates >= 1, das ganze Netzwerk ist abgeschaltet. Bedingung 2: nur
+PureBreathe (Video, raus nach 29.3, zudem Dublette InhaleMax/RespiClear).
+Bedingung 3: 23 Ads, hasMore false, vollstaendig. Ausser den bekannten
+LiverBoost/SnoreFree: Sensiva (Dauerlaeufer seit 10.04.2025, Funnel tot,
+Potenz-Naehe), Lumify (1 Ad, Funnel tot, Nische wie Clario/Novair), Harmoring
+(2 Ads, Esoterik-Verdacht), Flexiva (2 Ads, Funnel tot, SciaRelief-Muster),
+ClearBreath (1 Ad, Dauerlaeufer seit 09.2025), AirCure (1 Ad, tot), Scalpure
+(1 Ad, Pilz-Sperre-Verdacht), FrostAway (Auto), Savrgy (Haushalt), Maxelvus
+(Potenz-Sperre). Keines erreicht 3 Ads ueber 10k mit lebendem Funnel.
+
+Netzwerk-Signatur: Pfade /<sku>/ca, /ca2, /ca4, /lp3. Tote-Funnel-404 mit
+96.749 Byte, Wurzel-Parkseite mit 180.262 Byte (bestaetigt den bekannten
+Fingerprint). philoora.com und mira-andersson.com sind NXDOMAIN/tot,
+bestaetigt Abschnitt 21.
+
+Katalog allyourvitals (=london-vitality=glownord): 226 SKUs, Betreibernetzwerk
+(nur 9 SKUs mit Vendor ALLYOURVITALS), enthaelt gesperrte SKUs (FungiCare,
+FungiFree, ClearNail, NailPure, GlucoFix), Tierbedarf (PawGlide/Glow/Shield),
+Auto/Haushalt (FrostAway, FixaTire, FuelSnap, SpyCam, StreamVault, Pestora)
+und viele bekannte Nischen (PureBreathe, Sensiva, SciatiCalm, LidLift,
+ProstaZen, HemorEase, SmokeFree, SafeChoke, SafePro).
+
+Katalog allurenia.com: 208 SKUs, Vendor "Allurenia" durchgehend, aber kein
+Titel enthaelt den Namen. Ueberschneidung mit vielen bekannten Produktnamen
+(Tinniora, EaseFlex, SnoreGone, LungClear, LidLift, ZeroSmoke, Microvia,
+QuickStyle, TanLuxe, HealBand, OzemPil, SciatiCare, GlucoCheck, ErectaBoost).
+Hypothese, nicht belegt: allurenia.com ist ein Sammelshop, der Produktnamen
+aus mehreren Netzwerken uebernimmt, nicht weiter verfolgt.
+
+Das ganze Netzwerk gilt fuer alle drei Bedingungen als erschoepft, solange es
+abgeschaltet bleibt.

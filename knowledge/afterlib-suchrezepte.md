@@ -5083,3 +5083,43 @@ sind Wortgruppen wie "Altersflecken", "donkere vlekken", "mörka fläckar",
 
 Damit sind jetzt neben den 9 Supplement-Subnischen auch die erste Beauty-
 Subnische (Pigmentflecken) dediziert durchsucht, ebenfalls erschoepft.
+
+### Welle 71 (09.12.2026): Nischen-Sweep Cellulite/Koerperstraffung EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI), beide
+0 Kandidaten. Der Nachfrage-Hinweis aus Welle 64 (Liftara 223.227 euReach)
+war ein Dauerlaeufer-Signal, kein frischer Bestand: die Nische liegt EU-
+weit seit dem 10.09.2026 praktisch still, genau wie Pigmentflecken in
+Welle 70.
+
+**Grosse Dedupe-Aufklaerung: Oceaura laeuft ueber mindestens 9 Betreiber**
+("Santorini/57 Jahre, von Lotion auf Oel gewechselt"-Koerperoel): trymori.com
+(MoriLift), secure.selure.de (Glow Remedy Oil), revuxa.com (RevitaFirm),
+ellanza.com, tryhelseva.com (Velvaerelift), discount.nervena.com,
+eirevita.com/eloirahealth.com, virtuousbeauty.net, try.evolve-paris.fr
+(Firmea). Alles mit dieser Hook ist Oceaura-Dedupe, hoechstens Ad-Pool-
+Material fuer das bestehende J9-Produkt (Funnel Sheet FRCA Z.60, Success
+Z.68).
+
+**Weitere Netzwerk-Hypothesen:**
+- "Lifting Body Oil"-Vorlage mit Kaufe-X-erhalte-X-Aktion: trymori.com (NL),
+  gleane.de, gleane.se. Vermutlich derselbe Betreiber wie MoriLift.
+- Velmora (lushid.com, SE) teilt die Hook "VI SOGER/SOKER KVINDER OVER 40,
+  slap/krepet hud" mit skandilivsstil.dk/Liftara. Hypothese: Velmora ist
+  Liftara/Liftala unter anderem Namen.
+- FirmGlow-Netz erweitert um luscira.com/firmglow-se (Page "Sofie
+  Johansson", angelegt 04.10.2025) und velunayas.com/fi/firmglow (Page
+  "Eline Andersson"). Bekannt waren schon heliness.com, alluria, azeluna.
+- Hehkulift (FI) laeuft ueber ainowellness.com und trymedora.com, beide
+  Page "Noora Niemi". ainowellness.com ist neu als Schwesterdomain im
+  Lumevia-Netz.
+- SenoForma MD/Glutei Lift (IT, Dott.ssa-Persona-Netz): elisaferrara.com,
+  magdaborrelli.com, esteticamonteleone.com, slimpharmacosmetics.com. Echte
+  Nachfrage fuer Po- und Brust-Straffung (Glutei Lift 280.165 euReach als
+  Bild-Ad), aber immer ausserhalb jedes Fensters. Watchlist fuer naechsten
+  Saisonlauf.
+
+Fazit: zwei Beauty-Subnischen (Pigmentflecken, Cellulite/Koerperstraffung)
+jetzt dediziert durchsucht, beide erschoepft, aber beide haben wertvolle
+Netzwerk-Aufklaerung fuer den bestehenden Ad-Pool geliefert (Oceaura-9-fach-
+Netz, Liftara/Velmora-Hypothese).

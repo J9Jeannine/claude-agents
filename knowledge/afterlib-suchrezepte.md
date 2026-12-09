@@ -3574,3 +3574,20 @@ vier Kopie-Domains als Quelle vermerkt (alle inaktiv seit 09/2026).
 Fuer kuenftige eng-Laeufe auf `link notContains` ergaenzt: ultradries.com,
 joinhercules.se, cupids.com, mensperformanceguide.com, groundingwell.com,
 treatmedy.com, boxhero.co, cookwarejournal.com, magnilink.co.
+
+**Welle 32 Teil 1, ES voller Bedingung-1/2-Refresh (09.12.2026): 0 neue
+Kandidaten.** Bestaetigt Welle 23 und den fruehren ES-Bedingung-2-Durchgang:
+ES bleibt erschoepft. B1 (spa, created 28, Bildformate, Reach ab 10k)
+0 Treffer. Ohne Reach-Grenze nur 6 frische spa-Websites, alle Video.
+B2 (lastSeen 7) nur 2 Websites, beide bekannt (morgeskin, nordicbewell).
+`language spa` ohne Reach-Grenze liefert ueberwiegend lateinamerikanische
+Ads mit euReach null (CO/MX/EC), keine Zeile moeglich.
+
+Zwei inzwischen tote Grenzfaelle gepruefet, keine Zeile: shopchillvio.com/
+metalkneees (Knieschoner, seit 29.10.2026 aus), shop.kaszen.com/lumaeva
+(Scheidentrockenheit Wechseljahre, seit 25.10.2026 aus), beide unter dem
+3-Ad-Minimum ueber 10k.
+
+Fuer die Ausschlussliste ergaenzt: glucora-lab.com (Blutzucker, Page
+"Adriana Medina"), tuvee.shop/velora-norden.store (Geschenk-Shop "Velora"),
+laipanofficial.com (Taschen).

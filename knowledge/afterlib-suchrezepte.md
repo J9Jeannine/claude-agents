@@ -1864,3 +1864,18 @@ Quelle fuer Modus neu gilt die Domain als erschoepft.
 
 zyvo.de ist eine echte Dachmarke (jeder Produkttitel beginnt mit "ZYVO®"),
 bestaetigt den Befund vom 08.12.2026, sofort ausgeschlossen.
+
+# DE/AT/CH Bedingung-1-Refresh, 09.12.2026: 0 Kandidaten
+
+In den letzten 2 bis 8 Tagen ist in DE, AT, CH keine neue frische Bild-Ad
+ueber 10k dazugekommen, die nicht Marke, Haushalt oder gesperrte Nische ist.
+Fast alle frischen Bild/dco-Ads sind Marken-Fronten (mellownoir, Sandhya,
+Veda Naturals, ShinyHair, Myko). Fast alle frischen Video-Ads sind Tests ohne
+Bild-Pendant.
+
+**angebot.mellownoir.de stellt allein ~45 der 50 frischen Bild/dco-Ads in DE.**
+Ein Bild-Durchgang in DE braucht ab jetzt sofort `link notContains mellownoir.de`,
+sonst ist die erste Ergebnisseite verbraucht.
+
+**Neue Haushalts-Front:** kuechen-check24.de (Messerset, Page "Küchenkompane",
+444 Likes aber 34.476 Instagram-Follower), auf die Ausschlussliste.

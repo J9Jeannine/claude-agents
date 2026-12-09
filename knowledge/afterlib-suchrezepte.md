@@ -7598,3 +7598,53 @@ Netzwerk-Neustart mit "link contains blisslins.com" nachmessen.
 Naechste Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/CZ/HU
 dabei nicht einplanen. Eine Wiederholung lohnt eher bei einem Shopify-
 statt Funnelish-Sweep.
+
+### Welle 140 (09.12.2026): Netzwerk-Mining blisslins.com, 0 Kandidaten
+
+Vollstaendiger Katalog ueber `link contains blisslins.com` ausgelesen (rund
+220 Ads), nachdem die Domain in Welle 134 (TheraPulse, NeuroSmile) und
+Welle 139 (EyeReliefFL) mehrfach mit unterschiedlichen Produkten auftauchte.
+
+**Netzwerkstruktur: Betreibernetzwerk, keine Dachmarke.** Jedes Produkt
+traegt einen eigenen erfundenen Namen (Refluzen™, Backrex™, Memvora,
+PulseAir, Revya, NeumanWave, u.a.), der Name "Blisslins" ist in keinem
+Advertorial als Marke sichtbar, nur als Caption in einzelnen Ad-Cards. Fake-
+Magazinmarke "Gezondtijd" und Fake-Autoren "Dr. Erik van der Berg"/"Dr. Luca
+Moretti" tauchen in den neueren Tests auf. Die Domainwurzel ist eine
+Parkseite (404, 180.262 Byte), byte-identisch mit der Wurzel von
+castalux.com (Hypothese: gleicher Verbund, nicht als Beweis zu werten, kann
+auch Funnelish-Standard sein).
+
+**Insgesamt 18 Produktlinien gefunden** (15 neu gegenueber den 3 schon
+bekannten): PulseAir (Schnarchen, SE/FI, 103.455, Dauerlaeufer seit
+29.07.2025), NeumanWave (Potenz/Stosswellengeraet, FI/SE/DK, 86.332 Start
+24.12.2025 im Saisonfenster, aber **Potenz-Sperre** Abschnitt 19 und
+Dauerlaeufer seit 28.08.2025), Revya Atemkette (Rauchstopp, FI, 55.839,
+ausserhalb Fenster, Inhalations-Risiko Abschnitt 14), provitalize (Gelenke
+ueber Darm, SE, 38.147), NeuroSmile (Neuropathie Fuesse, FI, 35.794,
+Diabetes-Naehe), dawnbrush (Haarbuerste, NL/BE, 31.702), TheraPulse
+(Schmerz-Pen, DK, 28.758), VertiClear (Schwindel, FI/SE, 16.213), FlowRevive
+(Prostata, FI, 14.773), Lindurin (Harninkontinenz, NL, 17.292), EyeReliefFL
+(trockene Augen, FI, 1.615), Memvora (Gedaechtnis, NL/BE), Refluzen™
+(stille Reflux, NL/BE), Backrex™ (Rueckenschmerz/B12, NL/BE), HearIQ10
+(Tinnitus, NL/BE), Acherelix (Ganzkoerperschmerzen, NL/BE), Skinova (Haut,
+NL/BE), Sciatix (Ischias, NL, nur 1 Reach). Alle Funnel ausser den 5
+aktuellen NL/BE-Tests (Memvora, Refluzen, Backrex, HearIQ10, Acherelix,
+HTTP 200) sind 404.
+
+**Pages:** Hauptpage LuxMixy (646269795240851, 207 Likes, seit 01.06.2025)
+trug 54 von 55 Ads ueber 10k (FI/SE/DK), seit 09.09.2026 still. Seitdem
+testet der Betreiber nur noch in NL/BE ueber Fake-Persona-Pages mit
+identischen Vornamen ("Emma de Vries", "Emma Lindberg", "Erik Andersson",
+"Lukas Schneider", "Sanne de Vries"), in schnellen 2-10-Tage-Wellen, nie
+ueber 3.809 Reach.
+
+**Kein Kandidat**, da: Bedingung 1/2 komplett leer (0 aktive Ads ueber 293
+Reach), einzige Bedingung-3-Ad (NeumanWave) faellt unter die Potenz-Sperre
+und ist zudem Dauerlaeufer, alle anderen Linien entweder unter 10k, ausserhalb
+des Fensters oder mit totem Funnel.
+
+**Watchlist geschlossen:** EyeReliefFL (Welle 139) hat toten Funnel, keine
+weitere Beobachtung noetig. Wiedervorlage fuer blisslins.com nur, wenn
+`link contains blisslins.com` mit Reach ab 10.000 und `lastSeen within 14`
+wieder Treffer liefert.

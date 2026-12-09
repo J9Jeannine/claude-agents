@@ -3148,3 +3148,40 @@ nicht belegt (vermutlich NEIN), Dachmarken-Verdacht.
 **Empfehlung:** CZ kuenftig nicht mehr mit eigenem Sucher einplanen, hoechstens
 eine monatliche Wachposten-Messung `funnelish + language ces` ohne weitere
 Filter, wie bei PL.
+
+## Welle 25 Teil 4, DK, 09.12.2026: 0 Kandidaten, Netzwerk hverdagskomfort.dk ausgeschoepft
+
+**Das Netzwerk hverdagskomfort.dk/skandilivsstil.dk/voxosa.dk ist jetzt
+vollstaendig ausgeschoepft.** Seit dem 18.10.2026 lief dort keine neue Ad
+mehr. Alle bekannten Produktpfade sind entweder schon im Sheet (frimod JA),
+als Ad-Pool anderer Zeilen vergeben (kontira/UrinaFix, ledara/FlexiVita,
+lungero/LungClear, protara+tandprotese/Microvia, naesefri/Nosita FI Z.107,
+hovedro/eigenes Produkt FRCA-UK) oder bereits abgelehnt (liftara=Liftala
+FI Z.7, nervero=Dedupe SciaRelief, stroemara=Research-Team NEIN) oder haben
+zu wenige Ads (intimro, nervefri, klaroje, tidlos, horoklar, synara, rogfri).
+
+**Zwei neue Dedupe-Funde:**
+- **Svimro** (hverdagskomfort.dk/svimro, Schwindel-Roll-on hinter dem Ohr,
+  5 Bild-Ads bis 33.988, Start Dez. 2025) ist dasselbe Produkt wie SteadyEar
+  (schon im Funnel Sheet NLBE, liodall.com/SteadyEar), gleiches Advertorial-
+  Geruest. Dauerlaeufer seit 30.07./22.08.2025 bei ebellita, puraglory,
+  discount.nervena, kylariblog, hildas-waren (earease), glimmerald
+  (SpinFree, NL). Auch kelia.nl/vertigo-dk ist dasselbe Produkt.
+- **Hoerofix** (hverdagskomfort.dk/horofix, Hoerverlust/Tinnitus) nutzt
+  dasselbe Advertorial-Geruest wie DearEar und Audivelle (HNO-Aerztin,
+  Cochlea-Zellen), Dedupe. Nur 2 reine Bild-Ads ueber 10k ohnehin unter dem
+  Minimum.
+
+**Weitere Grenzfaelle, alle Dauerlaeufer oder ohne Nische:** Rogfri
+(Rauchstopp, Nische schon besetzt), Renhud (aelteste Ad 17.10.2025,
+wiserglow/vyensa), GladHud™ (Haarentfernung, laeuft seit 02.05.2025,
+salgbutikk.com, kein Painpoint).
+
+**Ganz DK (ausserhalb des Netzwerks): alle drei Bedingungen vollstaendig
+gemessen** (B1 8 Websites, B2 6, B3 20, alle hasMore false), kein neuer
+Kandidat. Neue Grenzfall-Notiz: nuvia.dk/revalen ist ein Potenz-Angle
+("Naturlig funktion", "Piller i natskab"), gesperrte Nische, nicht aufnehmen.
+
+**Empfehlung:** DK ist fuer dan in allen drei Bedingungen erschoepft. Ein
+erneuter DK-Lauf lohnt sich erst nach neuen Starts im Netzwerk oder im
+Gesamtmarkt.

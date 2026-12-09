@@ -3834,3 +3834,29 @@ Betreiber seit 25.11.2026 mit derselben HearXtreme-Copy, aktuell nur
 liefert der Pfad OHNE www eine 404, mit www aber HTTP 200. Vor dem
 Urteil "Funnel tot" immer BEIDE Varianten (mit und ohne www) pruefen,
 nicht nur den Accept-Language-Header variieren.
+
+**Welle 39, erneuter Refresh PT/PL + EL/RO/CZ/HU (09.12.2026): 0 neue
+Kandidaten, Befund unveraendert.** PT/PL: Bedingung 1 PT 3 Websites
+(alle EN/Brand), PL 0; Bedingung 2 PT 15, PL 12 Websites, alle EN/Brand.
+`country exact` kompletter Bestand PT 21 Websites (max 441 euReach), PL
+11 Websites (max 921 euReach), beides weit unter 10k und ausserhalb jedes
+Fensters. `language pol` liefert durchgaengig 0.
+
+EL/RO/CZ/HU: in keinem der vier Maerkte eine landessprachige Funnelish-Ad
+im Fenster, alle `country`-Treffer sind EN/Brand (dieselben bekannten:
+groundingwell, relivex, koprez, treatmedy, skincu, cupids, joinhercules,
+wellnessnest). Einziger landessprachiger Fund: top.ofertemag.ro/mixer-mana
+(RO, Haushalt-Mixer, nur Video).
+
+**Sprach-Tag-Update:** EL/RO/HU weiterhin unzuverlaessig wie in Welle
+25/26 dokumentiert (RO zusaetzlich mit eingefrorenem Laenderindex seit
+29.08.2026). **Korrektur zu CZ:** Welle 25 Teil 3 hatte "Tag hinkt nicht
+nach" notiert, das gilt nicht mehr: das ces-Tag hinkt jetzt ebenfalls
+nach (neuester Tag-Start 27.07.2026 gegen Laenderindex-Start 08.12.2026).
+CZ kuenftig nur noch ueber `country` messen. Der leere Bestand selbst ist
+aber echt (auch ueber `country` keine tschechische Funnelish-Ad).
+
+Empfehlung bestaetigt: EL/RO/CZ/HU und PT/PL nicht mehr als eigene volle
+Wellen einplanen, nur noch monatlicher Wachposten-Check ueber `country
+exact`. RO erst wieder vollstaendig pruefen, wenn `country exact RO`
+Starts nach dem 29.08.2026 zeigt.

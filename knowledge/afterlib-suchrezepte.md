@@ -5300,3 +5300,38 @@ Competitor-URL selbst (nicht nur den Produktnamen) woertlich in allen
 Funnel-Sheet-Tabs suchen. Ein Produkt kann unter wechselndem Namen
 laufen (hier: Ad-Name "Dentora", Funnel-Name "Oravive", J9-eigener Name
 "TandFix"), aber die URL bleibt gleich.
+
+### Welle 77 (09.12.2026): Nischen-Sweep Wimpern-/Augenbrauenserum EU-weit
+
+Sechste Beauty-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und
+Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**,
+je Land einzeln abgefragt, `hasMore: false` ueberall, also vollstaendiger
+Bestand.
+
+Die Nische ist seit dem 10.09.2026 fast still. Der Funnelish-Bestand
+besteht fast nur aus Mascara, Brauenstempeln und Magnetwimpern (Make-up
+ohne Painpoint, Video, Sales-Page ohne Advertorial). Echte
+Serum-Advertorials sind selten, alt oder unter 10k:
+- **hellointima.com/5-meilleurs-serums-cils** (FR/BE), Millionen-Reach,
+  aber alles Video und Dauerlaeufer seit 03/2025, Bild-Ads alle seit
+  10.09.2026 inaktiv. Affiliate/Brand-Verdacht (Page "Hello Intima
+  Magazine", betreibt auch nuvaskin.fr).
+- **livunea.com/blushe (NL)**, neuer Kopierer der Reveline-Copy
+  (reveline.fr, bereits NEIN/Brand), seit 25.11.2026, nur Video, 63
+  Reach. Watchlist, falls Bild-Ads ueber 10k auftauchen.
+- **lunavasa.com/vitavenzi.com/medvanna.com**, "DHT follicle blockade"-
+  Angle (Hormon-Wimpernausfall ab 40), vermutlich vanna-Netz (seit
+  10.09.2026 netzwerkweit still, siehe Welle 57). Alle unter 10k.
+
+**Methodik-Lektionen:**
+- Suchbegriffe wie "cils", "lashes", "Wimpern", "wimpers", "gene" (RO),
+  "bryn" (NO) sind zu generisch und ziehen vor allem Mascara/Stempel.
+  Treffsicher: "sérum cils", "lash serum", "Wimpernserum", "ciglia
+  rade", "pestañas ralas", "ohuet ripset".
+- GB-only-Ads haben euReach null, ein Reach-Filter ab 10k liefert fuer
+  GB deshalb immer 0 Treffer. Fuer GB ohne Reach-Filter suchen und
+  danach von Hand pruefen.
+
+Sechs Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
+Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss, Wimpern/Brauen),
+alle erschoepft fuer die aktuellen Fenster.

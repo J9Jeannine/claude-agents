@@ -5816,3 +5816,33 @@ ausserhalb Fenster). Watchlist, Nachmessen 16.12.2026 (LensVea auf
 
 Fazit: Zahnaufhellungs-Geraete sind EU-weit eine reine Brand/Shopify-
 Nische. Vorerst nicht erneut ueber Funnelish suchen.
+
+### Welle 93 (09.12.2026): Subnische Wimpern/Augenbrauen-Geraete EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln.
+Funnelish fuehrt diese Geraete-Subnische (beheizte Wimpernzange,
+Lash-Lift-Kit, Browlifting-Geraet, Microblading-Stift) EU/UK-weit mit 0
+Ads, belegt durch zwei globale Laeufe ohne Land (14 und 21 Websites,
+`hasMore: false`). Reiht sich in die leere Gadgets-Subnischen-Reihe
+(Rotlicht, EMS, Fusspflege, Haltungstrainer, Mikrostrom, Zahnaufhellung)
+ein.
+
+**Gegenprobe ohne Funnelish zeigt:** die Subnische existiert nur als
+Brand (Calisi Beauty, Luxe Cosmetics, Nanolash, Diablo, Didier Lab),
+Salon/Schulung, oder als reine Shopify-Video-Massenware ohne
+Advertorial (lash-ease.com, beffino.com/trendorashop.eu "Electric
+Eyelash Curler Pro" CZ/HU, nabelo.dk Microblading-Pen DK 257.338
+euReach). Keiner davon hat den Funnelish-Tag.
+
+**Methodenbefund:** ein Funnelish-Lauf mit `link contains` auf
+URL-Fragmente (lash, brow, curler, wimper, cils, sourcils etc.) ist eine
+billige Vollerhebung einer Nische in einem einzigen Aufruf, empfohlen
+als eigenes Rezept. Rumaenisch "gene" ist als Suchwort unbrauchbar
+(trifft englisch "genes"), gleicher Fall wie "uñas" (ES, Welle 91).
+
+**Watchlist:** nur bei Funnelish-Tag-Aenderung erneut pruefen, sonst
+nicht vor 30.12.2026 (Sammel-Nachmessung).
+
+Fazit: Wimpern/Augenbrauen-Geraete sind EU-weit komplett reine
+Brand/Shopify-Nische, auf Funnelish nicht vorhanden.

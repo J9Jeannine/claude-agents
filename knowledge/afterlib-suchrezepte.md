@@ -6386,3 +6386,49 @@ Fazit: Sodbrennen/Reflux ist EU-weit aktuell eine Pharma-/Brand-
 dominierte Nische mit stillgelegtem Dropshipping-Bestand, kein
 Kandidat erfuellt Mindestzahl Bild-Ads ueber 10.000 euReach in einem
 der drei Fenster.
+
+### Welle 107 (09.12.2026): Page-Gegenprobe v4 EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**. Methodenwechsel nach
+den wiederholten Befunden "Nische seit 10.09.2026 netzwerkweit
+stillgelegt" (Wellen 104/106): statt Nischen-Keywords eine reine
+Jungpage-/Reach-Suche ohne Themenfilter, zusaetzlich mit Welle-94/95-
+Seitenquelltext-Pruefung bei jeder gefundenen Page.
+
+**Zentrales Ergebnis:** In keinem der 20 Maerkte gibt es einen
+genuinen neuen Funnelish-Netzwerkstart mit qualifizierenden Bild-Ads
+ueber 10.000 euReach seit dem 10.09.2026. Alle gefundenen frischen
+Pages mit hoher Reichweite sind Shopify-/WordPress-Dachmarken (Beleg
+per Seitenquelltext funnelish vs. shopify und products.json-Check):
+
+1. **apotheken-ratgeber.org** (Page 23.10.2026): Listicle-Front der
+   Dachmarke VitaMoment (194 SKUs), WordPress, funnelish 0.
+2. **Stillera/shopmonura.com** (Page 21.09.2026): Tinnitus/Schwindel-
+   ueber-Nackenverspannung-Angle, bereits in 5 Maerkten lokalisiert
+   (DE, FR, SE, DK, FI), aber Shopify (funnelish 4/17 vs. shopify
+   175/182), 28 SKUs mehrerer Vendors, Dachmarken-Verdacht. Nur 4
+   Bild-Ads ueber 10k, alle aelter als 3 Wochen (nur B2-relevant),
+   seit 18.11.2026 nur noch Videos. Hypothese: Bezug zur bestehenden
+   NeuroNeck-Pro-Watchlist.
+3. **Mokuake.shop, Podolo.eu, Koriderm.com, Magnali.com**: alle
+   Shopify-Markenshops mit eigenem SKU-Katalog, Koriderm bereits
+   bekannt.
+4. **rootsyglow.com/leafgardenry.com** (IT, Erboristeria-Persona-Netz,
+   mehrere Pages seit 17.09.2026): Knie-Gel-Ad mit 614.493 euReach,
+   aber Start 15.10.2026 (ausserhalb B1), kein Funnelish, Netz faehrt
+   zusaetzlich einen Potenz-Angle. Grenzfall, kein Kandidat.
+5. **shopsunvesa.com/Arterion** (NO, Page-Fabrik 11./12.09.2026):
+   Dedupe, Arterion/fitmieux.com steht bereits im J9 Success Sheet
+   Zeile 214 als JA.
+6. **koprez/Foot Health Digest**: Brand (Page 137.563 Likes).
+
+**Watchlist:** Stillera/shopmonura, rootsyglow Knie-Gel, shopsunvesa/
+Arterion: Nachmessen 16.12.2026. Jungpages vom 10.-25.11.2026 auf
+nachtraeglichen Funnelish-Tag pruefen: Nachmessen 16./30.12.2026
+(Tag-Verzoegerung Welle 87). PT/PL/EL/RO/CZ/HU: nicht vor 09.01.2027.
+
+Fazit: die Page-Gegenprobe v4 bestaetigt, dass der aktuelle Funnelish-
+Neustart-Bestand EU-weit fast vollstaendig aus Dachmarken auf Shopify
+besteht, kein neuer Dropshipping-Operator mit qualifizierenden Bild-
+Ads wurde gefunden.

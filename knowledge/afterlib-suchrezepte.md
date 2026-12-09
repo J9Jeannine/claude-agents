@@ -6589,3 +6589,41 @@ Filter, Treffer per Domain nachpruefen.
 Fazit: Blasenentzuendung/Harnwegsinfekt ist EU-weit eine reine Marken-
 nische ohne qualifizierenden Dropshipping-Funnel, klar getrennt von der
 bereits mehrfach vertretenen Harninkontinenz-Nische.
+
+### Welle 111 (09.12.2026): Tinnitus/Ohrgeraeusche EU-weit
+
+**0 Kandidaten.** Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2
+(IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU) beide leer. **Vierter Beleg fuer
+den netzwerkweiten Stillstand ab 05.-10.09.2026** (nach Zahnfleisch Welle
+104, Reflux Welle 106, Mundgeruch Welle 108): in DE, FR, DK, NL, IT, ES
+und FI liegt fast der gesamte Funnelish-Tinnitus-Bestand mit lastSeen
+zwischen 29.08. und 11.09.2026, activeDuplicates ueberall 0.
+
+**Dedupe bestaetigt:** tinnix/castalux (FR, Success Z.19), EarFree/
+rubelena (DE, Success Z.35), oorclear/meloina (NL, Success Z.218),
+Tinniora/evolve-paris bzw. serenalys/norgeroots (FR/IT/ES, Success
+Z.118/140, "no sales"), DearEar (Audivelle-Familie, NEIN), HoerFrid/
+KlarSyn (NEIN), ReliVia/CerviPulse/NeuroRelease (schon in Produktfunde),
+HearXtreme/beautogy.com (Success Z.89, trotz formal erfuellter
+Bedingung 2 als Dupe ausgeschlossen).
+
+**Stillera/shopmonura.com (Welle 107 Nebenfund) abschliessend als
+Dachmarke bestaetigt:** products.json zeigt einen gemischten Katalog
+("Stillera Ergonomisk Nakkepute", "Stillera EMS™ Nakkemassasje",
+"Stillera UV-toalettdesinfiserer" sowie Hunde-/Katzenprodukte unter
+Vendors Woodsen/Nordstep/Sensicat). Shopify weit vor Funnelish (DE 83
+vs. 6, FI 88 vs. 18, FR 83 vs. 8). Kein eigener Tinnitus-Funnel, nur
+EMS-Nackengeraet mit Tinnitus als einem von mehreren Angles. Watchlist
+nur noch falls ein echter Funnelish-Lander auftaucht.
+
+**Watchlist Shopify/Brand-Grenzfaelle, Nachmessen 16./23.12.2026:**
+sensefit.shop IT (160.334), equilibriovita.com/EquiTinn IT (128.221),
+aureva.es/Lumyra ES (167.788, Video), tiendacontraentrega.es
+Tinnitus-Pflaster ES (91.781, Video, COD-Shopify), NeuroNeck Pro SE
+(Betreiber schiebt seit 19.10./02.11.2026 neue Bild-Ads nach, noch
+unter 10k aktiv).
+
+Fazit: Tinnitus/Ohrgeraeusche ist EU-weit vollstaendig dedupe-abgedeckt
+(bekannte Familien) oder durch den Netzwerk-Stillstand seit September
+2026 lahmgelegt, frischer Traffic laeuft nur noch ueber Shopify/Brand/
+Pharma.

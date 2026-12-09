@@ -6952,6 +6952,29 @@ reissen, Nachmessung 23.12.2026. Unbestaetigte Zusatzidee, noch nicht
 verifiziert: dasselbe Geraet laeuft auch als Balveris mit Tinnitus-Angle
 ueber elenoura.com, dort bisher keine Ads ueber 10k gefunden.
 
+**Zweite Ads-Nachsuche Cervaris/NiskaVire (09.12.2026), Jeannines Wunsch
+nach demselben Geraet unter anderen Markennamen, Ergebnis negativ.**
+Auftrag: nicht mehr Ads derselben Marke, sondern Fibromyalgie-Rotlicht-
+Nackengeraet mit demselben Angle unter komplett anderem Betreiber finden.
+Gefunden und vom produkt-pruefer alle mit NICHT UEBERNEHMEN geprueft:
+Noova Triple RedLight Pro (noovahealth.com, GB, Page "Wellness Magazine
+Over 50"), Geraet und Angle fast identisch ("calm the pain alarm at the
+base of your skull"), aber euReach bei GB-only-Ads immer null, also nicht
+belegbar, zudem Shopify-Produktseite ohne Advertorial, alle Ads inaktiv.
+Kommt nur als Copy-Inspiration in Frage (Entscheidung bei Jeannine), nicht
+als Ad-Beleg. Vitality MagicPro 2.0/3.0 (myvitality.store) ist eine
+bestaetigte Dachmarke (45 SKUs, bereits NEIN in gezeigt.md Z.120), hat
+trotz hohem Reach (bis 97.506) kein Rotlicht und anderen Angle (Schwindel/
+Vagusnerv). PostuFlow SE (lavellis.com, 248.790), Cervia DK (shopcervia.se,
+staerkste Ad 198.300, nicht 81.213 wie zunaechst gemeldet), Nexiva FR/BE
+(castalux.com, 76.714) und Neclune DE (neclune.com, Page-Ads bis 3,8 Mio.,
+Brand-Verdacht) haben alle einen anderen Angle (Nacken/Schulterblatt/
+Stress statt Fibromyalgie) oder kein Rotlicht. Fazit: auch unter anderen
+Markennamen existiert in AfterLib aktuell keine zusaetzliche Ad, die alle
+Kriterien erfuellt. Dedupe-Notiz: Noova Triple RedLight Pro (Page-ID
+1278971891969466) als GB/US-Klon desselben Geraets vormerken, falls dort
+spaeter EU-Reach messbar wird.
+
 **Welle 124 (09.12.2026): Wechseljahre/Menopause EU-weit, 0 Kandidaten.**
 Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ,
 HU, jedes Land einzeln. Bestaetigt und vertieft das Nullergebnis aus

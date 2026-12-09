@@ -3650,3 +3650,28 @@ Pfad-Fund: der FR-Funnel lebt jetzt unter `/fr-mic/adv` (HTTP 200), der
 alte in Zeile 18 vermerkte Pfad `/fr-microvia/adv` ist tot. Fuer die
 Ad-Nachsuche/Pfad-Korrektur bei Zeile 18 vormerken. Marivo und Maxorien
 bestaetigt ausgeschlossen (schon NEIN bzw. Potenz-naehe).
+
+**Welle 34 Teil 1, Bedingung-3-Sweep IT/FR (09.12.2026): 0 neue
+Kandidaten.** Hauptfilter: funnelish, startedAt zwischen 31.10. und
+01.01.2026, Reach ab 10k, Bildformate, onePer website. IT 19 Websites,
+FR 59 Websites, beide hasMore false. Bestaetigt IT-Erschoepfung aus
+Welle 23 Teil 2 auch fuer Bedingung 3.
+
+Drei Watchlist-Faelle, keine Zeile:
+- **FricDerm** (Intertrigo-Stick, oylani.com/fricderm/adv, FR/BE): 3
+  Bild-Ads im Fenster (599.317 und 500.674 Start 02./18.12.2025, plus
+  13.985), aber Shop tot (oylani.com 402 "Unavailable Shop", bekannter
+  Shop-402-Fingerprint wie bei PelviSafe). Dedupe-Verdacht: gleiche
+  Produktart wie Silvaya (Zeile 5, JA), EELHOE (Zeile 17, offen),
+  Elitary Derma (Zeile 2, offen). Hoechstens Ad-Pool, kein neues Produkt.
+- **Slimora** (Bauchfett, eliovence.com/slmrafb, FR/BE, CalmCore-Betreiber):
+  Funnel lebt, aber nur 2 Bild-Ads ueber 10k statt 3.
+- **Enodent** (Zahn/Mund, IT): 3 dco-Ads im Fenster (Start 25.12.2025),
+  aber Funnel tot (ceravix.com/it/enodent/adv 404). Kein Ersatzbetreiber
+  gesucht, waere naechster Schritt nach Regel 5b.
+
+Neuer Dead-Funnel-Fingerprint bestaetigt: 404 mit genau 96.749 Byte bei
+ceravix.com und oylani.com (identisch zur bereits dokumentierten
+medinelle.com-Signatur). GoDaddy-Parkseiten (vitalyso.com, thebioedge.co)
+als weiterer Fingerprint: JS-Redirect auf /lander mit wsimg
+parking-lander.

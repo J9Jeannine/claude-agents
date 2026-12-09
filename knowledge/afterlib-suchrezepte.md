@@ -1673,3 +1673,14 @@ lucylene.com, durchweg eigene TM-Namen je Titel.
 Saisonfenster zeigen `lastSeenAt` exakt 10.09.2026. Vermutlich ein
 Crawl- oder Abschaltdatum von AfterLib oder der Betreiber, nicht belegt als
 Kontosperre.
+
+## Korrektur zu vita-trends.com, gemessen 09.12.2026
+
+vita-trends.com ist **kein** Fall fuer die Bot-Challenge aus Abschnitt 21b.
+HTTP 402 heisst dort, der Shopify-Shop ist geschlossen; die www-Variante gibt
+Cloudflare-Fehler 1000 ("DNS points to prohibited IP"). Beides ist endgueltig,
+kein vorübergehendes Sperrmuster. Das Netzwerk faehrt mehrere Wegwerfdomains
+mit Fake-Arzt-Personas: vita-trends.com, pharmalora.com, lutivia.com,
+nordfarsk.com, karlundlina.de/meinkarlundlina.de, modernbeautyblog.com,
+norivana.com. Bekannte Produkte darauf: HämorFrei, OptiRoll, silkaderm,
+nervana, vermutlich dentora.

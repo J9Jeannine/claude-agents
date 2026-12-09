@@ -138,3 +138,4 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | SwingEase Pro Lendenstuetzgurt Golfer | optimaldailyblog.com, getvortek.com | GB, IE | nein, Fenster aus Abschnitt 29.1 nicht erfuellt (Start Jan/Feb 2026, Reach seit Monaten flach), zusaetzlich Dachmarken-Patt Vortek |
 | EELHOE Anti-Scheuer-Stick Intertrigo | www.serenwell.com | FI | UNKLAR, Dedupe-Verdacht Silvaya/Elitary Derma (Stick statt Creme), Brand-Restzweifel Serenwell-Cross-Sell |
 | Protara Prothesen-Haftstreifen und Nervero Ischiascreme | hverdagskomfort.dk | DK | beide nein, Protara=Dedupe Microvia (Ad-Pool verwendet), Nervero schon als SciaRelief NEIN/sciaticare im Bestand |
+| HaemorFrei Spray Haemorrhoiden (UNKLAR) und OptiRoll Augenroller AMD (NEIN) | vita-trends.com | AT, DE | HaemorFrei UNKLAR Dedupe-Verdacht Qartel/hemcure/hemofri, OptiRoll NEIN schon als Research-Team Z.63 No abgelehnt |

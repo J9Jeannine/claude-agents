@@ -2170,3 +2170,23 @@ Hypothese, noch nicht per get_ad/Dedupe bestaetigt: VitaGuard-Bild-Ads auf
 hebratis (245.470 aktiv, 77.328, 10.734) koennten Ad-Pool-Material fuer
 Vatyla oder fuer UrinaFix (Produktfunde Z.12) sein, beides Harninkontinenz-
 Cremes. Vor Eintrag pruefen.
+
+# ES Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, auch Bedingung 2 erschoepft
+
+country exact ES und language spa, zuletzt gesehen in 14 Tagen, Reach ab 10k:
+6 bzw. 7 Websites, hasMore false, alle Video. Spanischsprachige Bild-Ads ueber
+10k im Fenster gibt es nur bei MorgeSkin (Marke, bereits bekannt) und beim
+nordicbewell-Tee (bereits abgelehnt). Auch mit 30 statt 14 Tagen kommen nur
+aquablizz.com (Duschfilter, Reach aber vor 27 Tagen zuletzt gesehen, ausserhalb
+des Fensters) und anastasia-madrid.com (Schmuck) dazu.
+
+Falle: `language spa` ohne Reach-Grenze liefert ueberwiegend lateinamerikanische
+Ads (Kolumbien, Mexiko, Chile) mit euReach null, fuer ES also immer mit
+Reach-Grenze oder ueber `country` arbeiten, nicht ueber `language spa` allein.
+
+Neu fuer die Ausschlussliste: offer.vetnoms.com (Tierbedarf, Page Vetnoms),
+entreggaimportaciones.es (Parfum, Netzwerk aus Pages wie "Riley Thomas Tommy").
+
+ES ist damit fuer Bedingung 1 und 2 erschoepft (Bedingung 3 schon vorher
+erschoepft, siehe ES-Saison-Vertiefung). ES hat im Auftrag "20 Produkte" aktuell
+keinen weiteren Kandidaten zu liefern, bis sich der Bestand aendert.

@@ -6344,3 +6344,45 @@ Revuxa.com-NO-Snore-Artikel: Nachmessen 16.12.2026.
 Fazit: Schnarchen ist EU-weit aktuell eine Brand-/Shopify-dominierte
 Nische; der einzige qualifizierte Funnelish-Kandidat (SnoreGone) ist
 bereits ein bekannter Dupe.
+
+### Welle 106 (09.12.2026): Sodbrennen/Reflux-Nische EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Klar
+getrennt von der allgemeinen Verdauung/Darm-Subnische (Welle 60)
+gefuehrt.
+
+**Netzwerkweiter Stillstand wie bei Zahnfleisch (Welle 104):** die
+gesamte Reflux-Dropship-Familie (EsoRepair, Esophacare, Refluvia,
+AcidGuard, RefluxGuard, Esovera, Magero, Spifri, Lindrax, Gut917) lief
+in DE, FI, IT und NO, wurde aber EU-weit um den 10.09.2026 gleichzeitig
+stillgelegt. Wortgleiche Copy ("8 Jahre Omeprazol") bei helsiheal.com
+(FI) und viarazen.com (IT) belegt einen gemeinsamen Betreiber. Keine
+Ad liegt ueber 50.000 euReach, die staerkste (Ripovex IT) liegt bei
+100.738, ist aber eine Dachmarke mit eigenem Shop (13 SKUs, Vendor
+Ripovex, eBook, Shopify-Beleg 0 Funnelish vs. 242/321 Shopify-Treffer).
+
+**Reflux-Keilkissen** laufen EU-weit nur ueber Haendler/Brands:
+medcline.eu (NL, 5.832 Likes), hafaro.dk (DK, 32.551 Likes), nicht als
+Funnelish-Funnel. **Veda-Naturals-Netz** (magengesund.de/.eu u.a.,
+DE) steht bereits dreimal als NEIN in gezeigt.md.
+
+**Nebenfund:** das Raeuspern/LPR-Videonetz (castalux/luvra/bellivora/
+meloina, bereits als Marivo/KeelVrij-Familie bekannt, NEIN in
+gezeigt.md) laeuft jetzt auch frisch in SE (meloina.com/SlemFri, Start
+04.11.2026, 59.177 euReach, Video).
+
+**CZ und HU bestaetigt:** kein lokalsprachiger Reflux-Dropship-Bestand,
+nur englische EU-weite Ads oder lokale Pharma-Marken.
+
+**Watchlist:** ruvimend.com (FR, frischer Start 06.12.2026), nano-
+revive.com EsoRepair, oesoprotect.com, wieanfedy.com Keilkissen (NO),
+livvewell.com/pages (ex-midwife-Reflux-Advertorial, 71.288 euReach,
+Dachmarken-Verdacht, Funnelish-Pruefung offen): Nachmessen 16.12.2026.
+Ripovex IT: Nachmessen 23.12.2026. Gesamte Reflux-Dropship-Familie
+EU-weit auf Neustarts pruefen: Nachmessen 30.12.2026.
+
+Fazit: Sodbrennen/Reflux ist EU-weit aktuell eine Pharma-/Brand-
+dominierte Nische mit stillgelegtem Dropshipping-Bestand, kein
+Kandidat erfuellt Mindestzahl Bild-Ads ueber 10.000 euReach in einem
+der drei Fenster.

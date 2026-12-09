@@ -3483,3 +3483,24 @@ groessten Maerkten (DE/AT/CH, NL/BE) nichts Neues ueber 10k entstanden.
 Stuetzt Abschnitt 29.6 (NL/BE duenn) und zeigt, dass ein taeglicher/
 alle-2-Tage-Refresh auf denselben Maerkten keine neuen Treffer mehr bringt,
 solange sich das Marktangebot nicht aendert.
+
+**Welle 30 Teil 1, SE/FI frischer Bedingung-1/2-Refresh (09.12.2026):
+0 neue Kandidaten.** Bestaetigt Welle 23/27: SE und FI sind fuer
+Bedingung 1/2 erschoepft. SE B1 (created 28) nur 2 Websites, B2 (lastSeen
+7) 10 Websites. FI B1 nur 1 Website (Bedground), B2 nur 2. Gegenprobe
+ueber `country` SE/FI ergab nur bekannte oder englische EU-weite Ads.
+
+Zwei Grenzfaelle ohne Zeile:
+- **Tryggid** (Notfall-ID-Anhaenger, careteq.co/tryggid-se, SE): nur 1
+  Bild-Ad ueber 10k (20.068, +16.101 in 7 Tagen, waechst schnell), Watchlist,
+  nachmessen um den 15.12.2026. careteq.co ist Betreibernetzwerk mit
+  Tierbedarf-Dachseite (Page "Global Health Solutions", 101 aktive Ads).
+- **Silvaya-Ad-Pool** (mooinatuurlijk.com/se/b504sknfldtrtmnt/adv, ist
+  unser eigenes Produkt Silvaya, Produktfunde Zeile 5, JA): 2 frische
+  Bild-Ads ueber 10k (33.159 dco unbestaetigt per get_ad, 29.838 dco
+  bestaetigt), fuer die Ad-Nachsuche vorgemerkt, kein neuer Kandidat.
+
+Ausgeschlossen (Auswahl): halsiva.com/smartfrid (Dauerlaeufer, Dedupe
+SmaertFrid), drvitalex.com OrthoFlex Pro (Dachmarke), se.varumarkesbyn.com
+DefyAge und se.merkevarecollective.com Nordic Tallow (Marken-Verbund),
+journal.bedground.com/fi (Brand, Erdungslaken-Nische).

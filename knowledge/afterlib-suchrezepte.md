@@ -6059,3 +6059,48 @@ Verzoegerung).
 
 Fazit: Haarentfernung/IPL ist EU-weit eine reine Brand/Affiliate-
 Nische. Damit sind jetzt alle 7 Gadgets-Subnischen durchsucht.
+
+### Welle 100 (09.12.2026): Subnische Menstruationsbeschwerden/Periodenschmerzen EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, IE, GB) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln,
+zusaetzlich EU-weite link-contains-Vollerhebung und ein
+sprachunabhaengiger adText-Schlusslauf mit 20 Painpoint-Begriffen.
+
+Der gesamte Funnelish-Bestand dieser Nische in EU/UK besteht praktisch
+nur aus Periodenunterwaesche (Affiliate-Listicles: vrouwenzorgeloos.nl,
+pubermamablog.nl, periodenunterwaesche-vergleich.de, GB-Neufund
+womenshealthguide.co.uk) und Menstruationsscheiben/-Brands (femdisc.de,
+iconica-underwear, menstruatietips.nl als Maysa-Front, Dauerlaeufer
+menstruationsratgeber.de seit 15.10.2024). Ein eigenes Schmerzprodukt
+(Waermeguertel, TENS-Pad, PMS-Supplement) mit mehr als 10.000 euReach
+existiert in keinem der 17 gepruften Maerkte, weder frisch noch im
+Saisonfenster Nov/Dez 2025. In IT/ES laeuft die Nische nur als reine
+Shopify-Produktseiten fuer Waerme/TENS-Guertel mit Weihnachts-Angle
+(Nuvia™, Thermosa Calma™, Cycle Hug u.a.), ohne Advertorial und ohne
+Funnelish. In FR, SE, DK und IE kein einziger Periodenfunnel, nur
+Fehltreffer aus anderen Nischen (Eisen, Vaginalgesundheit, Inkontinenz,
+Hormonakne).
+
+**Ausgeschlossen (Auszug):** allfemme/bioiron (Eisen bei starker
+Periode, Brand, ausserhalb Fenster), orobody/ferraglow (Brand,
+US/GB-only), zynvora-shop/femcare und axisheal (Inkontinenz/
+Vaginalgesundheit statt Periodenschmerz), healo-us MenstrualBeltDE/NL
+(Pamly-Waermeguertel, einziger echter Treffer im Bestand, aber 2024 und
+nur 540 bis 1.284 euReach), curli.no (NO, TENS/Waerme-Advertorial,
+Brand-Verdacht, kein Funnelish-Tag, euReach null).
+
+**Keyword-Warnung (neu bestaetigt):** "PMS" matcht in PL/CZ/HU Mode-
+und Black-Friday-Ads, "mensen" (NO) matcht Bademode/Inkontinenz,
+"menstruacion" (ES) matcht Inkontinenz-Slips, breite Begriffe wie
+"period"/"PM" liefern EU-weit fast nur Fehltreffer (Schulstunde,
+Uhrzeit). Fuer diese Nische ist die link-contains-Vollerhebung die
+sauberere Methode (vgl. Welle 93).
+
+**Watchlist:** gesamte Subnische alle 17 Maerkte, Nuvia™-Waermeguertel-
+Muster (nur relevant falls Wechsel zu Advertorial+Funnelish), curli.no:
+Nachmessen 30.12.2026 (Funnelish-Tag-Verzoegerung 3 bis 4 Wochen).
+
+Fazit: Periodenschmerzen/Menstruationsbeschwerden ist EU-weit aktuell
+eine reine Brand/Affiliate/Shopify-Nische ohne eigenstaendigen
+Dropshipping-Funnel ueber 10.000 euReach.

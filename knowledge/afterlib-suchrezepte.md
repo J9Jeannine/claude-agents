@@ -1953,3 +1953,26 @@ und dritte Ad zu pruefen.
 **Lead fuer einen kuenftigen NL-Sucher:** im zenicx-NL-Bestand liegen
 ungeprüfte Saison-Bild-Pools: Pulmovita (29.132), Breathease (29.172),
 zenic-patches (19.464). Noch nicht einzeln auf Dedupe/Fenster geprueft.
+
+# IT Nutrizionista/Dott.ssa-Netzwerk, 09.12.2026: fuer Bedingung 3 erschoepft
+
+11 Domains (nutrizionistaranieri, jessicabaroni, nadiagreco, elisaferrara,
+magdaborrelli, chiaraliguori, silvialocatelli, elisabettamonti,
+nutrizionistabianchini, esteticamonteleone, slimpharmacosmetics), alle
+Funnelish, Fake-Arzt-Personas mit 403 bis 7.862 Likes. Bild-Bestand im
+Saisonfenster (25.10.2025 bis 10.01.2026, Reach ab 10k): nur **3 Ads auf dem
+gesamten Netzwerk**, hasMore false. Ambra d'Oliva ist der einzige echte
+Saison-Launch (27.10.2025), hat aber nur 1 Bild-Ad im Fenster (Minimum 3
+verfehlt). Folixan, Notturna/NotteSnella und SnellaMed sind Dauerlaeufer seit
+Mai/August/Oktober 2025, nur mit einer Dezember-Werbewelle (Dauerlaeufer-Falle,
+siehe oben).
+
+**Alle Netzwerk-Funnel sind tot:** curl-Fehler 60 ("no alternative certificate
+subject name matches") auf allen geprueften Pfaden, gleiches Muster wie
+bodynity.com und kelia.nl (SSL-Zertifikatsmismatch als Totsignal).
+
+**Offene Frage an Jeannine, noch nicht entschieden:** zaehlt ein Launch Ende
+Oktober (27.10.2025, Ambra d'Oliva) zu "November/Dezember 2025"? Fuer dieses
+Produkt aendert die Antwort nichts (scheitert ohnehin am Ad-Minimum und am
+toten Funnel), aber die Frage kann bei einem kuenftigen Kandidaten relevant
+werden.

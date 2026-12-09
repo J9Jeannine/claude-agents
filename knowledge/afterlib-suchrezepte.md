@@ -2829,3 +2829,89 @@ thebioedge.co (GoDaddy-Parkseite).
 **Suchtipp fuer kuenftige IT-Laeufe:** ein Keyword-Durchgang ohne `created`-
 Grenze findet fast nur am 10.09.2026 ausgelaufene Ads. Gleich `lastSeen
 within 14` setzen statt ohne Altersgrenze zu suchen, spart Credits.
+
+## Welle 23 Teil 3, ES und NL, 09.12.2026: 0 Kandidaten je Sprache
+
+ES (spa) und NL (nld) sind nach dem Painpoint-Nachtrag und dem Saisonfenster
+(Bedingung 3) fuer alle drei Bedingungen aus 29.1 erschoepft.
+
+**ES, Grenzfall noch nicht verifiziert:** VitalCabello (Haarausfall), knapp
+unter dem Ad-Minimum bzw. ausserhalb des Fensters, noch kein get_ad-Beleg.
+Vor Aufnahme ins Sheet: 3-Ads-Minimum und Fenster-Lesart pruefen.
+
+**NL, Pool-Hinweis fuer bestehende Sheet-Zeile:** elvagrace.com/prostaguard,
+30 Bild/DCO-Ads ueber 10k, moeglicher Pool-Treffer fuer ProstaVita (Produktfunde
+Zeile 20, bisher NL/BE+ES). Noch nicht per get_ad bestaetigt oder als Ad-Pool
+eingetragen.
+
+**NL, bereits ausgeschlossen:** DryControl, Dedupe-Ausschluss aus frueherer
+Welle, kein neuer Fund.
+
+## Welle 23 Teil 4, FR, 09.12.2026: 0 Kandidaten, jetzt vollstaendig erschoepft
+
+Drei Durchgaenge (Bedingung-1-Refresh mit und ohne Reach/Datum, search_pages
+nach Top-Seiten) plus zwei Keyword-Listen (je 20 Begriffe, u.a. cellulite,
+varices, jambes lourdes, acouphenes, canal carpien, couperose, fasciite
+plantaire) und ein kompletter Saison-Durchgang (Bedingung 3, 58 Websites,
+hasMore false) fanden keinen tabellenfaehigen Kandidaten. FR ist damit fuer
+alle drei Bedingungen aus 29.1 erschoepft.
+
+**Grenzfaelle, nicht aufgenommen:**
+- Magnetfeld-/Magnetarmband gegen Gelenkschmerzen (clevyva.com/heal, Start
+  05.11.2025, 8 Bild-Ads bis 315.769): Funnel tot (404), Ersatzbetreiber
+  eliovence.com/cacode/adv (CalmCore) hat nur 1 Ad ueber 10k. Nach strenger
+  Lesart Dauerlaeufer, da dasselbe Produkt schon ab 03.08.2025 als VitaBrace
+  auf try.evolve-paris.fr lief. Laeuft auch als livunea VitaBrace, siehe
+  Netzwerk-Hinweis unten.
+- Visionel-Katarakt-Augentropfen (biopicklabo.com), nur 1 Bild-Ad ueber 10k,
+  scheitert an Mindestzahl.
+- HairRevive, Haarausfall in der Menopause (sunuris.com), aelteste Ad vom
+  27.10.2025 (SE), liegt vier bis fuenf Tage vor dem Fenster, Dauerlaeufer
+  nach strenger Lesart.
+
+**Neue Netzwerk-Erkenntnisse:**
+- clevyva.com ist die franzoesische Schwester von medinelle.com (DE, siehe
+  Welle 23 Teil 1): gleiches Pfadmuster /<slug>/<nr>/fr bzw. /de, gleiche
+  404-Fingerabdruecke (180.262 Byte Wurzel, 96.749 Byte toter Pfad), komplettes
+  Netzwerk lastSeen 10.09.2026, also offline.
+- Magnetarmband/Magnetfeldgeraet gegen Gelenkschmerzen laeuft unter mehreren
+  Namen auf mehreren Domains (VitaBrace auf evolve-paris/livunea, clevyva
+  heal, CalmCore auf eliovence): bei Dedupe-Fragen als ein Produkt behandeln.
+
+## Welle 23 Teil 5, SE, 09.12.2026: 0 Kandidaten, 1 Grenzfall (HoerFrid)
+
+Domain-Tiefensuche ueber die bekannten SE-Mehrprodukt-Betreiber (nevygalleria,
+ellanza, sundvel, glimmerald, luvanelle, widerra, halsiva) plus zwei
+Keyword-Listen und ein Saisondurchgang: rund 85 verschiedene Websites gesehen,
+kein tabellenfaehiger Kandidat. SE bestaetigt sich fuer alle drei Bedingungen
+als erschoepft.
+
+**Grenzfall, nicht aufgenommen:** HoerFrid, Tinnitus-Geraet (halsiva.com),
+5 Bild-Ads ueber 10k per get_ad bestaetigt (36.234/26.775/24.863/17.655/
+11.538, Start 28.11. bis 05.12.2025), Funnel https://www.halsiva.com/horfrid/advert
+lebt (HTTP 200). Aelteste Ad startete am 28.10.2025, vier Tage vor dem Fenster,
+daher nach strenger Lesart ein Dauerlaeufer, nicht sicher entschieden.
+Dedupe-Verdacht gegen Tinnoxa (FI) und Audivelle, noch nicht zeilenweise in
+Drive geprueft.
+
+**halsiva.com faehrt mindestens 15 Produktpfade (Nov/Dez 2025), tot: klarsyn,
+newklarsyn, rokfri, alkostoppa (alle 404, Ersatzbetreiber fehlt). widerra.com
+Airelia entspricht Clario (Produktfunde Zeile 15, Ionisator gegen
+Hausstaubmilben). ellanza.com ist Multi-SKU-Betreiber (Revida, OceAura,
+ErectaBoost, maxipower, Dentahold, wartrelief). Die nordfarsk-Gruppe (siehe
+nordfarsk.com-Mining unten) ist seit 10.09.2026 in AfterLib still.**
+
+## nordfarsk.com-Netzwerk-Mining (SE-Zusatzauftrag), 09.12.2026: 0 Kandidaten
+
+Alle 7 Netzwerkdomains (nordfarsk.com, pharmalora.com, lutivia.com,
+norivana.com, modernbeautyblog.com, vita-trends.com, karlundlina.de) ab
+01.11.2025, Reach ab 10k: 60 Ads gelesen, `hasMore true`. nordfarsk.com selbst
+hat nur Haemorrhoiden-Videos und einen Dauerlaeufer (Orthovex, seit 08/2025).
+Der Rest des Netzwerks (vita-trends, lutivia) ist der DE/FR-Arm, nicht SE,
+und lastSeen liegt ueberall spaetestens am 10.09.2026.
+
+**Hinweis fuer kuenftige DE-Laeufe, noch ungeprueft:** vita-trends.com
+OptiRoll (3 Bild-Ads bis 43.289, Start 11.12.2025) und Haemorfrei (14
+Bild-Ads bis 372.961, Start ab 21.11.2025, vermutlich Dauerlaeufer, da
+nordfarsk haemorfrei schon seit Mai 2025 laeuft). Haemorfrei ist bereits als
+HaemorFrei (Produktfunde Zeile 19) im Sheet, dies waere ein Pool-Hinweis.

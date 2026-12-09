@@ -3504,3 +3504,26 @@ Ausgeschlossen (Auswahl): halsiva.com/smartfrid (Dauerlaeufer, Dedupe
 SmaertFrid), drvitalex.com OrthoFlex Pro (Dachmarke), se.varumarkesbyn.com
 DefyAge und se.merkevarecollective.com Nordic Tallow (Marken-Verbund),
 journal.bedground.com/fi (Brand, Erdungslaken-Nische).
+
+**Welle 30 Teil 2, FR/IT frischer Bedingung-1/2-Refresh (09.12.2026):
+0 neue Kandidaten.** Bestaetigt Welle 23 Teil 2/4: FR und IT bleiben fuer
+Bedingung 1/2 erschoepft. FR B1 (created 28) 4 Websites, B2 (lastSeen 7)
+10 Websites. IT B1 5 Websites, B2 6 Websites. FR/BE separat ueber
+`country BE` nur NL/EN-Ads, nichts neu Franzoesisches. Alle hasMore false,
+rund 90 Ads und 40 Pages gelesen.
+
+Kein Grenzfall mit Zeilenpotenzial. Hinweis ohne Handlungsbedarf: Elitary
+Derma (Produktfunde Zeile 2, IT) hat eine neue Bild-Ad (18.205, Start
+04.12.2026), ist aber laut Sucher schon als Ad1 eingetragen.
+
+Fuer die Ausschlussliste ergaenzt: bellaviele.com, tuvee.shop,
+velora-norden.store, holystrom.com/pages/fr-ocp-adv (neues Supplement
+desselben Dauerlaeufer-Betreibers, 451 Reach). Neue Pages bekannter
+Betreiber: "Jolie Vie" (luvra.it.com/maxorien), "Rotafix Ufficiale"
+(shop.rotafixitalia.com).
+
+Nebenfund fuer einen kuenftigen EN/UK-Sucher (hier nicht weiter geprueft,
+da weder FR noch IT): checkout.ultradries.com/10x-reasons-int, englische
+EU-weite Bild-Ad 22.091 euReach, Start 19.11.2026, aktiv, Page "Linda
+Hartwell" (117 Likes), Funnelish-Tag. Dedupe-Verdacht gegen UraFree/
+stilso.com.

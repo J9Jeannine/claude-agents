@@ -825,7 +825,7 @@ Dachbrand, also genau unser Muster. Lohnen je einen eigenen Durchgang mit
 | hebratis.com | 137 SKUs in products.json, jede mit eigenem ™-Namen: Elvarune™, Arterion™, Orelvano™, Zevrano™, Neravia™, Solunea™, Veltrani™, Zevriko™, Tressora™, Vezella™ | Relmora (Beinoedeme, 3 Ads, Spitze 494.455), VitaGuard (Blasenschwaeche, 1), Velodent (Zahnluecken, 2) |
 | solovea.com | nur 8 SKUs, davon 3 TurboHeat-Bundles plus Reste eines alten Tests | TurboHeat (5 Ads, NL/SE/DK) |
 | stilso.com | Domainwurzel 403 Bot-Sperre, Funnel-Pfade 200, Funnelish 29 Treffer | UraFree (11 Ads allein auf stilso) |
-| checkout.ultradries.com | Zweitbetreiber zu UraFree, EU-weit englisch | UraFree (1 Ad, 16 Laender) |
+| checkout.ultradries.com | Korrektur 09.12.2026: Ultradries ist die Ursprungsmarke (Dachmarke, 4 SKUs, Markenpage), UraFree die lokalisierte Kopie, nicht umgekehrt. EU-weit englisch | Ultradries (1 Bild-Ad, Rest Video) |
 
 ## Warnung: Berichte von Suchagenten nachpruefen
 
@@ -2076,14 +2076,18 @@ frueher).
 # UK/GB Bedingung-1-Refresh, 09.12.2026: 0 Kandidaten, Reach-Null bestaetigt
 
 Kompletter frischer GB-Bild-Bestand (21 Tage): 40 Websites, hasMore false,
-genau 1 davon ueber 10k (UraFree/ultradries.com, EU-weit kumuliert, schon
-gezeigt). Gegenprobe: 60 von 60 rein britischen Bild-Ads haben euReach null,
+genau 1 davon ueber 10k (ultradries.com, EU-weit kumuliert, schon gezeigt).
+Gegenprobe: 60 von 60 rein britischen Bild-Ads haben euReach null,
 bestaetigt die euReach-null-Regel fuer UK ohne EU-Parallel-Ad. IE liefert
 ebenfalls nur ultradries ueber 10k. UK lohnt fuer Bedingung 1 erst wieder bei
 einer neuen IE/EU-Parallelwelle.
 
-checkout.ultradries.com faehrt UraFree ueber drei Personas-Pages mit starkem
-Video-Pool (Top-Video 86.895, +5.313 in 7 Tagen), fuer Modus ads brauchbar.
+checkout.ultradries.com faehrt die Dachmarke Ultradries ueber drei
+Personas-Pages mit starkem Video-Pool (Top-Video 86.895, +5.313 in 7
+Tagen). Korrektur 09.12.2026: Ultradries ist die Ursprungsmarke der
+Inkontinenz-Unterwaesche, UraFree (stilso.com) ist die lokalisierte Kopie,
+nicht umgekehrt. Fuer Modus ads zu UraFree ist Ultradries trotzdem als
+Quelle brauchbar, aber als Dachmarke nie selbst ein Kandidat.
 
 # NL/BE Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, abgegrast
 
@@ -3549,3 +3553,24 @@ im Ad-Pool.
 Nebenfund fuer einen kuenftigen EN-Sucher: allhealthdaily.com/
 nine-shoes-tested-2026 (Schuhe gegen Fusschmerz, 29.842 euReach, aktiv),
 liegt mit Start 11.07.2026 aber ausserhalb des 28-Tage-Fensters.
+
+**Welle 31 Teil 2, UK/IE (eng) frischer Bedingung-1/2-Refresh (09.12.2026):
+0 neue Kandidaten.** Bestaetigt Welle 24 Teil 3: eng bleibt fuer Bedingung
+1/2 erschoepft. B1 (created 28, Bildformate, Reach ab 10k) nur 5 Websites,
+hasMore false, das ist der komplette frische Bestand. Gegenprobe ueber
+`country GB+IE` bestaetigt keine zusaetzliche Domain.
+
+**Wichtige Korrektur, siehe oben bei "Netzwerk-Katalog-Mining" und
+"UK/GB Bedingung-1-Refresh":** checkout.ultradries.com ist nicht
+Zweitbetreiber zu UraFree, sondern die Ursprungsmarke Ultradries
+(Dachmarke, 4 SKUs, Markenpage 1.110 Likes/776 IG). UraFree sowie die
+lokalisierten Kopien glevaraa.com (DE), axisheal.com (DK), helsiheal.com
+(FI) und numaia.fr (FR) sind woertliche Lokalisierungen der
+Ultradries-Copy. Ultradries scheitert zusaetzlich am 3-Ad-Minimum (nur
+1 Bild-Ad ueber 10k, Rest Video) und ist als Dachmarke ohnehin kein
+Kandidat. Fuer einen spaeteren Modus `saison`/`ads` zu UraFree sind die
+vier Kopie-Domains als Quelle vermerkt (alle inaktiv seit 09/2026).
+
+Fuer kuenftige eng-Laeufe auf `link notContains` ergaenzt: ultradries.com,
+joinhercules.se, cupids.com, mensperformanceguide.com, groundingwell.com,
+treatmedy.com, boxhero.co, cookwarejournal.com, magnilink.co.

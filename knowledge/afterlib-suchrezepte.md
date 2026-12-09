@@ -8007,3 +8007,59 @@ PT/PL/EL/RO/CZ/HU bestaetigen erneut 0 eigensprachigen Bestand.
 
 Naechste Pruefung dieser Nische nicht vor 06.01.2027 (Netzwerk-Stillstand-
 Ende), dann gezielt SheBalance und Femellea auf neue Bild-Ads pruefen.
+
+### Welle 148 (09.12.2026): Zahnspange/Clear Aligner EU-weit, 0 Kandidaten
+
+Erstmals dediziert gesucht. Abgrenzung zu Welle 76 (Zahnweiss/Zahnpflege)
+und Welle 104 (Zahnfleisch/Parodontose) beachtet.
+
+**Kernbefund:** Zahnspange/Aligner ist in allen 11 Zielmaerkten keine
+Dropshipping-Nische auf Funnelish. Der Bestand teilt sich in Kliniken/
+Kieferorthopaeden, etablierte Marken (Invisalign, Impress/smile2impress,
+GUM, Hismile) und die bereits bekannte Zahnblenden/Veneer-Familie
+(Velodent/GrinEase/Elissor), die nur als Video laeuft. Ein echter
+Dropshipping-Aligner-Funnel mit Advertorial existiert im Bestand nicht,
+weder frisch noch in der Saison 2025 noch aelter.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer. Staerkster Grenzfall GrinEase/
+Elissor-Klon (hildas-waren.de, tryelissor.com, Zahnblende statt Aligner,
+Dedupe-Familie, aelteste Ad vor dem Fenster, seit 3 Monaten inaktiv). Wohlia
+(wohlia.de, DE), Zahnpflege fuer Spangentraeger, 5 Bild-Ads im B3-Fenster
+(36.320/36.185/16.963/15.888/10.643), aber Funnel tot (404), direkte
+Produktseite statt Advertorial, und Angle ist Pflege nicht Korrektur.
+Nebenfund Ultraschall-Reiniger fuer Aligner/Retainer (Zima Dental, Sonic
+Dental) laeuft stark, aber nur als Marke auf Shopify.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer in allen
+drei Fenstern, auch ohne Datums-/Reach-Grenze. PL und EL haben ueberhaupt
+keinen Funnelish-Bestand in ihrer Sprache. PT/RO/CZ/HU haben Funnelish-
+Bestand, aber keinen einzigen Zahn-Funnel darin.
+
+**Watchlist:**
+- GrinEase/Elissor-Zahnblenden-Klon: Nachmessen ca. 16.12.2026 auf neue
+  Bild-Welle, laeuft aber auch dann nur unter Zahnblenden-Dedupe.
+- wohlia.de (DE, Zahnspangen-Pflege fuer Kinder): nur relevant, falls
+  Jeannine "Zahnspangen-Zubehoer" als eigene Nische zulassen will. Funnel-
+  Status zuletzt 404.
+- Ultraschall-Retainer-Reiniger (Zima Dental, Sonic Dental, orabliss.se):
+  nur interessant, falls ein Funnelish-Klon mit Bild-Ads auftaucht
+  (bisheriger einziger Klon berevera.com/orthosonic-nl-be nur Video).
+
+**Keyword-Fallen:**
+- "aligner" trifft Bodendielen-Werkzeug (SE "Aligner Pro"), Kissen (FR
+  Cellsius) und Bauklemmen (ES "alineadores de ladrillos").
+- "brace/braces" (EN) trifft fast nur Knie-/Ruecken-/Nackenbandagen.
+- "beugel" (NL)/"bøjle" (DK) treffen BH-Buegel und Bandagen.
+- "tænder" (DK) ist auch das Verb "einschalten", zieht Kuehler/
+  Geruchsgeraete.
+- "teeth corrector" zieht das V34-Farbkorrektur-Serum (Zahnweiss-Familie).
+- "denti storti"/"dientes chuecos"/"dentes tortos" fuehren zu Veneers/
+  Zahnblenden und Kliniken, nicht zu Alignern.
+- "mascherina"/"bite" (IT) und "hammaskisko" (FI) ziehen CPAP/Schnarch-
+  Funnel.
+- "tandskenor" (SE) zieht Reiniger fuer Schienen/Prothesen statt Aligner.
+- "Zahnspange" (DE) zieht Pflegeprodukte fuer Spangentraeger, keine Aligner.
+
+Empfehlung: diese Nische wie Welle 92 (Zahnaufhellungs-Geraete) als "ueber
+Funnelish nicht erneut suchen" fuehren. Naechster Blick fruehestens Januar
+2027, nur bei einem konkreten DE/FR/NL-Nebenfund.

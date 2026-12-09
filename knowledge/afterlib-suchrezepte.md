@@ -6508,3 +6508,34 @@ HU: nicht vor 09.01.2027 (zweimal in Folge leer).
 Fazit: Augenringe/dunkle Augenschatten ist EU-weit zweimal hinter-
 einander (Welle 79 und 109) als reine Brand-Nische ohne qualifizierenden
 Dropshipping-Funnel bestaetigt.
+
+### Ads-Nachschub 09.12.2026: ProstaVita/SnoreEase (Modus ads)
+
+Jeannine hat direkt im Chat verlangt, fuer zwei schon im Produktfunde-Sheet
+stehende Produkte (ProstaVita Zeile 20, SnoreEase Zeile 21) weitere Ads ab
+10.000 euReach zu suchen, ausdruecklich auch inaktive Ads aus anderen Saisons/
+Jahren. Drei Funde fuer kuenftige Ads-Suchen in diesem Modus:
+
+1. **Die Archiv-Regel (Abschnitt 20, nur aktive Ads) gilt fuer neue
+   Produktzeilen, nicht fuer Ads-Nachschub.** Im Modus ads (Abschnitt 2
+   Kategorie B, 22.5) ist Alter/Saison bei schon bestaetigten Produkten
+   explizit egal, wenn Jeannine das sagt. Inaktive Ads zaehlen dann als
+   Creative-Vorlage, nicht fuer die Haupttabelle einer neuen Zeile.
+2. **peach.pics (AfterLib-Bildvorschauen) blockiert manchmal nur vorueber-
+   gehend.** Der produkt-sucher bekam fuer SnoreEase-Bilder durchgaengig
+   Cloudflare-403, der direkt danach gestartete produkt-pruefer konnte
+   dieselben 17 Vorschaubilder alle mit HTTP 200 laden. Bei einer Cloudflare-
+   Sperre also einfach kurz spaeter/im naechsten Agent-Lauf erneut versuchen,
+   nicht sofort als unprufbar abhaken.
+3. **Page-Sperr-Verdachtsmuster erkannt:** Page "Schnarchfrei mit Sarah"
+   (847190395150107) fiel laut get_page_ad_history am 27.06.2026 von 50
+   aktiven Ads auf 0 und wurde seitdem nicht mehr gecrawlt, waehrend zwei
+   verwandte Pages desselben Betreibers (Klartext Wellness, Patrick Lorentz)
+   danach weiter gecrawlt wurden. Gleiches Muster wie beim SciaRelief-Fall
+   (Zeile 6 im Sheet). Kein Beweis fuer eine Kontosperre, aber Grund genug,
+   Ads einer solchen Page nur auf UNKLAR statt TESTEN zu setzen und Jeannine
+   den Werbebibliothek-Link mitzugeben, statt im Chat nachzufragen.
+4. ProstaVita-Netzwerk gemined: UroVitalis™ (novak-solution.com) und
+   ProstaFix™ (chevanti.com) sind Klone desselben Ad-Textes/Motivs wie
+   ProstaVita, kein eigenstaendiges Produkt. Fuer spaetere Dedupe-Checks
+   merken.

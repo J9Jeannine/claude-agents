@@ -8423,3 +8423,60 @@ Produktfunde Zeile 19 (Dauerlaeufer), Dentora bereits gezeigt.md Zeile 179
 
 **Wiedervorlage:** nur wenn `link contains meinkarlundlina.de` oder
 `karlundlina.de` mit lastSeen within 14 wieder Treffer bringt.
+
+### Welle 156 (09.12.2026): Netzwerk-Mining medischkompas.com und lucylene.com komplett, 0 Kandidaten
+
+Vollkatalog: medischkompas.com 650 Ads auf 21 Pfaden, lucylene.com 298 Ads
+auf 29 Pfaden, rund 950 gelesene Ads, 51 Funnel-URLs geprueft.
+
+**Direkter technischer Beweis fuer den Verbund (neu, kein Hypothese mehr):**
+im lebenden Advertorial hildas-waren.de/grinease/adv steckt ein versteckter
+Link auf lucylene.com/metaslim-sw/lander#next-step (metaslim ist ein
+eigener lucylene-Pfad, NL-Abnehmpflaster) UND ein Link auf karlundlina.de.
+Damit ist belegt: hildas-waren.de, lucylene.com und karlundlina.de teilen
+sich mindestens einen Funnel-Bauer oder ein Funnelish-Konto. Die
+Wissensbasis notierte schon "Checkout ueber lucylene.com" bei hildas-waren
+(Zeile 1669).
+
+**medischkompas.com:** ueberwiegend SCHWEDISCH, nicht NL (NL-Lander-Texte
+auf SE-Funnel uebertragen, z.B. "Circulatie Blog" fuer aederfoerkalkning/SE).
+Ad-Zeitraum 05.08.2024 bis 05.11.2025, komplett tot seit 10.09.2026.
+Staerkste Funnel: aederfoerkalkning (SE, Potenz, 252.517 dco, gesperrt),
+Neurodrops (SE, Tinnitus, 251.617, aber Start 08/2025 vor dem B3-Fenster),
+Slagaderblog (NL/BE, Potenz, gesperrt). Einziger Pfad im Nov/Dez-2025-
+Fenster ist myoliftblog (GB, haengende Augenlider), aber euReach null und
+Funnel 404.
+
+**lucylene.com:** zwei Phasen, NL/BE 08/2024 bis 04/2025 und FI 05.2026
+bis 08.2026 (AT-Test), seit 31.08.2026 tot. Staerkster Fund VagiSoft™
+(vaginale Trockenheit, 697.739 euReach Bild, Lander lebt mit Fake-
+Pressezitaten humo.be), aber Saison 2024, ausserhalb aller drei Fenster.
+LeakControl™ (Inkontinenz-Pflaster) und TagAway™ (Warzen, nur Keyword-
+Falle in Rezepte Zeile 7881) jeweils ausserhalb Fenster oder Funnel 404.
+
+**Gesperrte Nischen:** Potenz (aederfoerkalkning, Slagaderblog, AlphaFlex
+FI, Hypothese IronFlex FI) und Nagelpilz (Nagelschimmelblog). Diabetes
+taucht bei beiden Domains NICHT auf.
+
+**Erweiterter Verbund, neue Faeden:**
+- Page-Batch createdAt 2023-11-01T07:43:23 (Lydia Freriks, Suzy Harting,
+  Eva Hoekstra, alle medischkompas), dritter dokumentierter Batch neben
+  2021-08-09 (Welle 154) und 2022-09-23 (Welle 155).
+- Just-Jenny-Strang: Page "Dr. Md Amanda Miller" bewirbt try.getjustjenny.com,
+  try.justjennyskincare.com, mylinalumiere.com UND medischkompas.com.
+  BlogPostVeins (medischkompas) verlinkt zusaetzlich mylinalumiere.com und
+  secure.qartel.co (Qartel bereits als Dedupe-Name bekannt).
+- Maya-Santos-Strang: Page "Dr. Maya Santos Health" bewirbt lucylene.com
+  UND sovaciel.com, novacien.com, puracienne.com (ZA), divanelle.com (FR),
+  bellaviele.com. Diese Page ist HEUTE aktiv (17 Ads, +29.316 euReach/7
+  Tage), aber nur mit "30-Euro-Apple-Retourbox"-Masche auf bellaviele.com,
+  gleiches Muster wie lizolena.com in gezeigt.md, keine Produktnische.
+
+**Dedupe:** kein Produktname dieser Domains steht in gezeigt.md oder den
+Wissensdateien, ausser TagAway als Keyword-Falle.
+
+**Wiedervorlage:** medischkompas.com/lucylene.com nur bei `lastSeen within
+14`-Treffer erneut ansehen. VagiSoft und Neurodrops nur als Ad-Pool-
+Material pruefen, falls J9 Intimtrockenheit oder Tinnitus-Tropfen schon
+im Bestand hat. NAECHSTE MINING-ZIELE aus dem 2022-09-23-Batch (Welle 155)
+weiterhin offen: hverdagskomfort.dk und voxosa.dk (DK), noch nicht gemined.

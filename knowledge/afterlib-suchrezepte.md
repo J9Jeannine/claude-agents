@@ -8297,3 +8297,52 @@ nichts zur Nische.
 
 Naechste Pruefung dieser Nische fruehestens Januar 2027, PT/PL/EL/RO/CZ/HU
 dabei nicht einplanen.
+
+### Welle 153 (09.12.2026): Nachtschweiss/Night Sweats EU-weit, 0 Kandidaten
+
+Erstmals dediziert gesucht. Abgrenzung zu Welle 86/124 (Wechseljahre) und
+Welle 90 (Hyperhidrose) beachtet.
+
+**Kernbefund:** Ein eigenstaendiger Nachtschweiss-Angle ohne Menopause-
+Bezug hat im Funnelish-Bestand praktisch keine Ads. Der einzige echte
+Treffer ist Aeris™ Kuehldecke/Kuehlkissenbezug (beautyandhacks.com,
+Multi-Brand-Advertorial-Host), aber alle Ads liegen ausserhalb aller drei
+Fenster (Start Juli-Aug 2025, inaktiv seit 10.09.2026, keine reine
+Bild-Ad ueber 10k). Die Nische ist vermutlich sommersaisonal wie
+Hyperhidrose. Alles andere unter Nachtschweiss-Begriffen ist Menopause-
+Brand (GroundingWell, WellnessNest, Bloomin, VitalRing) oder nischenfremd
+(Klimageraete, Alkoholentzug/Soberra, Intertrigo).
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer in allen Fenstern, komplette
+Gegenprobe ohne Datum zeigte ebenfalls nichts im Fenster. Staerkster
+Fehltreffer SleepCooling/bergxperten.de (Shopify, Brand-Verdacht).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer. EL/PL
+0 Bestand ueberhaupt. WICHTIGER TECHNISCHER BEFUND: die Sprach-Tags fuer
+por/ron/ces/hun scheinen eingefroren (juengste getaggte Ad Jan/Feb 2025),
+genau wie fruehere Befunde zu PL/HU aus Welle 124. Fuer diese Maerkte ist
+der `country`-Lauf Pflicht, nicht nur eine Ergaenzung zum Sprachlauf.
+
+**Watchlist:**
+- Aeris™ Kuehldecke (beautyandhacks.com): nur relevant bei Neustart mit
+  Bild-Ads ab Fruehjahr/Sommer 2027, vorher Brand-Verdacht pruefen.
+  Nachmessen ab 30.04.2027.
+- bettwaesche-vergleich.de: rein sommersaisonal, Nachmessen ab Mai 2027.
+
+**Keyword-Fallen:**
+- "schwitzen"/"Kühlung"/"zweten"/"verkoelende"/"rafraîchissant"/
+  "transpiration"/"svettas"/"sweating" ziehen fast nur Klimageraete und
+  Luftkuehler (Haushalt).
+- "nächtliches Schwitzen"/"night sweats"/"sueurs nocturnes" ziehen fast
+  nur Menopause-Brands (GroundingWell, VitalRing-Familie, WellnessNest,
+  Bloomin, orthoterres).
+- "empapada"/"empapado" (ES) treffen fremde Nischen (Nicora/norgeroots).
+- "svettattacker"/"sudore" plus Nacht treffen Alkoholentzug (Soberra).
+- "svettig på natten" trifft Intertrigo-Funnels.
+- "viilentävä" (FI) trifft Beinroller, nicht Schlafprodukte.
+- "sudar por la noche" trifft Daunendecken-Angebote.
+- "cooling comforter"/"cooling pillowcase"/"hot sleeper" sind die
+  einzigen Begriffe, die das echte Produkt (Aeris) finden.
+- "Bettwäsche" zieht Hautirritations-/Stofftest-Advertorials.
+
+Naechste Pruefung dieser Nische fruehestens Mai 2027 (Sommersaison).

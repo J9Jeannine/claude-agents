@@ -2809,3 +2809,23 @@ spreach.de), hildas-waren-Funnel tot (404, 96.749 Byte).
 
 **Liste fuer `link notContains` bei kuenftigen DE-Bildlaeufen:**
 essentialbeautydeals.de, gesundheits-news.com, morgeskin.com, alexeve.de.
+
+## Welle 23 Teil 2, IT, 09.12.2026: 0 Kandidaten, jetzt vollstaendig erschoepft
+
+Drei Keyword-Durchgaenge (je 20 Begriffe, u.a. Cellulite, Ischias, Tinnitus,
+Lipoedem, Fersensporn, Neuropathie, Reflux, Wechseljahre) brachten 18, 18 und
+20 Websites, alle `hasMore: false`, keine einzige Ad aktiv (lastSeen 10.09.2026
+oder frueher). IT bestaetigt sich damit fuer alle drei Bedingungen aus 29.1
+als erschoepft, jetzt auch mit den neuen Painpoint-Begriffen.
+
+**Neues totes Netzwerk:** nuovomedica.com/medinuovo.com/medinovashop.com
+(Abnehm-Supplement, IT/ES/FR, Start 02.12.2025, alle Funnel tot: 404 oder
+SSL-Zertifikat passt nicht zur Domain). Vermutlich dasselbe Produkt wie
+bienetreslim.com (Page "Gezond Leven", FR/BE/ES/IT, Start 17.10.2025,
+Dauerlaeufer-Falle, nicht belegt). Weitere tote Domain: orviana.com (SSL
+falsch, Pfade /iterpc Tinnitus, /hvx Haemorrhoiden, /clp Pigmentflecken),
+thebioedge.co (GoDaddy-Parkseite).
+
+**Suchtipp fuer kuenftige IT-Laeufe:** ein Keyword-Durchgang ohne `created`-
+Grenze findet fast nur am 10.09.2026 ausgelaufene Ads. Gleich `lastSeen
+within 14` setzen statt ohne Altersgrenze zu suchen, spart Credits.

@@ -6473,3 +6473,38 @@ Fazit: Mundgeruch/Halitosis ist EU-weit aktuell eine Brand-/Shopify-
 dominierte Nische mit stillgelegtem Funnelish-Dropshipping-Bestand,
 kein Kandidat erfuellt die Mindestzahl Bild-Ads ueber 10.000 euReach
 in einem der drei Fenster.
+
+### Welle 109 (09.12.2026): Beauty-Subnische Augenringe/dunkle Augenschatten EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln.
+**Bestaetigt das bereits aus Welle 79 bekannte Ergebnis** (ebenfalls 0
+Kandidaten) ein zweites Mal: die Nische ist EU/UK-weit seit dem 03. bis
+10.09.2026 praktisch eingefroren, dasselbe Stillstandsmuster wie bei
+Zahnfleisch/Reflux/Mundgeruch (Wellen 104/106/108). Klar getrennt von
+der Sehkraft-von-innen-Subnische (Welle 55) gefuehrt.
+
+**Frischer Reach in der Nische** stammt fast ausschliesslich von
+Skandinavien-/Korea-Skincare-Brands mit Eye Patches (sunster.dk,
+Élanora/elanoraskin.com, swisspower.it mit Persona-Page "Monica
+Campi", 26 SKUs Shopify-Dachmarke, lashly.no mit Persona "Mariann
+Hansen") und Advertorial-Personas mit eigener Marke (rumicosmetiques/
+"Tricia Jenner", apotheken-gesundheit.de/Jasminsalbe, Dachmarke seit
+2023). Ein echter Dropshipping-Funnelish-Funnel war darunter nicht.
+**rivistabellissima.it** (IT): Affiliate-Listicle, verlinkt auf
+Amazon und cellexialabs.com, kein eigenes Produkt.
+
+**Nebenfund mit Beobachtungswert:** Lidora (aus Welle 79 bekannt, seit
+09.09.2026 inaktiv) ist seit 03.12.2026 unter neuer Domain
+(elotori.com/products/lidora-terasteline, Page "SunnaLab") als
+Shopify-Produktseite wieder aktiv, bisher nur Video, kein Funnelish-
+Pfad.
+
+**Watchlist:** elotori.com/Lidora-Relaunch, sunster.dk Eye Patches,
+Jasminsalbe (apotheken-gesundheit.de): Nachmessen 16.12.2026. Gesamte
+Augenringe-Nische IT/ES/FI/NO: Nachmessen 23.12.2026. PT/PL/EL/RO/CZ/
+HU: nicht vor 09.01.2027 (zweimal in Folge leer).
+
+Fazit: Augenringe/dunkle Augenschatten ist EU-weit zweimal hinter-
+einander (Welle 79 und 109) als reine Brand-Nische ohne qualifizierenden
+Dropshipping-Funnel bestaetigt.

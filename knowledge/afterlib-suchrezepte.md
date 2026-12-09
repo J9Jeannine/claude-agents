@@ -6914,3 +6914,21 @@ FR "os" ist unbrauchbar (besser "densité osseuse"). Watchlist: der
 Vitamin-K2-Angle "Kalzium kommt in den Knochen an" (JointShield, Yoku,
 norveda), falls neue Bild-Tests mit Reach auftauchen; avabeauty.se falls
 Bild-Ads nachziehen. Naechste Welle dieser Nische nicht vor Januar 2027.
+
+**Welle 123 (09.12.2026): Raynaud-Syndrom/kalte Haende und Fuesse
+EU-weit, 0 Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, UK/IE,
+DK, ES, IT, PT, PL, EL, RO, CZ, HU, Nische zuvor nie gesucht. Einzige
+echte Produktfamilie ist HeatGlove (beheizte Handschuhe): luganoworld.com/
+heatglove/lander (NL/BE, staerkste Ad 58.064, aber Funnel am 09.12.2026
+HTTP 404), glow-elle.com/warmivo, glosara-health.com, ethoraltd.com,
+alle unter 10k oder tot. Bereits auf Watchlist (gezeigt.md Z.128,
+Nachmessung 15.12.2026). Weitere Nachbarfunde, alle ausgeschlossen:
+Varmelle-Umhang (nourifine.com, Funnel 404, nur Video), Saker-Handschuhe
+(Werkzeugmarke Brand), Mervona (hebratis.com, nur 3 Tage gelaufen,
+staerkste Ad 9.106, unter 10k), CalciVitaal (favelins.com, nur Video),
+Thermahaven (novo-vita.de, unter 10k). Durchblutungs-/Neuropathie-
+Funnels (NerveBright, Cirkulera, StepFlow, Lymféra) fallen entweder
+unter die Diabetes-Sperre oder liegen ausserhalb des Fensters.
+ES-Treffer mit lastSeen 21 Tage sind fast nur Lateinamerika (MX/CO,
+euReach null). Naechste Welle dieser Nische nicht vor Januar 2027,
+HeatGlove-Nachmessung bleibt beim bestehenden Termin 15.12.2026.

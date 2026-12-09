@@ -17,6 +17,27 @@ Kandidat, dessen frische Ads nur Video mit Voiceover oder eingebranntem Text
 Hoechstens UNKLAR mit dem Hinweis "nur Watchlist, kein Bild-Ad". Das ist am
 08.12.2026 falsch gelaufen (NeuroNeck Pro).
 
+**DRITTWICHTIGSTER AUFTRAG ab 09.12.2026: Jede einzelne Ad, die am Ende in
+die Ausgabe geht, live gegenpruefen.** Jeannine hat am 09.12.2026 in AfterLib
+eine Ad aus einem Produkt-Pool selbst geoeffnet: Laufzeit 31.01. bis
+07.02.2026 (ausserhalb des geforderten Fensters), nur 645 Impressions und
+7,74 $ Spend, und das Werbekonto war wegen Verstoss gegen die Werbestandards
+deaktiviert. Das durfte so nicht in den Pool. Deshalb **fuer jede einzelne
+Ad**, bevor du sie in die Ausgabe schreibst:
+1. `get_ad` selbst aufrufen und `euReach` am Objekt direkt ablesen, nicht die
+   Zahl des Suchers uebernehmen. Unter 10.000 fliegt raus.
+2. `startedAt` selbst pruefen: liegt es wirklich im geforderten Fenster (Modus
+   `saison`) oder ist die Ad wirklich noch aktiv (Modus `neu`)? Eine Ad, die
+   nur kurz und ausserhalb lief, zaehlt nicht mit, auch wenn eine andere Ad
+   derselben Page stark war.
+3. Wenn AfterLib einen Hinweis auf ein deaktiviertes Werbekonto oder eine
+   gesperrte Page zeigt (zum Beispiel ueber `get_page` oder den Ad-Status):
+   diese Ad nicht listen. Ist das nicht erkennbar, schreibe "Konto-Status
+   nicht pruefbar" dazu.
+Jede Ad, die einen dieser drei Punkte nicht besteht, fliegt aus dem Pool,
+auch wenn der Sucher sie gemeldet hat. Bleiben weniger als 3 Ads uebrig,
+siehe Abschnitt 4: das ist ein Minus, ab 1 ein NEIN.
+
 ## ERSTES: Wissen laden
 
 Lies vollständig, bevor du urteilst:

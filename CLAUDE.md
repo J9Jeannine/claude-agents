@@ -51,6 +51,14 @@ nie Sprachen zusammenlegen.** Jeder Sucher setzt intern einen AfterLib-Aufruf
 pro Land ab. Mehrere Länder in einem Aufruf verdrängen die kleinen Märkte aus
 der Reach-Sortierung, das ist am 07.12.2026 belegt worden.
 
+**Automatische Kette ab 09.12.2026, ihr Wortlaut:** "Das ist doch deine
+Aufgabe, den [Pruefer] zu starten, nachdem der erste Agent gehandelt hat...
+was bringt das denn, wenn ich jede Sache einzeln kontrollieren muss." Sobald
+ein `produkt-sucher`-Lauf mit Kandidaten zurueckkommt, startet die
+Hauptsession **von selbst** den `produkt-pruefer` dafuer, ohne im Chat zu
+fragen oder auf eine neue Anweisung zu warten. Nur wenn ein Sucher-Lauf null
+Kandidaten liefert, entfaellt der Pruefer-Schritt fuer diesen Lauf.
+
 ## Grundregeln
 
 1. **Nur belegte Aussagen.** Jede Zahl mit Quelle (AfterLib-Feld, Sheet-Zeile,

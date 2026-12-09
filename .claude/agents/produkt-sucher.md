@@ -215,6 +215,15 @@ sieh den HTTP-Status an.
 - Konntest du eine Seite nur wegen der Netzwerksperre dieser Umgebung nicht
   oeffnen, schreib das dazu und nimm den Link nur auf, wenn du keinen anderen
   Funnel zu diesem Produkt hast.
+- **Pflicht ab 09.12.2026, ihr Wortlaut:** "wenn der Funnel 404 aufruft, dann
+  bringt der mir auch nichts... da musst du einen anderen Funnel finden fuer
+  das gleiche Produkt einfach." Ist der Funnel eines Betreibers tot, ist das
+  **kein Grund, das Produkt zu verwerfen**. Erst nach Schritt 4b (alle
+  Competitoren zum selben Produkt suchen) pruefen, ob ein **anderer**
+  Betreiber denselben Painpoint/dasselbe Produkt mit einem lebenden Funnel
+  faehrt, und dessen Link nehmen. Nur wenn wirklich kein Betreiber einen
+  lebenden Funnel hat, faellt das Produkt raus, und das steht dann explizit
+  so im Bericht ("X Betreiber geprueft, alle Funnel tot").
 - **Pflicht ab 08.12.2026: passenden `Accept-Language`-Header mitschicken,
   bevor ein Funnel als tot gilt.** Funnelish liefert ohne diesen Header oft
   eine falsche Sprachvariante, eine Parkseite oder eine Bot-Challenge, auch
@@ -455,6 +464,16 @@ Gleiche Kriterien wie immer: funnelish, 10k-Grenze, keine Brand, Dedupe gegen
 `gezeigt.md`. Siehe Kriterien Abschnitt 27 fuer die Nischen-Abgrenzung
 (Waermegeraet mit Koerperbezug zaehlt, reiner Haushalts-Heizluefter nicht,
 Entscheidung bei Jeannine falls unklar).
+
+## Jede gemeldete Ad muss live gegengeprueft sein, ab 09.12.2026
+
+Jeannine hat am 09.12.2026 in AfterLib eine Ad aus einem gemeldeten Pool
+selbst geoeffnet: Laufzeit ausserhalb des Fensters, nur 645 Impressions,
+7,74 $ Spend, Werbekonto wegen Verstoss deaktiviert. Das durfte nicht in den
+Bericht. Deshalb vor jeder gemeldeten Ad per `get_ad` selbst bestaetigen:
+`euReach` wirklich ueber 10.000 am Objekt selbst, `startedAt` wirklich im
+verlangten Fenster oder die Ad wirklich noch aktiv. Keine Ad melden, deren
+Reach oder Datum du nicht am `get_ad`-Ergebnis selbst gesehen hast.
 
 ## Modus `saison`: "Launch im Fenster" ist nicht "Ad lief im Fenster", ab 08.12.2026
 

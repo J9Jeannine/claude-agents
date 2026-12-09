@@ -4765,3 +4765,26 @@ Ring). Keyword-Lehre: breite Begriffe wie "energia/energia/energia",
 Fremdnischen mit und ignorieren Akzente ueber Sprachen hinweg;
 treffsicherer waren "aivosumu", "nebbia mentale", "B12" und
 "ferritiini".
+
+**Pruefer-Urteil "Hirn-Vitamin" vanna-Netz (09.12.2026): NEIN.** Alle
+drei geforderten Funnel-Pfade sind tot: serivanna.com (SE) loest per
+DNS nicht mehr auf, shoparivanna.com (NL) hat ein falsches SSL-
+Zertifikat, zynvannahalsa.com/DE (404/Parkseite). Auch die Netz-
+Ersatzpfade (tanvanna.com, zynvanna.com, zynvannahalsa.com/FI,
+auravanna.com) sind alle tot. Netzwerkweit seit 10.09.2026 0 aktive
+Ads (Page 709953328848452, 17 Wegwerf-Domains: zynvanna, tanvanna,
+serivanna, sunvanna, zynvannahalsa, shoparivanna, arivanno, vitavanna,
+zynvista, auravanna u.a.). Dedupe bestaetigt: J9 hat aus demselben
+Netz bereits b12/vitanerv (Success Sheet Z.90, Funnel Sheet FI
+lfd.Nr. 91) und nusava/zynvista.com (Success Sheet Z.81) im Bestand.
+Die Copy macht zudem Heilversprechen mit Bezug auf diabetische
+Neuropathie, Demenz/MS als Angstbild und Makuladegeneration, dazu ein
+erfundener Arzt "Dr. Henrik Nordstroem". In gezeigt.md eingetragen.
+**Zwei offene Methodikfragen an Jeannine:** (1) gilt die Dauerlaeufer-
+Regel aus 29.1 pro einzelnem Produkt oder pro Betreibernetz/Domain
+(das vanna-Netz ist schon seit August 2025 aktiv, einzelne Produkte
+starten aber spaeter)? (2) zaehlt ein B12/Nervenstuetze-Produkt mit
+Bezug auf "diabetische Neuropathie" in der Copy unter die Diabetes-
+Sperre aus Abschnitt 19, auch wenn keine Ad Diabetiker direkt
+anspricht? Bis zur Entscheidung werden solche Faelle als Grenzfall an
+den Pruefer gegeben statt automatisch gesperrt.

@@ -3813,3 +3813,24 @@ geprueft, da schon am Fenster gescheitert.
 
 Offene Luecken (nicht kritisch, nachrangige Zusatzsuchen): DK Seite 2 und
 die Namensquerpruefung Seite 2 wurden nicht gelesen.
+
+**Welle 38 Teil 2, Hoerverstaerker-Mining DE/NL/ES/PT (09.12.2026): 0
+neue Kandidaten.** PT hat keinen Funnelish-Bestand fuer Hoerprodukte
+(0 Treffer). DE/NL/ES liefern nur Dauerlaeufer, Video-only oder
+Brand-Faelle.
+
+Neue Dachmarke: **stiftung-hoertest.de** ("Claria CIC Pro", Page
+OrthoDirect) gehoert zur Dachmarke orthoback.de/podoback.com
+(ORTHOSHOES/ORTHOFEET/ORTHOHEAD/ORTHOHEAL), auf die Nein-Liste.
+
+Zwei Watchlist-Beobachtungen: **HearVita** (luganoworld.com, NL/BE) lief
+nur 20.08.-17.09.2026, ausserhalb aller Fenster, Ad-Text unklar ob
+Spray oder Geraet. **meloina.com/oorclear** (NL) ist ein frischer
+Betreiber seit 25.11.2026 mit derselben HearXtreme-Copy, aktuell nur
+4.967 Reach, Beobachten ob er ueber 10k kommt.
+
+**Neue Methodik-Erkenntnis fuer die Wissensbasis:** Bei mehreren Domains
+(beautogy.com, luganoworld.com, hebratis.com, stiftung-hoertest.de)
+liefert der Pfad OHNE www eine 404, mit www aber HTTP 200. Vor dem
+Urteil "Funnel tot" immer BEIDE Varianten (mit und ohne www) pruefen,
+nicht nur den Accept-Language-Header variieren.

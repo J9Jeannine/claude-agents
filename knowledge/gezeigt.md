@@ -151,3 +151,4 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Soleva (trysoleva.co, Fusschmerz-Geraet) | trysoleva.co | EU-weit EN | NEIN, toter Funnel (402), kein Ersatz-Betreiber |
 | Wellness Nest/ShilaSource (wellnessnest.co, Shilajit) | wellnessnest.co | EU-weit EN | NEIN, Marke (18 SKUs, Abo-Reserve), Potenz-Angle |
 | Silkara (stilso.com, beheizte Stylingbuerste kurzes Haar) | stilso.com | DK | NEIN, Dedupe = FrizzVrij (Funnel Sheet NLBE Z.143, QuickStyle/treduce.com, Launched), 4 DK-Bild-Ads 12k-47k bis 28.11. als Ad-Pool fuer FrizzVrij geeignet |
+| Lunei (Dampf-/Massagebrille trockene Augen/Meibom) | shop.lunei.co, lunei.co | NL/BE | NEIN, Dachmarke (alle SKU-Titel Lunei, Gruendergeschichte), Relaunch seit 18.09.2025, 1x 149,95 Euro |

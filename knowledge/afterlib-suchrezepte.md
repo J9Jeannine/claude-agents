@@ -2673,3 +2673,26 @@ Zwei ungeprüfte Leads auf glowyft.co (FI), nicht Teil des Gadget-Fokus,
 fuer einen eigenen Lauf vormerken: Reviora (Anti-Aging, 5 Ads ab 04.11.2025,
 staerkste 53.578) und Livion (Leber-Supplement, bereits als Dedupe Research-
 Team Z.54 "No" bekannt, siehe SE/FI/DK/NO/GB-Lauf von heute).
+
+# Lunei final NEIN, 09.12.2026: lastSeen-Falle und Relaunch-Frage
+
+lastSeenAt von inaktiven Ads kann Monate nach dem echten Ende liegen: bei
+Lunei stand bei 3 Ads 25.04.2026, obwohl get_page_ad_history die tatsaechliche
+Welle vom 01.12. bis 04.12.2025 zeigt. Fuer Bedingung 2 immer gegen
+get_page_ad_history pruefen, nicht nur gegen das lastSeenAt-Feld der Ad.
+
+Neue offene Frage fuer Abschnitt 29.1 (Relaunch-Fall): zaehlt ein Produkt, das
+nach einer Pause von ca. 2 Monaten mit neuem Angle und neuem Advertorial
+wieder anlaeuft, als Saison-Launch, wenn dieselbe Marke/dasselbe Produkt
+vorher schon kurz getestet wurde (hier: Lunei 18.09.2025 testweise, dann
+Pause, dann 25.11.2025 neue Welle)? Bei Lunei aendert das am Urteil nichts
+(Brand und Preis reichen fuer NEIN), bleibt aber als Praezedenzfall offen.
+
+shop.lunei.co diente vorher als Funnel-Subdomain fuer fremde Produkte
+(cervi-guard3 Schnarchen, Yecuce Halscreme, footlift, Bademode). Der Shop
+lunei.co selbst ist eine Einzelmarke mit Gruendergeschichte, kein
+Betreibernetzwerk.
+
+Offener Dedupe-Rest: Ocularia (FI Winning Products Code 112, ZA Z.3) ist bei
+noveliska.com/ocularia-fi/adv nicht mehr abrufbar (404), Verhaeltnis zu Lunei
+ungeklaert, nicht weiter verfolgt.

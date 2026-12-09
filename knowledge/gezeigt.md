@@ -163,3 +163,6 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | KneeNetic Kompressions-Kniebandage | getkneenetic.com, techfibrr.com | FI, DK, NL/BE, FR/BE | NEIN, kein Funnelish (Tag und Seite stimmen ueberein), zusaetzlich Dedupe-Hinweis KnieSteun (Funnel Sheet NLBE Z.160) |
 | SpineBuzz Vibrations-Haltungstrainer | getspinebuzz.com, techfibrr.com | FI, SE | NEIN, kein Funnelish, nur 3 Ads ohne Puffer, Reach seit Wochen tot (+0 in 7 Tagen) |
 | SkinSwift Creme gegen Warzen/Hautanhaengsel | medinelle.com/skin | DE | NEIN, nur 1 Ad ueber 10k statt 3, Dauerlaeufer seit 28.10.2025 |
+| ahead-nutrition.com Gummies/Eiweissriegel | ahead-nutrition.com | DE, NL/BE | NEIN, Brand (22.211 Likes, 286.807 IG-Follower, 2.667 aktive Unique Ads, nur Shop-Collections) |
+| morgeskin.com Tallow Balm Augenringe (Maenner) | morgeskin.com, try.morgeskin.com | NL/BE | NEIN, Brand (17.988 Likes, Shopify-Produktseite, zweite Page "Prime Men's Club") |
+| VisionPro Q Sehkraft/Lipofuszin | vitalexperte.com/visionpro-q | DE/AT/CH | NEIN (noch), nur 1 Ad ueber 10k statt 3, Watchlist bis 15.12.2026 |

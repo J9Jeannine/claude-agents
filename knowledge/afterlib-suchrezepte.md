@@ -3437,3 +3437,49 @@ aktueller Regel bestehen). Nur falls Jeannine 6b kuenftig als
 Nachbaubarkeits-Test statt Tech-Stack-Test lesen will, wuerden Netzwerke
 wie techfibrr.com (viele TM-Namen, kein Funnelish/Shopify, aber textbasiertes
 Advertorial) zu Kandidaten.
+
+**Welle 29 Teil 1, DE/AT/CH frischer Bedingung-1-Refresh (09.12.2026):
+0 neue Kandidaten.** B1 (created 28 Tage) 16 Websites, B2 (lastSeen 7 Tage)
+18 Websites, je hasMore false, rund 45 verschiedene Domains gesehen.
+Gegenprobe gegen nachhaengende Sprach-Tags per `country` DE/AT/CH ergab
+nichts Deutschsprachiges zusaetzlich (DE: nur EU-weite EN-Ads wie
+joinhercules.se, checkout.ultradries.com; AT: 0; CH: nur bekannte oder
+CH-exklusive Ads mit euReach null).
+
+Zwei Grenzfaelle ohne Zeile:
+- **VisionPro Q** (Sehkraft/Lipofuszin, vitalexperte.com/visionpro-q/adv,
+  Page "Der Gesundheitsbote"): nur 1 Bild-Ad ueber 10k (24.609,
+  https://app.afterlib.com/ads/01a19edb-83ff-7e87-8031-21a8718362ca),
+  scheitert am 3-Ad-Minimum. Watchlist, Nachmessen 15.12.2026.
+- **Flussklar** (Wassereinlagerungen, ayazure-vital.ch/flussklar/adv,
+  neue CH-Front seit 07.11.2026, 80 aktive Unique Ads): nur CH, euReach
+  null, keine EU-Parallel-Ad gefunden. Watchlist.
+
+Netzwerk-Fund: `vitalexperte.com` (ohne `offer.`-Subdomain) traegt jetzt
+laut `get_ad` das Funnelish-Tag, anders als die bisherige Notiz
+"vitalexperte = Shopify/GemPages" (die galt fuer `offer.vitalexperte.com`/
+InhaleMax, GemPages). Dieselbe Page "Der Gesundheitsbote" faehrt auch
+Zenso Q, PowerMax, Arterion, Uronex, Optivara, Endurox, alle unter 10k
+ausser Zenso Q und VisionPro Q. Fuer die DE-Ausschlussliste ergaenzt:
+heilpraktikerzentrum-berlin.de, gesundheit-deals.de, femdisc.de,
+vallera.store, shop2cen.com.
+
+**Welle 29 Teil 2, NL/BE frischer Bedingung-1/2-Refresh (09.12.2026):
+0 neue Kandidaten.** B1a (created 28, onePer) 23 Websites, B1b (ohne
+onePer, nur Bildformate) 61 Bild-Ads auf 11 Domains, B2 (lastSeen 7) 22
+Websites, B2 erweitert (lastSeen 14) 3 Websites, Zusatz `country NL`/`BE`
+je 3 bzw. 1 Website, alle Durchgaenge mit hasMore false. elvagrace.com
+erscheint in keinem Durchgang mehr, bestaetigt die Welle-26-Teil-2-Erklaerung
+(inaktiv seit 06.08.2026, ProstaGuard = eigenes Produkt prostaquard).
+
+Zwei Video-only-Treffer mit genau 0 Bild-Ads ueber 10k fallen nach
+Abschnitt 29.3 raus und sind keine Kandidaten: ariavon.com/lymvida,
+gezondpunt.nl/syn413. Fuer die Ad-Nachsuche vorgemerkt: levenoras.com
+ClearLenz (Produktfunde Zeile 3) hat 3 frische Bild-Ads ueber 10k
+(37.210/29.611/10.344), appUrls noch nicht per `get_ad` bestaetigt.
+
+**Fazit beider Teile:** Fuer Bedingung 1/2 ist seit Welle 23 auf den
+groessten Maerkten (DE/AT/CH, NL/BE) nichts Neues ueber 10k entstanden.
+Stuetzt Abschnitt 29.6 (NL/BE duenn) und zeigt, dass ein taeglicher/
+alle-2-Tage-Refresh auf denselben Maerkten keine neuen Treffer mehr bringt,
+solange sich das Marktangebot nicht aendert.

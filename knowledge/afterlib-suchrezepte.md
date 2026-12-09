@@ -2788,3 +2788,24 @@ auf die Spalten G:I, dann per jq/Python auf `userEnteredValue.stringValue`
 filtern (jede nicht-leere Zelle ohne `formulaValue` ist ein Fehler). Stand
 09.12.2026 nach dieser Korrektur: 37 Funnel-Links in Zeile 2-21, alle als
 `HYPERLINK()`-Formel bestaetigt, 0 reine Textzellen uebrig.
+
+## Welle 23 Teil 1, DE/AT/CH (deu) Painpoint-Nachtrag, 09.12.2026: 0 Kandidaten
+
+Neue, bisher nicht abgesuchte Painpoint-Begriffe in beiden Fenstern (Bedingung 1/2
+und Saison) liefern zusammen nur 7 Bild-Websites ueber 10.000 Reach, alle bekannt,
+Marke oder Dauerlaeufer. DE/AT/CH bleibt damit fuer alle drei Bedingungen erschoepft.
+
+**Grenzfall, noch nicht verifiziert:** Hautanhaengsel/Warzen, Funnel
+`https://medinelle.com/skin/341/de`, eine Bild-Ad 138.512 Reach (gestartet
+18.12.2025, inaktiv). medinelle.com ist Mehrprodukt-Betreiber (Pfade /neuro,
+/echo=EchoRelief Tinnitus, /pain=Ischias, /power, /hair, /skin), alle Ads
+lastSeen 10.09.2026 (Abschaltwelle). Noch zu pruefen: Dauerlaeufer-Falle (aelteste
+Ad des Produkts "skin" selbst im Fenster?), 3-Ads-Minimum, Dedupe gegen DermFrost.
+Naechster Schritt: `link contains medinelle.com/skin` ohne Datumsgrenze.
+
+**FreshGaze-Netzwerk (Traenensaecke):** Dauerlaeufer seit 07.10.2025, vier
+Betreiber (linda-leben.com, larana-life.com, vitalicht.com, hildas-waren.de,
+spreach.de), hildas-waren-Funnel tot (404, 96.749 Byte).
+
+**Liste fuer `link notContains` bei kuenftigen DE-Bildlaeufen:**
+essentialbeautydeals.de, gesundheits-news.com, morgeskin.com, alexeve.de.

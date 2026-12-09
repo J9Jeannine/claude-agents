@@ -2297,3 +2297,28 @@ Lead knapp ausserhalb des Fensters (26 statt 14 Tage): secure.mecindoc.com
 Intim-Juckreiz-Creme, 61.669, Start 03.09.2026, zuletzt gesehen 13.11.2026,
 Hypothese gleicher Angle wie FreshHush/nordicbewell-Verbund, nicht weiter
 verfolgt.
+
+# NL/BE Bedingung-1-Durchgang, 09.12.2026: 0 Kandidaten, auch Bedingung 1 erschoepft
+
+language nld, Start 21 Tage, lastSeen 3 Tage, mindestens 1 aktive Kopie: 37
+Websites, hasMore false, vollstaendiger frischer NL-Bestand. Davon 10
+Bild-Ads ueber 10k, alle bekannt, gesperrt oder Brand (rootscosmetics.nl,
+glow-elle/MicroPulse Blutzucker, levenoras/ClearLenz bereits im Sheet Z.3,
+livunea/Nagelpilz, zachtethee Lebensmittel, safetyblog.safe-pro.co Auto,
+checkout.ultradries englisch UraFree, angebot.mellownoir.de Brand).
+
+BE country-Aufruf ohne Reach-Grenze: 28 Websites, hasMore false, davon 5 ueber
+10k, alle ebenfalls bekannt. Fenster auf 35 Tage erweitert brachte nur
+solovea.com (Heizluefter, Haushalt) dazu, sonst nichts Neues. search_pages
+nach Wochenzuwachs liefert in NL/BE nur EU-weite englische Marken, als
+Suchweg fuer diese Maerkte nicht brauchbar.
+
+Neu fuer die Ausschlussliste: lapomysl.pl (Geruchsentferner), nourifine.com
+(Parfum), lovesketcher.com, maicona.com (Robothund-Spielzeug), welnessafit.com/
+mycopaws (Tierbedarf).
+
+Ad-Pool-Hinweis: levenoras.com/ClearLenz (Produktfunde Z.3) hat zwei frische
+Bild-Ads, 37.210 (+36.100 in 7 Tagen) und 29.611, appUrls noch nicht per
+get_ad bestaetigt, vor Pool-Erweiterung pruefen.
+
+NL/BE ist damit fuer alle drei Bedingungen erschoepft (Stand 09.12.2026).

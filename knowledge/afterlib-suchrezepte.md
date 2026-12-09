@@ -1817,3 +1817,22 @@ NeuroHeal und unser eigenes NeuroSooth teilen exakt dieselbe Bild-Ad
 teilen denselben Advertorial-Text (HNO-Aerztin, Cochlea-Zellen-Story), nur der
 Wirkstoff ist ausgetauscht (Arnica statt Ginkgo). Beides zaehlt als "haben wir
 schon", auch ohne identische Verpackung.
+
+# NO-Fortsetzung, 09.12.2026: 0 Kandidaten, Bestand erschoepft fuer dieses Fenster
+
+NO-Bedingung 2 aus 29.1 (Start vor dem Stichtag, lastSeen innerhalb 14 Tage):
+kompletter Bestand sind **10 Websites, hasMore false**, keine davon Gesundheit
+mit EU-Parallel-Ad ueber 10k. Bedingung 3 (Saison) hat 25+ Websites (Seite 2
+ungelesen), aber bei allen bisher gepruefte keine EU-Parallel-Ad im Fenster
+ueber 10k. Messung D (Sprachtest ohne Grenzen) zeigt 20+ Websites, der
+norwegische Funnelish-Bestand ist also nicht leer, sondern durchweg zu alt
+oder ohne EU-Reach-Nachweis.
+
+**Effizienzgriff fuer NO (und jeden euReach-null-Markt):** sortBy audience_reach
+ist bei rein nationalen Ads wirkungslos (euReach null). Besser: zuerst alle
+Domains aus dem Sprachlauf sammeln, dann **eine gebuendelte** link-contains-
+Abfrage mit allen Domainnamen plus reach>=10000 fahren, statt jede einzeln zu
+pruefen. Spart Reads (hier 12 Domains in 6 statt 12 Aufrufen abgeklaert).
+
+Offen fuer einen Folgelauf: Seite 2 von Bedingung 3 und Seite 2 von Messung D
+sind ungelesen.

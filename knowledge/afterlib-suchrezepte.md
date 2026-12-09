@@ -8655,3 +8655,26 @@ Dachmarke, 5.835).
 **Fazit:** Nische in allen 14 Maerkten ohne Funnelish-Struktur, nicht
 bedienbar. Fuer kuenftige Wellen nicht erneut ansetzen, ausser ein
 Funnelish-Betreiber startet eine Tageslichtlampe mit Advertorial.
+
+### Welle 162 (09.12.2026): Spliss/Haarbruch-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 215 gesehene Websites. Spliss/Haarbruch ist
+in keinem der 14 Maerkte eine eigene Funnelish-Nische. "Haarbruch" und
+"brüchiges Haar" treten im Bestand fast nur als Nebenhook von Haarausfall-
+Produkten auf (Welle 75, dort korrekt gezaehlt, hier nicht als Kandidat
+gewertet) oder bei Duschfiltern/Kollagen. Die Nische existiert real nur
+ueber Marken-Shops auf Shopify (Hickap 1,46 Mio. euReach, Redken/primor.eu,
+Valquer, Madara, Hairlust), nie ueber Funnelish-Advertorials.
+
+**Einziger echter Funnelish-Spliss-Funnel:** se.veraholm.com/eu021
+("Mitt trick mot kluvna toppar", SE), 2 Video-Ads (130.557 und 27.340
+euReach), Start 05.02.2024, inaktiv seit 10.09.2026. Faellt an allen drei
+Fenstern (29.1) und an der Video-Regel (29.3).
+
+**Keyword-Falle:** NL-Keyword "haar" bedeutet auch "ihr/sie" (Pronomen-
+Treffer). "keratin"/"frizz"/"tørt hår" ziehen in DK/SE fast nur Fremd-
+nischen. "kluvna toppar" ist der einzige SE-Begriff mit echten Treffern.
+
+**Fazit:** Nische in allen 14 Maerkten ohne Funnelish-Struktur. Naechste
+Pruefung fruehestens Januar 2027 oder bei Reaktivierung von veraholm.

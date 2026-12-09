@@ -3350,3 +3350,36 @@ Ads: 2 Motiv-Dopplungen zur Bestands-Ad, 1 fremder Abnehm-Claim (22,5 kg),
 2 Ads mit explizitem Todeswunsch im Haupttext (nicht nur linkDescription),
 2 Frimond-Ads mit Leber-Umgehungs-Angle und Harvard/McLean-Studien-Claim
 (vom Frimod-Funnel nicht gedeckt).
+
+## Welle 27 Teil 2, FI-Refresh, 09.12.2026: Bedingung 1-3 leer, 2 Grenzfaelle ueber Painpoint-Nachtrag (techfibrr.com)
+
+Nur Sprache fin, kein kombinierter Laenderfilter. **Tag-Pruefung:** `fin`-Tag
+ist aktuell (Treffer bis 08.12.2026), keine Verzoegerung wie bei HU/EL/PL,
+die Funnelish-Leere ist also echt. Bedingung 1 (3 Websites), Bedingung 2
+(2 Websites) und Bedingung 3 (22 Websites, hasMore false) ergeben 0
+Kandidaten, alles bekannt/Brand/Dauerlaeufer/Dedupe/gesperrt.
+
+**Neues Betreibernetzwerk techfibrr.com, NICHT Funnelish:** Multi-Brand-
+Checkout ("Low Prices and Exclusive Brands") mit Dutzenden eigenen TM-Namen
+(ApexHeat, EmberHug, AeroLusso, KneeNetic, SpineBuzz u.a.), je Produkt eine
+eigene statische Advertorial-Domain (get<produkt>.com/<sprache>/), Pages
+alle von Mai 2026 mit unter 15 Likes aber ueber 260 aktiven Ads. Wird von
+Funnelish-Filtern nicht erfasst, nur ueber Painpoint-Nachtrag ohne
+Funnelish-Pflicht gefunden. Zwei Grenzfaelle daraus (Bedingung 3, aber
+Dauerlaeufer-Daten Mai 2026, also nicht im Saisonfenster, trotzdem als
+aktuelle/hochreichige Dropshipping-Funde gemeldet):
+- **KneeNetic** (Kniebandage, getkneenetic.com/fi, FI+DK+NL/BE+FR/BE),
+  8 Bild-Ads ueber 10k (staerkste 74.222), Start 13.-15.05.2026. Brand-
+  Verdacht wegen techfibrr.com-Dachmarke, zusaetzlich Dedupe-Hinweis gegen
+  Kniebandage (Kriterien Abschnitt 108) und Research-Team Z.162 (orthotal).
+- **SpineBuzz** (Vibrations-Haltungstrainer, getspinebuzz.com/fi, FI+SE),
+  nur 3 Bild-Ads ueber 10k (17.120/15.781/13.429), Start 26.-27.05.2026,
+  kein Puffer. Kein Dedupe-Treffer.
+
+**B12-Grenzfall (aivovitamiini/Hirnnebel), Fenster erfuellt aber alle
+Funnel tot:** zynvannahalsa.com/zynvanna.com/serivanna.com/tanvanna.com-
+Netzwerk, 13 Bild-Ads ueber 10k im Saisonfenster (aelteste Ad 17.11.2025,
+also kein Dauerlaeufer), aber alle 4 Betreiberdomains heute 404/502/
+Parkseite. Kein lebender Funnel, daher kein Kandidat trotz erfuelltem
+Fenster. Bereits Dedupe-Verdacht gegen B12/vitanerv (Success Sheet Z.81/90,
+Funnel Sheet FI Z.91) ohnehin vorhanden.

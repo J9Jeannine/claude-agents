@@ -4997,3 +4997,23 @@ gezeigt.md.
 
 Damit ist die Page-Fabrik-Spur vom 24.10.2025 vollstaendig abgearbeitet,
 kein offener Faden mehr aus Welle 64 bis 67.
+
+### Welle 68 (09.12.2026): vierte Rotation Bedingung-1-Refresh PT/PL/EL/RO/CZ/HU
+
+Letzte Rotation dieser Maerkte war Welle 46, laenger ueberfaellig als die
+grossen Maerkte (dritte Rotation Welle 53). Ergebnis bestaetigt Welle 46:
+**0 neue Kandidaten in allen 6 Maerkten.** Keine landessprachige Funnelish-
+Ad ueber 10.000 Reach seit Welle 46 dazugekommen, unabhaengig von Methode
+(Sprach-Tag, country-Filter, landessprachlicher Wortfilter, Page-
+Gegenprobe nach Reach-Zuwachs ergaben alle 0). Die frischen Treffer ueber
+10.000 sind ausschliesslich englische EU-weite Marken-Ads (groundingwell,
+Ultradries, Koprez, Olavita, Zephta, Cupids, Boxhero), alle schon bekannt
+oder neu als Brand identifiziert.
+
+RO-Index weiterhin eingefroren: neuester Start fuer `country exact RO` ist
+unveraendert der 29.08.2026 (fremde Mode-Ad). Bedingung 1 ist fuer RO
+strukturell nicht messbar, seit Welle 25 unveraendert.
+
+Neue Brands fuer die Nein-Liste: Zephta (Haarausfall-Quiz, seit 2020) und
+Cupids (Deo-Marke). Naechster Wachposten fuer diese 6 Maerkte fruehestens
+09.01.2027.

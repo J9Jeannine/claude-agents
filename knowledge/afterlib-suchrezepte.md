@@ -3703,3 +3703,25 @@ uebernommen. Zusaetzlicher Dedupe-Hinweis: Funnel Sheet NLBE Zeile 158
 
 Weitere tote Funnel mit dem 96.749-Byte-404-Fingerprint: beautivee
 silentear, ceravix orlisse, velunoa soundheal-v2.
+
+**Welle 34 Teil 3, NL Bedingung-3 Seite 3 abgeschlossen (09.12.2026):
+0 neue Kandidaten, jetzt vollstaendig.** Restliche 19 Websites (Reach
+18.112 bis 10.149) gelesen, hasMore jetzt false. Gesamtbestand NL
+Bedingung 3: 119 Websites. **NL ist damit fuer alle drei Bedingungen aus
+29.1 erschoepft.**
+
+Zwei Ad-Pool-Hinweise, keine Zeile:
+- **Oolhoe** (Intertrigo unter der Brust, velinorax.com/adv-oolhoe-nl):
+  2 Bild-Ads im Fenster (17.559/16.331), Funnel 404, Dedupe-Nische zu
+  Silvaya/EELHOE/Elitary Derma. velinorax.com ist ein Betreibernetzwerk:
+  Oolhoe (Intertrigo), Oralhoe (= Microvia, Zeile 18), BareBliss
+  (Inkontinenz) und eine FI-Front zu Nagelpilz (gesperrt).
+- **Cervilux** (Nackengeraet Waerme/EMS/TENS, ouvvit.com/cervilux/adv):
+  nur 1 Bild-Ad ueber 10k, Dedupe-Hinweis fuer ReliVia (Zeile 10,
+  dieselbe Geraeteart wie CerviPulse/NeuroNeck).
+
+AlkoStop-Dedupe bestaetigt: aelteste Ad im Fenster (20.11.2025, nevobi.com/
+bioryn.com), aber das IST die Quelle unseres eigenen DrankVrij, kein neuer
+Kandidat. Dead-Funnel-Fingerprint 96.749 Byte erneut bestaetigt (luminlife.nl,
+beausica.com, store.glavium.com). Neuer Pruefweg: ein Proxy-502 bei CONNECT
+bedeutet NXDOMAIN, Gegenprobe ueber dns.google/resolve.

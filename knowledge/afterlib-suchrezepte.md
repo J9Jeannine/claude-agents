@@ -7092,3 +7092,22 @@ koennte als Ad-Pool zu Elurica/FloSecure (Zeile 6) passen, noch nicht
 per Produktabgleich geprueft. castalux.com ist damit als Modus-neu-Quelle
 vollstaendig abgegrast, Suchrezepte Z.1721 bestaetigt. Naechste Pruefung
 erst bei neuen Ad-Starts auf der Carole-Page.
+
+**Welle 129 (09.12.2026): Schulterschmerzen/Frozen Shoulder-Nische
+EU-weit, 0 Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES,
+IT, PT, PL, EL, RO, CZ, HU, jedes Land einzeln. Einzige frische aktive
+Schulterkampagne EU-weit ist Rotafix (IT, 2 Pages "Rotafix Ufficiale"
+und "Rotafix in Offerta"), bereits als Dachmarke NEIN gefuehrt. Sonst
+nur Dachmarken/Brands (GroundingWell, ReliveX, ZYVO/schlafkissen-
+testsieger, marien-apotheken, Komforten, Saker) oder Video-Dauerlaeufer.
+Magnesium-Schulter-Copyfamilie (berizen.com, try.brenoro.com/nervacalm,
+try.zenicx.com/nervacalm, vita-weiss.ch, viarazen.it) ist der einzige
+wiederkehrende Schulter-Angle ueber mehrere Maerkte, lief Sommer/Herbst
+2026 mit 16k-34k Reach, wird im November 2026 mit Reach unter 3k neu
+getestet, Watchlist, Nachmessung in 2-3 Wochen (~23.-30.12.2026).
+Watchlist auch BracePro (breathaze.com/Lander-BracePro, NL/BE, Page
+"Jouw Dagelijkse Zorg", 2 Video-Ads im Saisonfenster bis 94.949, falls
+Video-Ausnahmen je zugelassen werden). Keyword-Fallen: generische
+Schulter-Begriffe ziehen Nacken-Funnel (Nexiva/Cervira), BH-Produkte
+und fremde Nischen herein. Naechste Welle dieser Nische nicht vor
+Januar 2027.

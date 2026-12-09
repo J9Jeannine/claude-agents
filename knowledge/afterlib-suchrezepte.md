@@ -3725,3 +3725,20 @@ bioryn.com), aber das IST die Quelle unseres eigenen DrankVrij, kein neuer
 Kandidat. Dead-Funnel-Fingerprint 96.749 Byte erneut bestaetigt (luminlife.nl,
 beausica.com, store.glavium.com). Neuer Pruefweg: ein Proxy-502 bei CONNECT
 bedeutet NXDOMAIN, Gegenprobe ueber dns.google/resolve.
+
+**Welle 36 Teil 1, Beauty-Nischen-Sweep SE/FI/FR (09.12.2026): 0 neue
+Kandidaten.** Gezielte Textsuche nach Beauty-Begriffen (Falten, Anti-Aging,
+Augenpartie, Haarausfall) statt blinder Sprachfilter. SE/FI/FR liefern fuer
+Bedingung 1/2 in der Beauty-Nische nichts, das Saisonfenster zeigt fast nur
+Dauerlaeufer/Brands/bereits bekannte J9-Produkte.
+
+Drei Watchlist-Faelle (unter 3-Ad-Minimum, keine Zeile): Retinol-Creme
+maicona.com/vellura (SE, 2 Ads, toter Funnel), Retinol trymedora.com/lumevia
+(FI, 1 Ad, kein Funnelish gesehen), Juckreiz azaralofficial.com/rdfri (SE,
+2 Ads, toter Funnel).
+
+Neues SE-Mehrprodukt-Netzwerk gefunden: **azaralofficial.com** (Pages
+"Elisa"/"Neal Norton"): FriktionsFri (Intertrigo-Stick, lebt, aber Dedupe
+gegen EELHOE/Silvaya/Elitary Derma, alle Ads inaktiv), rdfri (tot), silkltt
+(Haarentfernung), klara/home (Brille), GutShield (Verdauung), glowvera.
+Keine Zeile, da entweder Dedupe oder ausserhalb Fenster oder Dauerlaeufer.

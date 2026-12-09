@@ -6951,3 +6951,34 @@ Start 23.11., und niedriger) koennten die Schwelle bei Nachmessung
 reissen, Nachmessung 23.12.2026. Unbestaetigte Zusatzidee, noch nicht
 verifiziert: dasselbe Geraet laeuft auch als Balveris mit Tinnitus-Angle
 ueber elenoura.com, dort bisher keine Ads ueber 10k gefunden.
+
+**Welle 124 (09.12.2026): Wechseljahre/Menopause EU-weit, 0 Kandidaten.**
+Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ,
+HU, jedes Land einzeln. Bestaetigt und vertieft das Nullergebnis aus
+Welle 86. Jede Menopause-Produktfamilie mit Bild-Ads ueber 10k ist
+Dedupe, Dauerlaeufer von vor November 2025, oder Brand: VitalRing/
+HarmoRing (bewegungsmeister.de, prodigyberlin.de, "Meno-Tipps mit Mia",
+"Wechseljahre mit Elena", J9 hat es schon), Oceaura-Oel-Familie
+(trymori/revuxa/vevaro/ellanza/heliness/luminlife, J9 hat es schon),
+HairRevive-Familie (sunuris.com, essentell.com, flowwearing.com,
+novo-vita, Dauerlaeufer seit 21.10.-27.10.2025), revivher (Intimtrockenheit,
+ausserhalb aller Fenster), marien-apotheken.de (Brand). Keyword-Fallen:
+"estrogen"/"hormoner"/"Hormon" trifft EU-weite englische Brand-Ads
+(GroundingWell, Trybello, Zephta, Bloomin, Skincu, Wellnessnest/AgeAura,
+Allfemme, Ultradries) sowie fremde Nischen (Naegel, Haare, Libido).
+Page-Namen sind kein Nischenbeleg: Page "Mission Wechseljahre" (4,79 Mio.
+Reach) faehrt spanische IPL-Haarentfernungs-Ads, Page "Wechseljahre mit
+Elena" faehrt VitalRing. Grenzfaelle ohne Kandidatenstatus: MenoBelly
+(magazin.thevitalist.co/menobelly-2, naturmedizinwissen.info, Page
+"Balance in den Wechseljahren", staerkste Bild-Ad 32.467 Reach am
+27.12.2025, aber aelteste Ad schon 17.09.2025 und seit 09.2026 inaktiv,
+auf Watchlist); Metava (welnessafit.com, NL, nur 2 Ads ueber 10k, eine
+nennt Diabetes Typ 2, Diabetes-Sperre beruehrt); MenoMag NL (femabel.com,
+1 Ad 31.363 Reach, Start 09./10.01.2026, ausserhalb Nov/Dez-Fenster; die
+ES-Variante get.fistizi.com steht in gezeigt.md bereits als NEIN);
+bylinora.com/nl/haargroei-spray (1 Ad, 16.423 Reach); castalux.com/
+fr-climafrais (Ventilator, 70.758 Reach, ausserhalb aller Fenster).
+Ungarische Suchbegriffe hőhögyás/hőhömrohamok waren fehlerhaft
+geschrieben (korrekt hőhullám), HU-Nullbefund daher etwas weniger
+belastbar. Watchlist: MenoBelly, falls neue Bild-Ads mit Reach auftauchen.
+Naechste Welle dieser Nische nicht vor 09.01.2027.

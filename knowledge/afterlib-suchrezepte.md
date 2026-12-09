@@ -6808,3 +6808,26 @@ Reach-/Format-/Datumsfilter, diese sechs Maerkte vor Januar 2027 nicht
 erneut per Page-Gegenprobe pruefen. Watchlist: Thyrawell Blutdruck-
 Hibiscus (NL/BE), Arthyra Gicht (FR), vertaline SleepRest/AirVex (IT,
 falls Bild-Ads mit EU-Reach nachkommen). Nachmessung 16.12.2026.
+
+**Welle 118 (09.12.2026): Haemorrhoiden-Nische EU-weit, 0 Kandidaten.**
+Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, UK/IE, DK, ES, IT, PT, PL, EL,
+RO, CZ, HU. Fast der gesamte Funnelish-Bestand der Nische hat lastSeen
+zwischen 05. und 10.09.2026, seitdem laeuft in keinem Markt ein neuer
+Haemorrhoiden-Funnel. Die Nische ist bei J9 bereits fuenffach belegt:
+HaemorFrei (JA, Produktfunde Z.19/vita-trends.com), HemoFri (meloina),
+Rectafix/Hemora (hyalora/mypurecosmetica/ethoraltd.com), Hemara
+(hverdagskomfort.dk, daraus J9s eigenes Hemara) und Healvix (NEIN,
+Dauerlaeufer, Netz hinter HaemorFrei: sorialy.com, vitalaura.dk,
+zenicx.com, sundhedsblog.com, bodynity, try.evolve-paris.fr/hemovia).
+Formule H (holystrom.com, FR) bleibt NEIN, Supplement und Dauerlaeufer
+seit 10.07.2025. Ausgeschlossene Einzel-Ad-Grenzfaelle (alle nur 1-2
+Ads ueber 10k oder ausserhalb des Fensters): norveli.com, zlav.de,
+luvanelle.com/HemoRelief, glavium HemoHeal, ceravix hemcure, vyensa
+hemorelief, velvata ReliefMist, beautivee hemocure, maicona AamFix,
+hebratis tavren, fenaline HemRelief, chevanti hemroidvrij, bewegungsmeister
+HemoEase. Keyword-Falle: UK "piles" trifft "pile of pillows". Apotheken-
+Brands ActiProct (oloapteekki.fi) und Peristeen (Coloplast) sind keine
+Kandidaten. Watchlist: mein-vitalmagazin.de (Page Vital Magazin, Copy
+identisch mit Brand marien-apotheken.de, neue Video-Welle seit 27.11.2026,
+noch keine Bild-Ad). Nachmessung erst bei einer neuen Start-Welle, nicht
+vor Januar 2027.

@@ -7700,3 +7700,48 @@ bestaetigen erneut keinen eigensprachigen Funnelish-Bestand (Linie Welle
 Diese Nische nicht erneut als eigene Welle einplanen, hoechstens eine
 Wachposten-Messung ohne Land, mit den Geraetebegriffen, falls je ein
 Funnelish-Dilatator auftaucht.
+
+### Welle 142 (09.12.2026): Page-Gegenprobe v5 EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU), Methode wie Welle 59/74/87/107/117 (neu angelegte oder
+stark im Reach wachsende Funnelish-Pages statt Nischen-Keyword). Bestaetigt
+erneut das Ergebnis dieser Vorwellen: wer gerade im Reach waechst, gehoert
+fast immer zu einem schon bekannten Netz, einer Brand oder einer gesperrten
+Nische.
+
+**Strukturbefund:** Die Funnelish-Tag-Verzoegerung (Welle 87, 3-4 Wochen nach
+Page-Anlage) macht diese Methode fuer Pages der letzten 3-4 Wochen blind.
+Naechste Page-Gegenprobe erst zwischen 16. und 30.12.2026 sinnvoll.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** keine neuen Kandidaten. Watchlist:
+ariovala.com/Viola Bellini (FR/BE, neuer Operator, seit 11.11.2026 inaktiv,
+staerkste Ad 4.524, bei Neustart nachpruefen). gesundheitsradar.blog
+(Shilajit-Vergleich, Dauerlaeufer, 1,17 Mio. Reach, Potenz-nah, nicht erneut
+pruefen). Separater Hinweis (kein Kandidatenbefund, nur fuer einen Modus-
+`saison`-Lauf): 18 DE-Websites mit Page-Anlage 08-12/2025 und Bild-Ads ueber
+50k Start Nov/Dez 2025, alle heute inaktiv, Dedupe nicht geprueft
+(schlafkissen-testsieger.de, gesundheit-ratgeber.info/rueckenschmerzen,
+gesundheits-news.com, kollagen-vergleichsportal.de, apotheke-franziskus.info,
+rubelena.com/OxiPure).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** keine neuen
+Kandidaten. Neuer Netzwerk-Fund: Page "Lucas Smit" (vanna-Netz) mit neuer
+Domain fr.bienovia.com/nervebright (Neuropathie, Diabetes-Naehe) neben der
+bekannten zynvannahalsa.com/arterion (Potenz, gesperrt). Page "Better Women
+Health" ist eine weitere Front der Brand Allfemme. PT/PL/EL/RO/CZ/HU
+bestaetigen zum dritten Mal (nach Welle 117/141) 0 eigensprachige Funnelish-
+Bild-Ads ueber 10k mit lastSeen innerhalb 14 Tagen, auch ohne Page-Alter-
+Grenze.
+
+**Nebenfunde fuer bereits im Sheet stehende Produkte (nicht neu eingetragen,
+nur zur Info fuer einen spaeteren ads-suchen-Lauf):** frische Ads mit
+activeDuplicates ≥1 fuer Cervaris (DK, 01a239b1-3277-74c8-8782-120cd7719a67,
+13.191, Start 28.11.2026), Elitary Derma (IT, 01a246f8-e9ac-7add-b6ce-
+927e32880fd1, 23.000, Start 04.12.2026), Silvaya (SE, 01a1e828-330f-76c3-
+8f07-c772ee1a8eaf, 35.640, Start 12.11.2026) und Elurica/FloSecure (SE,
+01a1f3c5-b7dd-76c8-a2d8-e64cffd2ec08, 22.870, Start 19.11.2026). Diese noch
+nicht gegen die bestehenden Sheet-Zeilen und Dedupe geprueft, gehoeren in
+einen eigenen `ads-suchen`-Lauf, nicht automatisch ins Sheet.
+
+Naechste Page-Gegenprobe (v6) nicht vor 16.12.2026.

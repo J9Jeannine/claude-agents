@@ -1790,3 +1790,30 @@ Seiteninhalt immer selbst lesen, nicht nur den Titel.
 Diaet-Marke. Ein Betreiber (myrsta.dk) schreibt explizit "SlimFast®" mit
 Markenzeichen am Produkt. Klares Brand-Signal nach Regel 3, bei jedem
 Abnehm-Pflaster/-Produkt mit diesem Namen prüfen.
+
+# Dauerlaeufer-Falle im Modus saison, 09.12.2026
+
+Bei NeuroHeal, DearEar und SlimFast (vitalaura/beter-leven/vitasund/amoresh/
+wohlseinmarkt-Netzwerk) lagen zwar mehrere Bild-Ads im Fenster von Abschnitt
+29.1 Bedingung 3 (Start Nov/Dez 2025), aber das Produkt selbst lief schon
+Monate frueher (SlimFast seit 17.03.2025, NeuroHeal seit 21.07.2025, DearEar
+seit 29.07.2025, jeweils per get_ad auf eine fruehere Ad belegt). Das sind
+Dauerlaeufer mit einer Dezember-Werbewelle, kein echter Saison-Launch.
+
+**Darum vor jedem Saison-Fall pruefen: laeuft die aelteste bekannte Ad dieses
+Produkts (Page-Historie, nicht nur die Pool-Ads) schon vor dem Fenster?** Wenn
+ja, ist das Produkt kein neuer Fund fuer Modus saison, auch wenn einzelne Ads
+zufaellig im Fenster liegen. Offene Frage an Jeannine, ob Bedingung 3 pro Ad
+oder pro Produkt gilt, siehe j9-produkt-kriterien.md.
+
+Die Domains beter-leven.com, vitasund.com, amoresh.com und wohlseinmarkt.de
+gehoeren zum selben Funnelish-Netzwerk mit der 180.262-Byte-Parkseite
+(vitalaura.dk, siehe oben) und sind J9 teilweise schon bekannt (Funnel Sheet
+NLBE Zeilen 3, 13, 19, 20, 36, 95).
+
+**Dedupe-Typ "gleiche Ad" und "gleiches Advertorial-Textgeruest":**
+NeuroHeal und unser eigenes NeuroSooth teilen exakt dieselbe Bild-Ad
+(Illustration, nur Sprache getauscht). DearEar und unser eigenes Audivelle
+teilen denselben Advertorial-Text (HNO-Aerztin, Cochlea-Zellen-Story), nur der
+Wirkstoff ist ausgetauscht (Arnica statt Ginkgo). Beides zaehlt als "haben wir
+schon", auch ohne identische Verpackung.

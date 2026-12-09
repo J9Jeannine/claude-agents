@@ -908,6 +908,15 @@ Eine Ad zaehlt, wenn **eine** dieser drei Bedingungen zutrifft:
 3. Saison-Fenster weiterhin gueltig: Launch November/Dezember 2025 mit hoher
    Reach, egal ob heute aktiv.
 
+**Offene Frage, aufgeworfen 09.12.2026 (viorita/vitalaura-Mining, NeuroHeal/
+DearEar/SlimFast):** Gilt Bedingung 3 pro einzelner Ad oder pro Produkt? Bei
+allen drei Kandidaten lagen zwar einzelne Bild-Ads mit Start Nov/Dez 2025 im
+Fenster, aber die juengste bekannte Ad des jeweiligen Produkts datierte viel
+frueher (17.03.2025, 21.07.2025, 29.07.2025). Bis zur Klaerung gilt die
+strengere Lesart: ein Dauerlaeufer mit nur einer Dezember-Werbewelle erfuellt
+Bedingung 3 **nicht**, nur ein Produkt, dessen aelteste bekannte Ad selbst im
+Fenster liegt.
+
 ### 29.2 Reach
 
 Minimum bleibt **10.000 euReach** (Abschnitt 25, unveraendert). Richtwert fuer

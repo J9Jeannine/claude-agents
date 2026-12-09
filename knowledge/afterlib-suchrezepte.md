@@ -7154,3 +7154,57 @@ plekken" zieht Unkrautmittel, "plaques blanches" zieht Schuppen/
 Mauersalpeter. Brauchbar nur: Vitiligo, Weissfleckenkrankheit,
 Repigmentierung, Depigmentierung, Melanozyten, leucodermie. Naechste
 Welle dieser Nische nicht vor Januar 2027.
+
+### Welle 132 (09.12.2026): Lippenherpes/Fieberblaeschen EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Ergebnis durchgehend negativ, selbst ohne Datums- oder
+Reach-Grenze.
+
+**Kernbefund:** Der gesamte Funnelish-Bestand zu Herpes/Lippenherpes ist
+praktisch leer. Herpes-Traffic auf Meta laeuft fast ausschliesslich ueber
+englische "Herpes ist ein Parasit"-Kuren mit Genitalherpes-Angle, als Video
+auf Shopify (bw.muvost.com, bw.cynoen.com, bw.kenust.com, bw.esvavita.com,
+sabellife, purelynutrient, tryalora), nicht als lokalsprachiger
+Advertorial-Funnel. Geraete, Patches oder Sticks gegen Fieberblaeschen kommen
+in AfterLib ueberhaupt nicht vor.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** reine Brand/Apotheken-Nische. SoreFix (NL,
+170.390 Reach) ist Retail-Brand bei Kruidvat/Etos. SOS Lippenherpes Gel (DE),
+Doppelherz (AT), Compeed/Farmaline (BE, Apotheke+Brand), Puressentiel (FR,
+1,33 Mio. Likes) sind alle etablierte Marken. Kein Funnelish/Dropshipping-
+Operator in keinem der 6 Maerkte gefunden, auch ohne Datums-/Reach-Limit.
+SoreFix als Nachfrage-Beleg geflaggt: 566.070 historische Reach ueber eine
+2024er Carousel-Ad, aber bisher kein Funnelish-Konkurrent, der den Angle
+kopiert hat.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 17 Herpes-Begriffe in
+allen Sprachen gesucht, ohne Land-/Datums-/Reach-Grenze: 30 Ads gesamt,
+hasMore false, das ist der volle Funnelish-Herpes-Bestand EU-weit. Kein
+einziger Treffer ist ein EU-Lippenherpes-Funnel (siehe Ausgeschlossen-Tabelle
+im Agentenbericht: niva-trends.com/lumivex SE Zahnfleisch, vita-maple.com/
+ElloraCA nur Kanada euReach null, taste-zenith.com gesperrte Nische Potenz).
+Gegenprobe pro Land ohne Funnelish-Filter (ab 25.10.2025): in IT nur Marken/
+Apotheken (sensefit.shop, Bioceutica Milano, Biomed, Fitomedical), in den
+uebrigen 10 Maerkten durchgehend 0 Websites. PL/EL/RO/CZ/HU bestaetigt
+weiterhin ohne eigensprachigen Funnelish-Bestand zu dieser Nische (Linie
+Wellen 24-26 fortgesetzt). RO-Einschraenkung bestaetigt: AfterLib nimmt seit
+Ende 08/2026 keine neuen RO-Ads mehr auf (Welle 25), frische RO-Ads sind
+deshalb gar nicht messbar.
+
+**Keyword-Fallen:**
+- "munsår" (SE) trifft Zahnfleisch- und Bleaching-Copy.
+- "opar" (CZ) taugt ohne Länderfilter nicht.
+- "cold sore" wird in Einzelwoerter zerlegt und trifft "cold" plus "sore"
+  (Raynaud, Knie, Erkaeltung).
+- "labial" trifft Henna- und Micro-Labial-Kursanbieter sowie spanischen
+  Lippenstift.
+- "lèvre"/"fièvre" (FR) ziehen Lippen-Vergroesserung/Haarentfernung bzw.
+  einen Potenz-Spray.
+- "Bläschen" (DE) zieht Wasserstoff-Tabletten/Lungenprodukte.
+
+**Watchlist:** entfaellt, kein beobachtbarer Funnelish-Ansatz vorhanden.
+SoreFix bleibt reiner Nachfrage-Beleg (kein Kandidat, nur Hinweis auf
+moegliche Marktluecke). Naechste Pruefung nicht vor Februar 2027
+(Fruehjahrs-Saison fuer Lippenherpes, Sonne), nicht nach dem sonst
+ueblichen Januar-Muster.

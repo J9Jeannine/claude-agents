@@ -5564,3 +5564,25 @@ um den 16.12.2026.
 Acht Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
 Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss, Wimpern/Brauen,
 Augenringe, Lippenvolumen), alle erschoepft fuer die aktuellen Fenster.
+
+### Welle 85 (09.12.2026): Gadgets-Subnische Haltungstrainer/Rueckenstuetze EU-weit
+
+Vierte dedizierte Gadgets-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK,
+UK/IE) und Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide
+**0 Kandidaten**, je Land einzeln. Sprachuebergreifende Gegenprobe
+(6 Sprachen, lastSeen 14 Tage) ergab 0 Treffer: seit 14 Tagen laeuft
+keine einzige Funnelish-Ad zu Haltungskorrektoren mehr. Elektronische
+Haltungstrainer mit Vibrationsalarm gibt es im Funnelish-Bestand
+praktisch gar nicht, nur Textil-/Shopify-Produktseiten (orthotal,
+postur-tech, DayEase), alle Video und inaktiv seit 2024/2025.
+
+Vierte Gadgets-Subnische in Folge leer (nach Rotlicht, EMS, Fusspflege).
+Gadgets sind als Kategorie im Funnelish-Bestand derzeit deutlich
+schwaecher besetzt als Beauty/Supplements. Weitere Gadgets-Subnischen
+erst nach neuem Inventar sinnvoll, nicht als naechster Schritt.
+
+**Nebenbefund:** gesundheit-ratgeber.info/rueckenschmerzen (DE),
+373.691 euReach, Start 10.11.2025, reines Ruecken-Advertorial ohne
+Geraet, nicht dieser Subnische zugeordnet. Falls eine Ruecken-
+schmerzen-ohne-Geraet-Welle sinnvoll erscheint, als Ausgangspunkt
+notiert.

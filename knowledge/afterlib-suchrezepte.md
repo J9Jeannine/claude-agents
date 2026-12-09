@@ -5218,3 +5218,38 @@ Fabrik-Signatur fuer kuenftiges Wiedererkennen.
 weit fast nur Ableger bekannter Netze, Dachmarken oder gesperrte Nischen.
 Kein unbekannter neuer Betreiber in erlaubter Nische und EU-Markt
 gefunden.
+
+### Welle 75 (09.12.2026): Nischen-Sweep Haarausfall/Haarwuchs EU-weit
+
+Vierte Beauty-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und
+Teil 2 (IT, ES, FI), beide **0 Kandidaten**. Gleiches Bild wie die drei
+vorherigen Beauty-Subnischen: ausserhalb von Brands liegt die Nische EU-
+weit seit ca. 10.09.2026 still.
+
+**Watchlist-Kandidat beaulxy.com/uk/Man (GB, Scalp-Shampoo Maenner):**
+Page "Angela Cooper", angelegt 19.09.2026, mindestens 10 Bild-Ads Ende
+November 2026, aber nur GB mit euReach null. Funnel lebt (BEAULXY(TM),
+163 Funnelish-Treffer). Am 15.12.2026 pruefen, ob der Betreiber in IE oder
+EU mit messbarem Reach startet.
+
+**Netzwerk-Hypothesen:**
+- "Gesundheits Kompass"-Vorlage mit identischer Hook ("90% berichten von
+  sichtbarem Erfolg") auf 4 Fronten: trywelza.de, gesundheitskompass24.de
+  (DE), degezondheidgids.nl, zelfzorgmagazine.nl (NL). Alle Pages ueber
+  7.700 Likes (Brand-Signal), alle inaktiv. Vermutlich ein Betreiber.
+- beautydailyreviews.com (Page "Mature and Chic", seit 2015) ist vermutlich
+  eine trybello-Front: gleiche Pfadform `-a###-adv` und gleicher
+  Menopause-Haar-Angle wie start.trybello.com.
+- Depura (IT) laeuft auch ueber eine dritte, bisher unbekannte Domain:
+  capelliescienza.com/pre (763.754 euReach als Video, inaktiv seit
+  10.09.2026). Bleibt NEIN (Brand-Signale unveraendert).
+- Folixan (IT) laeuft ueber 2 Persona-Pages ("Dott.ssa Chiara Liguori" und
+  "Dott.ssa Silvia Locatelli"), beide am 12.05.2025 im Abstand von 2,5
+  Stunden angelegt. Hinweis auf denselben Betreiber, kein Beweis.
+- sunuris HairRevive bleibt der einzige grosse Haar-Bild-Pool
+  (DE/FR/SE, bis 130.666 euReach), aber Dauerlaeufer seit vor dem
+  B3-Fenster.
+
+Damit sind jetzt vier Beauty-Subnischen (Pigmentflecken, Cellulite,
+Dehnungsstreifen/Narben, Haarausfall) dediziert durchsucht, alle
+erschoepft fuer die aktuellen Fenster.

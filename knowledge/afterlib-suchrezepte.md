@@ -2795,13 +2795,16 @@ Neue, bisher nicht abgesuchte Painpoint-Begriffe in beiden Fenstern (Bedingung 1
 und Saison) liefern zusammen nur 7 Bild-Websites ueber 10.000 Reach, alle bekannt,
 Marke oder Dauerlaeufer. DE/AT/CH bleibt damit fuer alle drei Bedingungen erschoepft.
 
-**Grenzfall, noch nicht verifiziert:** Hautanhaengsel/Warzen, Funnel
-`https://medinelle.com/skin/341/de`, eine Bild-Ad 138.512 Reach (gestartet
-18.12.2025, inaktiv). medinelle.com ist Mehrprodukt-Betreiber (Pfade /neuro,
-/echo=EchoRelief Tinnitus, /pain=Ischias, /power, /hair, /skin), alle Ads
-lastSeen 10.09.2026 (Abschaltwelle). Noch zu pruefen: Dauerlaeufer-Falle (aelteste
-Ad des Produkts "skin" selbst im Fenster?), 3-Ads-Minimum, Dedupe gegen DermFrost.
-Naechster Schritt: `link contains medinelle.com/skin` ohne Datumsgrenze.
+**Grenzfall final NEIN (09.12.2026):** medinelle.com/skin ist SkinSwift™,
+Creme gegen Warzen/Hautanhaengsel. Nur 1 Bild-Ad ueber 10k (138.512),
+zweitstaerkste nur 9.364. Aelteste bekannte Ad 28.10.2025, vier Tage vor
+dem Saisonfenster, also Dauerlaeufer nach strenger Lesart (wie HairRevive,
+HoerFrid). Scheitert unabhaengig an 3-Ads-Minimum UND Fenster. Der Funnel
+selbst lebt noch (/skin/341/de HTTP 200, 137.753 Byte), kein Ersatzbetreiber
+noetig. **Neuer Fingerabdruck:** ein lebender medinelle-Pfad liefert 75 bis
+138 KB, ein toter Pfad 96.749 Byte; die 404-Domainwurzel (180.262 Byte)
+bedeutet also nicht, dass das ganze Netzwerk tot ist. Erledigt, nicht erneut
+pruefen.
 
 **FreshGaze-Netzwerk (Traenensaecke):** Dauerlaeufer seit 07.10.2025, vier
 Betreiber (linda-leben.com, larana-life.com, vitalicht.com, hildas-waren.de,

@@ -162,3 +162,4 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | offer.ouramend.com Podoflex/Schnarchen | offer.ouramend.com | ES | NEIN, Page ueber 10k Likes (Brand-Verdacht), Podoflex fast nur Video seit 26.09.2025 |
 | KneeNetic Kompressions-Kniebandage | getkneenetic.com, techfibrr.com | FI, DK, NL/BE, FR/BE | NEIN, kein Funnelish (Tag und Seite stimmen ueberein), zusaetzlich Dedupe-Hinweis KnieSteun (Funnel Sheet NLBE Z.160) |
 | SpineBuzz Vibrations-Haltungstrainer | getspinebuzz.com, techfibrr.com | FI, SE | NEIN, kein Funnelish, nur 3 Ads ohne Puffer, Reach seit Wochen tot (+0 in 7 Tagen) |
+| SkinSwift Creme gegen Warzen/Hautanhaengsel | medinelle.com/skin | DE | NEIN, nur 1 Ad ueber 10k statt 3, Dauerlaeufer seit 28.10.2025 |

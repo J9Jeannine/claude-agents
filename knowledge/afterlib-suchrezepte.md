@@ -5284,3 +5284,19 @@ bereits seit Welle 57 offen, hier der naechste konkrete Beleg dafuer.
 
 Fuenf Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
 Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss), alle erschoepft.
+
+**Pruefer-Ergebnis zu Dentora (09.12.2026): NEIN, aber nicht wegen B3.**
+Hauptgrund war Dedupe: J9 hat die exakte Competitor-URL
+elyma.de/oravive/artikel schon am 09.01.2026 als eigenen Funnel TandFix
+(kizoora.com) nachgebaut, Funnel Sheet Tab NLBE Z.80. Der Sucher hatte
+diesen Treffer nicht gefunden, weil er nur nach Produktnamen gesucht
+hatte, nicht nach der Competitor-URL selbst. Die B3-Methodikfrage war
+fuer diesen Fall also nicht entscheidend, bleibt aber weiter offen
+(aelteste Ad produktweit 28.08.2025, vor dem Fenster; nach Pro-Ad-Lesart
+waeren 8 statt 3 Bild-Ads im Fenster erfuellt gewesen).
+
+**Neue Methodik-Regel ab sofort:** Vor jedem Dedupe-Check immer auch die
+Competitor-URL selbst (nicht nur den Produktnamen) woertlich in allen
+Funnel-Sheet-Tabs suchen. Ein Produkt kann unter wechselndem Namen
+laufen (hier: Ad-Name "Dentora", Funnel-Name "Oravive", J9-eigener Name
+"TandFix"), aber die URL bleibt gleich.

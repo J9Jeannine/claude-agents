@@ -1684,3 +1684,16 @@ mit Fake-Arzt-Personas: vita-trends.com, pharmalora.com, lutivia.com,
 nordfarsk.com, karlundlina.de/meinkarlundlina.de, modernbeautyblog.com,
 norivana.com. Bekannte Produkte darauf: HämorFrei, OptiRoll, silkaderm,
 nervana, vermutlich dentora.
+
+## Norwegen und das mooinatuurlijk-Netzwerk, gemessen 09.12.2026
+
+NO-only-Ads haben wie CH/UK `euReach: null`. Bei `country exact NO` ohne
+Filter erreicht man bei 100 Ads schnell die Lesegrenze (hier: Ads vom
+17.11. bis 07.12.2026, Fenster 2 und 3 aus Abschnitt 29.1 damit noch nicht
+abgedeckt). Rund 60% des sichtbaren norwegischen Funnelish-Bestands stammt
+von einem einzigen Netzwerk: mooinatuurlijk.com (Pages "Dr. Parker", "Dr.
+Carmel", "Mr. Andersen", "Dr. Alban"). **Aqeron™** (Hoerspray gegen Tinnitus)
+laeuft dort als Pfad `b497hrngspry` und parallel bei **eluricia.com** (DE/CH,
+Page "Dr. Rein") unter demselben Pfad-Code. eluricia.com gehoert damit zum
+mooinatuurlijk-Netzwerk. Aqeron ist Watchlist (beide Maerkte seit Ende
+Oktober/Anfang Dezember 2026 aus, kein euReach ueber 10k).

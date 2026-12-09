@@ -2981,3 +2981,36 @@ trysoleva).
 **Empfehlung:** PT kuenftig nicht mehr fuer "20 Produkte" einplanen, solange
 Funnelish Pflicht ist. Damit gelten DE/AT/CH, FR, NL/BE, SE, IT, ES **und
 PT** fuer alle drei Bedingungen aus 29.1 als erschoepft.
+
+## Welle 24 Teil 3, UK/IE (eng), 09.12.2026: 0 Kandidaten, erschoepft bestaetigt
+
+Alle drei Bedingungen aus 29.1 plus zwei Painpoint-Nachtraege (je 20 neue
+Begriffe) bestaetigen den Stand vom 09.12.2026: UK/IE ist fuer eng
+erschoepft. Bedingung 1 liefert fuer eng nur noch UraFree (schon im Sheet),
+Bedingung 2 und 3 bringen den kompletten Bestand ohne neuen Kandidaten.
+
+**Grenzfall, nicht aufgenommen:** Abnehm-Kapsel mit Ozempic-Angle
+("no Ozempic, no injections"), Betreiber nationalsante.com/nationalsante-ie.com
+(IE, Page "Nationale Sante France"), 6 Bild-Ads ueber 10k (91.010/35.941/
+24.273/17.529/10.443, Start Dez. 2025, aelteste Domain-Ad 21.11.2025, also
+im Fenster). Ausschlussgrund: Funnel tot und ohne Ersatzbetreiber (SSL-Fehler
+auf nationalsante-ie.com, 404 auf allen nationalsante.com-Pfaden), zusaetzlich
+Dedupe gegen Ozempa (FI). Nicht per get_ad bestaetigt, da ohnehin ausgefallen.
+
+**nationalsante.com/nationalsante-ie.com ist ein IE-Mehrprodukt-Betreiber**
+(Pfadmuster /adv<Nummer>, Pages "Nationale Sante France", "Janko", "Human
+Health Plus"): neben der Abnehmkapsel auch Nicora Anti-Nikotin-Spray
+(moegliche Netzwerk-Verbindung zu norgeroots.com/Nicora, ES, gleicher
+Produktname und gleiches Startfenster, Hypothese nicht belegt) und eine
+Blaehbauch-Kapsel. Alle Pfade tot (404 mit 555/564 Byte), seit 17.06. bzw.
+25.04.2026 aus.
+
+**Weitere neue tote Domains:** eloirahealth.com (SSL-Fehler, Nische ist
+ProstaVita Z.20), discount.eirevita.com (Connection reset), fitmieux.com
+(Proxy 502, Arterion-Dauerlaeufer aus orviene-Netz).
+
+**Neue Marke fuer die Nein-Liste:** humehealth.com, laeuft ueber mehrere
+Persona-Pages (Matt Evans, The Daily Vital Check, Linda Smith, The Health
+Baseline) mit demselben Besucherwert, dominiert GB-Page-Suchen nach
+Ad-Zuwachs. Fuer kuenftige GB-Page-Laeufe `link notContains humehealth.com`
+setzen.

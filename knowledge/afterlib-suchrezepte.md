@@ -7111,3 +7111,24 @@ Video-Ausnahmen je zugelassen werden). Keyword-Fallen: generische
 Schulter-Begriffe ziehen Nacken-Funnel (Nexiva/Cervira), BH-Produkte
 und fremde Nischen herein. Naechste Welle dieser Nische nicht vor
 Januar 2027.
+
+**Welle 130 (09.12.2026): Ekzem/Neurodermitis-Nische EU-weit, 1 UNKLAR-
+Kandidat.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT, PL,
+EL, RO, CZ, HU, jedes Land einzeln. DermUltra (NL/BE/FR) ist schon
+bekannt (Client Success Sheet Z.23) und alle Funnel tot (zanondo.com,
+clevyva.com, spryluxe.com, revuxa.com alle 404). Neuer Kandidat
+DermaBoost (NL/BE, FI) kam ins Sheet Produktfunde Zeile 23, Urteil
+UNKLAR: Funnel offer.woopaly.com/dermaboost/adv1 lebt und ist laut
+Quelltext Funnelish, AfterLib taggt Ad/Page aber nur Shopify (Tag-gegen-
+Seite-Widerspruch wie Abschnitt 13, umgekehrt). Betreibernetzwerk
+woopaly.com: Fake-Persona-Page "Jessie Gonzales" (7 Likes, seit 13.10.25),
+12 eigene TM-Produkte (Firméa, Dermica, Relivra, Soleil Drops, Fungéxa,
+DermaBoost), Firméa ist bei J9 schon aus diesem Netz gebaut (FI Z.81).
+Dritte Ad laeuft ueber Page "Verywell Health By Dr. Hyman", die zwei
+fremde echte US-Namen (Medienmarke + Arzt) nutzt und zum FreshHush-Netz
+gehoert (elara-essence.com/zynvora-shop.com/tomanolar.com), Impersonation-
+Risiko, diesen Namen nie nachbauen. Methodisches Learning: lastSeenAt
+einer Ad kann Monate nach dem page-weiten Stopp liegen (Recrawl-
+Artefakt), vor Laufzeitaussagen immer get_page_ad_history pruefen.
+Oestliche Maerkte (PL/EL/RO/CZ/HU) weiterhin ohne eigensprachigen
+Ekzem-Bestand. Naechste Welle dieser Nische nicht vor Januar 2027.

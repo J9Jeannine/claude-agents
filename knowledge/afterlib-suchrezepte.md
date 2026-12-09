@@ -7745,3 +7745,32 @@ nicht gegen die bestehenden Sheet-Zeilen und Dedupe geprueft, gehoeren in
 einen eigenen `ads-suchen`-Lauf, nicht automatisch ins Sheet.
 
 Naechste Page-Gegenprobe (v6) nicht vor 16.12.2026.
+
+### Welle 143 (09.12.2026): Nachpruefung der 18 DE-Saisonfunde aus Welle 142, 0 Kandidaten
+
+Vollstaendige Pruefung aller 18 Websites aus der Welle-142-Stichprobe (DE,
+Funnelish-Bild-Ads Start Nov/Dez 2025, Reach ab 50.000, Page angelegt
+08-12/2025). Zusammensetzung geklaert: 17 kommen ueber `language: deu`, die
+18. (groundingwell.com) nur ueber `country: DE` mit englischen Ads.
+
+**Abschliessendes Ergebnis: 0 Kandidaten.** Jede der 18 Websites faellt aus
+einem eigenen Grund: Dachmarken (schlafkissen-testsieger.de = ZYVO,
+marien-apotheken.de = Arthro Complete, kollagen-vergleichsportal.de =
+CollaGlow®/Ketolabs, gesundheits-news.com = Healthfix, groundingwell.com),
+fremde Nischen ohne Painpoint (Parfum, Tierbedarf, Haushalt, Auto, Kaffee,
+Beauty-Gadget ohne Angle), tote Funnel (gesundheit-ratgeber.info/
+rueckenschmerzen, prodigyberlin.de/lumify, rubelena.com/OxiPure), Dauerlaeufer
+vor dem Fenster plus echte Markenprodukte (apotheke-franziskus.info), oder
+zu wenige Bild-Ads ueber 10k (dailybeautyreport.com, viarazen.com).
+
+**Einziger inhaltlich starker Fall, aber Dedupe: AlkoStop™** (puraglory.com
+DE, nevobi.com NL, amberyne.com UK). 15 Bild-Ads ueber 10k im Fenster
+(166.870/103.989/81.741 Reach, Start 04.-29.12.2025), Funnel lebt (HTTP 200,
+373 Funnelish-Treffer), aelteste Ad der Familie 18.11.2025 (NL), also auch
+nach strenger Lesart im Fenster. Steht aber schon im Funnel Sheet NLBE
+lfd. Nr. 120 als Competitor-Funnel von J9s eigenem Produkt DrankVrij
+(Produktfunde Z.16/Frimod). Hoechstens als Ad-Pool fuer einen spaeteren
+`ads-suchen`-Lauf zu DrankVrij nutzbar, kein neuer Kandidat.
+
+Die DE-Saisonstichprobe Nov/Dez 2025 mit Page-Anlage 08-12/2025 ist damit
+abschliessend geprueft. Nicht erneut als Saison-Quelle fuehren.

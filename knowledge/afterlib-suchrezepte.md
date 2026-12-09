@@ -3960,3 +3960,23 @@ FR/IT-Refresh fruehestens 15.12.2026.
 **Welle 41 damit abgeschlossen: SE/FI und FR/IT zweite Rotation, beide
 0 Kandidaten.** Zweite Rotation des Bedingung-1-Refresh noch offen fuer
 UK/IE, DK, ES.
+
+**Welle 42 Teil 2, zweite Rotation DK/ES (09.12.2026): 0 neue
+Kandidaten.** DK Bedingung 1 frisch nur 1 Website ueber 10k
+(Cervaris/orviene.com, schon Zeile 4 JA), hasMore false. ES Bedingung 1
+frisch **0** spanischsprachige Bild-Ads ueber 10k, hasMore false.
+Bedingung 2 (neue Filterkombination lastSeen 14 + duplicates max 0 +
+created vor heute minus 21) bestaetigt erneut saubere Trennung ohne
+Handarbeit noetig, in beiden Maerkten. Gegenprobe
+`language not [eng, dan/spa]` findet nichts Neues, dan- und
+spa-Sprach-Tag bleiben zuverlaessig.
+
+Zwei neue Pages ueber die Reach-Zuwachs-Sortierung gefunden, aber ohne
+Kandidaten: "Health News" (DK, gehoert zum Curalis-Netz) und "Fans
+Club" (DK, gehoert zum tjdeals-Netz). Nebenfund ausserhalb DK/ES, nicht
+verifiziert: tjdeals.co/ColonEase-IT-Advertorial (IT, Darm, 4.113
+Reach, wachsend, Page "Fans Club"), vorgeschlagen zum Nachmessen im
+naechsten IT-Refresh 15.12.2026.
+
+DK/ES-Bestand fuer Bedingung 1 und 2 damit erneut erschoepft.
+Naechster DK/ES-Refresh fruehestens 15.12.2026.

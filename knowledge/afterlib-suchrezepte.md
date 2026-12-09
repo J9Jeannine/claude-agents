@@ -3527,3 +3527,25 @@ da weder FR noch IT): checkout.ultradries.com/10x-reasons-int, englische
 EU-weite Bild-Ad 22.091 euReach, Start 19.11.2026, aktiv, Page "Linda
 Hartwell" (117 Likes), Funnelish-Tag. Dedupe-Verdacht gegen UraFree/
 stilso.com.
+
+**Welle 31 Teil 1, DK frischer Bedingung-1/2-Refresh (09.12.2026): 0 neue
+Kandidaten.** Bestaetigt Welle 25 Teil 4: DK bleibt in allen drei
+Bedingungen erschoepft. Gesamter frischer dan-Bestand nur 26 Ads auf 6
+Domains, hasMore false, genau 1 Bild-Ad ueber 10k (Cervaris, bereits
+Produktfunde Zeile 4, JA). Das dan-Sprach-Tag ist bestaetigt zuverlaessig
+(Gegenprobe ueber `country DK` liefert dieselben Domains, nichts
+Zusaetzliches Dänisches).
+
+Dedupe-Bestaetigung: `checkout.ultradries.com/10x-reasons-int` (aus Welle
+30 Teil 2 als Nebenfund vermerkt) ist tatsaechlich UraFree, nicht ein
+eigenstaendiges Produkt (Page "Dr. Nielsen" bzw. "Linda Hartwell" sind
+Fronten desselben Betreibers stilso.com, UraFree laeuft dort als
+Dauerlaeufer seit 12.08.2025).
+
+Fuer die Ad-Nachsuche vorgemerkt: Cervaris hat eine neue Bild-Ad
+(13.191 euReach, Start 28.11.2026, +7.453 in 7 Tagen), falls noch nicht
+im Ad-Pool.
+
+Nebenfund fuer einen kuenftigen EN-Sucher: allhealthdaily.com/
+nine-shoes-tested-2026 (Schuhe gegen Fusschmerz, 29.842 euReach, aktiv),
+liegt mit Start 11.07.2026 aber ausserhalb des 28-Tage-Fensters.

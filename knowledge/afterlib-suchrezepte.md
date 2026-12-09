@@ -2947,3 +2947,37 @@ Sucher starten, hoechstens einmal pro Monat eine einzelne Wachposten-Messung
 nur 2 aktive Ads auf der Page). Fuer die Tabelle untauglich (kein PL-Funnel,
 Start vor dem Saisonfenster, nur 2 Ads), aber relevant falls ein kuenftiger
 EN/IE-Lauf ihn noch nicht kennt.
+
+## Welle 24 Teil 2, PT, 09.12.2026: 0 Kandidaten, Markt ohne Funnelish-Bestand
+
+**Das AfterLib-Sprach-Tag `por` ist fuer EU-Ads praktisch tot.** `language por`
++ Reach ab 10k + 60 Tage liefert ueber alle Technologien hinweg 0 Treffer,
+obwohl `country exact PT` (ohne Funnelish) zahlreiche portugiesische Brand-Ads
+mit hoher Reichweite zeigt (Tous, L'Oreal PT, Yves Rocher PT, Women'secret).
+Diese tragen kein `por`-Tag. Verschaerfung des PL-Befunds (Sprach-Tag haengt
+nach): fuer PT ist das Sprach-Tag gar nicht mehr aussagekraeftig, belastbarer
+Test ist `country exact PT` plus Body-Text-Pruefung auf ã, õ und -ção.
+
+**Den PT-Markt gibt es, aber nicht auf Funnelish.** Gesamter Funnelish-Bestand
+mit `country exact PT` ueber alle Zeit: 21 Websites, staerkste 441 euReach.
+Alle drei Bedingungen aus 29.1 sind fuer PT damit leer, ueber 8 Suchwege und
+rund 450 gelesene Ads/Websites gemessen (Bedingung 1/2/3, mehrere
+Painpoint-Keywordlisten inkl. reiner PT-Marker wie voce/nao/entao/-ção,
+search_pages mit language por).
+
+**Einziger echter PT-Betreiber im Bestand:** vida-facil.com (CircuFlex™,
+ConfortSleep), Page "Maria Perez te recomenda", PT-Ableger des bereits
+abgelehnten ES-Netzwerks vivelaespana.com (corazoneco.com, vivella.org,
+emocioni.es/.com). Nur 5 Ads, alle Video, Shopify-`/products/`-Seite ohne
+Advertorial, alle inaktiv seit 09.09.2026, nur 1 Ad ueber 10k (37.425, Video).
+Nicht tabellenfaehig: keine Bild-Ad, kein Advertorial-Funnel.
+
+**Muster wie PL/GR/RO/CZ/HU:** portugiesische Painpoint-Funnel laufen, soweit
+sichtbar, nur als Shopify-`/products/`-Seiten oder als EU-weite englische
+Ads mit PT in der Laenderliste (Dachmarken/Nein-Liste: groundingwell,
+relivex, myvitality, trybello, tryasuno, olavita, Grounding of Sweden,
+trysoleva).
+
+**Empfehlung:** PT kuenftig nicht mehr fuer "20 Produkte" einplanen, solange
+Funnelish Pflicht ist. Damit gelten DE/AT/CH, FR, NL/BE, SE, IT, ES **und
+PT** fuer alle drei Bedingungen aus 29.1 als erschoepft.

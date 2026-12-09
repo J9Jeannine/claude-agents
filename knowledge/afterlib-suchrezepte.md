@@ -8120,3 +8120,63 @@ per Land doppelt gemessen.
   dominiert.
 
 Naechste Pruefung dieser Nische nicht vor Mitte Januar 2027.
+
+### Welle 150 (09.12.2026): Gicht/Grosser-Zeh-Schmerz EU-weit, 0 Kandidaten
+
+Erstmals dediziert gesucht. WICHTIGER DEDUPE-BEFUND: Die gesamte Gicht-
+Produktfamilie (ArthroFix = NordFlex = Arthyra = Uricelle/Ledfri/Uribalance,
+alle mit wortgleicher linkDescription "5 Gründe, warum deine Gichtanfälle
+immer schlimmer werden") ist J9 bereits bekannt: steht im J9 Success Sheet
+als "athrofix" (Zeile 46) und "Arthyra". Jeder zukuenftige Gicht-Fund unter
+diesen Namen ist KEIN neues Produkt, sondern Dedupe.
+
+**Kernbefund:** Die Nische war im Sommer 2026 ein grosser Hit (584.485
+euReach bei rubelena.com/CH, 262.739 bei amoresh.com/NL), ist aber seit
+02.09. bis 19.09.2026 EU-weit komplett abgeschaltet (netzwerkweiter
+Stillstand). Aktuell laeuft nur ein kurzer Test (dasgesundheitsjournal.de,
+DE, 521 Reach) und ein AU-Ableger (go.usevelaro.com, euReach null, nicht
+zaehlbar). Zusaetzliche Heilversprechen-Warnung: die Copy spricht die
+Diagnose Gicht direkt an und verspricht "Gichtkristalle aufloesen in
+24-48 Stunden", vergleichbar mit der Blutzucker-Sperre aus Abschnitt 19.
+Offene Frage fuer Jeannine: soll Gicht aehnlich gesperrt werden?
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer in allen Fenstern, ArthroFix-
+Netz (rubelena/amoresh/zenlichaam/kamillu) seit 26.08.-10.09.2026 inaktiv.
+Hallux-Nebenfund evolve-paris.fr/orthotoe (47.351, gleiche Copy wie bereits
+bekanntes ZehenFit/hebratis, NEIN) knapp unter Saisongrenze.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer.
+NordFlex (sundhedsfakta.dk, DK, 69.788) seit 05.09.2026 aus, Funnel SSL-
+Fehler. PT/PL/EL/RO/CZ/HU bestaetigen 0 eigensprachigen Bestand sowohl per
+Sprache als auch per Land.
+
+**Watchlist:**
+- ArthroFix/Arthyra-Netz (rubelena/amoresh/meloina/sundhedsfakta/ceravix/
+  healthbloguk/usevelaro): Reaktivierung nicht vor 06.01.2027 pruefen. Bei
+  Wiederanlauf sofort als Dedupe gegen Success Sheet "athrofix"/"Arthyra"
+  fuehren, kein neuer Kandidat.
+- evolve-paris.fr/orthotoe (FR/BE, Hallux): knapp unter Saisongrenze, seit
+  03.09.2026 aus.
+
+**Keyword-Fallen:**
+- FR "goutte"/"la goutte" treffen "gouttes" (Tropfen): Tinniora, PeakBoost
+  (gesperrt), GlucoWave (gesperrt), OregaLife, LiverBoost.
+- ES/PT "gota" heisst auch Tropfen, trifft Nutravia/Resurgen/GotaSlim,
+  Parfuem, Schmuck. Brauchbar nur "ácido úrico"/"acide urique".
+- "cristaux" (FR) trifft Esoterik-Kristalle.
+- EN "uric acid" trifft das Prostata-Produkt ProstaPo; "gout" trifft
+  Shopify-Kleinfunde.
+- DE "Zehen"/"Zehengelenk" ziehen Neuropathie und Nagelpilz (gesperrt).
+- DE/NL "Gicht"/"jicht" oft nur Nebenwort in Schmerzlisten (Magnesiumoel,
+  CoolRelief-Roller).
+- DK "gigt" heisst allgemein Arthritis/Rheuma, zieht Gelenkcreme/
+  Kniebandage/Rotlicht. Brauchbar nur "urinsyre"/"urinsyregigt"/
+  "gigtkrystaller".
+- SE "stortå"/DK "storetå"/ES "dedo gordo"/FI "isovarvas" ziehen Hallux-
+  valgus-Funnel statt Gicht.
+- Link-Pfad "/nordflex" trifft bei trykittolab.com (IT) eine Thermohose.
+- CZ "dna" kollidiert mit DNA, stattdessen "dnou"/"kyselina močová".
+- Sprach-Tag "por" ist fuer PT unbrauchbar (zeigt spanischsprachige
+  Treffer), nur "country PT" taugt.
+
+Naechste Pruefung dieser Nische nicht vor 06.01.2027.

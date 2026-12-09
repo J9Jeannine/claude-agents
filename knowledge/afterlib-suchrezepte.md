@@ -1576,3 +1576,58 @@ beide Suchwege (language und country) liegt die staerkste polnische Ad bei
 1.456 euReach. Polnische Health-Angebote laufen in AfterLib auf Shopify/eigene
 Shops, nicht auf Funnelish-Advertorials. PL fuer das Ziel "20 Produkte" nicht
 mehr einplanen, der Ausfall muss ueber einen anderen Markt ausgeglichen werden.
+
+## Netzwerk-Katalog-Mining, gemessen am 09.12.2026
+
+**UK-Ads (country exact GB) haben in AfterLib praktisch keinen messbaren
+euReach**, auch bei starken, laufenden Funnelish-Ads (gesehen: 0 bis 4.577
+bei reiner GB-Zuordnung). Viele UK-Funnel zeigen `euReach: null`. Betreiber
+fahren UK-Produkte sichtbar parallel über eine **IE-Ad** (Irland), die wie
+gewohnt gewertet wird. Für UK-Funde ab jetzt zusaetzlich `country exact IE`
+suchen und per Link/Page auf die UK-Domain abgleichen, nie allein ueber GB.
+
+**hverdagskomfort.dk / skandilivsstil.dk / elaracare.de**: Das Netzwerk hat
+seit ca. September/Oktober 2026 keine frischen oder kuerzlich ausgelaufenen
+Ads mehr (Fenster 1 und 2 aus Abschnitt 29.1 leer), nur noch das
+Saison-Fenster Nov/Dez 2025 hat Bestand, und nur in DK/Daenisch. products.json
+gibt bei hverdagskomfort.dk und skandilivsstil.dk HTTP 406 (SKU-Liste daher
+nur ueber Landingpage-Pfade in AfterLib zu ermitteln), bei elaracare.de HTTP
+200 mit 186 SKUs, Vendor "Elara Care". Schwester-Domain **voxosa.dk** ueber
+die Page "Ella Sørensen" laeuft nur als reine Shopify-Produktseiten ohne
+Advertorial.
+
+**serenwell.com**: Shopify-Shop ist seit spaetestens 09.12.2026 abgeschaltet
+(`/products.json` gibt HTTP 402 "Unavailable Shop", auch `/collections/all`
+und die Sitemap). Die Funnelish-Funnel selbst laufen weiter, aber **nur unter
+www** (`www.serenwell.com/...` 200, ohne www 402). Alle Ads mit `link contains
+serenwell.com` gehoeren zu den Pages "Serenwell" (zwei Page-IDs) und "Tohtorin
+Neuvot" (FI/NO). Die Page "Energibloggen" auf bodynity.com gehoert **nicht**
+zu Serenwell, das war eine Fehlzuordnung aus einem frueheren Lauf.
+
+**bodynity.com ist tot**: `www.bodynity.com` liefert ein SSL-Zertifikat fuer
+`*.funnelish.com`, das nicht zum Hostnamen passt, die Root-Domain gibt einen
+Handshake-Fehler. Kein Funnel dort laedt. Bei Hoegoa/Energibloggen trifft das
+dieselbe Beobachtung.
+
+**Hypothese, nicht bestaetigt:** glowyft.com/.co, bodynity.com und serenwell.com
+koennten zum selben Betreiberverbund gehoeren (gleiche Ad-Vorlage, derselbe
+Produktname Livion™ auf glowyft und bodynity).
+
+**vitalexperte.com**: Betreibernetzwerk mit 222 SKUs. Praktisch der gesamte
+Bestand dieser drei Domains (vitalexperte, glowyft, bodynity) ist bei J9
+bereits bekannt oder abgelehnt; als Quelle fuer neue Kandidaten weitgehend
+abgegrast (Stand 09.12.2026).
+
+## Zwei Fallstricke bei der Abo-Pruefung auf Shopify, gemessen 09.12.2026
+
+"rewards"-Treffer im Shop-HTML sind oft nur die Warenkorb-App UpCart
+(rewardsTiers, rewardsBarBackgroundColor), ein Gratisversand-Fortschrittsbalken,
+kein Treueprogramm. Ob ein Abo wirklich existiert, zeigt erst
+`selling_plan_groups` und `requires_selling_plan` in `/products/<handle>.js`.
+Erst dieses Feld als Beleg fuer ein Abo-Signal nach Abschnitt 28 nehmen.
+
+Eine Shopify-Domain kann beim ersten Abruf eine Cloudflare-Bot-Challenge (403,
+ca. 12 bis 13 KB) zeigen und wenige Minuten spaeter mit einem Browser-User-Agent
+normal laden (200). Das ist nach Abschnitt 21b eine vorübergehende Sperre, kein
+Beleg fuer einen toten Shop. Bei Bot-Challenge einmal mit Browser-User-Agent
+erneut versuchen, bevor der Funnel als tot gilt.

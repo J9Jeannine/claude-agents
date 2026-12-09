@@ -125,6 +125,9 @@ Eine Brand ist ein Nein. Jeder Treffer braucht ein explizites Urteil
   Grounding of Sweden (Front sleepwellnessreviews.com, Page "Grounding of
   Sweden" 5.563 Likes, 469 Ads, Markenschutz-Text gegen Amazon-Kopien,
   belegt 09.12.2026)
+- fenvio.com (pH-Lippenstift fuer reife Lippen, Fronten fenvio.com/ie und /uk):
+  "VIP Members Store" mit ueber 100 Produkten, Monatsabo ("10 Member Credits
+  monthly") und eigener Ueber-uns-Seite, belegt 09.12.2026
 - Markenname wird in der Ad als Marke beworben, nicht das Problem
 - Trustpilot/Reviews in echter Größenordnung mit langer Historie
 
@@ -852,6 +855,7 @@ Markennamen".**
 | `shop.milaweber.com` | 33 SKUs, vendor einheitlich "Mila Weber", aber **jeder Titel ein eigener erfundener ™-Name**: Curalyn™, ZehTape™, Caldero™, GumProtect™, Velodent™ | **Betreibernetzwerk**, erlaubt |
 | `caelawellness.com` | 349 SKUs, vendor "Caela Wellness", Titel durchweg eigene Namen | Betreibernetzwerk, am 08.12. so durchgegangen |
 | `nordicbewell.com` / `thenordicstandards.com` | 17 bzw. 8 SKUs, Titel generisch ("Sleep Tea", "Blood Sugar Tea"), aber jede **Beschreibung** nennt die Shopmarke ("Nordicbewell Sleep Tea", "NordicStandards™ Pressure Balance Tea"). Dazu ein Abo "Nordicbewell Health Rewards" (AGB 10.2/10.3). Das geprüfte Produkt selbst (Eyeliner) trägt einen eigenen Namen, PerfectLine™ | Patt, am 09.12.2026 NEIN nach "im Zweifel Nein". **Offene Frage an Jeannine:** zählt Markennennung in der Produkt**beschreibung** (nicht im Titel) als Dachmarken-Signal, wenn das getestete Produkt selbst einen eigenen ™-Namen trägt? |
+| `getvortek.com` | 7 SKUs (plus 1 Zubehoerartikel "SwingEase Relief Patches™"), Titeltest bestanden (kein Titel enthaelt "Vortek", jeder hat eigenen ™-Namen), kein Abo (`selling_plan_groups: []`), aber die Startseite baut "Vortek" aktiv als Marke auf: "The Vortek lineup", "The Vortek Lumbar Recovery System", Cross-Sell-Routine aus drei eigenen Produkten, Newsletter "Join the Vortek List", und ein gemeinsamer Technik-Markenname "StableCore™" taucht in mehreren Produkttiteln auf | Patt, am 09.12.2026 NEIN nach "im Zweifel Nein" (der Kandidat scheiterte zusaetzlich am Zeitfenster, das Urteil war fuer dieses Produkt nicht entscheidend). **Dieselbe offene Frage wie bei nordicbewell:** Startseite baut Dachmarke auf ("System", "Lineup", Newsletter, namensgleiches Zubehoer), aber jeder Titel hat einen eigenen ™-Namen und es gibt kein Abo. Zaehlt das als Dachmarke? |
 
 Der Grund: `vendor` ist bei Shopify oft nur der Kontoname des Shops, nicht die
 Marke am Produkt. Eine Dachmarke erkennt man daran, dass der Kunde den

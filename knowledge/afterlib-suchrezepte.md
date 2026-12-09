@@ -2022,3 +2022,22 @@ LifeSaver, aber nur 1 Ad ueber 10k (Minimum verfehlt).
 Vorsicht: Healvix stand in einem frueheren Lauf auf Research-Team "No",
 vor erneuter Pruefung abgleichen), vitalfithealth/LiverLux. Alle zuletzt
 gesehen bis 15.10.2026, also inaktiv, kommen nur fuer Modus saison in Frage.
+
+# FI-Saison-Leads final geprueft, 09.12.2026: alle vier NEIN
+
+healio.se/AirFlow: Dauerlaeufer seit 2023, Domain ist heute eine Casino-Seite
+(Markenwechsel). orthotal: Dauerlaeufer seit Dez. 2024, Research-Team-Sheet
+bestaetigt "Yes" (also schon bekannt/genutzt), nur 1 Bild-Ad ohne Advertorial.
+sorialy/Healvix: Dedupe bestaetigt ueber identische adLibraryId (1374883753720665)
+mit Research-Team Zeile 39 "No". vitalfithealth/LiverLux: Dauerlaeufer seit
+09/2025, Funnel ist eine GoDaddy-Parkseite.
+
+**sorialy.com und vitalfithealth.com gehoeren zur selben Page "Terveysvinkit".**
+www.sorialy.com ist die bekannte 180.262-Byte-Parkseite, ohne www ein aktiver
+Shopify-Shop. LuminAir (sorialy.com/luminair-news-fi) waere ein echter
+Dezember-Launch mit 6 qualifizierenden Bild-Ads gewesen, faellt aber ueber
+Research-Team Zeile 59 "No" (uppercure.com/luminair) raus.
+
+**Suchfalle:** `link contains "luminair"` trifft massenhaft Lampenshops
+("luminaire"). Mit Pfad suchen (z.B. "luminair-news"), nicht nur mit dem
+Produktnamen allein.

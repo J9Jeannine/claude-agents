@@ -4679,3 +4679,46 @@ Gegenproben: Likes allein filtert Marken nicht heraus, Instagram-
 Follower als zweiten Filter ergaenzen; der language-Filter bei Pages
 trifft jede Page mit irgendeiner Ad in der Sprache, trennt Maerkte
 also kaum, dadurch ueberschneiden sich die Ergebnislisten stark.
+
+**Welle 60, Nischen-Sweep "Verdauung/Darm" (Blaehungen, Darmflora/
+Probiotika, Reizdarm, keine Diagnose-/Heilversprechen), alle 10
+Sprachmaerkte (09.12.2026): 0 Kandidaten.** B2 (lastSeen 14 Tage) ist
+in allen 10 Maerkten leer. Haupttreffer, alle inaktiv seit 09/2026
+oder sonst ausgeschlossen: DE berlyheal/ve911, magenvergleich.de,
+gesundheitsradar.com, rubelena CandiBalance; NL bellablaine
+digestease, beter-leven gutshield; FR vitavanna, clevyva fresh; SE
+arivanno, xn--min-hlsa-4za.se/nordflow, amoresh gutshield, zynvora-
+shop biogut (= bekannter FreshHush-Betreiber); DK sundhedsfakta
+nordflow (= SE), serenwell gastro (Netzwerk ausgeschoepft); UK/IE
+nationalsante (totes Netz), vita-heritage (Brand-Verdacht, 20.596
+Likes). IT/ES/FI: kein echtes Darmprodukt in B1/B2, nur Tierprobiotika
+(ES vetnoms/shopdogynow) und zwei Grenzfaelle ohne Kandidatenstatus:
+ColonEase IT (tjdeals.co, Watchlist seit Welle 42/43, staerkste Ad
+nur 4.113 Reach trotz frischem Start 03./08.12.2026) und GastroPure
+(bodynity.com FI, gastropure.eu NL mit eigener Marken-Page,
+salovio.com, Dauerlaeufer seit 01/2025, Brand-Verdacht).
+**Drei EU-weite Watchlist-Faelle, keine Kandidaten, Nachmessen
+15.12.2026:**
+- **OxivaFlow** (Darmreinigung/Verstopfung), White-Label-Produkt bei
+  mind. 12 Betreibern (medativa, lunavasa, ariovala, vita-heritage,
+  belifier, mirioly, hildas-waren, bodynity, vitavanna, wohlseinmarkt,
+  arivanno, shoplunavara, ethoraltd). EU-Bild-Ads (DE/IT/FR/IE) alle
+  inaktiv seit 15.10.2026. **UK aktuell aktiv** bei ethoraltd.com/
+  oxivaflow-uk (Page "Purevibe", mind. 15 Bild-Ads, Start 26.09. bis
+  20.10.2026, activeDuplicates 1), aber euReach null (nur GB), nach
+  Abschnitt 24.4 ohne parallele EU-Ad im Fenster keine Zeile. Am
+  15.12. pruefen ob eine EU-Welle nachzieht. Pfadmuster fuer
+  kuenftige Suche: /oxivaflow, /oxivaflow-40, /oxivaflow-uk/-be/-nl/
+  -it, am besten per Link-Filter in einem Aufruf.
+- **"1 lepel = totale darmreset"** (gezondpunt.nl/tbr405 NL) und
+  **"5 kilos de caca"** (wohlseinmarkt.de/emm377-befr BE/FR),
+  vermutlich dasselbe Produkt (beide Videos 242 Sekunden), frischer
+  Test seit 27.11./03.12.2026, aber fast nur Video, staerkste Bild-Ad
+  nur 305 Reach.
+- **NordFlow** (SE/DK) und **GutShield** (NL/SE): beide bis Anfang/
+  Mitte September 2026 mit Bild-Ads ueber 10k, seitdem aus, kein
+  B2-Treffer.
+Unbestaetigte Hypothese fuer kuenftige Wellen: vitavanna.com,
+arivanno.com und zynvanna.com koennten derselbe Betreiber sein
+(gleiche Pfadstruktur /FR/ bzw. /SE/, gleiche Personas "Elsa
+Karlsson"/"Astrid Svea").

@@ -250,6 +250,7 @@ geändert wurde, und nenne im Report, welchen du genommen hast.
 | `Product research sheet team` | Name, Store-Link, Ad-Link, Urteil-Spalte, Kommentarspalte |
 | `Product Research-Team J9` | Name, Links, "Worth testing?" |
 | `Product Offers – Price Calculator` | Preisrahmen pro Markt |
+| `Needed Profit % template` | Eigene J9-Produktnamen mit COGs/Verkaufspreis, zusaetzliche Dedupe-Quelle, entdeckt in Welle 64 am 09.12.2026 |
 
 Eigene Domains nie als Treffer: noveliska.com, valltrexo.com, kizora.
 

@@ -4832,3 +4832,74 @@ durchgehend 0 bis sehr wenige Kandidaten, kein neuer TESTEN/UNKLAR-Fund in
 dieser gesamten Rotation. Naechster Schritt laut Auftrag: Suche ohne
 Nischen-Keyword-Einschraenkung (reiner Bedingung-3-Datumsfilter) oder
 Gadgets-Refresh, siehe Welle 64.
+
+### Welle 64 (09.12.2026): reiner Bedingung-3-Sweep ohne Nischen-Keyword, EU-weit
+
+Hypothese aus Welle 63: das Nischen-Keyword-Vokabular pro Sprache verpasst
+vielleicht Funnels, die unter Bedingung 3 (Saison-Start Nov/Dez 2025, hohe
+Reach) laufen, aber keinen der bisherigen Begriffe treffen. Dafuer ein reiner
+Datums- und Reach-Filter ohne Keyword, pro Markt einzeln, sortiert nach
+euReach: DE/AT/CH, NL/BE, FR, SE, DK, UK/IE (Teil 1) und IT, ES, FI (Teil 2).
+
+**Ergebnis: 0 neue Kandidaten in allen 9 Maerkten. Die Hypothese hat sich
+NICHT bestaetigt.** Ohne Keyword-Filter tauchen dieselben Domains auf wie in
+den Wellen 34, 49 und 51. Das Saisonfenster ist in allen 9 Maerkten
+abgegrast, nicht nur in den mit Keywords durchsuchten Nischen.
+
+Lehre fuer kuenftige Auftraege: die 100-Ad-Grenze pro Lauf (AfterLib-Regel,
+Rueckfrage vor mehr) in jedem Sucher-Auftrag ausdruecklich nennen, Teil 1
+hat sie beim ersten Durchgang ohne Rueckfrage um 50 ueberschritten und musste
+in einem Folgelauf die restlichen Leads nachpruefen.
+
+**Grenzfall gelenkmagazin.de/reaktive-arthritis (DE), kein Kandidat:**
+aelteste Ad 28.12.2025 (im Fenster), Funnel lebt (HTTP 200, "Endlich
+Durchbruch bei Gelenkschmerzen"), Page nur 36 Likes, kein Brand-Signal. Hat
+aber nur 2 Bild-Ads ueber 10.000 Reach im Fenster (223.227 und 20.358),
+scheitert damit an der harten 3-Bild-Ads-Schwelle aus Abschnitt 15. Kein
+Pruefer-Lauf, da unter dem Minimum. In keinem Sheet und nicht in
+`gezeigt.md`, zur Wiedervorlage falls die Schwelle sich aendert.
+
+**Dedupes bestaetigt gegen J9 Success Sheet (Blad1):** Liftara/elaracare.de
+(Zeile 7, "Yes"), urinafix/solunera.com (Zeile 231, 18 Ad-Links), Arterion/
+fitmieux.com (Zeile 214, "Yes"), Silvaya/Hautfalten-Nische (Zeile 229),
+Warts/wartclear (Zeile 61), Nachtsichtbrille (Zeile 92 und 209). Neue
+Dedupe-Quelle entdeckt: Sheet `Needed Profit % template` fuehrt eigene
+J9-Produktnamen mit COGs/Verkaufspreis (liftara, nailperf, profix, mobilixa,
+skinlifa), jetzt in Abschnitt 7 der Kriterien ergaenzt.
+
+**Neue Netzwerk-Erkenntnisse:**
+- Mehrere Pages wurden am 24.10.2025 innerhalb von 30 Sekunden (ca. 10:34 Uhr)
+  angelegt und sitzen auf bereits bekannten Dedupe-Domains (heliness.com/
+  FirmGlow, frostoni.com/WartClean, lumonarr.com/Ozempil, halsiva.com,
+  bellablaine). Hypothese: gemeinsame Page-Fabrik. Als Signal fuer kuenftige
+  Netzwerk-Mining-Wellen vermerkt.
+- Liftara-Mehrprodukt-Shop: hverdagskomfort.dk, skandilivsstil.dk,
+  elaracare.de (Page "Elara Care", angelegt 26.11.2025). Dieselbe Domain
+  fuehrt auch Kontira, Protara und Nervero.
+- Healvix-Netz: vitalaura.dk, elenoura.com, ellanza.com, uppercure.com.
+- faera.it (IT, Inkontinenz/Haarausfall/Pigmentflecken FR): Markenname direkt
+  am Produkt in der Copy ("mutandine Faera"), Dachmarken-Verdacht, fuer
+  kuenftige Laeufe als Brand-Verdacht vermerken.
+- DermaUnder-Ad-Pool (Hautfalten-Nische, Dedupe zu Silvaya/EELHOE/Elitary
+  Derma): Spitzen-Ad azeluna.com/dermaunder/article mit 1.233.927 euReach
+  (Start 11.12.2025, inzwischen inaktiv). Lebende Funnel: azeluna.com/
+  dermaunder/article und vitalityfixly.com/DermaUnder/advertorial (SE). Tot:
+  spreach.de/dermaunder, ovelyne.com (FI).
+- Lumevia (Retinol-Creme, FI/DK): Dedupe zum eigenen NL/BE-Produkt
+  "retinol"/Elyra. Laeuft ueber tryhelseva.com (DK), emiliakollektiv.dk (DK),
+  trymedora (FI), ovelyne.com (FI).
+- Moegliches `/lan`-Pfad-Netzwerk: orviana.com, velonaya.com, molivena.com,
+  gleiche URL-Form `/<kuerzel>/lan`, teils gleiche Hook-Vorlage
+  ("Lääkäri/Medico: Fai/Tee Questo Se..."). Ueberwiegend in gesperrten
+  Nischen (Blutzucker, Erektion) unterwegs, kein belegter gemeinsamer
+  Betreiber, nur als Beobachtung vermerkt.
+- Anna-Persona-Netz: leraccomandazionidianna.com (IT) und
+  recomendacionesdeana.com (ES), beide `/funnel/multistyler`, gleiches
+  Personamuster "Anna". Vermutlich ein mehrsprachiger Betreiber.
+
+Fazit: nach 3 vollen Geo-Rotationen, 9 Nischen-Sweeps und jetzt einem
+nischenfreien Bedingung-3-Sweep ist das Funnelish-Inventar EU-weit in allen
+gepruefte Maerkten erschoepft. Kein neuer Weg hat bisher einen TESTEN/UNKLAR-
+Kandidaten ergeben. Naechster Schritt: Gadgets-Refresh (letzter dedizierter
+Lauf war Welle 37) oder weiteres Netzwerk-Mining der hier neu gefundenen
+Leads (Page-Fabrik 24.10., faera.it, /lan-Netz), siehe Welle 65.

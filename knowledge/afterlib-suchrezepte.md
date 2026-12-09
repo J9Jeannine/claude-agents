@@ -7379,3 +7379,60 @@ statt Nagel/Fuss geht? Ohne Klaerung bleiben beide ausgeschlossen.
 
 Naechste Pruefung dieser Nische nicht vor Januar 2027 (ausser den zwei
 Watchlist-Terminen oben).
+
+### Welle 136 (09.12.2026): haengende Augenlider/Lidstraffung EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Abgrenzung zu Welle 79/109 (Augenringe/dunkle Schatten)
+und Welle 88 (Mikrostrom-Gesichtsgeraete) beachtet, kein Treffer doppelt
+gezaehlt.
+
+**Kernbefund:** Die Lid-Nische hat EU-weit einen grossen historischen
+Funnelish-Pool (ueber 100 gesehene Websites in beiden Teilen), der aber
+komplett eingefroren ist, dieselbe Stillstandsstruktur wie Augenringe
+(Welle 79/109) und Doppelkinn (Welle 133). Fast alle Funnel endeten zwischen
+21.10. und 11.11.2026 (Teil 1) bzw. spaetestens 09.-10.10.2026 (Teil 2, SE
+Spitze lag bereits Okt/Nov 2025). Das Produkt "LidLift/LidLyft" ist ein
+Massenprodukt mit mindestens 10 parallelen Betreibern (nevygalleria, lorvado,
+zantriel, sorialy, tjdeals, novo-vita, vitalityfixly, sunuris, zenicx als
+LidLyft, murato, mira-andersson, kelia, melisima, zanondo), alle Dauerlaeufer
+seit 2024/2025, mehrere Funnel heute tot (404: nevygalleria, tjdeals,
+novo-vita, sunuris, zanondo). **Dedupe:** LidLift steht schon in "Product
+Research-Team J9" Zeile 111 (Yes) und EyeLift (oylano.com) in Zeile 226, die
+Nische ist intern also schon belegt.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** Bedingung 1/2 durchgehend 0. Einzige
+Bedingung-3-Treffer (lumidam-beauty.com/b001lume DE, nur 2 Ads ueber 10k;
+freudecare.com/instalid586 DE unter 10k) erfuellen das Minimum von 3 Ads
+nicht. Aktive Nachfrage laeuft nur ueber Brands/Kliniken (LediBelle, Biovolen,
+Cosline, Kess, Maison Cosmetics). luvra.it.com/eyeglow (FR/BE) nur 1 Ad ueber
+10k, ausgelaufen 21.10.2026.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** staerkster
+Grenzfall nevygalleria.com/LidLift (SE): 5 Bild-Ads ueber 10k mit Start
+Nov/Dez 2025, aber Domain-aelteste Ad schon 30.09.2025 und produktweite
+aelteste Ad (zantriel.com/lidlift) 02.11.2024, also klarer Dauerlaeufer nach
+strenger Lesart, zudem Funnel heute 404. zenicx.com/lidlyft (ES) lebt noch
+(HTTP 200), aber nur 2 Fenster-Ads und Dauerlaeufer seit 08.2025. PT/PL/EL/
+RO/CZ/HU bestaetigen erneut keinen eigensprachigen Funnelish-Bestand (Linie
+Welle 24/25 fortgesetzt).
+
+**Watchlist:** healthsciencejournal.co.uk/LidLift (GB, ausserhalb der
+EU-Maerkte, euReach immer null in GB) testet seit 01.12.2026 neue Bild-Ads.
+Nachmessen nicht vor 16.12.2026, dann nur zur Beobachtung, da GB-Reach nach
+der Welle-130-Regel ohnehin nie ueber 10.000 euReach zaehlt.
+
+**Keyword-Fallen:**
+- "eye lift"/"luomet" (FI) ziehen Muttermale bzw. Fremdnischen (groundingwell,
+  koprez durch beliebige Wortreihenfolge).
+- "hooded" im Link-Filter zieht Kapuzenmode.
+- "Augenlid"/"Lid"/"ooglid"/"paupière" ziehen die Lutein-Augenspray-Familie
+  (Optivara, Lutenova, zichthelder), weil deren Copy "direkt übers Lid" sagt.
+- "oogleden" zieht Lunei/trockene-Augen-Nische.
+- "Schlupflider" zieht Make-up und Lidstraffungs-Kliniken.
+- "paupières" (FR) zieht Mascara und die Wallen/Poches-Nische.
+- de-botox.com/botox-espana.com/botox-france.com (Dauerlaeufer seit 2024)
+  tauchen bei jedem Lid-Keyword ganz oben auf und sind Alt-Bestand.
+
+Naechste reguläre Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/
+CZ/HU dabei gar nicht erst einplanen.

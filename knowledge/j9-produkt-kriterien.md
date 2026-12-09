@@ -362,8 +362,16 @@ Ländersammlung.
 Am 07.12.2026 am deutschen Markt gelernt. "Katalog auf der Hauptdomain = Brand"
 ist zu grob. Entscheidend ist, ob die SKUs **einen** Markennamen teilen.
 
-- **Dachbrand, Nein:** fünf SKUs, alle heißen Glüna™. Sieben SKUs, alle heißen
-  Komforten, plus Kategoriemenü und Über uns. Eine Marke mit Produktlinie.
+- **Dachbrand, Nein:** Sieben SKUs, alle heißen Komforten, plus Kategoriemenü
+  und Über uns. Eine Marke mit Produktlinie.
+- **Korrektur 09.12.2026 (DentuLock-Pruefung):** `xn--glna-1ra.com` wurde hier
+  zunaechst als Dachbrand mit fuenf Glüna™-SKUs notiert, auf Basis der
+  Startseite. `products.json` zeigt aber 234 SKUs, davon tragen nur 5 den
+  Namen Glüna™, der Rest (darunter DentuLock™, GripSure™, DentaGrip™,
+  BiteBond™) hat eigene ™-Namen. Das ist also ein Betreibernetzwerk mit einer
+  Glüna-Hausmarke auf der Startseite, nicht ein reiner Dachbrand. Immer den
+  vollen Katalog pruefen, nie nur die Startseite, bevor ein Domain als Dachbrand
+  gilt.
 - **Betreibernetzwerk, unser Modell:** 222 SKUs auf `vitalexperte.com`, jede mit
   eigenem erfundenem ™-Namen quer durch alle Nischen, pro Produkt ein eigener
   Advertorial-Funnel. Das ist genau, was J9 selbst macht.
@@ -517,6 +525,15 @@ Damit sind gesperrt, bis sie das zurueckzieht:
 Leistenpilz-Spray (Pilzinfektion in der Leistengegend, nicht am Nagel) unter
 die Nagelpilz-Sperre? Bisher nicht entschieden, ein Kandidat (FreshHush,
 elara-essence.com) wurde vorsorglich nicht aufgenommen.
+
+**Pruefer-Analyse 09.12.2026 (FreshHush final geprueft):** der Wortlaut dieses
+Abschnitts nennt ausdruecklich "alles Verwandte ... Fusspilz", also schon
+breiter als nur der Nagel. Nach dieser Lesart waere ein Leistenpilz-Produkt
+(Tinea cruris, dieselbe Erregerfamilie wie Fusspilz) mit erfasst. Fuer
+FreshHush selbst war das am Ende nicht entscheidend (Funnel tot, NEIN aus
+anderen Gruenden, auch keine Ad nennt ueberhaupt Pilz/Mykose). Die Frage
+bleibt fuer Jeannines eigene Entscheidung offen, diese Lesart ist nur ein
+Vorschlag.
 
 Diese drei Nischen fliegen aus dem Sheet und kommen in keiner Suche mehr vor.
 

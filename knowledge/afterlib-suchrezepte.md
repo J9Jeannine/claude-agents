@@ -1879,3 +1879,37 @@ sonst ist die erste Ergebnisseite verbraucht.
 
 **Neue Haushalts-Front:** kuechen-check24.de (Messerset, Page "Küchenkompane",
 444 Likes aber 34.476 Instagram-Follower), auf die Ausschlussliste.
+
+# FreshHush/DentuLock final geprueft, 09.12.2026: beide NEIN
+
+**FreshHush** (elara-essence.com): Wurzel ist eine Parkseite (404, 180.262
+Byte), FreshHush ist aus dem Katalog genommen, alle 5 gefundenen Funnel-Domains
+(elara-essence.com, spreach.de, zoharit-shop.com, luminlife.nl, zynvora-shop.com)
+geben 404 oder Timeout. Keine Ad seit 10.09.2026 aktiv. Keine der 10 Ads ueber
+10k nennt Pilz/Mykose, die Ads zielen auf allgemeinen Intim-Juckreiz/Trockenheit.
+
+**Netzwerk-Verbindung bestaetigt, vorher nur Hypothese:** die Page "Holistic
+Health with Dr. Bell" bespielt laut get_page sowohl elara-essence.com als auch
+zynvora-shop.com als auch tomanolar.com. tomanolar.com ist J9s eigene Quelle
+fuer RoamiFi (Funnel Sheet NLBE Z.7). Damit gehoeren elara/zynvora/tomanolar
+zum selben Betreiber-Verbund.
+
+**spreach.de hat keinen Funnelish-Tag** (get_ad meldet nur shopify), obwohl es
+zum selben Netzwerk-Fundus gehoert. AfterLib-Technology-Tags sind pro Domain zu
+pruefen, nicht pro Netzwerk zu unterstellen.
+
+**DentuLock** (xn--glna-1ra.com/Glüna, norgeroots.com, zenicx.com): inhaltlich
+dasselbe Produkt wie J9s eigenes Microvia/Oralhoe/Protara (Produktfunde Z.18,
+thermoplastischer zinkfreier Prothesenhaftstreifen, 3-5 Tage Halt, "in einem
+Stueck entfernbar"). Alle Bestell-Buttons fuehren auf 404, keine Ad seit
+09.09.2026 aktiv. Page "Bloomvita" (17.984 Likes) taucht wiederholt als
+Ausschlussgrund auf (schon bei LungClear, Produktfunde Z.8).
+
+**Moeglich verwandt, nicht bestaetigt:** DentiLock™ (andere Schreibweise, ab
+02.09.2025 bei lismontano.com in AT/CH/DE) koennte dasselbe Produkt sein wie
+DentuLock. Nur als Video gelaufen, euReach 488/242, nicht weiter verfolgt.
+
+**Risiko-Pattern:** DentuLock-Advertorial setzt echte Fremdmarken (Fixodent®,
+Poligrip®) mit Gesundheitsschaden-Behauptungen herab ("zinkbedingte
+Nervenschaeden, Klagen gegen Pharmakonzerne"). Das ist ein Abmahnrisiko, auch
+wenn das eigene Produkt keine Brand ist.

@@ -4354,3 +4354,50 @@ handrevive.com (Handarthrose, EU-weit EN, 92.742 Reach, Start
 08.01.2026, inaktiv seit 07/2026). Ausschlussliste ergaenzt:
 news-cellsius.com/coussin-genou, sanoviefrance.com (Stabilix PRO,
 Start 03/2026, Shopify-Produktseite).
+
+**Welle 51 Teil 2 (Abschluss), Gelenke/Knie/Ruecken-Nischen-Sweep IT,
+ES, FI, UK/IE (09.12.2026): 0 Kandidaten. Welle 51 damit insgesamt
+abgeschlossen, 0 Kandidaten in allen 10 Sprachmaerkten (DE/AT/CH,
+NL/BE, FR, SE, DK, UK/IE, IT, ES, FI).** Methodik wie Teil 1:
+funnelish, je ein `language`-Filter, 20 Nischenbegriffe der Sprache,
+Format image/dco/carousel/multi_images, euReach ab 10.000, Start nach
+31.10.2025, dazu je ein eigener Bedingung-2-Lauf (`lastSeen within 14`
+ohne Startgrenze). UK/IE diesmal korrekt nur mit `language eng`, ohne
+GB/IE-Laenderfilter (Fehler aus Teil 1 behoben). Ergebnisse, alle
+hasMore false, also kompletter Bestand:
+- IT: Start-nach-31.10.-Lauf 11 Websites, B2-Lauf nur rotafixitalia
+  (Dachmarke). Gelenk-Treffer: viarazen MagneRelief Schulter (Start
+  25.09.2026, lastSeen 15.10., ausserhalb B1/B2), ortolex Valgux Hallux
+  (Page 16.063 Likes, Shopify-Produktseite), ceravix Mira
+  Nervenschmerz-Lotion nach Knie-OP (IT, nur 1 Ad ueber 10k, 11.432).
+  Keyword "schiena" zog orviana EarPeace (Tinnitus) mit. B3-Gegenlauf
+  ohne Keywords (Nov/Dez 2025, 19 Websites): kein Gelenkprodukt.
+- ES: 10 Websites, B2-Lauf 0. Einziger echter Nischenfund:
+  **shopchillvio.com/metalkneees** (Kniebandage, Page "Vivolis"
+  214245301774387, 3.728 Likes), 7 Bild-Ads 10.959 bis 244.572 euReach,
+  Start 27.08. bis 12.10.2026, **alle lastSeen 29.10.2026**, keine
+  Page-Ad mit lastSeen innerhalb 14 Tagen. Funnel lebt (HTTP 200,
+  /...-adv1 59.115 Byte, es-ES). Faellt an allen drei Fenstern aus 29.1
+  durch, Grenzfall fuer Modus `ads`/`saison` oder Watchlist. Sonst
+  bekannt: norgeroots Hyaflexa (eigenes Produkt), supporx (NEIN),
+  vertaline CerviRest (Shopify-Produktseite, Page 5.960 Likes seit
+  2020), ceravix Virenyx ist Potenz (gesperrt). Konkurrenz frisch nur
+  Video und Brand: kalensia.com, covexia.es (Kniebandagen ES, Shopify-
+  Produktseiten, nur Video).
+- FI: 5 Websites, alle lastSeen Aug/Sep 2026 (serenwell SoundHeal,
+  danevo NiskaRauha netlify, zlav.de SciaRelief = bekannt NEIN,
+  aavalai Ischias, vivluna SleepFit = NEIN). B2-Lauf ohne Keywords nur
+  vivluna Eloria und bedground (beide NEIN).
+- UK/IE (eng, ohne Laenderfilter): B2 8 Websites, alles Marken oder
+  NEIN (Koprez 137.550 Likes, ReliveX, GroundingWell, Grounding of
+  Sweden, optimaldailyblog/SwingEase, artuvate 22.811 Likes,
+  allhealthdaily Schuh-Listicle). Kein frischer B1-Start. B3 (Nov/Dez
+  2025) 13 Websites: einziger Gelenkfund kamillu.com/nexora (IE,
+  Nackenschmerz, 59.590), aber nur 1 Ad ueber 10k, Netzwerk kamillu
+  seit 26.08.2026 komplett aus (IE-Page "Irish Health & Pharmacy
+  Council", DE-Page "Adler Apotheke").
+Fazit Welle 51: Gelenk-/Knie-/Rueckennische ist auf Funnelish EU-weit
+durch Dauerlaeufer, Brands und eigene Produkte (Hyaflexa, Mobilixa)
+belegt, frische Bild-Tests ueber 10k gibt es in keinem der 10 Maerkte.
+Neuer Grenzfall zum Nachmessen ab 15.12.2026: metalkneees/shopchillvio
+(ES), falls die Page wieder Ads schaltet.

@@ -4552,3 +4552,39 @@ heran, enge Begriffe wie "melatonin", "einschlafen", "uden melatonin"
 treffen besser. Bestaetigt Welle 49/52/55: Supplement-Funnelish ist
 EU-weit fast leer. FR/DK/UK/IE muessen fuer diese Nische nicht erneut
 gesweept werden, solange keine neuen Signale auftauchen.
+
+**Welle 57, Netzwerk-Mining Deep Reset (/deepreset/adv-Pfadmuster) und
+halsiva.com (09.12.2026).** Teil A, Deep Reset: EU-weiter Link-Filter
+(ohne Sprach-/Laenderfilter) fand 2 neue Betreiber zu den 3 aus Welle
+56: discount.britawell.com (GB, euReach null) und renvords.com/
+products/deep-reset-lp (IE, Shopify, kein Funnelish, 1.210 Reach).
+Insgesamt ueber alle 5 Betreiber nur 2 Bild-Ads ueber 10k (28.686 DK,
+35.108 SE), keine im Fenster. Netzwerk ausgeschoepft, kein Kandidat.
+Lehre: der Link-Filter tokenisiert Pfade, "deepreset" trifft
+"deep-reset" nicht, immer beide Schreibweisen pruefen plus
+Domain-Filter per AND. Nebenbefund: halsoguiden.com (SE) ist selbst
+ein Persona-Netzwerk mit ueber 10 Produktpfaden (esorepair, nusava,
+luvia, supracalm, nervebright, sciatiease, liver-complex, lungpure,
+gut-alive), tot seit 15.10.2026.
+
+Teil B, halsiva.com (SE): Mehrprodukt-Dachmarke/Plattform mit
+Fake-Personas (Tumza, Ainsley, Lorilyn, Lynne Rogers, Bob Davidson,
+John Floyd) und eigenem (TM)-Namen pro Produkt. Aktiv sind zurzeit nur
+SmartFrid (Knie-Creme, Start Feb/Maerz 2026, B1/B2/B3 alle nein) und
+nagelfrid (gesperrt). Alle anderen Pfade sind tot (404) oder verfehlen
+B3 strikt: SomnaNu (Schlafpflaster, Start 22.08.2025, auch bei
+sundhedsblog.com DK), KlarSyn (Tinnitus/Sehkraft, seit 10/2024 bei
+ninapedersen.com, bereits gezeigt.md NEIN), RoekFri (Rauchstopp, seit
+12/2024 bei renhetbutik.com), newsnarkstopp/SnarkStopp (seit
+26.09.2025), glodblick, HoerTydligt, hjarnfrisk, alkostoppa (Funnel
+404, Produktname unbekannt, Alkohol-Nische ohnehin voll:
+AlkoStop/Revida/QuietMind/AlcoClean/Frimod-Soberra Zeile 16 JA plus
+eigenes DrankVrij/AlkoStop NLBE). Relaunch-Pfade mit "new"/"nyy" sind
+dasselbe Produkt, fuer B3 immer den Ursprungspfad pruefen.
+**Grenzfall an produkt-pruefer weitergegeben:** HoerFrid (Tinnitus,
+halsiva.com/horfrid), Funnel lebt, 5 Bild-Ads ueber 10k mit Start
+05.11. bis 03.12.2025 (36.234/26.775/24.863/17.655/11.538), aelteste
+Ad der Page-Historie aber schon 28.10.2025 also rund eine Woche vor
+dem B3-Fenster, dazu 2 weitere Ads im Januar 2026. Dedupe-Risiko:
+Tinnitus-Nische ist besetzt (Tinnoxa eigenes Produkt, Tinniora laut
+Sheet "no sales").

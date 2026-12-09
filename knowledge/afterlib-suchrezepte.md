@@ -2696,3 +2696,28 @@ Betreibernetzwerk.
 Offener Dedupe-Rest: Ocularia (FI Winning Products Code 112, ZA Z.3) ist bei
 noveliska.com/ocularia-fi/adv nicht mehr abrufbar (404), Verhaeltnis zu Lunei
 ungeklaert, nicht weiter verfolgt.
+
+# trynorva.com-Netzwerk gemined, 09.12.2026: 0 Kandidaten, endgueltig tot
+
+trynorva.com und heynorva.com sind abgelaufene Domains (Namecheap-Parkseite,
+HTTP 200 mit 4.730 Byte "Domain registration has expired"), getnorva.com hat
+kein DNS. Funnel-Subdomains (kopa./butik.trynorva.com) geben HTTPS Connection
+reset, weil die Parking-Infrastruktur kein Zertifikat fuer sie hat, nicht
+wegen Netzwerksperre. NEUER FINGERABDRUCK "abgelaufene Domain": Wurzel 200 mit
+4.730 Byte Namecheap-Text, Subdomains Connection reset per HTTPS, 404 nginx
+per HTTP. Erst Wurzel+RDAP pruefen, bevor man das als Bot-Challenge (21b)
+statt als toten Funnel (21) einordnet.
+
+Katalog ueber Ad-Pfade rekonstruiert (products.json nicht mehr abrufbar):
+Hausschuh gegen geschwollene Fuesse (FI/SE/NO), Inkontinenz-Unterwaesche
+(SE/FI/NO, Dedupe mit UraFree stilso/alvenyra), Kinder-Barfussschuh,
+Intimbeschwerden Frau 47+, Schilddruese (NO), Hand-Anti-Aging (NO),
+Barfuss-Winterschuh (nur Video). Brand-Verdacht: Ad-Copy nennt den Shopnamen
+als Produktnamen ("Norva-alusvaatteet ovat upeita"), Pages heissen wie der
+Shop. Keine SKU erreicht 3 Bild-Ads ueber 10k im Fenster, Ersatzbetreiber
+gesucht (faera.it fuer Inkontinenz-Unterwaesche, gleiche Ad-Vorlage auf
+Italienisch, aber ebenfalls tot/kein DNS; bewegungsmeister/orthotal/
+ultradries nur Video oder Brand).
+
+Norva-Netzwerk fuer alle drei Bedingungen erschoepft, Stand 09.12.2026. Der
+Grenzfall "Norva-Hausschuh" aus dem Gadgets-Lauf ist damit final NEIN.

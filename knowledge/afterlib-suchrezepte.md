@@ -4235,3 +4235,19 @@ Teebeutelhalter) und fremde Unterwaesche-SKUs, Advertorial nennt
 Accept-Language), ausser shop.thenordicstandards.com/neck-brace-SE/ (404).
 Hinweis: der Verweis in Welle 46 Teil 5 auf diese Page stand nicht in
 dieser Datei, dort ist nur mb.olavita.co notiert.
+
+**Welle 49 Teil 1, Supplements-Nischen-Sweep EU-weit (09.12.2026): 0
+Kandidaten in DE/AT/CH, NL/BE, FR. Abgebrochen nach rund 180 gelesenen
+Ads/Websites (Leselimit), IT/ES/SE/UK/IE noch offen.** Supplement-
+Funnelish ist in DE, NL und FR duenn: Bedingung 1 und 2 zusammen nur 4
+bis 14 Websites je Sprache, jeweils hasMore false, also kompletter
+Bestand, darin kein frischer Supplement-Funnel ohne Brand. Saison-
+Treffer (Bedingung 3) gehoeren fast alle zu schon abgegrasten
+Netzwerken (evolve-paris, holystrom, castalux, glowyft, larana) oder
+gesperrten Nischen (Blutzucker, Potenz). Grenzfaelle, kein Kandidat:
+FlexiVitaal/LeverVitaal (vitaliteitsmagazine.nl, NL, Dauerlaeufer seit
+08/09.2025, Brand-Verdacht Cleanfit, FlexiVitaal schon Watchlist) und
+NerveBright (larana-life.com, FR, Dauerlaeufer seit 24.10.2025, Copy
+nah an gesperrter Nische Blutzucker). Noch zu tun in einem Folgelauf:
+Bedingung 3 fuer NL, Seite 2 von Bedingung 3 fuer DE und FR, alle
+Laeufe fuer IT, ES, SE und UK/IE.

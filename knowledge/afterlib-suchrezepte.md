@@ -7319,3 +7319,63 @@ Dauerlaeufer als der Saisonstart allein nahelegt.
 - Portugiesisch zieht ausschliesslich brasilianische Ads.
 
 Naechste Pruefung dieser Nische nicht vor Januar 2027.
+
+### Welle 135 (09.12.2026): Schuppen/Kopfhautjucken EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Abgrenzung zu Welle 75 (Haarausfall/Haarwuchs) beachtet:
+Kopfhaut-Begriffe treffen in fast allen Sprachen ueberwiegend Haarausfall-
+Funnel, das ist Welle-75-Bestand und wurde hier nicht neu gezaehlt.
+
+**Kernbefund:** Die einzige echte Schuppen/Kopfhautjucken-Produktfamilie
+EU-weit ist ein Kopfhaut-Peeling/Formel-Klon-Kreis, der unter mehreren Namen
+bei denselben Netzwerken lief: Hoegoa (FI/SE, serenwell.com/bodynity.com,
+schon NEIN Produktfunde Z.14), HovedRo/Scalvera (DK, hverdagskomfort.dk/
+tryhelseva.com), Psorielle/Psorelia (DE/AT, NL/BE, FR, bei glowyft.co,
+elenoura.com, olethra.com, luvra.it.com), zanondo.com/scalp (NL/BE), ScalpFix
+(NL/BE, luganoworld.com) und Scalpure (DE/AT, prodigyberlin.de). Alle Funnel
+liefen zwischen November 2025 und September 2026 aus; die meisten sind heute
+inaktiv, mehrere Funnel sind tot (zanondo.com/scalp 404, elenoura.com/
+psorielle-nl 404).
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** Grenzfaelle mit Belegen, keiner qualifiziert:
+Psorielle/Psorelia (Start April bis Juni 2026, inaktiv seit August, trifft
+kein Fenster); zanondo.com/scalp (7 Bild-Ads Start 17.12.2025 im
+Saisonfenster, aber nur 2 ueber 10k und Funnel tot); ScalpFix/luganoworld
+(nur 1 Ad ueber 10k, ausserhalb jedes Fensters, neuer Test seit 04.12.2026
+noch unter 1.000 Reach); Scalpure/prodigyberlin (fast nur Video, nur 1
+Bild-Ad ueber 10k, Verdacht auf Pilz-Sperre); dasgesundheitsjournal.de/
+juckfre (inaktiv seit Juni 2026). CH durchgehend euReach null, nur Video.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** nur trybello (Brand)
+oder die oben genannten toten Hoegoa/HovedRo/Scalvera-Funnel ueber 10k im
+Saisonfenster, alle laengst inaktiv. PT/PL/EL/RO/CZ/HU bestaetigen erneut
+keinen eigensprachigen Funnelish-Bestand (Linie Welle 24/25 fortgesetzt). ES
+nur AquaBlizz-Duschfilter (Video, ausserhalb des 2-Wochen-Fensters). IT nur
+Haarausfall-Dachmarken.
+
+**Offene Frage fuer Jeannine (nicht selbst entschieden):** Faellt der
+Kopfhautpilz-Angle (Scalpure/prodigyberlin, Hook "es ist ein Pilz, der auf
+Ihrem Gesicht lebt"; auch wohlseinmarkt.de/clv408 NL/BE mit aehnlichem Angle)
+unter die Nagelpilz/Fusspilz-Sperre aus Abschnitt 19, obwohl es um Kopfhaut
+statt Nagel/Fuss geht? Ohne Klaerung bleiben beide ausgeschlossen.
+
+**Watchlist:**
+- ScalpFix (luganoworld.com/scalpfix/adv, NL/BE): neuer Test seit 04.12.2026,
+  Nachmessen 15.12.2026, ob Reach hochlaeuft.
+- wohlseinmarkt.de/clv408/adv (NL/BE, Kopfhautpilz-Angle): neu seit
+  30.11.2026, bisher nur Video mit 69 euReach, Nachmessen 16.12.2026,
+  Pilz-Sperre-Frage siehe oben.
+
+**Keyword-Fallen:**
+- "roos" (NL) zieht Rosen/Rosmarin.
+- "pellicule"/"démangeaisons" (FR) ziehen Zungenbelag bzw. Haemorrhoiden/Bart.
+- "Schuppen" (DE) zieht Bart, Psoriasis, Haut allgemein.
+- "Kopfhaut"/"hoofdhuid"/"hårbotten"/"päänahka"/"cuoio capelluto"/"scalp"
+  ziehen in fast jeder Sprache ueberwiegend Haarausfall (Welle 75).
+- "mjäll" (SE)/"hilse" (FI) ziehen Tierhaar-Ads fuer Waschmaschinenreiniger.
+- "caspa" (ES/PT) liefert nur gemeinsame LatAm-Ads mit euReach null.
+- EN "dandruff"/"itchy scalp" ziehen in jedem Land nur trybello.
+
+Naechste Pruefung dieser Nische nicht vor Januar 2027 (ausser den zwei
+Watchlist-Terminen oben).

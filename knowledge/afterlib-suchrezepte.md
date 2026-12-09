@@ -5586,3 +5586,29 @@ erst nach neuem Inventar sinnvoll, nicht als naechster Schritt.
 Geraet, nicht dieser Subnische zugeordnet. Falls eine Ruecken-
 schmerzen-ohne-Geraet-Welle sinnvoll erscheint, als Ausgangspunkt
 notiert.
+
+### Welle 86 (09.12.2026): Supplements-Subnische Hormonbalance/Wechseljahre EU-weit
+
+Elfte Supplements-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE)
+und Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide
+**0 Kandidaten**, je Land einzeln. Die Nische laeuft aktuell fast nur
+ueber grosse englischsprachige EU-weite Brands (GroundingWell, allfemme,
+Bloomin, Trybello, Olavita), meist Video, lokale Funnelish-Funnel sind
+seit Sommer/Herbst 2026 aus.
+
+**Wichtiger Dedupe-Fund: VitalRing/HarmoRing (Magnetring gegen
+Wechseljahresbeschwerden, bewegungsmeister.de/prodigyberlin.de) hat J9
+bereits selbst lokalisiert.** Drive-Suche fand "vitalring16 Ad 1/3.png"
+vom 30.10.2025 mit NL-Copy "VitaalBalans ... overgang" (Ordner
+1oxmnPkPIWP9ZpDrnJWoDDm4hUddJPez2, Owner jmomamos21). Kein neuer
+Kandidat, schon im Bestand. Produkt selbst waere ohnehin Dauerlaeufer
+(aelteste Ad 06.06.2025) und seit 10.09.2026 inaktiv.
+
+**ThyroWell/HormoneFlow** (Schilddruese/Hormon-Erschoepfung, glamova-
+shop.com, thebioedge.co): nur 1 Bild-Ad ueber 10k statt 3, Dauerlaeufer.
+
+Elf Supplements-Subnischen jetzt dediziert durchsucht (Gelenke/Knie/
+Ruecken, Haar/Nagel/Haut, Augen/Sehkraft, Schlaf, Gewichtsmanagement,
+Verdauung/Darm, Energie/Fokus, Immunsystem, Nervensystem/Stress, Leber/
+Entgiftung, Hormonbalance/Wechseljahre), alle erschoepft fuer die
+aktuellen Fenster.

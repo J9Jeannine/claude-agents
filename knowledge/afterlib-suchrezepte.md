@@ -1992,3 +1992,19 @@ Nicora laeuft parallel bei uk.buvela.com, lonetela.com, shopbiocure.com
 
 **Zu pruefen:** moegliche Zeilenzaehlungs-Abweichung im Funnel Sheet Tab FI
 (Optivara laut diesem Lauf Zeile 25, Suchrezepte nennen frueher Zeile 23).
+
+# FR/BE-FR Bedingung-1-Refresh, 09.12.2026: 0 Kandidaten
+
+Frischer franzoesischer Bestand (Bedingung 1, Start <=21 Tage, aktiv): 18
+Websites, hasMore false, keine einzige franzoesische Bild-Ad ueber 10k. Der
+Markt testet frisch fast nur mit Video. Laufender franzoesischer Bild-Bestand
+ueber 10k ohne Altersgrenze: 7 Websites (Ahead, holystrom, evolve-paris,
+nordicbewell, mecindoc, castalux, reveline), alle Marke, Dauerlaeufer oder
+schon bekannt. BE-FR liefert 0 franzoesische Treffer ueber 10k, nur NL/EN.
+
+**Neue Marke:** Cellsius (news-cellsius.com, cellsius-shop.com), 13.976 Likes,
+Shopify, Advertorial-Fassade ueber Page "Magazine Vivre Sans Douleurs".
+
+**Lead fuer Bedingung 2/3, noch nicht geprueft:** Oceaura (try.evolve-paris.fr/
+oceaura/adv, Hautstraffung), Bild-Ad 263.677, Start 29.04.2026, laeuft noch.
+Page "Brigitte Mercier" 8.890 Likes. Brand-Test und P1-P5 fehlen noch.

@@ -5123,3 +5123,29 @@ Fazit: zwei Beauty-Subnischen (Pigmentflecken, Cellulite/Koerperstraffung)
 jetzt dediziert durchsucht, beide erschoepft, aber beide haben wertvolle
 Netzwerk-Aufklaerung fuer den bestehenden Ad-Pool geliefert (Oceaura-9-fach-
 Netz, Liftara/Velmora-Hypothese).
+
+### Welle 72 (09.12.2026): Netzwerk-Mining Dott.ssa-Persona-Netz IT komplett
+
+**0 neue Kandidaten.** Das komplette Netz (elisaferrara.com, magdaborrelli.com,
+esteticamonteleone.com, slimpharmacosmetics.com, nutrizionistabianchini.com,
+jessicabaroni.com) ist seit dem 30.10.2026 vollstaendig abgeschaltet: 0 Ads
+mit lastSeen in den letzten 14 Tagen, 0 Ads im B3-Fenster, keine Persona-
+Page hat noch eine aktive Ad. Alle 6 geprueften Funnel-Pfade sind nicht
+erreichbar (SSL-Fehler oder Proxy 502).
+
+Produkte im Netz: SenoForma MD (Bruststraffung, bis 786.749 euReach als
+Bild-Ad, Mai-Welle 2026), Glutei Lift (Po-Straffung, 280.165, nur 2
+Bild-Ads also ohnehin unter der 3er-Schwelle), Ambra d'Oliva (Hautserum,
+bis 953.579), Afghano (Parfum, keine Painpoint-Nische), Notturna/SnellaMed
+(Abnehm-Supplements, laut Welle 58 bereits tot). Alle Starts zwischen
+Februar und Mai 2026, ausserhalb jedes erlaubten Fensters.
+
+**Neue Schwesterdomains:** vittoriarossetti.com (2024er Vorlaeufer des
+Brust-Serums, seit 2024 tot) und gleane.de/senoforma (deutscher Ableger,
+Verbindung zum gleane/trymori-Netz aus Welle 71, Hypothese: geteilte SKUs
+zwischen dem IT-Dott.ssa-Netz und dem gleane/trymori-Netz).
+
+Watchlist-Hinweis: Nur dann neu pruefen, wenn eine der bekannten Persona-
+Pages wieder eine aktive Ad zeigt (Kontrollabfrage: Page-Name plus
+`ads >= 1`). Das Netz liefert aktuell keine Grundlage fuer eine
+Wiedervorlage mit festem Termin.

@@ -6738,3 +6738,23 @@ Februar 2027.
 Fazit: Reisekrankheit/Kinetose ist EU-weit eine reine Marken-/Handels-
 nische ohne jeden Dropshipping-Funnel, aktuell und saisonal unpassend
 fuer Dezember.
+
+**Welle 115 (09.12.2026): Bruxismus/Zaehneknirschen/Kieferverspannung
+EU-weit, 0 Kandidaten.** Funnelish-Laeufe einzeln je Markt in DE/AT/CH,
+NL/BE, FR, SE, FI, UK/IE (stellvertretend IE, GB-Ads haben keinen
+euReach), DK, ES, IT, PT, PL, EL, RO, CZ, HU, dazu Keyword-Gegenproben
+ohne Funnelish-Filter und Netzwerk-Mining ueber gefundene Shop-Domains.
+In keinem der Maerkte existiert ein Bruxismus-Funnel auf Funnelish, die
+Nische wird ausschliesslich von Shopify/WooCommerce-Markenshops und
+Zahnkliniken bedient. Ausgeschlossene Grenzfaelle: Jawrest Daily (DE,
+jawrest.de, Shopify, staerkste Ad 210.607 aber Start 09.06., ausserhalb
+Fenster), Bruxless (FR, Dauerlaeufer seit 03/2025), Rest Up (NL,
+restup.nl, Mehrprodukt-Marke, inaktiv), Nattelyst Grind Guard (DK,
+WooCommerce-Brand, waechst aber kein Funnelish), Antibite (SE/DK, Brand
+seit 2016), Oralshield (IT, B2B fuer Zahnaerzte), SnoreShield/DORMIPRO/
+Narskis/Narskuttelu (Schnarch-Nebenangle oder Dachmarke). Keyword-Fallen
+dokumentiert: "knirschen" holt Knie-Ads, "Kiefer" holt Akne-Ads
+(alexeve), "ATM" holt Uhren-Werbung, "bitje" holt Schrauber-Bits.
+Watchlist: Nattelyst Grind Guard DK (+42.712 Reach in 7 Tagen, falls als
+Funnelish-Klon nachgebaut), Jawrest Daily DE (neue Bild-Tests seit
+22.10./06.11.2026, noch unter 5k). Nachmessung 16./23.12.2026.

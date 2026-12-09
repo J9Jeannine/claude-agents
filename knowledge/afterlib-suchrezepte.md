@@ -2525,3 +2525,24 @@ AlkoStop Dedupe bestaetigt: Funnel Sheet NLBE Z.120.
 
 UK/GB ist damit fuer alle drei Bedingungen des kombinierten Fensters
 erschoepft, Stand 09.12.2026.
+
+# SE-Saisonbestand abgeschlossen, 09.12.2026: 0 weitere Kandidaten, Lead erledigt
+
+Seite 3 (12 Websites, hasMore false) nachgelesen. SE-Saisonbestand mit den
+Bedingung-3-Filtern ist damit vollstaendig: 92 Websites (40+40+12). Kein
+weiterer Kandidat, Grunde: 4 Brands (Nordic Tallow, reliefsweb, ReliveX,
+robertolabs), 2 gesperrte Nischen (ErectoPlus, NeumanSE, beide Potenz), 1
+Dedupe (lavirenza/prostavive-se), 2 Dauerlaeufer (Orthovex, se.nordalle/by851)
+und 3 mit zu wenig Ads (livunea/VitaBrace, vitazen/aureva, arivanno).
+
+Neue Dauerlaeufer-Liste: Orthovex-Kniebandage (nordfarsk.com seit 12.08.2025,
+no.pharmalora.com seit 04.09.2025), se.nordalle.com/by851 (seit 18.09.2025).
+
+Neue Multi-SKU-Betreiber: nordfarsk.com (kratzerweg, haemorfrei, rustfera,
+cervanova, elecsave, gumplus, honax, hemorheal, orthovex, alle Mai-Oktober
+2025, ausserhalb des Saisonfensters). livunea.com fuehrt neben Volumizer auch
+GP90-Tracker, Senzio Miracle Balm, Koriderm, Lunara Comfort, MENSHAPED-Polo,
+keines im Fenster mit 3+ Ads.
+
+Der Lead "SE Seite 3 ungelesen" ist damit erledigt, SE ist fuer alle drei
+Bedingungen vollstaendig erschoepft.

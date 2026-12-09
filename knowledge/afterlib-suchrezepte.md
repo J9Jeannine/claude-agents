@@ -8602,3 +8602,31 @@ Treffer liefert, oder kelmavorra.com/d275d (DE, frischer Test seit
 
 **Keyword-Falle:** "piel fina"/"pelle sottile" treffen fast nur
 Faltencremes statt duenner Haut.
+
+### Welle 160 (09.12.2026): dunkle Achseln/Hyperpigmentierung-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 150 gesehene Websites. Dunkle Achseln sind
+in keinem der 14 Maerkte eine Funnelish-Nische, keine der drei Fenster
+aus 29.1 ist irgendwo erfuellt. Die Nische laeuft ausschliesslich ueber
+Shopify-Produktseiten (`/products/`) und Brands, fast durchgehend Video.
+
+**Staerkste Nebenfunde, alle ausgeschlossen (Brand oder Shopify/Video):**
+mymosa.fr (FR, 265.093, Brand-Verdacht 2.227 Likes), curma.fr (FR,
+226.667, Brand), labo-acm.com/Dépiwhite (FR, 738.118, 20.113 Likes,
+Brand), jadia-skin.com (FR, 791.711, 12.990 Likes, Brand), melplexion.com
+(NL, 201.233, Brand-Verdacht), biocenti.com (ES, 555.352, Shopify/Video,
+Brand-Verdacht), bellamujer.site (ES, 136.444, Shopify/Video),
+korean-essence.se (SE, 36.856, Shopify/Video, inaktiv).
+
+**Keyword-Fallen:** "armhålor"/"kainalot"/"armhuler"/"ascelle" ziehen
+Haarentfernung und Schweiss statt Pigmentierung. "axilas" zieht
+Lateinamerika. haferloewe.de (DE) nennt dunkle Achseln als Symptom der
+Insulinresistenz, also Randgebiet der gesperrten Diabetes-Nische.
+
+**Fazit:** Nische in allen 14 Maerkten fest in Brand-/Shopify-Hand, keine
+Funnelish-Advertorial-Struktur. Fuer kuenftige Wellen nicht erneut
+ansetzen.
+
+**Wiedervorlage:** nur wenn ein Funnelish-Betreiber eine Kojic- oder
+Arbutin-Achselcreme mit Bild-Ads startet, am ehesten in ES oder SE.

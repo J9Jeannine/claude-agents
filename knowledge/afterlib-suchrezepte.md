@@ -8480,3 +8480,55 @@ Wissensdateien, ausser TagAway als Keyword-Falle.
 Material pruefen, falls J9 Intimtrockenheit oder Tinnitus-Tropfen schon
 im Bestand hat. NAECHSTE MINING-ZIELE aus dem 2022-09-23-Batch (Welle 155)
 weiterhin offen: hverdagskomfort.dk und voxosa.dk (DK), noch nicht gemined.
+
+### Welle 157 (09.12.2026): Netzwerk-Mining hverdagskomfort.dk/voxosa.dk, 0 Kandidaten
+
+Vollkatalog: hverdagskomfort.dk rund 860 gelesene Ads (Top 600 nach Reach
+bis 2.635 Reach, plus B3 und Restpfade) auf 35 Pfaden ueber 10k, voxosa.dk
+200 Ads auf 11 Pfaden. B1/B2 (lastSeen within 30) fuer beide Domains 0
+Treffer, letzte Sichtung hverdagskomfort 09.09.2026, voxosa 02.09.2026.
+
+**Korrektur Altbestand:** die bisherige Notiz "seit 18.10.2026 keine neue
+Ad" zu hverdagskomfort.dk ist falsch, letzter Ad-Start war der 13.05.2026.
+
+**B3-Treffer (9 Pfade, alle Dedupe):** liftara=elaracare (Success Sheet
+Z.7), lungero=LungClear (Produktfunde offen), ledara=FlexiVita
+(Produktfunde), kontira=UrinaFix (Produktfunde JA), stromara (Research-
+Team Z.124 No), svimro=SteadyEar (Research-Team Z.68), protara/
+tandprotese=Microvia (Produktfunde JA, gezeigt.md Z.140), frimod
+(Produktfunde JA, Success Sheet), nervero=SciaRelief (NEIN, gezeigt.md
+Z.140). voxosa.dk hat nur einen B3-Treffer (stromaflex, 30.458, unter
+dem Mindestbild-Pfad).
+
+**Netzwerk-Erweiterung:** voxosa.dk ist die Checkout-/Shopify-Domain des
+Netzwerks (products.json zeigt Vendor "Voxosa" fuer alle hverdagskomfort-
+Produkte plus Mode/Gadgets). Neue Domain norvena.de (NL, Pfadmuster
+`/<produkt>/<id>/<sprache>`, wie levenoras.com/zanondo.com/mellunor.com)
+ueber versteckten Link im hverdagskomfort.dk/hudskaer-Advertorial
+gefunden, aber alle norvena-Starts Dez 2024 bis Jun 2025, ausserhalb
+jedes Fensters, kein weiteres Mining-Ziel daraus. Vorlagen-Signatur
+"Emma de Vries | 20 september 2024" (bekannte NL/BE-Fake-Persona,
+blisslins/LuxMixy) auch auf DK-Advertorials gefunden, dazu niederlaendischer
+Ad-Text bei diabea (gesperrt, Blutzucker) identisch zu norvena.de/gluco,
+lumingo.nl, verzacht.com, wholende.de, philoora.com.
+
+**Verbund-Hypothese DACH/DK/NL (Welle 155):** nur teilweise gestuetzt.
+DK-zu-NL ist technisch belegt (Vorlagen, Sprache, versteckter Link).
+DK-zu-DACH beruht weiterhin nur auf dem Page-Batch 2022-09-23, ohne
+geteilte Domain/Mail/Checkout/Page; im selben Batch steckt auch "Health
+Digest" (ClickFunnels, vermutlich fremder Betreiber), also ist der
+Page-Batch moeglicherweise nur ein gemeinsamer Page-Haendler, kein Beweis
+fuer denselben Betreiber.
+
+**Gesperrte Nischen:** Potenz (potera), Diabetes (diabea, norvena/gluco),
+Nagelpilz (neglera). Leistenpilz (klofri) offen, analog zu Fusspilz
+behandelt.
+
+**Einschaetzung Netzwerk-Mining-Kette:** dieser Zweig (hverdagskomfort/
+voxosa/norvena) ist jetzt durchgemined und liefert kein weiteres frisches
+Ziel. Die Kette hildas-waren/karlundlina/medischkompas/lucylene/
+hverdagskomfort/voxosa/norvena gilt damit als weitgehend ausgeschoepft.
+Naechste Wellen wieder als Nischen-Keyword-Sweep.
+
+**Wiedervorlage:** nur bei `lastSeen within 14`-Treffer fuer eine der
+sieben Domains.

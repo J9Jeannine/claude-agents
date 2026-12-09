@@ -5755,3 +5755,39 @@ sinnvoll.
 
 Fazit: Hyperhidrose ist aktuell EU-weit praktisch leer und eine reine
 Brand-Nische, keine Dropshipping-Nische.
+
+### Welle 91 (09.12.2026): Subnische Nagelpflege-von-aussen EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Der
+Funnelish-Bestand zu Naegeln ist fast vollstaendig von Nagelpilz belegt
+(gesperrte Nische, Abschnitt 19), kosmetische Nagelpflege ohne Pilz-
+Angle kommt nur vereinzelt vor und ist seit 10.09.2026 inaktiv.
+
+**Netzwerk gefunden:** Keravia™ Nagelserum, mind. 6 Betreiber
+(shop-salter.com, elara-essence.com, ceravix.com, kelia.nl,
+elenoura.com, nuvia.dk, glowyft.com), wortgleiche Copy in DE/FR/SE/DK/
+FI, staerkste Ad nur 10.269 euReach, alle seit 09/2026 pausiert.
+Vermutlich saisonaler Test Okt/Nov 2025, bei Relaunch unter Modus
+saison pruefen.
+
+**Ausgeschlossen als Brand:** gesundheits-redaktion.de/Nail-Care-Pen
+(DE, 19.226 euReach, aber nur 1 Ad und Teil der "Health Routine"-
+Shopify-Dachmarke, die auch Myko-Matrix und ein Blutzucker-Set fuehrt),
+freisocken.de, postur-tech.
+
+**Methodenbefund:** Spanisch "uñas" ist als Suchwort unbrauchbar
+(adText ignoriert Akzente, "uñas" = "unas"/"einige", 25 von 25
+Fehltreffer). Fuer ES nur `link contains` oder Produktnamen nutzen.
+Enge Fachbegriffslisten (wie in Welle 90 gelernt) funktionieren fuer
+FI/NO/DE gut und liefern den kompletten Bestand in einem Aufruf.
+
+**Nebenfund:** Eloura Nagelserum (lunaskadam.com, DK) steht in
+gezeigt.md seit 07.12.2026 als "Kandidat, Pruefer offen", noch nicht
+durch den produkt-pruefer gelaufen. Wird jetzt nachgeholt.
+
+**Watchlist:** Nagelpflege allgemein, Nachmessen um 30.12.2026 (zusammen
+mit Ruecken-Nachmessung, Funnelish-Tag-Verzoegerung aus Welle 87).
+
+Fazit: Nagelpflege-von-aussen ist aktuell EU-weit praktisch leer,
+dominiert von der gesperrten Pilz-Nische.

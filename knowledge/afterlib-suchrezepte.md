@@ -1553,3 +1553,26 @@ Microvia), LungCare, FreshHome. SnoreRelief hat nur 1 frische Ad, euReach null.
 Ads. `products.json` sagt woertlich: **"Kollagen-Tropfen fuer Hunde mit
 Speckgeschmack"**. Tierbedarf und Supplement, also doppelt raus. Ohne den Test
 waere das als Gelenk-Kandidat durchgegangen.
+
+## Das AfterLib-Sprach-Tag haengt nach, gemessen am 09.12.2026 (PL)
+
+Ein Sucher hat fuer `language pol` ueber alle Zeitfenster **0** Treffer mit
+`created within 21/28` bekommen, obwohl `country exact PL` frische polnische
+Ads zeigt. Die juengste Ad mit Tag `pol` war 09.11.2026 gestartet, waehrend
+`country exact PL` + 28 Tage polnische Ads vom 12.11.2026 lieferte. Das
+Sprach-Tag scheint rund 30 Tage nachzuhinken oder wird nicht zuverlaessig
+vergeben.
+
+**Folge fuer Rezept A1 (Hauptdurchgang mit `language` + `created within
+21/28`):** bei einem Markt, der ploetzlich 0 liefert, zusaetzlich mit
+`country exact <Land>` + demselben Datumsfilter pruefen und die Sprache am
+Ad-Text (`advertiserContent.body`) selbst verifizieren, bevor der Markt als
+leer gilt. Ob andere Sprach-Tags dieselbe Verzoegerung haben, ist nicht
+gemessen.
+
+**Separat gemessen, unabhaengig vom Tag-Problem: Polen hat aktuell praktisch
+keinen polnischsprachigen Funnelish-Bestand.** Ueber alle Zeitfenster und
+beide Suchwege (language und country) liegt die staerkste polnische Ad bei
+1.456 euReach. Polnische Health-Angebote laufen in AfterLib auf Shopify/eigene
+Shops, nicht auf Funnelish-Advertorials. PL fuer das Ziel "20 Produkte" nicht
+mehr einplanen, der Ausfall muss ueber einen anderen Markt ausgeglichen werden.

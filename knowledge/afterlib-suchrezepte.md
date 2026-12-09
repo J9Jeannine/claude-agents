@@ -6432,3 +6432,44 @@ Fazit: die Page-Gegenprobe v4 bestaetigt, dass der aktuelle Funnelish-
 Neustart-Bestand EU-weit fast vollstaendig aus Dachmarken auf Shopify
 besteht, kein neuer Dropshipping-Operator mit qualifizierenden Bild-
 Ads wurde gefunden.
+
+### Welle 108 (09.12.2026): Mundgeruch/Halitosis-Nische EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Klar
+getrennt von Zahnweiss (Welle 76) und Zahnfleisch (Welle 104) gefuehrt.
+
+**Drittes Beispiel fuer den netzwerkweiten Stillstand** (nach
+Zahnfleisch Welle 104 und Reflux Welle 106): die gesamte Halitosis-
+Funnelish-Familie ist EU-weit zwischen 05. und 10.09.2026 gleichzeitig
+stillgelegt worden. Betroffen: **EverFresh-Zungenspray** (glowyft.com,
+vyensa.com, flowwearing.com, ellanza.com, tryhelseva.com), bereits in
+frueheren Wellen als tot bekannt, und die **Candida-Zungenbelag-
+Familie** (bellablaine.com/candidarein 541.024 euReach, elovura.com,
+nervena.com, beter-leven.com, treduce.com, tankade.com, nordicbewell,
+hildas-waren), alle inaktiv seit Anfang September 2026, keine mit
+mindestens 3 Bild-Ads ueber 10k.
+
+**Mentalip-Netz** (IT): WordPress-COD-Affiliate ueber Fake-
+Erboristeria-Pages (Fellini, Essenza, San Benedetto u.a.), kein
+Funnelish, staerkste Ad 274.268 euReach aber inaktiv seit 12.11.2026.
+
+**Frischer Verkehr Dezember 2026 laeuft ausschliesslich auf Shopify-
+Marken mit Video/Quiz:** Hauchklar.de (DE, Vendor-Shop), TryHerbal.co
+(FR/BE/CH, Brand-Verdacht, nur 1 Ad ueber 30k), Nupure, Neutralea,
+Breath Lab, sensefit GlorySmile (CZ), Golden Tree (CZ). Kein
+Funnelish-Betreiber ist aktuell aktiv.
+
+**PT, PL, EL, RO (bis auf Tierbedarf) und HU:** ab 01.11.2025 null
+Halitosis-Ads im Funnelish-Bestand.
+
+**Watchlist:** Avren Tonsillenstein-Spray (tryavren.com, SE/NO, neue
+Page 01.11.2026, bisher nur Video, +11.187 Reach in 7 Tagen),
+TryHerbal.co, favelins.com/BreathFix (NL/BE, Funnel lebt), vitaloreal.
+com/bu68VS (GB/IE): Nachmessen 16./23.12.2026. Gesamte Nische EU-weit:
+Nachmessen 30.12.2026.
+
+Fazit: Mundgeruch/Halitosis ist EU-weit aktuell eine Brand-/Shopify-
+dominierte Nische mit stillgelegtem Funnelish-Dropshipping-Bestand,
+kein Kandidat erfuellt die Mindestzahl Bild-Ads ueber 10.000 euReach
+in einem der drei Fenster.

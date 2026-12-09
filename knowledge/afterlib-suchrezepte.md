@@ -6892,3 +6892,25 @@ ziehen fast nur gesperrte Diabetes-Neuropathie-Ads. Watchlist:
 swellfree.co (GB, Kompressionssocken, frisch gestartet, pruefen ob
 IE/EU-Bild-Ad mit euReach dazukommt), restfulness.co RLS-Angle (NL/BE,
 Dachmarken-Verdacht). Naechste Welle dieser Nische nicht vor Januar 2027.
+
+**Welle 122 (09.12.2026): Osteoporose/Knochendichte-Nische EU-weit, 0
+Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, UK/IE, DK, ES, IT,
+PT, PL, EL, RO, CZ, HU, Nische zuvor nie gesucht. Osteoporose ist
+EU-weit fast ausschliesslich eine Institutionen-/Apotheken-/Shopify-
+Brand-Nische (bioeg.de, osteoporosezentrum.de, drmax.it, Vibrationsplatten
+wie avabeauty.se, hq-germany.com, rockerzfitness.de, alle Video/Shopify).
+Der gesamte Funnelish-Bestand besteht aus genau einem echten Funnel
+(JointShield, hildas-waren.de/jointshield/adv, Vitamin-K2-Angle "bringt
+Kalzium in die Knochen", staerkste Ad nur 33.528 und faellt in den
+September-Stillstand) plus zwei schwachen Angle-Tests (norveda.shop
+Shilajit mit Osteoporose-Nebenangle, nur Video, unter 1k; CalciVitaal™
+auf favelins.com, NL, nur 1 Video-Ad ueber 10k). Movira (tauriya.com/SE)
+ist ein Einzel-Ad-Fund mit 384 Reach, kein Kandidat. yokunutrition.de
+(Ostheoschild, DE) laeuft denselben K2-Angle ohne Funnelish, Brand-
+Verdacht. Keyword-Fallen: "Osteoporose" trifft Sodbrennen/PPI-Copy
+(Nebenwirkung), "Wirbelbruch" trifft "Zwerchfellbruch", "Knochen"/
+"Kalzium"/"knogler"/"botten" ziehen Knie-, Kinder- und Potenz-Ads,
+FR "os" ist unbrauchbar (besser "densité osseuse"). Watchlist: der
+Vitamin-K2-Angle "Kalzium kommt in den Knochen an" (JointShield, Yoku,
+norveda), falls neue Bild-Tests mit Reach auftauchen; avabeauty.se falls
+Bild-Ads nachziehen. Naechste Welle dieser Nische nicht vor Januar 2027.

@@ -7648,3 +7648,55 @@ des Fensters oder mit totem Funnel.
 weitere Beobachtung noetig. Wiedervorlage fuer blisslins.com nur, wenn
 `link contains blisslins.com` mit Reach ab 10.000 und `lastSeen within 14`
 wieder Treffer liefert.
+
+### Welle 141 (09.12.2026): Nasenverstopfung/Nasendilatator EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Abgrenzung zu Welle 105 (Schnarchen) beachtet.
+
+**Kernbefund:** Nasendilatatoren/Nasenclips/Nasenspreizer gibt es im
+Funnelish-Bestand EU-weit ueberhaupt nicht als eigenes Verkaufsprodukt, weder
+aktuell noch historisch. Der Produkttyp ist eine reine Markenware
+(Shopify-`/products`-Seiten mit UGC-Video, kein Advertorial): LEVEL
+Equipment, Gymside Airbreaze, flowstrips.de, Omniair, Fresh Flow Up,
+inspiretape.fr, Blazt Airstrip, Momcozy, rest-up.nl, snoozeless (schon NEIN),
+zippit.nl, limitless-athlete, freshimprove.nl, jeweils mit 300k bis 3,6 Mio.
+Reach. Keine davon ist Funnelish/Dropshipping im J9-Sinn. Nasen-Angles mit
+Advertorial laufen ausschliesslich als Spray/Tropfen (NasalFlow SE,
+naesefri/DK = Nosita, das J9 schon selbst hat), als Milbengeraet/Luftreiniger
+(Haushalt, Abschnitt 27) oder als Schnarch-Zubehoer (Dedupe mit Welle 105).
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** einzige Funnelish-Nasentreffer (easyair,
+Nasalux, thermorelief, aircure, castalux Sinus-Maske, sunuris clearway)
+liegen alle unter 10k oder ausserhalb des Fensters. sunuris-Netz faehrt sonst
+Potenz/Intim/Diabetes (gesperrte Nischen).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** einziger relevanter
+Treffer mit Dedupe-Konflikt ist hverdagskomfort.dk/naesefri (DK, 156.308
+Reach, Start 02.02.2026), identisch mit Nosita (Funnel Sheet FI Z.107,
+bereits J9-Produkt), zudem ausserhalb des Fensters. lunavasa.com/IT/
+respirare-liberamente (96.166) laut Welle 105 Funnel 404. PT/PL/EL/RO/CZ/HU
+bestaetigen erneut keinen eigensprachigen Funnelish-Bestand (Linie Welle
+24/25 fortgesetzt).
+
+**Watchlist:**
+- wohlseinmarkt.de/nmr410 "NoMore" (NL): frischer Test seit 25.11.2026, nur
+  Video, unter 10k, laeuft im bekannten Kurztest-Netzwerk von wohlseinmarkt.de.
+- seladi.de/pages/berlinerschlafmagazin (DE): 1.138.072 Reach, Shopify/dco,
+  kein Funnelish, Produkt nicht geklaert, nur zur Info.
+
+**Keyword-Fallen:**
+- "verstopfte Nase"/"verstopte neus"/"nez bouché" ziehen Milbengeraete und
+  Luftreiniger (schon erfasst: Clario Produktfunde Z.15, LuminAir Research
+  Z.59 NEIN).
+- "neusstrips"/"Nasenstrips"/"bandelettes" ziehen Schnarch-Advertorials, in
+  denen sie nur als Gegenargument vorkommen ("habe Nasenstrips probiert").
+- "Nasenatmung"/"Mundatmung" ziehen Kinder-Haltungskissen (vivluna SleepFit).
+- "Atemwege"/"besser atmen" ziehen Lungen-Supplements.
+- "nez bouché" zieht zusaetzlich Baby-Nasensauger (Momcozy, Nebulia, air up).
+- "nos" (CZ/PL) trifft das spanische Pronomen und zieht spanische Fremd-Ads.
+- "breathe"/"respira" ziehen Lungen-/COPD-Funnel.
+
+Diese Nische nicht erneut als eigene Welle einplanen, hoechstens eine
+Wachposten-Messung ohne Land, mit den Geraetebegriffen, falls je ein
+Funnelish-Dilatator auftaucht.

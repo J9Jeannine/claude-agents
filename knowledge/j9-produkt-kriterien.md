@@ -513,6 +513,11 @@ Damit sind gesperrt, bis sie das zurueckzieht:
 2. **Potenz, Erektion, Viagra-Ersatz**, jede Form von Potenzmittel.
 3. **Blutzucker und Diabetes**: Armbaender, Pflaster, Tees, Supplements.
 
+**Offene Frage, aufgeworfen 09.12.2026 (castalux-Mining):** Faellt ein
+Leistenpilz-Spray (Pilzinfektion in der Leistengegend, nicht am Nagel) unter
+die Nagelpilz-Sperre? Bisher nicht entschieden, ein Kandidat (FreshHush,
+elara-essence.com) wurde vorsorglich nicht aufgenommen.
+
 Diese drei Nischen fliegen aus dem Sheet und kommen in keiner Suche mehr vor.
 
 ## 20. Welche Ads ueberhaupt ausgegeben werden duerfen, Stand 07.12.2026

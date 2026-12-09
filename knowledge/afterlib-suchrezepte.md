@@ -1709,3 +1709,16 @@ aus (0 aktive Ads, passt zum Stichtag 10.09.2026). www-Zertifikat passt
 nicht zur Domain (SSL-Fehler wie bodynity.com), ohne www 404 auf allen
 Pfaden, products.json gibt eine Bot-Challenge. Als Quelle fuer Modus `neu`
 abgegrast, nur noch fuer Modus `ads` (Creative-Archiv) nutzbar.
+
+## castalux-Verbund weiter kartiert, gemessen 09.12.2026
+
+Neue Schwesterdomain **luvaluxe.com** (BE): teilt Pages mit castalux.com,
+Wurzel 404 mit 180.262 Byte (bekannte Netzwerk-Parkseite), products.json
+406. SKUs: affinera, anaboost, babybobby, DentiFix, dermaunder, diascan,
+ecoheat, ecowatt, fueledge, GLPVita, herbapower, oravive, ozempil,
+radarguard, respirebien. **elara-essence.com** teilt SKUs mit castalux und
+luvra.it.com (ozempil, diabecheck, maxorien, alko/alkostop), Zugehoerigkeit
+zum Verbund ist eine Hypothese. **castalux.com ist als Quelle fuer Modus
+`neu` abgegrast:** J9 hat daraus schon tinnix, ozempil, joypretty, microvia,
+ceylon, nervemag, neurivane und Arterion. Heute laufen dort nur noch
+Microvia und Marivo (beide Video oder schon bekannt).

@@ -136,3 +136,5 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Fortivon und Elurox | vital-konzept.ch | CH | nein, nur CH ohne EU-Parallel-Ad, euReach null. Fortivon vermutlich Esoterik/Magnetschmuck, Elurox vermutlich Gadget |
 | PerfectLine Eyeliner reife Augen | secure.nordicbewell.com, shop.thenordicstandards.com | IT, SE | nein, Dachmarken-Tendenz (Abo Health Rewards, Shopmarke an Hausprodukten), Make-up ohne Painpoint, nur Sales-Lander |
 | SwingEase Pro Lendenstuetzgurt Golfer | optimaldailyblog.com, getvortek.com | GB, IE | nein, Fenster aus Abschnitt 29.1 nicht erfuellt (Start Jan/Feb 2026, Reach seit Monaten flach), zusaetzlich Dachmarken-Patt Vortek |
+| EELHOE Anti-Scheuer-Stick Intertrigo | www.serenwell.com | FI | UNKLAR, Dedupe-Verdacht Silvaya/Elitary Derma (Stick statt Creme), Brand-Restzweifel Serenwell-Cross-Sell |
+| Protara Prothesen-Haftstreifen und Nervero Ischiascreme | hverdagskomfort.dk | DK | beide nein, Protara=Dedupe Microvia (Ad-Pool verwendet), Nervero schon als SciaRelief NEIN/sciaticare im Bestand |

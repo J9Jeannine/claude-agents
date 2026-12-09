@@ -1631,3 +1631,45 @@ ca. 12 bis 13 KB) zeigen und wenige Minuten spaeter mit einem Browser-User-Agent
 normal laden (200). Das ist nach Abschnitt 21b eine vorübergehende Sperre, kein
 Beleg fuer einen toten Shop. Bei Bot-Challenge einmal mit Browser-User-Agent
 erneut versuchen, bevor der Funnel als tot gilt.
+
+## Oestliche und suedoestliche EU-Maerkte ohne Funnelish-Bestand, gemessen 09.12.2026
+
+**Polen, Griechenland, Rumaenien, Tschechien und Ungarn haben praktisch
+keinen aktiven landessprachigen Funnelish-Bestand.** Fuer jeden Markt einzeln
+mit `country exact` UND `language` sowie mit und ohne Reach-/Datumsgrenze
+gegengeprueft (nie Laender kombiniert). Lokale Dauerlaeufer in diesen
+Nischen existieren, laufen aber auf Shopify/WooCommerce-Produktseiten statt
+auf Funnelish, und faellen damit an der Funnelish-Pflicht (Abschnitt 6b).
+Fuer Griechisch gibt es in AfterLib ohnehin nur den Sprachcode `ell`, keinen
+Code `gre`. Diese fuenf Maerkte fuer das Ziel "20 Produkte" nicht mehr
+einplanen, der Ausfall muss ueber andere Maerkte ausgeglichen werden.
+**UK/IE bleibt unklar** (reiner UK-Reach misst praktisch nicht, siehe oben);
+dort lohnt ein gezielter IE-Lauf, kein genereller Ausschluss.
+
+## Weitere Netzwerke und ein Berichtsfehler, gemessen 09.12.2026
+
+**Sheet-Zeile vs. laufende Nummer:** Mehrere Sucher haben beim Zitieren von
+Tabs im Funnel Sheet die laufende Nummer aus Spalte B genannt statt der
+echten Sheet-Zeile (z. B. "FI Zeile 74" statt der tatsaechlichen Zeile 78).
+**Beim Verweis auf eine Zeile im Funnel Sheet immer die echte Sheet-Zeile
+angeben, nicht die Nummer aus einer Inhaltsspalte.**
+
+**voxosa.dk** ist die Checkout-Domain hinter hverdagskomfort.dk und
+skandilivsstil.dk: 71 SKUs, Vendor "Voxosa", aber jeder Titel ein eigener
+erfundener Name (Nervero, Lungero, Ledara, Liftara, Lymfara, Strømara,
+Renhud, ...). Betreibernetzwerk, keine Dachmarke. Mehrere Funnels dieses
+Netzwerks tragen deutsche Template-Reste ("Dizzora", "HautKlar™") aus einer
+frueheren Lokalisierung, beim Nachbau nicht uebernehmen.
+
+**vita-trends.com** (AT/DE) faehrt mehrere Funnelish-Produkte (HämorFrei,
+OptiRoll, MilbenBlock, Nervana, GeoTrack, ElecSave) ueber Personen-Pages mit
+sehr wenigen Likes. heilpraktikerzentrum-berlin.de und gesundheit-deals.de
+sind Fronts fuer die Brand Veda Naturals (schon abgelehnt).
+
+**hildas-waren.de** ist ein Netzwerk mit ueber 250 SKUs, Checkout ueber
+lucylene.com, durchweg eigene TM-Namen je Titel.
+
+**Auffaelliger gemeinsamer Stichtag:** Sehr viele DE/AT/CH-Funnelish-Ads im
+Saisonfenster zeigen `lastSeenAt` exakt 10.09.2026. Vermutlich ein
+Crawl- oder Abschaltdatum von AfterLib oder der Betreiber, nicht belegt als
+Kontosperre.

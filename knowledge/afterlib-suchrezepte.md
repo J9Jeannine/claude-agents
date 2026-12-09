@@ -5665,3 +5665,50 @@ kein Funnelish belegt, Brand-Verdacht. Nicht geprueft, nur als Hinweis.
 Fazit: Mikrostrom ist wie Rotlicht/EMS/Haltungstrainer aktuell leer.
 Eine Wiederholung lohnt erst nach neuem Inventar (fruehestens Anfang
 Januar 2027 wegen der Funnelish-Tag-Verzoegerung aus Welle 87).
+
+### Welle 89 (09.12.2026): Nische Ruecken-ohne-Geraet EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln.
+
+**Korrektur zu Welle 85:** gesundheit-ratgeber.info/rueckenschmerzen ist
+entgegen der Annahme aus Welle 85 KEINE reine Rueckenschmerzen-
+Advertorial ohne Geraet. Die Seite verkaufte zuerst das Lendenkissen
+NovaSpine Pro und verkauft heute, ueber die lebenden Pfade
+/spinalstenose-it1 und /wirbel-s-kruemmung-it1 (Fake-Personas "Sabine
+Jannsen", "Dr. Martin Brunner"), den "Vertevo 3-fach-Massager ™" fuer
+179,99 Euro, ein Geraet mit Markenname weit ueber der Preisspanne. Die
+urspruengliche Rueckenschmerzen-Ad-Serie (373.691/180.101/119.445/90.119
+euReach, Start 08.-10.11.2025) und der zugehoerige Funnel sind seit
+20.01.2026 tot (404). Urteil: NEIN, toter Funnel, Geraet, Marke.
+
+In DE/AT/CH, NL/BE, FR, SE, DK, UK/IE liefen Ruecken- und Ischias-Funnel
+bis Sept./Okt. 2026 kraeftig (akupressurmatte.de Dauerlaeufer bis 1,02
+Mio., Healthfix/gesundheits-news.com NEIN als Dachmarke, ReliveX/Koprez/
+GroundingWell Brands), sind aber fast alle Video, Geraet oder Marke und
+seit Herbst 2026 abgeschaltet. In IT/ES/FI dasselbe Bild (orthotal/
+drvitalex/vertaline, alle Video oder Geraet, inaktiv seit Okt. 2026). In
+PT/PL/EL/RO/CZ/HU weiterhin kein eigener Funnelish-Bestand (bestaetigt
+Welle 24-26).
+
+**Nebenfund NerveBright-Netzwerk** (larana-life.com, sunuris.com,
+glamova-shop, serenwell.com): staerkste Bild-Ads der ganzen Welle (FR bis
+106.531, NL-Ischias-Advertorial 79.720), aber Dauerlaeufer seit
+24.10.2025 (faellt durch Bedingung 3 strenger Lesart) und Copy nennt
+teilweise "diabetische Neuropathie", beruehrt moeglicherweise die
+Diabetes-Sperre aus Abschnitt 19. Nicht als Kandidat gewertet, nur
+Hinweis.
+
+**Nebenfund optimaldailyblog.com/seadv** (UK/IE, Golfer-Ruecken-
+Advertorial, Bild, 35.643 euReach, Start 13.02.2026, lastSeen 09.12.2026,
+GB/IE/NL): Start liegt ausserhalb von B1 und B3, daher kein Kandidat,
+nur Hinweis auf ein grosses englisches Advertorial-Netzwerk
+(OptimalDaily Blog, 212 aktive Unique-Ads).
+
+**Watchlist:** Ruecken-Nische B1-Nachmessung am 30.12.2026 (Funnelish-
+Tag-Verzoegerung aus Welle 87, Ende-November/Anfang-Dezember-Starts
+koennten erst dann sichtbar werden).
+
+Fazit: Ruecken-ohne-Geraet ist EU-weit aktuell leer, Rueckenwinkel laufen
+nur noch als Geraet/Gurtel (inaktiv) oder als Nervenschmerz/Neuropathie
+(NerveBright, Diabetes-Naehe).

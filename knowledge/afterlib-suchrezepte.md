@@ -2428,3 +2428,38 @@ Advertorial), joinhercules.se (HERCULES Shilajit, Marke, schwedisch).
 FI ist damit fuer alle drei Bedingungen erschoepft (Bedingung 1: SE/FI-
 Refresh, Bedingung 3: FI-Saison-Leads final geprueft). Weitere FI-Laeufe
 lohnen erst, wenn Messung D wieder aktive finnische Funnelish-Ads zeigt.
+
+# stilso.com/alvenyra.com vollstaendig gemined, 09.12.2026: 0 weitere Kandidaten
+
+link contains stilso.com, alvenyra.com, Reach ab 10k, ohne Datumsgrenze: 98
+Ads, hasMore false, alle auf stilso.com, alle DK. alvenyra.com hat 0 Ads ueber
+10k (nur NO, euReach null, eigene Page "Alvenyra" 4.366 Likes, Hausmarken-
+Signal). Bedingung 1: 39 frische Ads, staerkste nur 7.824. Bedingung 2: nur
+Silkara (beim Pruefer), UraFree (Dauerlaeufer, schon gezeigt) und Novair
+(Dedupe). Bedingung 3 strenge Lesart: HyggeHeat (Haushalt, Heizluefter raus),
+NeckEase Pro und DermalGlow (je nur 1 Ad ueber 10k). Restkatalog (FreshZone,
+SmerteDetox, Pote, Uriva, SciatiCalm, PureWhite, SpineGuard, JointFlex,
+HairRevive, SkinEase, UroFree, NeuroEase, PureGlow, EyeGlow, LegEase,
+MiteShield, CleanAirX, NerviFlo, ToeFlex, HairBloom, EyeVive) seit September
+2026 aus, Start vor dem Saisonfenster.
+
+Ad-Pool-Fund fuer bestehende Zeile: Novair (Luftionisator gegen
+Hausstaubmilben, DK) ist dasselbe Produkt wie Produktfunde Z.15 Clario (SE).
+Funnel nur mit www: www.stilso.com/novair/adv-... (200), ohne www 404. 4
+Bild-Ads per get_ad bestaetigt (14.999/13.338/12.553/10.326), alle nur DK,
+activeDuplicates 0, zuletzt gesehen 28.11.2026. adText "Novair" + Reach ab 10k
+findet exakt diese 4, hasMore false. Vor Eintrag in den Pool nochmal selbst
+bestaetigen.
+
+Moeglicher weiterer Pool, NICHT bestaetigt: MiteShield (stilso.com, Page
+Valentina Maison), auch gegen Hausstaubmilben, 1 Ad mit 50.432 (Start
+26.09.2025). Ob gleiche Hardware wie Clario, nicht geprueft. Advertorial
+nennt erfundenen Karolinska-Institut-Bezug, beim Nachbau nicht uebernehmen.
+
+Technischer Hinweis: products.json auf stilso.com/alvenyra.com ohne www gab
+an diesem Tag eine Bot-Pruefung (403), die Funnel-Pfade selbst liegen trotzdem
+auf www (200 Funnelish), ohne www 404 Shopify. Die fruehere Notiz "ohne www,
+products.json 200" galt nur fuer den Moment des ersten Abrufs.
+
+stilso.com/alvenyra.com fuer Modus neu und das kombinierte Fenster damit
+abgegrast (ausser Silkara, bereits NEIN).

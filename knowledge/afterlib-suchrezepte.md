@@ -3069,6 +3069,33 @@ EU-Parallelbetreiber auf fremden Domains, die eine reine Domain-Suche
 nicht findet. Keywordlisten bringen in NO nichts, da `euReach` dort immer
 null ist.
 
+**Vertiefung 09.12.2026: alle 5 Mehrprodukt-Betreiber (beaunelle, puresvea,
+kvalios, revuxa/no, fleuvia) jetzt vollstaendig ausgeschoepft, 0 neue
+Kandidaten.** Jeder Produktpfad einzeln gelistet (12 bis 26 je Domain) und
+per gebuendeltem `link contains` (rund 95 Tokens) EU-weit auf Parallel-
+Operatoren geprueft. Keine Ad auf diesen 5 Domains hat noch `activeDuplicates`
+ueber 0 (letzter lastSeenAt: revuxa NO 11.11.2026, fleuvia/beaunelle
+10.09.2026, kvalios 02.09.2026, puresvea 17.06.2026). Staerkster Fund war
+**DryControl** (Inkontinenz-Pflaster, revitasana.com, NL/BE, 6 Bild-Ads bis
+82.933 im Fenster), aber Dedupe: steht schon im "Product Research-Team J9"
+Blad1 Zeile 36. CTA-Pfad 404, Ersatzfunnel cozluxe.com/drycontrol lebt, aber
+alle Ads dort unter 10k. Weitere Dauerlaeufer-Ausschluesse: ThyroWell
+(salovio.com seit 12.02.2025), Revitafirm (hildas-waren.de seit 11.10.2025),
+GastroPure (salovio.com seit 30.01.2025, zusaetzlich Brand-Verdacht
+gastropure.eu). Nicotex (shop.dasgesundheitsblatt.com, DE/AT/CH) liegt zwar
+im Fenster (aelteste Ad 27.12.2025), aber die Nische ist schon dreifach
+belegt (Smokola, NicoZen, SmokeQuit) und alle Ads seit 10.09.2026 inaktiv.
+Neue Brand-Funde: Lymphora (lymphora.eu, 2.153 Likes), luminelle-beauty.com
+(Verdacht, Luminelle steht schon im Funnel Sheet FI/sunuris).
+**Netzwerk-Erkenntnis:** revitasana.com gehoert zum selben Netzwerk wie
+revuxa (DryControl, LymphaFlow, NeuroRelease, alle schon im Product-
+Research-Team-Sheet erfasst). salovio.com ist der fruehste Betreiber
+mehrerer Netzwerkprodukte (ThyroWell, GastroPure), bei neuen Funden aus
+diesem Netz zuerst salovio nach dem aeltesten Start fragen, spart die
+Dauerlaeufer-Pruefung. **Diese 5 Domains gelten ab 09.12.2026 als komplett
+ausgeschoepft, ein erneutes Mining lohnt erst bei neuem activeDuplicates-
+Anstieg.**
+
 ## Welle 25 Teil 1, EL, 09.12.2026: 0 Kandidaten, Markt ohne Funnelish-Bestand
 
 **Das Sprach-Tag `ell` endet fuer den ganzen AfterLib-Index am 29.06.2026,**

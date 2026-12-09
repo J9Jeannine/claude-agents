@@ -4336,3 +4336,21 @@ vitalprostat--no (Pfad zeigt jetzt Fersenschmerz-Advertorial). Der
 Namensvetter "AirVita" bei airvita.it ist eine eigene Marke (Page
 AirVita, Shopify-Produktseite), "JointFix" bei fromevoshop.com ist ein
 Fugenwerkzeug, beides nicht dasselbe Produkt.
+
+**Welle 51 Teil 1, Gelenke/Knie/Ruecken-Nischen-Sweep (09.12.2026): 0
+Kandidaten in DE/AT/CH, NL/BE, FR, SE, DK, UK/IE. IT, ES, FI noch
+offen, UK/IE muss ohne Laenderfilter wiederholt werden (Fehler: eng
+und GB/IE wurden kombiniert).** Die Nische ist fast ueberall durch
+Dauerlaeufer seit 2025 belegt: HerbaFlex/FlexiVita (zenicx.com, seit
+11/2025), KneeEase (atnoviva.com/orthosana.nl, seit 07/2025), Orthovex
+(nordfarsk.com, seit 08/2025), Kniekissen news-cellsius.com (seit
+04/2025, Brand-Verdacht Page "Cellsius" 13.985 Likes), Magnetfeld
+VitaBrace/zanondo.com (seit 08/2025). Frische Gelenk-Bild-Ads ueber 10k
+gibt es in DE gar nicht mehr (hasMore false). Bekannte Treffer bereits
+im Sheet oder auf der Nein-Liste: Hyaflexa/Hylon (eigenes Produkt),
+EaseFlex, FlexiSoin, Ledara, SciaRelief, KnieSteun, Mobilixa.
+Vorgemerkt fuer Modus `ads`/`saison` mit weiterem Fenster:
+handrevive.com (Handarthrose, EU-weit EN, 92.742 Reach, Start
+08.01.2026, inaktiv seit 07/2026). Ausschlussliste ergaenzt:
+news-cellsius.com/coussin-genou, sanoviefrance.com (Stabilix PRO,
+Start 03/2026, Shopify-Produktseite).

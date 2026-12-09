@@ -157,3 +157,6 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | mannenmind.com Testo-Top-5-Listicle | mannenmind.com | NL/BE | NEIN, Listicle nahe Potenz-Nische |
 | femabel.com AeroFresh Geruchsneutralisierer | femabel.com | NL/BE | NEIN, Haushalt |
 | HairOff Intim-Haarentfernung (hun) | hu.hairoff.co | HU | NEIN, Brand (bereits als SE-Eintrag varumarkesbyn.com im Bestand), Video |
+| VitalCabello Haaroel Haarausfall | articulo.cojiline.com | ES | NEIN, nur 2 Ads ueber 10k, ausserhalb Fenster, Shop 402 "Tienda no disponible" |
+| supporx.com Hallux-Korrektor | supporx.com | ES/FR | NEIN, Dauerlaeufer seit 03.09.2025 (FR), Page nach Shop benannt (Brand-Verdacht) |
+| offer.ouramend.com Podoflex/Schnarchen | offer.ouramend.com | ES | NEIN, Page ueber 10k Likes (Brand-Verdacht), Podoflex fast nur Video seit 26.09.2025 |

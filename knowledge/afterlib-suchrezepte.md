@@ -2835,9 +2835,11 @@ within 14` setzen statt ohne Altersgrenze zu suchen, spart Credits.
 ES (spa) und NL (nld) sind nach dem Painpoint-Nachtrag und dem Saisonfenster
 (Bedingung 3) fuer alle drei Bedingungen aus 29.1 erschoepft.
 
-**ES, Grenzfall noch nicht verifiziert:** VitalCabello (Haarausfall), knapp
-unter dem Ad-Minimum bzw. ausserhalb des Fensters, noch kein get_ad-Beleg.
-Vor Aufnahme ins Sheet: 3-Ads-Minimum und Fenster-Lesart pruefen.
+**ES, VitalCabello final NEIN (09.12.2026):** articulo.cojiline.com, nur
+2 Bild/DCO-Ads ueber 10k (23.980/12.892) statt der noetigen 3, Fenster nicht
+erfuellt (4-Tage-Testwelle 01.-04.11.2025, aelteste Ad 30.10.2025, vor dem
+Saisonfenster), Shop cojiline.com gibt HTTP 402 "Tienda no disponible",
+kein Ersatzbetreiber gefunden. Erledigt, nicht erneut pruefen.
 
 **NL, Pool-Hinweis fuer bestehende Sheet-Zeile (KORRIGIERT, siehe Welle 26
 Teil 2):** Dieser Hinweis war falsch. elvagrace.com/prostaguard ist NICHT

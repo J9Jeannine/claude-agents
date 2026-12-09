@@ -7944,3 +7944,66 @@ Funnelish-Filter ueber 10k. EL/RO/CZ/HU nur Grossmarken/Ramsch-Shops.
 Empfehlung: Bartwuchs nicht erneut als eigene Funnelish-Welle einplanen,
 es ist ein reiner Markenprodukt-Markt ohne Advertorial-Betreiber. Naechster
 Blick nur gezielt auf MaxBarber-Klone ab 23.12.2026.
+
+### Welle 147 (09.12.2026): Scheidenpilz/Vaginalgesundheit EU-weit, 0 Kandidaten
+
+Erstmals dediziert gesucht. Abschnitt 19 vorher gelesen: die Pilz-Sperre gilt
+ausdruecklich nur fuer Nagel- und Fusspilz, nicht fuer Intim-/Vaginalpilz.
+Abgrenzung zu Welle 110 (Blasenentzuendung/UTI) beachtet.
+
+**Kernbefund:** Der gesamte Funnelish-Bestand zur Vaginalgesundheit ist seit
+10.09.2026 netzwerkweit stillgelegt, dasselbe Stillstand-Fenster wie bei
+Zahnfleisch/Reflux/Halitosis/UTI. Seitdem laeuft praktisch nur noch die
+Marke AllFemme Flora+ als Video. Die Nische hat eine erkennbare Klon-Familie
+nach dem AllFemme-Vorbild (SheBalance, PureFemme, PureFem, Flora/vivluna,
+berlyheal/fl898), aber keine erfuellt im Nov/Dez-2025-Fenster alle drei
+Bedingungen gleichzeitig.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer. Staerkster Grenzfall SheBalance
+(alluria.de/bewegungsmeister.de, DE, wortgleicher Klon von AllFemme Flora+,
+Page "Dr. Jana Klein", gleiches Netz wie SnoreEase), Start 05.11.2025 passt
+zeitlich ins Saisonfenster, aber nur 2 Bild-Ads ueber 10k (62.899/16.108)
+statt der geforderten 3, alle Ads inaktiv seit 17.06.2026. beautefix.nl/
+Intiemedroogte (NL) Dauerlaeufer, nur 1 Ad im Fenster, Pfad inzwischen auf
+anderes Produkt umgewidmet, dieselbe Page faehrt nebenbei eine Erektions-
+Reihe (Naehe zur Potenz-Sperre).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer.
+Grenzfaelle SensiCare/Flora™/Intimelle (SE/DK, orviene/carevira/nevygalleria-
+Netz) alle mit totem Funnel (404/NXDOMAIN) oder nur 1 Ad im Fenster.
+SensiFresh (SE) stellte sich als Maenner-Intimcreme heraus, nicht Zielnische.
+PT/PL/EL/RO/CZ/HU bestaetigen erneut 0 eigensprachigen Bestand.
+
+**Watchlist:**
+- SheBalance (alluria.de/shebalance/p1, bewegungsmeister.de/shebalance6/p1):
+  Funnel lebt (HTTP 200), Saisonmaterial Nov/Dez 2026. Nachmessen, ob ein
+  Relaunch mit einer 3. Bild-Ad kommt.
+- lushid.com/Femellea (SE): Funnel lebt, bisher nur Video. Nachmessen, sobald
+  Bild-Ads laufen.
+- Vaginalgesundheit Nordics (nevygalleria/orviene/glowyft/carevira): bei
+  Netzwerk-Neustart zuerst hier sichtbar, Nachmessen ca. 06.01.2027.
+- beautefix.nl: Page faehrt parallel eine Erektions-Reihe, bei jeder
+  Wiederaufnahme auf Potenz-Naehe pruefen.
+
+**Keyword-Fallen:**
+- "Candida" zieht fast nur die Zungen-/Darm-Candida-Familie (CandiBalance,
+  CandiClean, CandiFresh, Orevita), nicht Vaginalpilz.
+- "Hefe-Balance"/"Yeast-Balance" zieht das Hundeprodukt Veyric.
+- "Intimbereich"/"zone intime"/"intieme zone" zieht Intim-Haarentfernung
+  (HairOff), Potenz (mannpulse, maxorien, duraflexa), Leisten-Juckreiz und
+  Inkontinenz-Slips.
+- "mycose" (FR) und "schimmel" (NL) ziehen Nagelpilz (gesperrt) bzw.
+  Wandschimmel-Geraete.
+- "Geruch"/"geurtje" ziehen Raum-/Rauchgeruch-Geraete.
+- SE "lukt"/"sveda"/"candida" ziehen Nagelpilz, Haemorrhoiden, Intertrigo,
+  Selbstbraeuner und Reflux. Nur "underlivet", "vaginal", "slidan",
+  "fisklukt", "intimflora" liefern saubere Treffer.
+- FI "kutina" zieht ausschliesslich Haut-/Kopfhaut-/Hunde-Juckreiz; "emätin",
+  "hiiva", "intiimi" liefern keinen einzigen Vaginal-Funnel.
+- DK "svamp" zieht Intim-Hautpilz statt Vaginalpilz; "skeden"/"dernede"
+  funktionieren.
+- CandiClean/CandiFresh sind Zungen-/Darm-Candida, nicht vaginal, nicht
+  verwechseln.
+
+Naechste Pruefung dieser Nische nicht vor 06.01.2027 (Netzwerk-Stillstand-
+Ende), dann gezielt SheBalance und Femellea auf neue Bild-Ads pruefen.

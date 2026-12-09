@@ -8346,3 +8346,44 @@ der `country`-Lauf Pflicht, nicht nur eine Ergaenzung zum Sprachlauf.
 - "Bettwäsche" zieht Hautirritations-/Stofftest-Advertorials.
 
 Naechste Pruefung dieser Nische fruehestens Mai 2027 (Sommersaison).
+
+### Welle 154 (09.12.2026): Netzwerk-Mining hildas-waren.de komplett, 0 Kandidaten
+
+Vollkatalog der Domain (Praezedenz Welle 128/140), rund 760 Ads gelesen,
+99 Produktpfade erfasst, 123 Funnel-URLs geprueft.
+
+**Netzwerk-Struktur:** Betreibernetzwerk, keine Dachmarke. Jedes Produkt
+hat eigenen ™-Namen und eigene Fake-Caption-Domain, "Hildas-Waren" steht
+nur im Footer/Impressum. Domainwurzel 404. Nischen komplett gemischt
+(Potenz, Diabetes, Nagelpilz, Lunge, Zaehne, Venen, Brust, Schlaf, Haare).
+Schwesterdomain **karlundlina.de** (Footer-Support info@karlundlina.de,
+Page "Praxis Dr. Julia Hartmann" mit 319 Ads auf karlundlina.de, 129 auf
+hildas-waren.de) ist noch NICHT gemined, naechster Netzwerk-Mining-
+Kandidat. Weitere Hinweise auf lucylene.com (Schwedische Variante) und
+ladyflourish.com (NL, identischer Slimora-Pfad). Page-Batches mit
+identischem createdAt 2021-08-09 15:05:14/15 (6 Pages: HautLeben,
+VitaHaut Klinik, BloomHaut, DermCare Berlin, HautZeit Plus, FreshHaut)
+decken sich mit dem bei castalux dokumentierten Batch, Hypothese: gleicher
+Page-Lieferant/Verbund, nicht als Beweis werten. Alle Pages geben sich als
+Arztpraxen/Kliniken mit Personennamen aus (Impersonation-Risiko, nie
+nachbauen). Fast nur DACH/Deutsch. Abbruch 10.09.2026 (September-
+Stillstand wie castalux/blisslins), danach nur eine kurze Testwelle
+06.-23.10.2026, seither still.
+
+**Ergebnis:** 0 Kandidaten. Alles entweder gesperrte Nische (Potenz:
+HardRise/PowerSurge/MaxErec/Endurelix/BraceLife; Diabetes: VitaGluco/
+GlucoBand/GlucoSlim; Nagelpilz: NagelKlar/NailHeal/NailPure/KeratoNail/
+MycoDerm), bereits bekannt/Dedupe (VeinHeal=Funnel Sheet SE!C67, GrinEase=
+Velodent-Familie, Ozempil=schon bei J9, ClearLenz=Produktfunde Z.3,
+UricEase=Gicht-Familie Welle 150), oder mit totem Funnel ausserhalb aller
+drei Fenster (Décolleva, Lymphoria, AirPure/PuffiAir, Slimora, u.v.a.).
+Einziger aktiver Funnel ist OzemPlus (GLP-1-Verstopfung), aber Dauerlaeufer
+seit 04/05.2026 und Funnel 404.
+
+**Nebenfund:** Lymphoria-Copy laeuft wortgleich bei mayaverra.com (ES,
+Brand), zentheca.us (nur Video), it.getfeelora.com (IT). Generische
+Lieferanten-Copy, kein Funnelish, kein Kandidat.
+
+**Wiedervorlage:** hildas-waren.de nur erneut ansehen, wenn `lastSeen
+within 14` neue Pfade ausser ozemplus liefert. karlundlina.de als
+Schwesterdomain als naechstes Netzwerk-Mining-Ziel vormerken.

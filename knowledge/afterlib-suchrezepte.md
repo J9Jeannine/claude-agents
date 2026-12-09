@@ -3911,3 +3911,22 @@ false in allen Durchgaengen). Naechster DE-Refresh fruehestens
 **Welle 40 damit abgeschlossen: NL/BE und DE/AT/CH zweite Rotation,
 beide 0 Kandidaten.** Zweite Rotation des Bedingung-1-Refresh noch
 offen fuer SE/FI, FR/IT, UK/IE, DK, ES.
+
+**Welle 41 Teil 1, zweite Rotation SE/FI (09.12.2026): 0 neue
+Kandidaten.** SE Bedingung 1 nur noch 2 Websites (mooinatuurlijk.com,
+careteq.co), FI nur 1 (journal.bedground.com, Brand), beide hasMore
+false. Bedingung 2 bringt fast nur noch aktive Dauerlaeufer
+(activeDuplicates ungleich 0). Gegenprobe country ohne swe/fin-Tag
+findet nur die bekannten englischen EU-weiten Domains, keine falsch
+getaggte schwedische oder finnische Ad.
+
+Neu gefunden: eloreve.com, zweite Domain des Eloria-Betreibers (neben
+vivluna.com), gehoert auf dieselbe Nein-Liste. KneeRevive SE
+(atnoviva.com/lan/l31-se) hat jetzt erstmals eine schwedische Bild-Ad
+(3.196, wachsend), bleibt aber unter 10k und wegen reiner
+Text-Video-Vergangenheit auf Watchlist, Nachmessen 15.12.2026.
+Tryggid-Reach ist seit Welle 30 exakt eingefroren (20.068), Hinweis:
+eine Rotation am selben Tag bringt hier nichts, naechstes Mal erst nach
+3 bis 4 Tagen wiederholen.
+
+SE/FI-Bestand fuer Bedingung 1 und 2 damit erneut erschoepft.

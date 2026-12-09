@@ -2584,3 +2584,24 @@ aus mehreren Netzwerken uebernimmt, nicht weiter verfolgt.
 
 Das ganze Netzwerk gilt fuer alle drei Bedingungen als erschoepft, solange es
 abgeschaltet bleibt.
+
+# saventiq.com/chevanti.com und skincu.com gemined, 09.12.2026: 0 Kandidaten
+
+chevanti.com ist die Hauptdomain hinter saventiq.com (Pages Dr. Griffen J,
+Emma Snijder, Dr. Erik van Lund). 214 SKUs, Vendor "CHEVANTI", aber 0 Titel
+mit dem Shopnamen, jeder eigener TM-Name (Ozempil, EarVinsta, NoxiCare,
+Airovine). Betreibernetzwerk nach Abschnitt 28. Seit 05.08. bzw. 10.09.2026
+keine Ad mehr aktiv, saventiq.com selbst hat kein DNS mehr. Bedingung 3 (16
+Ads, hasMore false, vollstaendig): WartClean (Warzen), SteadyEar (Schwindel),
+FormFlex (Bauchfett) sind alle Dauerlaeufer mit aeltester Ad vor dem Fenster
+und saventiq-Funnel tot. Fuer alle drei Bedingungen erschoepft.
+
+skincu.com (= secure.skincu.com = skincu.co) ist eine Dachmarke/Brand, kein
+Betreibernetzwerk: nur 2 echte Produkte (Anti-Aging Body Oil, Age Reverse
+Cream) in vielen Varianten, Abo-Angebot, "Our Story"-Seite, eigene
+Marken-Pages "Skincu" (3.718 Likes) und "Skincu Skincare". Persona-Pages
+(Korean Beauty Secrets, The Korean Routine, Over 40 & Glowing, Dorothy
+Johnson, Mature Queens Magazine, Glowing over 40, Timeless Beauty Secrets)
+sind Fronten dieser Marke, alle verweisen auf secure.skincu.com. Kuenftig per
+link notContains skincu.com ausschliessen. Die zuvor genannten "35.000 Likes"
+liessen sich nicht bestaetigen (hoechster Wert 3.718 bei der Skincu-Page).

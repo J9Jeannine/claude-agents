@@ -3930,3 +3930,33 @@ eine Rotation am selben Tag bringt hier nichts, naechstes Mal erst nach
 3 bis 4 Tagen wiederholen.
 
 SE/FI-Bestand fuer Bedingung 1 und 2 damit erneut erschoepft.
+
+**Welle 41 Teil 2, zweite Rotation FR/IT (09.12.2026): 0 neue
+Kandidaten.** FR Bedingung 1 nur noch 2 Websites, IT nur noch 5, beide
+hasMore false, alle Marke, schon im Sheet oder Esoterik/Mode. Bedingung
+2 ueber `lastSeen 14 Tage` plus `duplicates max 0` plus `created vor
+heute minus 21` trennte diesmal saeuberlich, alle Treffer hatten
+activeDuplicates 0 ohne Nacharbeit. Damit bestaetigt und ersetzt diese
+Filterkombination die Welle-40-Korrektur zu `ended within N`.
+
+**Neue Methodik:** `search_pages` mit `technology funnelish` und
+Sprache als Pflicht-Gegenprobe. Das Funnelish-Tag der Page gilt fuer
+irgendeine verlinkte Website, nicht nur die Ziel-Domain der einzelnen
+Ad. Beleg: Page "Beauty Tips" ist Funnelish-getaggt, `get_ad` fuehrt
+fuer tjdeals.co aber nur "shopify", und die Seite liefert trotzdem den
+Funnelish-404-Fingerabdruck (96.749 Byte). Billiger Weg, Ads mit
+falschem Ad-Tag zu finden, auch wenn er in diesem Lauf nur Marken und
+Bekanntes brachte.
+
+Ad-Pool-Hinweis (kein Kandidat): Microvia IT (Produktfunde Zeile 18)
+hat auf tjdeals.co/Microvia-IT-Advertorial eine per get_ad bestaetigte
+Bild-Ad (19.970 Reach, activeDuplicates 0, Page "Beauty Tips"), der
+IT-Funnel selbst ist aber tot (404, 96.749 Byte), die Ad hoechstens als
+Creative-Referenz brauchbar.
+
+FR/IT-Bestand fuer Bedingung 1 und 2 damit erneut erschoepft. Naechster
+FR/IT-Refresh fruehestens 15.12.2026.
+
+**Welle 41 damit abgeschlossen: SE/FI und FR/IT zweite Rotation, beide
+0 Kandidaten.** Zweite Rotation des Bedingung-1-Refresh noch offen fuer
+UK/IE, DK, ES.

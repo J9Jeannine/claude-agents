@@ -2408,3 +2408,23 @@ Dedupe-Lehre: Sheets nicht nur nach dem gefundenen TM-Namen durchsuchen,
 sondern nach dem Produkttyp/Advertorial-Geruest, weil der urspruengliche
 Competitor-Name (z.B. "QuickStyle") mit unserem eigenen lokalisierten Namen
 (FrizzVrij) nichts gemein hat.
+
+# FI Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, FI fuer alle drei Bedingungen erschoepft
+
+country exact FI + lastSeen 14 + created vor 18.11.: 1 Website (vivluna.com/
+Eloria, bereits NEIN). language fin: dieselbe 1 Website. country in FI +
+Reach ab 10k: 26 Websites, hasMore false, davon nur vivluna.com finnisch, Rest
+englische EU-weite Marken. Finnische Wortsuche (Gegenprobe gegen
+nachhaengendes Sprach-Tag): 2 Websites, dieselben plus journal.bedground.com
+(Marke, zudem Bedingung 1 nicht 2). Page-Suche nach Reach liefert fast nur
+abgeschaltete Dauerlaeufer (Beschwerdelos, Vitavix, Norelie Suomi,
+Terveysvinkit, Hanna Maekinen, Qartel Europe), fuer Bedingung 2 in FI nicht
+brauchbar.
+
+Neu fuer die Ausschlussliste: velora-norden.store (Page Velora, Geschenk-/
+Spielzeug-Shop, finnischer Bestand bis 60.353 aber ohne Funnelish-Tag und ohne
+Advertorial), joinhercules.se (HERCULES Shilajit, Marke, schwedisch).
+
+FI ist damit fuer alle drei Bedingungen erschoepft (Bedingung 1: SE/FI-
+Refresh, Bedingung 3: FI-Saison-Leads final geprueft). Weitere FI-Laeufe
+lohnen erst, wenn Messung D wieder aktive finnische Funnelish-Ads zeigt.

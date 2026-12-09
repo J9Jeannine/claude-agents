@@ -2322,3 +2322,32 @@ Bild-Ads, 37.210 (+36.100 in 7 Tagen) und 29.611, appUrls noch nicht per
 get_ad bestaetigt, vor Pool-Erweiterung pruefen.
 
 NL/BE ist damit fuer alle drei Bedingungen erschoepft (Stand 09.12.2026).
+
+# SE/NO/DK Bedingung-2-Durchgang, 09.12.2026: SE 0, NO 0, DK 1 Kandidat (Silkara)
+
+SE: 9 Websites ueber 10k, 14 darunter, hasMore false, Gegenlauf country exact
+SE gibt 0. Alle Treffer sind Dedupe (SmartFrid/halsiva bereits im Success
+Sheet Z.226, Silvaya bereits im Sheet), Brand (DefyAge, Nordic Tallow, beide
+Teil des Marken-Verbunds varumarkesbyn/merkencollectief/merkevarecollective)
+oder keine Nische (Dr. Vitalex Dachmarke).
+
+DK: 2 Websites ueber 10k, 3 gesamt, hasMore false. 1 Kandidat Silkara (siehe
+unten), geht an den produkt-pruefer. Zweiter Betreiber SwiftStyle
+(farmahaven.com, vitalaura.dk) hat denselben Produkttyp, aber toter Funnel
+(404-Signatur 96.749 Byte) und Ads seit Juni/April aus, nicht im Fenster.
+
+NO: 9 Websites gesamt, hasMore false, alle euReach null, keiner mit
+EU-Parallel-Ad im Fenster (Abschnitt 24), daher 0.
+
+Neuer Marken-Verbund: se.varumarkesbyn.com, nl.merkencollectief.com,
+se.merkevarecollective.com fahren jeweils eine Marken-Page ("DefyAge Sweden/
+Netherlands", "Nordic Tallow Sweden"), gehoert auf die Nein-Liste.
+
+stilso.com ist ohne www abrufbar (products.json 200, mit www 406 Not
+Acceptable).
+
+Zusatzkriterium fuer echte Bedingung-2-Faelle: Dauerlaeufer, die bis heute
+weiterlaufen, muessen per activeDuplicates 0 von echt ausgelaufenen Ads
+getrennt werden, sonst taeuscht die reine lastSeen-Filterung.
+
+Candidate Silkara geht an den produkt-pruefer, siehe Pruefer-Lauf.

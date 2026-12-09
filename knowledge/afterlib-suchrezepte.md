@@ -5149,3 +5149,38 @@ Watchlist-Hinweis: Nur dann neu pruefen, wenn eine der bekannten Persona-
 Pages wieder eine aktive Ad zeigt (Kontrollabfrage: Page-Name plus
 `ads >= 1`). Das Netz liefert aktuell keine Grundlage fuer eine
 Wiedervorlage mit festem Termin.
+
+### Welle 73 (09.12.2026): Nischen-Sweep Dehnungsstreifen/Narben EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI), beide
+0 Kandidaten. Dritte Beauty-Subnische ohne frischen Bestand, gleiches Bild
+wie Pigmentflecken (Welle 70) und Cellulite (Welle 71): jeder echte
+Nischen-Funnel mit Reach ueber 10.000 ist inaktiv, keiner startete im
+B3-Fenster.
+
+**Produkt "Acne Scar Repair Stick" laeuft ueber mindestens 3 Betreiber:**
+lumidam-beauty.com (DE), dermatoliskavalet.com (SE), ohanabloom.com
+("Cicaline", EU-weit englisch). Alle inaktiv, aber falls die Nische
+anzieht sind sofort 3 Betreiber bekannt.
+
+**qartel.co betreibt einen mehrsprachigen Dehnungsstreifen-Serum-Funnel**
+(/fi/, /de/, /dk/, /se/ stretch-mark-scar-serum-article, Pages "EMS Therapy
+Europe1"/"Edward Wilson"). Reiner 2023er Dauerlaeufer (Start Sept./Okt.
+2023), inaktiv seit 03.09.2026, Laender-Tag vermutlich falsch (zeigt "US"
+trotz deutschem/daenischem Text). Ergaenzt den HaemorFrei-Dedupe-Verdacht
+Qartel aus gezeigt.md.
+
+**Beobachtung Page "Dr. Ema Eriksson" (lumidam-beauty.com, 442862168905043):**
+waermt sich gerade mit Engagement-Posts ohne Link auf (Hunde-Bilder, bis 15
+aktive Kopien). Hypothese: sammelt Likes vor neuem Funnel-Start.
+Wiedervorlage, falls dort bald echte Funnel-Ads mit Link auftauchen.
+
+**Methodik-Lehre:** "Narben", "littekens", "cicatrices", "arpia" (FI) und
+"ar" (DK) sind als alleinige Keywords unbrauchbar, sie ziehen fast nur
+Warzen-Ads ("ohne Narben") bzw. das daenische Wort fuer "Jahr" mit.
+Treffsicher sind zusammengesetzte Begriffe wie "Aknenarben",
+"Schwangerschaftsstreifen", "raskausarvet", "smagliature", "estrías".
+
+Damit sind jetzt drei Beauty-Subnischen (Pigmentflecken, Cellulite,
+Dehnungsstreifen/Narben) dediziert durchsucht, alle erschoepft fuer die
+aktuellen Fenster, aber alle mit nuetzlicher Netzwerk-Aufklaerung.

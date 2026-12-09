@@ -6104,3 +6104,50 @@ Nachmessen 30.12.2026 (Funnelish-Tag-Verzoegerung 3 bis 4 Wochen).
 Fazit: Periodenschmerzen/Menstruationsbeschwerden ist EU-weit aktuell
 eine reine Brand/Affiliate/Shopify-Nische ohne eigenstaendigen
 Dropshipping-Funnel ueber 10.000 euReach.
+
+### Welle 101 (09.12.2026): Beauty-Subnische Rosacea/Couperose EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Klar
+getrennt von Pigmentflecken/Altersflecken (Welle 70) und Akne/Pickel
+(Welle 96) gefuehrt, keine Ueberschneidung gemeldet.
+
+Rosacea/Couperose besteht EU/UK-weit praktisch nur aus etablierten
+Hautpflege-Brands (Rosalique, Erborian, Gladskin, Avène, Féline u.v.a.),
+Kliniken/Apotheken und Shopify-Produktseiten ohne Advertorial. Kein
+Funnelish-Dropshipping-Funnel in den 20 gepruften Maerkten liegt ueber
+10.000 euReach und erfuellt gleichzeitig B1, B2 oder B3. Die staerkste
+echte Rosacea-Ad (myhealthbeam.com nl-rosacea-corrector) hat nur 8.952
+euReach und ist Video.
+
+**Wichtiger Methodenbefund (Teil 1):** bei Aufrufen mit `technology
+funnelish` plus adText kamen fast nur Ads mit active:false und
+lastSeen um den 10.09.2026 zurueck, auch bei grossen Betreibern.
+Derselbe Begriff ohne technology-Filter zeigt aktive Ads. Bestaetigt
+erneut die Welle-87-Tag-Verzoegerung: frische Funnelish-Ads sind ueber
+diesen Filter zeitweise unsichtbar, die Quelltext-Methode aus Welle
+94/95 bleibt die schnellere Gegenprobe.
+
+**Ausgeschlossen (Auszug):** maloskincare.com und lespetitsprodiges.com
+(FR, Brand-Verdacht, Shopify, Video), apotheken-wochenzeit.de (DE/AT,
+"Die besten Produkte gegen Rosazea im Test", 122.317 euReach, aber
+inaktiv seit 09.09.2026 und kein Funnelish, nur Hinweis), elara-
+essence.com/rosacalm (CH/FR, 193 euReach, frisch im Oktober gestartet),
+elvagrace.com/calmira (BE, 4.769), marianza.com/vascupure-dk (DK,
+3.961), trywondernaturals.com (ES, Video, Ekzem-Angle, Brand-Struktur).
+
+**Nebenfund Venen-Netzwerk:** dasselbe Produkt laeuft unter mehreren
+Namen auf verschiedenen Pages: Venaire (elenoura NL, brenoro FR),
+Venora (nuvisana SE), Venoria (heliness), Vascura (valmine), VeinHeal
+(castalux.com/hildas-waren.de). Staerkste Ad elenoura Venaire NL
+109.276 euReach, aber Video und inaktiv seit 05.09.2026. Alle derzeit
+inaktiv, fuer B2 zu lange. Lorevane/eldito.com steht dafuer laut
+gezeigt.md schon auf der Watchlist, eine eigene Venen-Welle waere
+sinnvoll, falls die Nische noch nicht erschoepft ist.
+
+**Watchlist:** Rosacea-Subnische alle 20 Maerkte, myhealthbeam.com,
+elara-essence.com, elvagrace.com, marianza.com, maloskincare.com,
+IT/ES-Teil: Nachmessen 23./30.12.2026 (Funnelish-Tag-Verzoegerung).
+
+Fazit: Rosacea/Couperose ist EU-weit aktuell eine reine Brand/Klinik-
+Nische ohne eigenstaendigen Dropshipping-Funnel ueber 10.000 euReach.

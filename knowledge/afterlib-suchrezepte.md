@@ -4606,3 +4606,39 @@ lockeren Lesart (pro Ad) haette HoerFrid 5 Bild-Ads mit Start 05.11.
 bis 03.12.2025 im Fenster gehabt und waere bestenfalls UNKLAR gewesen.
 Bis zur Entscheidung bleibt die enge Lesart (Dauerlaeufer-Pruefung
 pro Produkt/Pfad) der Standard.
+
+**Welle 58, Nischen-Sweep "Gewichtsmanagement ohne medizinische
+Behauptungen", alle 10 Sprachmaerkte, dazu Vertiefung Notturna-
+Netzwerk IT (09.12.2026): 0 Kandidaten.** B2 (lastSeen 14 Tage) war in
+allen 10 Maerkten leer, auch ohne Reach-/Formatfilter: aktuell laeuft
+EU-weit keine Abnehm-Ad ueber Funnelish. Haupttreffer, alle inaktiv
+oder tot:
+- **Cortisol-Drink-Klone** (VeryCalm/Kortivi, DE/NL/SE) gehen auf die
+  echte Brand **SuperCalm** (supercalm.fr, dazu A+ Nutrition,
+  Ornevia, Komvida, Calmea) zurueck, laeuft dort schon seit Januar
+  bzw. September 2025, B3 damit klar verfehlt. Alle Funnelish-Klone
+  seit 09/10.2026 aus.
+- **Ozempil/Ozempic-Klone** EU-weit (berevera OzemSlim, luminlife
+  Slimora, nationalsante-ie, eirevita, flolarisa, ovelyne u.a.):
+  Dedupe, J9 hat Ozempa/Ozempil bereits im Bestand.
+- **Thyrowell, Metaboease, SlimSure, Metaburn, HerbaSlim, Trimora,
+  SlimFit, ChestFit**: alle inaktiv seit Juni bis Oktober 2026 oder
+  ausserhalb jedes Fensters.
+- **medivancefit.com** (ES/FR, 4 Bild-Ads Start ab 15.11.2025, also
+  inhaltlich B3-faehig) ist tot, Domain verfallen/Parkseite,
+  vermutlich Teil des nuovomedica/medinuovo-Netzes.
+- **zlav.de/ozempatch-quiz-fi**: nur 2 Bild-Ads im Fenster (unter dem
+  3-Ads-Minimum), Dedupe mit eigenem Ozempa FI.
+- **Notturna/NotteSnella** (IT, 5 Nutrizionista-Persona-Domains):
+  aeltester Start 28.08.2025 (Video), im Nov/Dez-2025-Fenster nur
+  Video-Ads (bis 1,62 Mio. Reach), keine Bild-Ad ueber 10k liegt im
+  Fenster, Netzwerk seit 23.10.2026 komplett inaktiv, Funnel tot.
+  Netzwerkbeobachtung: nutrizionistabianchini faehrt zusaetzlich
+  SnellaMed, slimpharmacosmetics faehrt fachfremde Produkte
+  (Ambra d'Oliva, Sexy Afghano, Brust-/Gesaess-Treatments). Keine
+  weitere Domain mit Funnelish gefunden (naturewellnessonline.com/
+  Herbal Health Nature und nadiagreco.com laufen ohne Funnelish-Tag,
+  kein Kandidat nach geltender Pflicht).
+Fazit: die Nische ist EU-weit entweder Dedupe (Ozempil), Brand
+(SuperCalm), tot oder ausserhalb der Fenster. Eine Wiederholung lohnt
+sich fruehestens im Januar 2027 mit den Neujahrs-Abnehmkampagnen.

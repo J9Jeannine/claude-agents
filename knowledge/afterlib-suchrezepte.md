@@ -5612,3 +5612,35 @@ Ruecken, Haar/Nagel/Haut, Augen/Sehkraft, Schlaf, Gewichtsmanagement,
 Verdauung/Darm, Energie/Fokus, Immunsystem, Nervensystem/Stress, Leber/
 Entgiftung, Hormonbalance/Wechseljahre), alle erschoepft fuer die
 aktuellen Fenster.
+
+### Welle 87 (09.12.2026): dritte Page-Gegenprobe, Methodenwechsel, 0 Kandidaten
+
+Nach 23 erschoepften Subnischen-Sweeps (8 Beauty, 11 Supplements, 4
+Gadgets) Methodenwechsel zurueck zur Page-Gegenprobe (nach Welle 59,
+74), diesmal mit Fokus auf Pages, die in den letzten 21-28 Tagen
+angelegt wurden. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2
+(IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**.
+
+**Wichtige methodische Entdeckung, von beiden Teilen unabhaengig
+bestaetigt:** Das Funnelish-Tag wird bei AfterLib erst mit einer
+Verzoegerung von ca. 3-4 Wochen nach Page-Anlage vergeben. Am 09.12.2026
+war die juengste funnelish-getaggte Page EU-weit vom 08.11.2026
+(trysuprememale.com, US, Potenz, gesperrt). Fuer Pages ab dem 11.11.2026
+gab es ueberall 0 Treffer mit `pageCreated after` + `technology
+funnelish`, obwohl `pageCreated` ohne Technologiefilter juengere Pages
+durchaus zeigt (bis 09.12.2026). **Konsequenz: das Welle-74-Jungpage-
+Rezept kann strukturell nur Pages finden, die mindestens 3-4 Wochen alt
+sind. Eine Wiederholung lohnt erst in 1-2 Wochen**, wenn die Pages vom
+10.-18.11.2026 vermutlich getaggt sind.
+
+Eine Gegenprobe ohne Funnelish-Filter (nur `pageCreated` + Bildformat +
+Reach) fand zwar juengere Betreiber, aber durchweg Shopify-Produktseiten
+ohne Advertorial (lindracare.com Kompressionssocken, vusilia.de/Knovita
+Knoblauch, gesperrte Nische Potenz/Prostata ueber 4 Pages) oder
+gesperrte/Haustier-/Mode-Nischen. Kein Treffer erfuellt Abschnitt 6b
+(Funnelish-Technik erforderlich).
+
+**Watchlist:** Biovantex (biovantex.com, ES, Tinnitus, Shopify statt
+Funnelish, nur Video), Evoraly Vision (evoralygroup.com, Lutein-
+Supplement, Dachmarken-Verdacht, nur Video). Beide um den 16.12.2026
+nachmessen.

@@ -3675,3 +3675,31 @@ ceravix.com und oylani.com (identisch zur bereits dokumentierten
 medinelle.com-Signatur). GoDaddy-Parkseiten (vitalyso.com, thebioedge.co)
 als weiterer Fingerprint: JS-Redirect auf /lander mit wsimg
 parking-lander.
+
+**Welle 34 Teil 2, Bedingung-3-Sweep NL/EN (09.12.2026): 0 neue
+Kandidaten, NL noch nicht vollstaendig (Seite 3 offen).** EN: 32 Websites,
+hasMore false, kompletter Bestand, nichts Neues (Dauerlaeufer, Brand,
+Dedupe oder gesperrt). NL: 2 Seiten (100 Websites) gelesen, hasMore
+weiterhin true, Seite 3 mit Ads unter ca. 18.000 Reach noch offen, muss
+nachgeholt werden bevor NL fuer Bedingung 3 als erschoepft gilt.
+
+Drei Watchlist-Faelle, keine Zeile:
+- **ZuiverOor/NeuroTone** (Tinnitus-Pflaster, vitalicht.com, NL): 5
+  Bild/dco-Ads im Fenster, aber Dauerlaeufer (dasselbe Produkt seit
+  17.09.2025 auf hildas-waren.de), eigener Funnel tot (404/402). Lebende
+  Ersatz-Betreiber: glucane.com/neurotone (NL), vita-weiss.com/PureEar
+  (CH), fradallia.com/earzen (EN). Dedupe-Nische mehrfach vorhanden
+  (Tinniora, tinnirelief, HearWell, SoundHeal).
+- **SlaapStil** (Anti-Schnarch-Mundschutz, olethra.com, NL): aelteste Ad
+  10.11.2025 im Fenster, aber nur 2 Bild-Ads ueber 10k, Shop tot (402).
+- **ClearSight** (selbstanpassende Brille, findoroshop.com, NL): Dedupe
+  mit ClearLenz (Produktfunde Zeile 3), hoechstens Ad-Pool (4 Bild/dco-Ads
+  10k-22k, Funnel nicht geprueft).
+
+Dauerlaeufer-Aufloesung KneeEase/atnoviva.com (NL): dieselbe Copy laeuft
+seit 24.07.2025 auf orthosana.nl, atnoviva hat es erst ab Dezember 2025
+uebernommen. Zusaetzlicher Dedupe-Hinweis: Funnel Sheet NLBE Zeile 158
+(orthotal) und KneeNetic (schon NEIN).
+
+Weitere tote Funnel mit dem 96.749-Byte-404-Fingerprint: beautivee
+silentear, ceravix orlisse, velunoa soundheal-v2.

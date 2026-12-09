@@ -8240,3 +8240,60 @@ PT/PL/EL/RO/CZ/HU bestaetigen 0 eigensprachigen Bestand.
   Reach) sind kein Produkt, verzerren aber Reach-Sortierungen.
 
 Naechste Pruefung dieser Nische zusammen mit Welle 108 am 30.12.2026.
+
+### Welle 152 (09.12.2026): Gerstenkorn/Lidrandentzuendung EU-weit, 0 Kandidaten
+
+Erstmals dediziert gesucht. Abgrenzung zu Welle 139 (trockene Augen) und
+Welle 109/136 (Augenringe/Lid-Lifting) beachtet.
+
+**Kernbefund:** Gerstenkorn/Blepharitis hat EU-weit praktisch keinen
+Funnelish-Bestand, unabhaengig von Alter und Reach. Der einzige echte
+Blepharitis-Anbieter mit nennenswertem EU-Reach ist thisisweye.com (ES,
+"Pack Blefaritis", 285.022 euReach), aber Brand/WooCommerce ohne
+Advertorial. Was unter Lidrand-/Augenlid-Begriffen sonst erscheint, gehoert
+fast immer zu Nachbarnischen: Lid-Lifting/Traenensaecke (Welle 136),
+Augenringe (Welle 109) oder trockene Augen (Welle 139).
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer. Einziger echter Treffer
+yliva.de/eyvora (DE), aber nur 1.860 Reach und inhaltlich naeher an
+trockenen Augen. keloria.nl/products/stm (NL) hat starke Reichweite
+(2.223.877) aber nur Video und Shopify. elenovaluxury.com/eyeclear (BE) zu
+schwach (max. 2.265).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer, sowohl
+mit engen Nischenbegriffen als auch in einer breiten sprachunabhaengigen
+Gegenprobe. SE/FI/DK/IT lieferten nur Lid-Lifting-Fehltreffer. PL und EL
+bestaetigen 0 eigensprachigen Bestand; PT/RO/CZ/HU haben Bestand, aber
+nichts zur Nische.
+
+**Watchlist:**
+- thisisweye.com (ES): nur Marktbeleg, kein Kandidat. Relevant erst, wenn
+  ein Funnelish-Betreiber das Angle mit Bild-Ads kopiert.
+- zylvea.com (FR, Lidrand-Waermestab): neue dco-Tests seit 26.11./04.12.2026,
+  bisher nur schwache Bild-Ad (3.930). Nachmessen 16.12.2026.
+- keloria.nl/products/stm (NL): nur relevant, wenn mit Bild-Ads neu startet.
+- eloirahealth.com (IE, Waermemaske gegen Nebenhoehlenentzuendung): andere
+  Nische, nur Hinweis fuer einen moeglichen Waermemasken/Sinus-Gadget-Lauf.
+
+**Keyword-Fallen:**
+- "Gerstenkorn" trifft Lederjacken im Gerstenkorn-Look und Mode.
+- "stye"/"styes" (EN) liefern im Funnelish-Bestand kein echtes Produkt,
+  nur Zufallstreffer quer durch fremde Nischen.
+- "Demodex"/"chalazion"/"acariens" ziehen Rosacea-Funnels oder Tierbedarf
+  (Augentropfen fuer Hund/Katze).
+- "Meibom"/"glandes de Meibomius"/"Lidrandhygiene" ziehen die Nische
+  trockene Augen.
+- "compresse chaude"/"warm compress" ziehen Ischias-/Schulter-Advertorials
+  oder Hooded-Eyelid-Funnel.
+- "chalazion"/"orgelet" ziehen in CH/BE Fremdtreffer (Erotikroman, Haustier-
+  Augentropfen).
+- "terçol" (PT) trifft ohne Akzent-Beachtung das Fassadenreinigungsmittel
+  Tercol.
+- "øjenlåg"/"ögonlocken"/"silmäluomet"/"palpebre gonfie" ziehen fast nur
+  Lid-Lifting/Augenringe, nie "Augenlid" allein verwenden, nur spezifische
+  Diagnosebegriffe.
+- "eye wipes" (EN) trifft die Tierbedarf-Brand Uproot Clean.
+- "heated mask" (EN) trifft Sinus-Waermemasken, nicht Augenlid-Kompressen.
+
+Naechste Pruefung dieser Nische fruehestens Januar 2027, PT/PL/EL/RO/CZ/HU
+dabei nicht einplanen.

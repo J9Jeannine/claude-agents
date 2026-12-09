@@ -3014,3 +3014,52 @@ Persona-Pages (Matt Evans, The Daily Vital Check, Linda Smith, The Health
 Baseline) mit demselben Besucherwert, dominiert GB-Page-Suchen nach
 Ad-Zuwachs. Fuer kuenftige GB-Page-Laeufe `link notContains humehealth.com`
 setzen.
+
+## Welle 24 Teil 4, NO, 09.12.2026: 0 Kandidaten, strukturell ohne EU-Reach
+
+Reine norwegische Ads haben in AfterLib immer `euReach: null` (Abschnitt 24).
+Eine NO-Zeile kann nur entstehen, wenn dasselbe Produkt parallel in einem
+EU-Land mind. 3 Bild-Ads ueber 10k im Fenster hat. Bedingung 3 mit `language
+nor`, onePer website: 63 Websites, hasMore false, also der komplette
+Saisonbestand, aber nur rund 15 Domains haben ueberhaupt EU-Parallel-Ads
+ueber 10k, und keine davon erfuellt alle Bedingungen gleichzeitig.
+
+**Grenzfaelle, alle ausgeschlossen:**
+- Hoegoa Kopfhaut-Peeling (serenwell.com, FI): 3 Bild-Ads im Fenster bis
+  52.748, aber bereits als NEIN in Produktfunde Zeile 14 gefuehrt, laeuft
+  nicht in NO.
+- Norva Inkontinenz-Unterwaesche/Hausschuh (trynorva.com, heynorva.com):
+  SE/FI-Ads bis 50.773 im Fenster, aber alle Funnel tot (Connection reset),
+  Dedupe-Verdacht gegen UraFree bei der Unterwaesche.
+- Abnehm-Supplement (medinovashop.com, IT): 5 IT-Bild-Ads bis 64.589 im
+  Fenster, Funnel tot, Netzwerk seit Welle 23 als tot bekannt.
+- revuxa revitafirm (NL/BE) und soberra: 3 bzw. weniger Ads, Funnel 404,
+  soberra zusaetzlich Dedupe-Verdacht gegen DrankVrij.
+
+**Neue Mehrprodukt-Betreiber mit NO-Ablegern (alle ohne ausreichenden
+EU-Reach oder tot):** beaunelle.com (SE/FI/NO, thyroboost/skinrevive/
+nailbiome/chestfit/flexocalm/neuropuls/nervlindra/spotless/UniRo, alle seit
+10.09.2026 aus), puresvea.com (NO, wattix/calmanox/novera/nicotex/
+nightcalm/jointiva, ohne EU-Reach), kvalios.com (NO/SE/FI, Urafree/
+Sleepwell/MiteSeild/Legease/HyggeHeat/seniqo), revuxa.com/no (healvix/
+smokequit/wartrelief/drycontrol/dermaunder/soberra/thyrowell/calmderm, NL-
+Pfade 404), fleuvia.com (purr-fresh/wart_x/snore--calm/derma--burn).
+
+**Dauerlaeufer (aelteste Ad vor 01.11.2025):** Healvix (vitalaura.dk, ab
+17.10.2025, Dedupe HaemorFrei Z.19), CalmDerm (revuxa, 27.10.2025),
+GlowReset (fenaline, 19.09.2025), NeumanWave (blisslins, 28.09.2025),
+serenwell gastro (05.10.2025), VertiClear/ThyroWell (SE-Dauerlaeuferliste),
+doktoreins/medinityrelief drsnooze (15.08.2025), aironica (14.11.2025,
+Dedupe Clario Z.15).
+
+**SE-Mehrprodukt-Netzwerke (halsiva, ellanza, glimmerald, nevygalleria,
+widerra, luvanelle, sundvel) haben 0 NO-Ads.** Nur die halsiva-Schwester
+mypurecosmetica.com fuhr eine NO-Ad (Lenora/Intertrigo, "Sopp"-Nennung,
+11. bis 31.08.2026), ausserhalb des Fensters.
+
+**Suchtipp fuer kuenftige NO-Laeufe:** Produktpfad-Token aus den
+NO-Landingpages (z.B. healvix, dermaunder, calmderm, nicotex) als
+gebuendeltes `link contains` ueber alle Domains fahren, das findet
+EU-Parallelbetreiber auf fremden Domains, die eine reine Domain-Suche
+nicht findet. Keywordlisten bringen in NO nichts, da `euReach` dort immer
+null ist.

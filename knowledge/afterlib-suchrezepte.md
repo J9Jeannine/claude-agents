@@ -4475,3 +4475,20 @@ bleibt. Neuer Netzwerk-Mining-Lead, noch nicht geprueft: Page "FGN"
 (DE, Page-ID 104413404688141, 46 aktive Ads, +2,48 Mio. Reach in 7
 Tagen), steht in keiner Wissensdatei. Naechster Refresh dieser
 Maerkte fruehestens 15.12.2026.
+
+**Welle 54, Netzwerk-Mining Page "FGN" (DE, Page-ID 104413404688141,
+09.12.2026): 0 Kandidaten.** FGN ist keine Streuung sondern die echte
+Dachmarke Fit Group Nutrition mit zwei Marken: FITGUN(R)
+(Massagepistolen, fitgun.com) und TUNNELBLICK (Koffein-Pouches,
+fgn-shop.com), dazu die inaktive, gesperrte Potenz-Seite
+maennerguides.de. Reach-Zuwachs +2,48 Mio in 7 Tagen kam aus
+Black-Week-Markenwerbung, nicht aus einem Funnel-Test. Brand-Belege:
+Retail bei famila ("Neu bei famila: TUNNELBLICK von @fgn_nutrition"),
+FITGUN(R) in jedem Ad-Titel, Influencer-Rabattcodes (ELENA, TOM, MERT,
+ALI, Ali Bumaye, Zulu), alle Ads fuehren direkt auf Shopify-
+Produktseiten ohne Advertorial, Page seit 15.07.2020. Lehre fuer
+kuenftige Page-Gegenproben: eine hohe Reach-Steigerung bei
+search_pages mit funnelish-Tag ist kein Netzwerk-Signal, das Tag kann
+ueber die Shopify-Domain mitkommen. FGN/FITGUN/TUNNELBLICK
+endgueltig als Brand in gezeigt.md eingetragen, nicht mehr als Lead
+fuehren.

@@ -6681,3 +6681,28 @@ September 2026 anlegen-Datum pruefen, nicht nur alte Page-IDs).
 Watchlist: vivealthea.com NL/BE (Dulcie/Hypatia/Dr. Willem de Groot) am
 16.12.2026 nachmessen, neue vanna-Pages auf weitere EU-Neustarts am
 16./23.12.2026 pruefen, welnessafit-Ableger ebenfalls am 16.12.2026.
+
+### Welle 113 (09.12.2026): Karpaltunnelsyndrom/Handgelenk-Gadget EU-weit
+
+**0 Kandidaten.** Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2
+(IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU) beide leer. Zusammen mit der
+schon leeren Welle 81 (EMS) und dem FR-Fund "canal carpien" aus Welle 23
+jetzt dreimal belegt.
+
+**Funde, alle inaktiv/Brand:** Neroo Flow (DE, Rotlicht/Infrarot-Wrap,
+nerooflow.com, Brand-Domain, nur Video, lastSeen spaetestens 18.09.2026),
+TheraWrap/Treatwave (NL/UK, Rotlicht-Wrap, Shopify-Brand, Funnel 404),
+HandRevive (EN EU-weit, Waerme/Kompression/Vibration, Mehrprodukt-Senioren-
+Shop, nur 3 Ads ueber 10k und alle inaktiv seit 09.09.2026), diverse
+Kompressionshandschuh-Brands (vitavix.de, orthotal.com, Preisol). In
+Teil 2 nur ein wachsender EN-Angle ohne EU-Bild-Ad: kovaria.com/
+"Dr Michael James" (Video 197.482 euReach, waechst noch, aber euReach
+bei den Bild-Ads null, Shopify, kein Funnelish).
+
+Watchlist: nerooflow.com/treatwave.co/handrevive.com/kovaria.com fruehestens
+Januar 2027 neu pruefen (lastSeen within 14). HeatGlove (luganoworld.com)
+bleibt auf bestehender Watchlist, nachmessen 15.12.2026.
+
+Fazit: Karpaltunnel/Handgelenk ist EU-weit eine Brand-/Shopify-Nische mit
+nur zwei stillgelegten Funnelish-Betreibern (Neroo Flow, Treatwave), kein
+aktueller Kandidat.

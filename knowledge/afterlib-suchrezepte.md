@@ -6539,3 +6539,53 @@ Jahren. Drei Funde fuer kuenftige Ads-Suchen in diesem Modus:
    ProstaFix™ (chevanti.com) sind Klone desselben Ad-Textes/Motivs wie
    ProstaVita, kein eigenstaendiges Produkt. Fuer spaetere Dedupe-Checks
    merken.
+
+### Welle 110 (09.12.2026): Blasenentzuendung/Harnwegsinfekt (UTI) EU-weit
+
+**0 Kandidaten.** Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2
+(IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU) beide leer, insgesamt 16 Laender
+geprueft, zusammen ueber 170 Websites, hasMore ueberall false. Die Nische
+wurde laut Grep in der Wissensbasis vorher noch nie gesucht.
+
+**Befund:** Blasenentzuendung/Harnwegsinfekt/Zystitis ist EU-weit ein
+reiner Marken- und Shopify-Markt, kein eigener Funnelish-Dropshipping-
+Bestand. Starke Nicht-Funnelish-Belege (Pharma-Brands, teils aktiv, alle
+ausgeschlossen): Canephron (576.710), utipro.de/Klinge Pharma (1.020.290),
+Apoticaria FR (741.804), femidoc UroExpress (219.808), surpresanatural.de
+(66.234), naturavignon Urinat FR (79.863), leevna.fr (40.341), Dimann
+D-mannosio IT (67.677 Likes), GynoDefence ES (6.189 Likes), Laboratorios
+Niam ClimaFort ES (60.331 Likes). Einziger Dropship-Funnel im Thema ist
+**Blooma** (seraflow-Netzwerk: lunavasa/biovanna/valavana/zifanna/
+biovesa/vivealthea, Angle "duennes Gewebe nach den Wechseljahren"), aber
+nirgends ueber 158 euReach, FI/NL/CA, Watchlist 16./23.12.2026.
+
+**Abgrenzung geschaerft:** Inkontinenz/Reizblase (UrinaFix, Elurica/
+FloSecure, faera, getnorva/trynorva/revuxa, Ultradries, softnordic.eu/
+blaerero) ist eine andere Nische und bleibt ausgeschlossen, auch wenn
+Harnwegsinfekt dort manchmal nur als Angle erwaehnt wird (ultradries,
+novacien.com/blmrauk GB).
+
+**Stillstand-Frage:** anders als bei Zahnfleisch/Reflux/Mundgeruch. Hier
+gab es nie einen eigenen Bestand, der hatte abreissen koennen. Das
+Inkontinenz-Begleitnetz (seraflow/norva/revuxa) zeigt aber dasselbe
+lastSeen-Fenster 25.08.-10.09.2026 wie die anderen drei Nischen, nur
+betrifft das nicht die Zielnische dieser Welle.
+
+**Nebenfund:** Page "Dr. Maya Santos Health" (109340502025236, vormals
+novacien.com/blmrauk GB) ist umgebaut, wirbt jetzt mit Apple-Retourboxen
+fuer BE (bellaviele.com). Nicht mehr als Gesundheits-Competitor fuehren.
+
+**Keyword-Fallstricke notiert:** NL "branderig" und DK "svie/svider"
+holen fachfremde Nischen (Haemorrhoiden, Haut, Nerven) herein, taugen
+nicht als UTI-Indikator. NO "svie" und "tilbakevendende infeksjoner"
+landen fast nur bei Inkontinenz. "cistite" trifft IT und PT gleichzeitig.
+
+**Watchlist:** Blooma-Netzwerk auf EU-Ableger ueber 10k pruefen, 16. und
+23.12.2026. Gesamte Nische ohne Funnelish-Filter neu ab etwa 06.01.2027
+(Tag-Verzoegerung 3-4 Wochen), dann adText-Suche mit UTI/Blasenentzuendung/
+D-Mannose/cystite/blaasontsteking plus created within 28, ohne Funnelish-
+Filter, Treffer per Domain nachpruefen.
+
+Fazit: Blasenentzuendung/Harnwegsinfekt ist EU-weit eine reine Marken-
+nische ohne qualifizierenden Dropshipping-Funnel, klar getrennt von der
+bereits mehrfach vertretenen Harninkontinenz-Nische.

@@ -5846,3 +5846,45 @@ nicht vor 30.12.2026 (Sammel-Nachmessung).
 
 Fazit: Wimpern/Augenbrauen-Geraete sind EU-weit komplett reine
 Brand/Shopify-Nische, auf Funnelish nicht vorhanden.
+
+### Welle 94 (09.12.2026): Netzwerk-Mining selvoralux.com
+
+**0 Kandidaten**, aber wichtige Korrektur und Methodenfund.
+
+**Korrektur zu Welle 92:** selvoralux.com ist kein eigenstaendiges
+Netzwerk, sondern ein Ableger von solovea.com (schon bekannt, TurboHeat
+steht seit 07.12. in gezeigt.md). Beleg ueber gleiche Produktnamen
+(LensVea, DentFree laufen auf beiden Domains) und wortgleiche Ad-Texte,
+nicht ueber Byte-Groesse. Weitere Domains desselben Netzwerks: vimalis.com,
+fitelin.com, evomea.com, Pages Selvora/Solovea/Gemicia Store/Kathleen
+Vandersteen. Die 36.891 euReach bei DentFree aus Welle 92 gehoeren zu
+solovea.com, nicht selvoralux.com; auf Selvora selbst max. 3.320.
+
+**Vollstaendige Produktliste des Netzwerks** (ueber Page-ID und
+link-contains EU-weit erhoben, kein Treffer unentdeckt): HeatWave™/
+TurboHeat™ (Haushalt, NEIN), DentFree™ (NEIN, Reach/Fenster), LensVea™
+(NEIN, Dedupe mit ClearLenz/levenoras.com, bereits am 08.12. ins Sheet),
+DarmGemak™ (neu, NL, nur 22/15 euReach, Watchlist), ZenuwVrij™
+(Nerven, moeglicherweise diabetesnah, NEIN Reach), LongVea™ (Schleim,
+NEIN inaktiv), Onyvera™ (Rauchentwoehnung, NEIN inaktiv), FUSPAD
+(gesperrte Nische Nagelpilz), CleanSwift™ (Haushalt), OrthoFlow™/
+ClearMag Pro (vimalis, NEIN Video/inaktiv). Kein SKU erfuellt
+Abschnitt 29.
+
+**Brand-Befund:** kein Dachmarken-Katalog, sondern ein Betreibernetzwerk
+wie J9 selbst (jedes Produkt eigener erfundener ™-Name, eigene
+Advertorial-Pfade, gemischte Nischen).
+
+**Wichtiger Methodenfund zur Funnelish-Tag-Verzoegerung (Welle 87):**
+selvoralux.com liefert im Seitenquelltext bis zu 59 Funnelish-Treffer,
+obwohl AfterLib (`technology funnelish`, Page- und Ad-Ebene) 48 Tage
+nach Page-Anlage (22.10.2026) noch nichts zeigt. **Der Seitenquelltext
+selbst (curl/WebFetch auf die Landingpage) ist ein schnellerer
+Funnelish-Beleg als auf den AfterLib-Tag zu warten** und kann bei
+Verdachtsfaellen gezielt statt des Tag-Filters genutzt werden.
+
+**Watchlist:** DarmGemak (selvoralux.com/darmgemak-nl/nvv) und DentFree
+SE Selvora, beide Nachmessen 16.12.2026. Funnelish-Tag fuer
+selvoralux.com erneut abfragen am 16.12. und 30.12.2026. Page Selvora
+testet laufend neue Produkte (60 auf 135 auf 87 aktive Ads innerhalb
+von 2 Wochen), Nachmessen per `pageId`-Abfrage am 16.12.2026.

@@ -1836,3 +1836,31 @@ pruefen. Spart Reads (hier 12 Domains in 6 statt 12 Aufrufen abgeklaert).
 
 Offen fuer einen Folgelauf: Seite 2 von Bedingung 3 und Seite 2 von Messung D
 sind ungelesen.
+
+# Netzwerk-Mining glow-elle/meloina/caelawellness/milaweber/zyvo, 09.12.2026: 0 Kandidaten
+
+Alle fuenf Domains gepruefte Betreibernetzwerke bzw. eine Dachmarke, keiner
+lieferte einen neuen Kandidaten im Fenster 29.1.
+
+**caelawellness.com ohne www leitet jetzt auf sophie-wellness.com um**, dort
+liegt derselbe Katalog mit mind. 250 eigenen TM-SKUs (mooinatuurlijk-Verbund).
+Der b029bell-Produktcode (Bellavren, Bienengift-Falten-Serum) laeuft parallel
+auch auf luminor-beauty.com (FI, Page "Dr. Brid") und femilins-uk.com
+(GB/US, Page "Dr. Siam") – alle drei gehoeren zum selben Netzwerk. Bellavren
+ist dasselbe Produkt wie J9s eigenes HuidVast™ (Funnel Sheet NLBE Z.155),
+Dedupe, zusaetzlich Risiko: Ad-Bild zeigt die Verpackung der echten Marke
+"bedrop BEAUTY".
+
+milaweber.com (30 SKUs, eigene TM-Namen, Betreibernetzwerk) faehrt alle
+aktiven Produkte ausschliesslich in CH, euReach dort durchgehend null, keine
+Parallel-Ad in einem anderen Land gefunden (Gegenprobe: link milaweber.com +
+lastSeen 14 + country not CH = 0 Treffer). Damit keine Zeile nach Abschnitt 24.
+Neue SKUs im Katalog seit dem letzten Blick: NovaDrive™, Curalyn™, Apivena™.
+
+meloina.com fuehrt Hausmerch unter eigenem Namen ("Meloina Mössa/Hoodie/Tee"),
+das ist ein Dachmarken-Indiz trotz 45 SKUs mit Einzelnamen. J9 hat den Bestand
+ueber den Funnel Sheet Tab FI (12 Produkte) bereits weitgehend abgegrast, als
+Quelle fuer Modus neu gilt die Domain als erschoepft.
+
+zyvo.de ist eine echte Dachmarke (jeder Produkttitel beginnt mit "ZYVO®"),
+bestaetigt den Befund vom 08.12.2026, sofort ausgeschlossen.

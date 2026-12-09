@@ -6151,3 +6151,56 @@ IT/ES-Teil: Nachmessen 23./30.12.2026 (Funnelish-Tag-Verzoegerung).
 
 Fazit: Rosacea/Couperose ist EU-weit aktuell eine reine Brand/Klinik-
 Nische ohne eigenstaendigen Dropshipping-Funnel ueber 10.000 euReach.
+
+### Welle 102 (09.12.2026): Netzwerk-Mining Venen-Produktfamilie
+
+**0 Kandidaten.** Netzwerk-Identitaet geklaert: kein einziges Netz,
+sondern mindestens drei unabhaengige Cluster plus Trittbrettfahrer mit
+generischem Lieferanten-Template.
+
+**Cluster A (Venaire/Venora/Venoria, Mikronadel-Balsam):** elenoura.com
+(NL), heliness (SE), nuvisana.com (SE), wahrscheinlich ein Betreiber
+(wortgleiche Advertorial-Copy in drei Sprachen). brenoro.com (FR)
+nutzt dieselbe Copy, aber eigenes CMS statt Funnelish, moeglicherweise
+Nachahmer. Alle Fronten inaktiv seit Ende August/Anfang September
+2026, aktuelle Funnels 404 bis auf try.brenoro.com (kein Funnelish)
+und nuvisana venora/adv (Funnelish, aber Produkt inaktiv).
+
+**Cluster B (VeinHeal, Mikronadel-Pflaster):** castalux.com (FR/BE)
+und hildas-waren.de (DACH, zwei Pages mit identischem createdAt
+2021-08-09, also derselbe Page-Batch). Wortgleiche Titel/Hooks in
+beiden Sprachen, gleicher SKU-Name. hildas-waren verlinkt karlundlina.de,
+das laut Wissensbasis zum vita-trends-Netz gehoert. **VeinHeal steht
+bereits im Funnel Sheet (SE!C67, hildas-waren.de/veinheal/lander)** und
+elenoura.com/ventixa-nl vermutlich dasselbe Netz unter neuem SKU
+(SE!C68 Ventixa). Alle Fronten inaktiv, staerkste Ads nur als Video
+ueber 10k (castalux 119.276, hildas-waren 249.590).
+
+**Vascura (valmine.com):** beruht auf einem generischen Lieferanten-
+Template, das auch unabhaengig von glinterra.de, healthysee.shop und
+mytkg.shop genutzt wird, also KEIN Netzwerkbeleg, nur ein austausch-
+bares Dropshipping-Produkt mehrerer unabhaengiger Haendler.
+
+**Bedingungen:** B1 nicht erfuellt (keine frische Venen-Ad), B2 nicht
+erfuellt (alle seit ueber 12 Wochen inaktiv, weit ausserhalb des
+2-Wochen-Fensters), B3 nicht erfuellt (fruehester Start 23.05.2026,
+kein Nov/Dez-2025-Launch).
+
+**EU-weite Sprachsuche** (deu, fra, nld, swe, fin, nor, dan, ita, spa,
+por, pol, einzeln) ergab ausserhalb der bekannten Cluster nur Rauschen
+(Kompressionssocken, Haemorrhoiden-Brands, Angiologen) und keinen
+weiteren Venen-Dropshipping-Kandidaten ueber 10k.
+
+**Watchlist:**
+1. Lorevane (eldito.com/lorevane/adv, Funnel 200, Funnelish): aktuell
+   wachsende Video-Ad (20.394 euReach, +~1.400/Tag, Start 23.11.2026).
+   Nachmessen 15.12.2026, ob eine Bild-Ad ueber 10k nachzieht.
+2. glinterra.de BalanceVie Venenpflaster: neue Welle seit 08.12.2026
+   (18 Duplikate), bisher nur Video, generisches Template.
+   Nachmessen 16.12.2026.
+3. Cluster A und B: neu pruefen nur bei neuem Ad-Start. Nachmessen
+   30.12.2026.
+
+Fazit: die Venen-Produktfamilie ist aktuell komplett inaktiv und liegt
+ausserhalb aller drei Fenster. VeinHeal/Ventixa sind bereits bekannte
+J9-Dupes, keine neuen Kandidaten.

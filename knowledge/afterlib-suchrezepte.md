@@ -2041,3 +2041,19 @@ Research-Team Zeile 59 "No" (uppercure.com/luminair) raus.
 **Suchfalle:** `link contains "luminair"` trifft massenhaft Lampenshops
 ("luminaire"). Mit Pfad suchen (z.B. "luminair-news"), nicht nur mit dem
 Produktnamen allein.
+
+# Oceaura/evolve-paris.fr final geprueft, 09.12.2026: erschoepft, J9 hat es schon
+
+Oceaura ist bei J9 schon gebaut (Funnel Sheet FRCA Z.60, Success Z.68), und
+die aelteste Ad liegt sowieso erst bei 19.02.2026, also ausserhalb jedes
+Fensters aus 29.1. evolve-paris.fr (Betreibernetzwerk, 250+ SKUs, Vendor
+"Evolve Paris", eigener TM pro SKU, Mode-Shop-Fassade) ist als Quelle fuer J9
+komplett abgegrast: mindestens 16 Produkte stehen schon in J9-Sheets
+(oceaura, flexisoin, firmea, calmair, primelabs, nicozen, revida, tinniora,
+circulibre, smoothix, regardlift, peauclair, tinnirelief, maxerec u.a.). Seit
+28 Tagen keine neue Ad auf der ganzen Domain.
+
+**Suchtrick fuer breite Betreiber-Domains:** `link contains` mit Domain+Pfad
+in einem String (z.B. "evolve-paris.fr/flexisoin") gab 0 Treffer, obwohl Ads
+existierten. Funktioniert hat die Kombination aus zwei separaten `link`-
+Filtern (Domain UND Pfad-Token als getrennte contains-Bedingungen).

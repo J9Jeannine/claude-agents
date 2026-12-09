@@ -7263,3 +7263,59 @@ kein Kandidat.
   (Serum, BH, Creme, Hundebedarf), kein Hinweis auf ein echtes Produkt.
 
 Naechste Pruefung dieser Nische nicht vor Januar 2027.
+
+### Welle 134 (09.12.2026): Ischias/Bandscheibe/Nervenschmerz EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU), gezielt auf den Ischias/Nervenschmerz-Angle, nicht auf
+allgemeinen Rueckenschmerz (Abgrenzung zu Welle 51/89).
+
+**Strukturbefund:** Jede Ischias-Produktfamilie EU-weit ist ein Dauerlaeufer,
+der lange vor jedem moeglichen Fenster startete (NeuroRelief 17.03.2025,
+SciaRelief/vevaro 19.08.2025, NerviFree/glimmerald 11.09.2025, SciatiCalm
+05/2025, Orthogürtel 02/2025) und seit 09/2026 inaktiv ist. Frische
+Ischias-Tests ueber 10k laufen fast nur als Video (drvitalex OrthoFlex Pro,
+orthotal, doktoreins, SOFELA, Santevo). Der Nervenschmerz-Angle kippt fast
+immer in "diabetische Neuropathie" (NerveBright-Netz, ZenuwRust, sunuris FR,
+blisslins NeuroSmile/TheraPulse, glosella, hombela Nerviva, svenska-reliving
+NerveEase, zynvanna) und ist damit durch die Blutzucker-Sperre (Abschnitt 19)
+ausgeschlossen. Mehrfach bereits bekannte/abgelehnte Marken: SciaRelief/
+Nervero (NEIN), NeuroHeal (NEIN), TheraSpine (bekannt), Komforten (bekannt),
+ReliVia (schon in Produktfunde).
+
+**Offene Frage fuer Jeannine (nicht selbst entschieden):** NerviFree
+(glimmerald.com, SE) hat 4 Bild-Ads mit Start 15.11. bis 24.12.2025 (Nov/
+Dez-2025-Saisonfenster), aber nur 12.480 bis 15.500 Reach je Ad, also deutlich
+unter dem 50k-100k-Reach-Richtwert fuer Bedingung 3 aus dem Grossauftrag.
+Unabhaengig von der offenen Methodenfrage "Bedingung 3 pro Ad oder pro
+Produkt" reicht hier die Reach selbst nicht, NerviFree bleibt daher kein
+Kandidat. Die aelteste Ad der Familie ist vom 11.09.2025, also laenger
+Dauerlaeufer als der Saisonstart allein nahelegt.
+
+**Markt-Einzelbefunde:**
+- DE/AT/CH: einzige frische Bild-Ad eines Nicht-Brand-Funnels (CH, Nervara/
+  vital-konzept.ch) ist reiner Neuropathie-Fuss-Angle, euReach null, nur CH,
+  keine EU-Parallel-Ad, daher nach Abschnitt 24 keine Zeile.
+- NL/BE: Watchlist thedutchglow.com/Lander-ZenuwRust (Magnesium, Neuropathie,
+  9.452 Reach, +4.189 in 7 Tagen, Diabetes-Naehe in der Copy), Nachmessen um
+  16.12.2026.
+- FR: aktive Bild-Ads nur als Dauerlaeufer-Netzwerke (Orthevia/drvitalex,
+  SOFELA, Santevo), alle mit Brand-Signal oder ausserhalb des Fensters.
+- ES: OrthoFaja/norgeroots komplett ausgelesen, 18 Bild-Ads, aber nur 2 ueber
+  10k und Page Bloomvita mit 17.984 Likes (Brand-Signal), seit 7 Monaten
+  inaktiv, ausgeschlossen.
+- PT: nur brasilianische Ads (euReach null), kein EU-Bestand.
+- PL/EL/RO/HU: bestaetigt erneut keinen landessprachigen Funnelish-Bestand
+  (Linie Welle 24/25 fortgesetzt). Einziger Treffer FootRelief Heel Cushion
+  (spanische Copy, EU-weit ausgespielt, Video, unter 1.100 Reach).
+- CZ: nur zwei tote Altfunde (2024/01-2025), beide Video.
+
+**Keyword-Fallen:**
+- Englische Begriffe ("sciatica", "nerve pain") im Laender-Aufruf liefern in
+  FI/DK/IT/RO nur die Brands ReliveX und GroundingWell.
+- "neuropatía" im Laender-Aufruf PL/HU trifft die spanische FootRelief Heel
+  Cushion, die EU-weit ausgespielt wird.
+- Spanisch ohne Reach-Filter zieht LatAm-Shops mit euReach null.
+- Portugiesisch zieht ausschliesslich brasilianische Ads.
+
+Naechste Pruefung dieser Nische nicht vor Januar 2027.

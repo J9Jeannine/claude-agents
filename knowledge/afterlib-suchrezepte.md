@@ -2629,3 +2629,30 @@ war) und mehrere Teile offen gelassen: Seite 2 der Bedingung-3-Suche fuer DE,
 NL und ES (jeweils hasMore true bei Seite 1), Bedingung 3 komplett fehlend
 fuer FI, DK, NO, SE und UK, sowie search_pages nach Gadget-Shopnamen. Vor
 einem Nein-Urteil zum Gadget-Fokus muss das nachgeholt werden.
+
+# Gadgets Bedingung-3 SE/FI/DK/NO/GB einzeln nachgeholt, 09.12.2026: 0 Kandidaten
+
+Alle fuenf Laender einzeln (kein Sammelaufruf): SE 19 Websites hasMore false,
+FI 20 hasMore false, DK 25 hasMore false, NO 27 hasMore false (euReach
+ueberall null), GB Seite 1 25 Websites **hasMore true, Seite 2 noch offen**
+(euReach ueberall null).
+
+Groesster Fund: Livion (Leber-Detox, glowyft.co/LVF1115225/adv2, FI), 8
+Bild-Ads im Fenster bis 159.659, aelteste Ad 05.11.2025, Funnel 200. Waere
+Kandidat gewesen, aber Dedupe: Research-Team-Sheet Z.54 "Worth testing? No".
+
+Zweiter Grenzfall: 3-in-1-Schultermassagegeraet (chloetown.com, GB-Suche, 4
+FR/BE/CH-Ads im Fenster bis 30.281), aber Funnel tot (ca.chloetown.com Proxy
+502) und Produkt Dauerlaeufer (Postur seit 23.11.2024, Schulterbliss/podoback
+seit 09.05.2025, relieflylab seit 26.01.2025, nur Video dort).
+
+Dritter Grenzfall: Norva-Hausschuh gegen geschwollene Fuesse (trynorva.com,
+FI+SE), nur 2 EU-Bild-Ads (27.691/15.533), Funnel nicht erreichbar
+(Connection reset).
+
+Neue tote Domain: ca.chloetown.com (Proxy 502). Suchfalle: "anywhere contains
+Livion" trifft massenhaft "oblivion", Produktnamen immer ueber den
+Link-Pfad-Token suchen (hier LVF1115225).
+
+OFFEN: GB Seite 2 fuer Bedingung 3 noch nicht gelesen, sonst sind SE/FI/DK/NO/
+GB jetzt fuer den Gadget-Fokus in Bedingung 3 korrekt einzeln gemessen.

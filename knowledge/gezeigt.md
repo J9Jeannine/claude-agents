@@ -140,3 +140,5 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Protara Prothesen-Haftstreifen und Nervero Ischiascreme | hverdagskomfort.dk | DK | beide nein, Protara=Dedupe Microvia (Ad-Pool verwendet), Nervero schon als SciaRelief NEIN/sciaticare im Bestand |
 | HaemorFrei Spray Haemorrhoiden (UNKLAR) und OptiRoll Augenroller AMD (NEIN) | vita-trends.com | AT, DE | HaemorFrei UNKLAR Dedupe-Verdacht Qartel/hemcure/hemofri, OptiRoll NEIN schon als Research-Team Z.63 No abgelehnt |
 | LymphaOff Detox-Tropfen Lymphstau | puraglory.com, ebellita.com | DE/AT/CH | nein, nur 2 einzigartige Ads (ID-Dopplung), Checkout entfernt (410), Nische schon als FI-Winner Lympha |
+| ProstaVita Prostata-Kapsel naechtlicher Harndrang | viorita.com, welnessafit.com, pharmaxtra.com | NL/BE, ES | TESTEN, 5 Ads ueber 10k mit lebendem Funnel, Nische aber schon mehrfach belegt (ProstaMax, Prostavive, Prostaven u.a.) |
+| SnoreEase EMS-Kinnclip gegen Schnarchen | bewegungsmeister.de, alluria.de (Redirect) | DE/AT | UNKLAR, nur 2 Ads mit lebendem Funnel, Dedupe-Frage gegen SnoreGone (Funnel Sheet NLBE Z.118) offen |

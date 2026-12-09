@@ -1749,3 +1749,44 @@ wird ein Pool faelschlich als ausreichend gezaehlt.
 3. **products.json ohne www abfragen**, wenn die www-Variante 403/406 gibt.
    Schon bei caelawellness und jetzt bei puraglory.com war die non-www-Version
    die, die den SKU-Katalog wirklich zeigt.
+
+# ProstaVita/SnoreEase-Lauf (zenicx/orviene/izumax/aestevi), 09.12.2026
+
+Betreibernetzwerk um travkko, welnessafit, viorita, pharmaxtra, zenicx,
+sundhedsblog, veloruna. ProstaVita™ (191 SKUs viorita, 250 SKUs pharmaxtra,
+55 SKUs zenicx, je eigener TM-Name pro SKU) ist Betreibernetzwerk, keine Brand.
+
+products.json bei bewegungsmeister.de und alluria.de: mit Safari-UA 403, mit
+Chrome-UA (Windows) plus Accept text/html,application/json plus
+Accept-Language de-DE **ohne** www dann 200, mit www 406. Also beim
+products.json-Check UA und Accept-Language zuerst variieren, bevor eine Domain
+als unerreichbar gilt (ergaenzt die bestehende www-Falle).
+
+travkko.com ist ueber den Proxy nicht erreichbar (502). zenicx.com/NL-prostavita/artikel,
+zenicx.com/NL-snoreease/artikel und zenicx.com/SnurkStop/sp2 sind alle 404.
+alluria.de/snoreease/p1 leitet auf bewegungsmeister.de/snoreease/p1 um, beide
+Shops gehoeren zusammen (Vendor-Mix Alluria/Bewegungsmeister).
+
+# viorita.com/vitalaura.dk-Mining, 09.12.2026
+
+vitalaura.dk ist komplett NXDOMAIN (mit und ohne www). Jeder Funnel auf dieser
+Domain ist tot, die Domain taugt nur noch als Ad-Pool-Quelle fuer andere
+Betreiber desselben Produkts.
+
+Weitere tote Betreiber, selbst geprueft: uppercure.com (SSL-Zertifikat von www
+passt nicht zum Host, ohne www kommt eine Bot-Challenge 403), saventiq.com und
+neviocare.com (NXDOMAIN), nervena.com und eirevita.com (Verbindungsabbruch/Reset).
+
+**Funnelish-Titel-Falle, neu:** bei mehreren Funnelish-Funneln ist der
+HTML-Seitentitel ein Template-Rest von einem ganz anderen, frueher auf
+derselben URL-Vorlage gebauten Produkt (amoresh.com/DearEar: Titel "Advertorial
+VeryCalm l Anti-Stress", Inhalt ist das DearEar-Ohrspray-Advertorial;
+wohlseinmarkt.de/slimfast: Titel "Eltern & Kinder", Inhalt ist das
+SlimFast-Pflaster-Advertorial). Der reine Titeltest (siehe P1/Dachbrand-Test)
+ist bei Funnelish-Templates allein nicht zuverlaessig, den tatsaechlichen
+Seiteninhalt immer selbst lesen, nicht nur den Titel.
+
+**Markenrisiko SlimFast:** SlimFast ist eine real existierende, etablierte
+Diaet-Marke. Ein Betreiber (myrsta.dk) schreibt explizit "SlimFast®" mit
+Markenzeichen am Produkt. Klares Brand-Signal nach Regel 3, bei jedem
+Abnehm-Pflaster/-Produkt mit diesem Namen prüfen.

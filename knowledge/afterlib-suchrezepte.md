@@ -4307,3 +4307,32 @@ Journal) ist ein GB-Netz mit FlexiVita (seit 04/2026), FlowGut, Aurica,
 Affinera, LidLift, alle euReach null. ES Bedingung 3 Seite 2 bleibt
 offen (Cursor eyJncCI6MTV9), lohnt aber angesichts des Gesamtbilds
 vermutlich nicht mehr.
+
+**Welle 50, Netzwerk-Mining velura-k.com (09.12.2026): 0 Kandidaten. Spur
+ist abgeschlossen, nicht erneut als Nebenfund fuehren.** 4 Pages, alle
+Personas ohne Dachmarke, 12 bis 14 Likes: Madeline Fuller SE/NL/BE
+(846201801910995, 293 Ads, seit 16.05.2026 0 aktiv), Madeline Fuller NO
+(841695582359492, 152 Ads, euReach null), Beauty Products
+(938576752673909, 355 Ads, meldet 26 aktive/1 unique, aber keine Ad mit
+lastSeen innerhalb 14 Tagen im Index, neueste Ad 09.10.2026), The Smart
+Home Guide (852828564569518, 5 Ads, max 1.474). Neueste velura-k-Ad
+ueberhaupt: Start 23.10.2026, lastSeen 25.10.2026 (femglow, NO). Damit
+Bedingung 1 und 2 aus 29.1 netzwerkweit unmoeglich.
+Gesamter Bestand ueber 10k euReach: genau 7 Ads (hasMore false), alle
+Bild, alle inaktiv: LungFlow 41.619 (22.12.2025, SE), VitalSpray 34.291
+und 14.695 (Potenz, gesperrt), HeartEase 26.505 (07.01.2026, SE, Copy
+"Ignorera inte hoegt blodtryck", Blutdruck-Angle), AirVita 16.951
+(12.01.2026, NL/BE), VitalErect 14.624 (Potenz, gesperrt), moonnorth
+12.377 (16.05.2026, Frauen-Libido, Potenz-Naehe). JointFix (Knie):
+staerkste Ad 9.200, also 0 ueber 10k. Bedingung 3: nur LungFlow hat eine
+Nov/Dez-2025-Ad ueber 10k, aber nur 1 statt 3. AirVita und HeartEase
+starten im Januar 2026, ausserhalb. Alle Produktpfade geben 404
+(LungFlow/AV, JointFix/AV, AirVita/ADV, HeartEase/adv, lungcleanse,
+AirLume, gripdent, SilkDrop, AuriNord), Domainwurzel ist "Parked Domain".
+Noch lebend (200, nur NO, euReach null, alle gesperrt oder nahe dran):
+femglow (Scheidentrockenheit/Intim), moonnorth (Libido), glucangel-no
+(Potenz), clearpulse (Metformin/B12, Blutzucker-Naehe),
+vitalprostat--no (Pfad zeigt jetzt Fersenschmerz-Advertorial). Der
+Namensvetter "AirVita" bei airvita.it ist eine eigene Marke (Page
+AirVita, Shopify-Produktseite), "JointFix" bei fromevoshop.com ist ein
+Fugenwerkzeug, beides nicht dasselbe Produkt.

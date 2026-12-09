@@ -1736,3 +1736,16 @@ die Quelle unseres eigenen Winners DrankVrij™** (Funnel Sheet NLBE Zeile
 `adLibraryId`) unter zwei verschiedenen AfterLib-Ad-IDs fuehren. Beim
 Zaehlen auf das 3-Ads-Minimum immer nach `adLibraryId` deduplizieren, sonst
 wird ein Pool faelschlich als ausreichend gezaehlt.
+
+## Drei weitere Pruef-Lektionen, gemessen 09.12.2026 (LymphaOff)
+
+1. **Cart-Link vor dem Urteil aufrufen:** Lander-Bestellbuttons zeigen auf
+   `/cart/<variant>:1`. Antwortet der Shop dort mit HTTP 410 ("Le lien
+   n'existe plus" o.ä.), ist das Produkt aus dem Shop entfernt, auch wenn
+   der Funnel selbst noch 200 gibt.
+2. **AfterLib-Doppeleintraege** (gleiche `adLibraryId`, zwei Ad-IDs) lassen
+   sich hart belegen, indem man die Vorschaubilder herunterlaedt und den
+   md5-Hash vergleicht. Byte-identisch heisst: dieselbe Ad, nur einmal zaehlen.
+3. **products.json ohne www abfragen**, wenn die www-Variante 403/406 gibt.
+   Schon bei caelawellness und jetzt bei puraglory.com war die non-www-Version
+   die, die den SKU-Katalog wirklich zeigt.

@@ -2175,10 +2175,22 @@ kuenftig uebersprungen werden. norgeroots.com: 12 SKUs, bis auf Einzelfaelle
 tot, NicoZen/Tinniora/HerbaFlex/GlucoEase/Nicora/LungClear bereits bekannt oder
 gesperrt.
 
-Hypothese, noch nicht per get_ad/Dedupe bestaetigt: VitaGuard-Bild-Ads auf
-hebratis (245.470 aktiv, 77.328, 10.734) koennten Ad-Pool-Material fuer
-Vatyla oder fuer UrinaFix (Produktfunde Z.12) sein, beides Harninkontinenz-
-Cremes. Vor Eintrag pruefen.
+**Aufgeloest am 09.12.2026 (Welle 33):** VitaGuard (hebratis.com/
+vitaguard-de/adv, DE/AT) ist NICHT UrinaFix oder Vatyla, sondern dasselbe
+Produkt wie unser eigenes Elurica/FloSecure (Produktfunde Zeile 6, JA,
+SE-Funnel mooinatuurlijk.com/a193-se-leak). Beide Advertorials sind
+wortgleich uebersetzt (58-jaehrige Schuladministratorin, Enkelin Elsa,
+Freundin Annika/Karin-Zufallstreffen in der Apotheke, Creme unterhalb des
+Bauchnabels, L-Carnitin plus Magnesium, Wirkung nach 11 Minuten, 60 Tage
+Garantie). Die aelteste VitaGuard-Ad startete 21.07.2025 (frueher als der
+SE-Text, der auf 02.07.2026 datiert ist), Hypothese: hebratis ist die
+Vorlage. Kein neuer Kandidat, nur Ad-Pool-Material fuer Zeile 6:
+drei Bild-Ads per get_ad bestaetigt (245.470 aktiv seit 05.11.2025,
+173.558 und 77.328 inaktiv seit 29.08.2026), zwei weitere (18.180, 10.734)
+noch nicht per get_ad bestaetigt. Zusaetzlich ein lebender DE-Funnel
+(hebratis.com/vitaguard-de/adv, HTTP 200) zum selben Produkt, fuer Modus
+`ads`/`saison` brauchbar. Achtung: Fake-Claims im Advertorial ("193
+deutsche Urologen", "bis zu 97%") beim Nachbau entschaerfen.
 
 # ES Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, auch Bedingung 2 erschoepft
 
@@ -3620,3 +3632,21 @@ derselbe Angle wie Elurica/FloSecure (Produktfunde Zeile 6, JA, SE-Hook
 Zeile 6, noch nicht per get_ad gegen das SE-Produkt abgeglichen. Bisherige
 hebratis-Mining-Notiz vermutete hier UrinaFix oder Vatyla, das muss bei
 einer Verifizierung mitgeprueft werden.
+
+**Welle 33, hebratis.com/castalux.com-Remining + VitaGuard-Dedupe
+(09.12.2026): 0 neue Kandidaten.** Dedupe-Ergebnis siehe oben (VitaGuard
+= Elurica/FloSecure). hebratis.com Bedingung 1 (aktiv, Reach ab 10k)
+liefert nur 11 Ads, hasMore false, kompletter Bestand: Relmora (schon
+gezeigt), VitaGuard (Ad-Pool Zeile 6), Velodent (schon NEIN), sowie zwei
+NEUE SKUs, beide nur Video: HörVital (Hoerverlust) und GoldGlow
+(Braeunungstropfen). Keine Bild-Ad bei beiden, daher nach Abschnitt 29.3
+kein Kandidat, Watchlist bis 15.12.2026.
+
+castalux.com/luvaluxe.com/luvra.it.com (lastSeen 14 Tage, Reach ab 10k):
+10 Ads, hasMore false. Microvia (fr-mic) ist Dedupe gegen Produktfunde
+Zeile 18 (JA), kein neuer Kandidat, aber zwei neue DCO-Ads als Ad-Pool
+(17.707 und 11.900, beide get_ad-bestaetigt, Start 28.10.2026). Wichtiger
+Pfad-Fund: der FR-Funnel lebt jetzt unter `/fr-mic/adv` (HTTP 200), der
+alte in Zeile 18 vermerkte Pfad `/fr-microvia/adv` ist tot. Fuer die
+Ad-Nachsuche/Pfad-Korrektur bei Zeile 18 vormerken. Marivo und Maxorien
+bestaetigt ausgeschlossen (schon NEIN bzw. Potenz-naehe).

@@ -6025,3 +6025,37 @@ mooinatuurlijk/b504 (NO) = Silvaya-Dublette.
 
 Fazit: die fuenfte Bedingung-1-Rotation ist EU-weit vollstaendig
 durchgelaufen und komplett leer.
+
+### Welle 99 (09.12.2026): Gadgets-Subnische Haarentfernung/IPL-Geraete EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln.
+IPL/Haarentfernung laeuft EU/UK-weit ausschliesslich ueber
+Eigenmarken-Shops, Konzernmarken (Philips Lumea, Braun), Kliniken und
+Affiliate-Vergleichs-Listicles (lolaschronicle.com u.a., teils Millionen
+euReach aber kein eigenes Produkt). Ein Funnelish-Dropshipping-Bestand
+existiert dort aktuell nicht.
+
+**OFFENE GRUNDSATZFRAGE AN JEANNINE (von beiden Teilagenten
+unabhaengig aufgeworfen):** Zaehlt Haarentfernung (Koerper/Gesichtshaar/
+Hirsutismus) ueberhaupt als Painpoint? In der Wissensbasis steht sie
+bisher als "kein Painpoint" (Belle Body, GladHud). Solange das gilt,
+ist diese ganze Suchrichtung strukturell ausgeschlossen, auch der
+naheste Treffer clevyva.com/hair (FR, Gesichtshaar/Damenbart,
+Saison-Launch Nov/Dez 2025, staerkste Ad 61.126 euReach, aber inaktiv
+seit 09/2026 und Dauerlaeufer seit 30.07.2025 nach strenger Lesart).
+
+**Ausgeschlossen:** Gesichtshaar-Creme-Familie (zanondo/clevyva/
+azaralofficial/glamova/zenicx, alle inaktiv, Dauerlaeufer), LumiSkyn-
+Laser-Familie 2024 (alle Video), HairOff (Brand, schon bekannt).
+
+**Nebenfund:** Praezisions-Epilierer fuer Augenbrauen/Nase/Ohren (FR,
+miss-deals.com/lomirax.com/bangdeel.com, bis 445.555 euReach, aber
+alles UGC-Video).
+
+**Watchlist:** IPL-Subnische alle Maerkte, Gesichtshaar-Creme-Familie,
+Praezisions-Epilierer FR: Nachmessen 23./30.12.2026 (Funnelish-Tag-
+Verzoegerung).
+
+Fazit: Haarentfernung/IPL ist EU-weit eine reine Brand/Affiliate-
+Nische. Damit sind jetzt alle 7 Gadgets-Subnischen durchsucht.

@@ -6850,3 +6850,25 @@ PT/PL/EL/RO/CZ/HU weiterhin ohne eigensprachigen Funnelish-Bestand.
 Naechster Refresh dieser Maerkte erst zu den bereits gesetzten
 Watchlist-Terminen (grosse Maerkte ab 15./16.12.2026, kleine Maerkte
 nicht vor Januar 2027), nicht als eigene Welle am selben Tag wiederholen.
+
+**Welle 120 (09.12.2026): Schwindel/Vertigo-Nische EU-weit, 0
+Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, UK/IE, DK, ES,
+IT, PT, PL, EL, RO, CZ, HU. Die Nische ist EU-weit entweder durch die
+SteadyEar/EarEase-Roll-on-Familie besetzt (Svimro/hverdagskomfort.dk,
+VertiClear, SpinFree, Tinnix/castalux.com, EarEase/ceravix.com, alle
+seit 09/2026 inaktiv, Dedupe Funnel Sheet NLBE liodall.com/SteadyEar)
+oder durch englische Video-Dauerlaeufer (Vitelia/tryvitelia.com, seit
+10/2025). Svimro/hverdagskomfort.dk ist Stand 09.12.2026 weiterhin
+NICHT reaktiviert. Wichtiger Nebenfund: die EMS-Nackengeraet-Familie
+ReliVia/CerviPulse/NeuroRelease (schon in Produktfunde) laeuft in
+Spanien zusaetzlich mit einem dritten Angle "Nexora" gegen Schwindel
+("vértigo cervicogénico", C1-C2, EMS 42°C), Saisonfenster 21.12.2025
+bis 08.01.2026, staerkste Ad 377.345 euReach. Der Funnel mejorsaludplus.com
+ist NXDOMAIN, daher kein neuer Kandidat, aber als spanischer Ad-Pool
+fuer ReliVia moeglich falls der Pruefer das freigibt (appUrls
+019bbd78-4f62-78ba-a62d-82b65dab932e, 019bbd78-7b89-7eb8-8f96-9df13ab52816,
+019bbd76-b93b-7a79-b896-42b1b67e52b4, 019bbd7a-3b0c-7ac7-96ff-398ff0ee2403,
+alle per get_ad bestaetigt). Watchlist: Senzio Vertigo-Angle
+(senzio.store/pages/vertigo-senzio-adv-1, Brand-Verdacht, noch unter
+4k, Nachmessung ~20.12.2026). Naechste Welle dieser Nische nicht vor
+Mitte Januar 2027.

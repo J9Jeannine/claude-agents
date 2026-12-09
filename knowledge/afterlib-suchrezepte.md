@@ -6256,3 +6256,50 @@ Trio): Nachmessen 30.12.2026, ob ein Funnelish-Klon auftaucht
 Fazit: Schwangerschafts-/Postpartum-Pflege ist EU-weit aktuell eine
 reine Shopify-Eigenmarken-Nische ohne Funnelish-Dropshipping-Funnel
 ueber 10.000 euReach.
+
+### Welle 104 (09.12.2026): Zahnfleisch-/Parodontose-Nische EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Klar
+getrennt von Zahnweiss/Zahnpflege (Welle 76) gefuehrt, keine
+Ueberschneidung gemeldet.
+
+**Auffaelligster Befund:** die gesamte Zahnfleisch-Funnelish-Nische ist
+in allen 20 gepruften Maerkten seit etwa 10.09.2026 gleichzeitig still
+(activeDuplicates 0, lastSeen 02. bis 10.09.2026 bei fast allen
+Betreibern), Hypothese eines netzwerkweiten Abschaltens. Frische Tests
+seit Ende November 2026 laufen fast nur als Video oder als Mini-Test
+unter 3.200 euReach, passend zur Welle-87-Tag-Verzoegerung.
+
+**GumEase-Netz** (bewegungsmeister.de, Pages "Dr. Nico Schlotterbeck"
+und "Gesundes Zahnfleisch, Gesundes Leben"): staerkste Ad 111.657
+euReach, aber seit 10.09.2026 inaktiv und laeuft schon seit 2025
+(kein B3 bei strenger Lesart), zudem Dedupe mit Funnel Sheet (NLBE
+Z.16 gumprotect, Research-Team Z.314 GumRestore). **Brightsmile**
+(trynexio.com, zenicx.com) und **oylani gumshield** (FR) sind Text-
+Ableger derselben GumEase-Copy, also Dedupe-Familie, nicht neu.
+
+**Parodontifix** (vitaliglow.com/parodontifix/adv): echter B3-Launch
+(09.11.2025), aber nur 2 Bild-Ads ueber 10k und toter Funnel (404,
+96.749 Byte, generische Funnelish-Standardseite nach Welle-78-Regel,
+kein Netzwerkproblem). **norveli teethrepairgel** (SE): ebenfalls
+B3-Launch (22.11.2025), aber nur 1 Bild-Ad und 1 dco ueber 10k,
+inaktiv seit 05.09.2026. Beide an der Mindestzahl Bild-Ads gescheitert.
+
+**Biolumic** (biolumic.de/mundpflege-magazin.de): Shopify-Dachmarke
+mit eigenem Magazin-Advertorial, per Seitenquelltext bestaetigt (0
+Funnelish- vs. 277 Shopify-Treffer). In Teil 2 ist der Kollagen-
+Zahnfleisch-Angle komplett auf Shopify-Eigenmarken abgewandert
+(suleia.com CollaGum ES Video 72.975, norlenka.no/gumcare NO Video).
+
+**Watchlist:** thedutchglow TandSchild (NL, Video 154.837, Bild-Ads
+abwarten), GumFix/info-news-sante.com (FR/BE), apothekenreport24.de,
+Balancia (vital-konzept.ch), suleia CollaGum, norlenka gumcare,
+vendyix/Oravix-NO-Netz: Nachmessen 16./23.12.2026. Gesamte Nische
+EU-weit: Nachmessen 30.12.2026. Ostmaerkte PL/EL/RO/CZ/HU: nicht vor
+09.01.2027.
+
+Fazit: Zahnfleischpflege/Parodontose ist EU-weit aktuell eine reine
+Brand-Nische mit stillgelegtem Dropshipping-Bestand, kein Kandidat
+erfuellt die Mindestzahl Bild-Ads ueber 10.000 euReach in einem der
+drei Fenster.

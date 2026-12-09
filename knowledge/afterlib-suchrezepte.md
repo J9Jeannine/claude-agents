@@ -6872,3 +6872,23 @@ alle per get_ad bestaetigt). Watchlist: Senzio Vertigo-Angle
 (senzio.store/pages/vertigo-senzio-adv-1, Brand-Verdacht, noch unter
 4k, Nachmessung ~20.12.2026). Naechste Welle dieser Nische nicht vor
 Mitte Januar 2027.
+
+**Welle 121 (09.12.2026): Restless-Legs/Unruhige-Beine-Nische EU-weit,
+0 Kandidaten.** Gesucht in DE/AT/CH, NL/BE, FR, SE, FI, UK/IE, DK, ES,
+IT, PT, PL, EL, RO, CZ, HU, Nische zuvor nie gesucht. Restless Legs ist
+EU-weit eine reine Brand-/Shopify-Nische (Massagegeraete, Vibrations-
+trainer, Magnesium, Erdungslaken: ReliveX, restfulness.co, massagecare.fi,
+vellafit.se/.fi, swellfree.co). Funnelish-Dropshipper bespielen stattdessen
+nur die Nachbarnische Neuropathie/Kribbeln in Fuessen und Beinen
+(NerviLux/norevaliss.com, Nerviva/hombela.com, NerveEase/svenska-reliving.com,
+NervoRo/dansksundhedsfokus.dk, NerveBright-Netz), die haeufig "diabetische
+Neuropathie" in der Copy nennt und damit unter die Diabetes-Sperre faellt
+(phavocare.com, glowyft.co, zenara-cz.com, lumavelle.de, thedutchglow).
+Alle Netzwerke seit dem bekannten September-Stillstand inaktiv. In
+PT/PL/EL/RO/HU null Funnelish-Treffer, CZ nur zwei alte Video-Ads.
+Keyword-Fallen: "RLS" trifft Ralph-Lauren-Produkte, "Kribbeln"/
+"tintelingen"/"picotements"/"stickningar"/"neuropati"/"magnesium"
+ziehen fast nur gesperrte Diabetes-Neuropathie-Ads. Watchlist:
+swellfree.co (GB, Kompressionssocken, frisch gestartet, pruefen ob
+IE/EU-Bild-Ad mit euReach dazukommt), restfulness.co RLS-Angle (NL/BE,
+Dachmarken-Verdacht). Naechste Welle dieser Nische nicht vor Januar 2027.

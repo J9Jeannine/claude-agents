@@ -2122,3 +2122,18 @@ gehoert auf die staendige Ausschlussliste.
 entgegen der frueheren Notiz "norgeroots bis auf /NicoZen komplett tot". Die
 Domain scheint pfadabhaengig mal 404 mal 200 zu liefern, immer live pruefen,
 nicht den alten Befund uebernehmen.
+
+# EL/RO/CZ/HU-Refresh, 09.12.2026: 0 Kandidaten, bestaetigt kein eigener Bestand
+
+Messung D je Sprache: EL (ell) 0 Websites, RO (ron) 6, CZ (ces) 15, HU (hun)
+4, alle inaktiv. Keine davon ist ein passender Gesundheit/Beauty/Gadget-Funnel.
+Alle vier Maerkte liefern in den Laenderaufrufen nur EU-weite englische/
+deutsche/franzoesische/spanische Ads, die das Land nur im countries-Feld
+fuehren. Diese vier Maerkte haben zum 09.12.2026 keinen eigenen aktiven
+landessprachigen Funnelish-Bestand, lohnen also keinen eigenen Suchlauf, bis
+Messung D wieder aktive Ads zeigt.
+
+Zwei englische Bild-Ads mit Saisonstart ohne lokalen Funnel fuer diese vier
+Maerkte, als Hinweis fuer einen EN/EU-Lauf: trysoleva.co (Fusschmerz, 17.752,
+Start 13.11.2025) und wellnessnest.co (Energie Ü40, 34.319, Start 27.12.2025).
+Nicht per get_ad nachgeprueft, nicht deduplizert.

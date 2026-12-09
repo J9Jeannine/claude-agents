@@ -3063,3 +3063,36 @@ gebuendeltes `link contains` ueber alle Domains fahren, das findet
 EU-Parallelbetreiber auf fremden Domains, die eine reine Domain-Suche
 nicht findet. Keywordlisten bringen in NO nichts, da `euReach` dort immer
 null ist.
+
+## Welle 25 Teil 1, EL, 09.12.2026: 0 Kandidaten, Markt ohne Funnelish-Bestand
+
+**Das Sprach-Tag `ell` endet fuer den ganzen AfterLib-Index am 29.06.2026,**
+auch ohne Technologiefilter. `language ell` + created 60 Tage liefert 0 Ads
+ueber alle Technologien. Gleichzeitig gibt es aktuelle griechische Ads ohne
+`ell`-Tag (`country exact GR` zeigt Text vom 12.11. bis 02.12.2026, z.B.
+Lacoste GR, cheapchic.gr). Die Verzoegerung liegt bei rund 5 Monaten, deutlich
+mehr als die rund 30 Tage bei `pol`. Fuer EL ist das Sprach-Tag also nicht
+mehr aussagekraeftig, belastbar ist nur `country exact GR` plus Body-Text-
+Pruefung auf griechische Schrift.
+
+**Der Bestand fehlt aber wirklich, das Tag ist nicht die Ursache.** Auch ohne
+Sprach-Tag: 0 griechischsprachige Funnelish-Ads in jedem der drei Fenster aus
+29.1, und selbst ohne Funnelish-Pflicht keine griechischen Painpoint-Ads seit
+Oktober 2025 (nur Mode-/Kosmetikmarken). Ein neuer Painpoint-Nachtrag mit 20
+bisher nie benutzten griechischen Begriffen (schmerzen, knie, arthritis,
+krampfadern, schnarchen, haemorrhoiden, prostata, tinnitus, haarausfall,
+falten, cellulite, blaehbauch, verstopfung, schlaflosigkeit, ischias, nacken,
+geschwollene fuesse, gichtzeh, zahnfleisch, cholesterin) brachte ebenfalls 0.
+
+**Einziger echt griechischsprachiger Fund im ganzen Bestand:** ploviva-gr.shop
+(Page "Berlin - Schoenheit"), Seifenriegel gegen graue Haare, alle Ads Videos,
+Start 25./26.09.2023, staerkste Ad nur 857 euReach, Shopify-`/products/`-
+Seite ohne Advertorial. Ein Funnelish-Tag auf Page-Ebene ist kein Beleg auf
+Ad-Ebene: diese Page fuehrt funnelish in ihren technologies, ihre Ads selbst
+fallen aber durch den ad-seitigen Funnelish-Filter. Mehrlaendertbetreiber
+fuer GR/SK/SI/RO (ploviva-gr/sk/si/ro.shop), frueher nachtglanz.de und
+calevina.com/.de.
+
+**Empfehlung:** EL kuenftig nicht mehr mit eigenem Sucher einplanen, hoechstens
+eine monatliche Wachposten-Messung `funnelish + country exact GR` mit
+Body-Text-Pruefung, nicht ueber `language ell`.

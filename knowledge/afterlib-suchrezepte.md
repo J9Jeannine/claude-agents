@@ -4253,24 +4253,32 @@ Bedingung 3 fuer NL, Seite 2 von Bedingung 3 fuer DE und FR, alle
 Laeufe fuer IT, ES, SE und UK/IE.
 
 **Ad-Nachsuche Cervaris/NiskaVire (09.12.2026): Ursprungsmarke Auvane
-identifiziert, keine neuen Ads.** Cervaris (Produktfunde Zeile 4) ist
-eine Kopie von Auvane (auvane.fr, FR, Rotlicht-Geraet gegen
+identifiziert, 4 Ads als Beleg-Pool ins Sheet.** Cervaris (Produktfunde
+Zeile 4) ist eine Kopie von Auvane (auvane.fr, FR, Rotlicht-Geraet gegen
 Fibromyalgie-Schmerzen am Schaedelansatz), zusaetzlich als "Balveris"
 auf elenoura.com (NL, max. 4.542 Reach) und als "Advertorial-Auvane™"
 auf brispire.com (NL, das ist die bereits im Sheet stehende 60.096-Ad).
 Vier weitere Auvane-Ads ueber 10k gefunden (79.657/37.435/24.179/11.820,
-Page "Confort Fibromyalgie France" und "Auvane"), aber alle vier sind
-bereits als Quell-Copy fuer den FI-Funnel in Drive abgelegt und ins
-Finnische uebersetzt, keine davon ist neu. Wichtige Korrektur: Cervaris
-ist bereits unter dem Namen **NiskaVire** mit eigenem FI-Funnel
-(noveliska.com/niskavire-fi/adv) in Arbeit, orviene.com/elenoura.com
-sind weiterhin Competitor, nicht J9s eigener Funnel. Auvane zeigt bei
-direktem Zugriff eine Bot-Pruefung (403), die 9 SKUs aus der
-products.json sind daher nicht bestaetigt. Offene Compliance-Frage an
-Jeannine: die FI-Ad-Copy "AD 4" enthaelt die Heilaussage "pyyhkisi pois
-fibroni 4 viikossa" (loescht meine Fibromyalgie in 4 Wochen) und
-"Suunniteltu reumatologin kanssa" (mit einer Rheumatologin entwickelt),
-beides vom eigenen Funnel nicht gedeckt, hohes Meta-Risiko.
+Page "Confort Fibromyalgie France" und "Auvane"). Auf Jeannines
+ausdrueckliche Anweisung ("pack die ergaenzen, die da auch passen rein
+in Zeile 4") am 09.12.2026 direkt als Ad3 bis Ad6 in Produktfunde Zeile 4
+eingetragen, trotz Doppelverwendung: alle vier waren bereits am selben
+Tag als Quell-Copy fuer den FI-Funnel in Drive abgelegt und ins
+Finnische uebersetzt. Das Sheet fuehrt sie jetzt zusaetzlich als
+bestaetigten Beleg-Pool, der doppelte Gebrauch steht als Hinweis in
+Spalte F. Wichtige Korrektur: Cervaris ist bereits unter dem Namen
+**NiskaVire** mit eigenem FI-Funnel (noveliska.com/niskavire-fi/adv) in
+Arbeit, orviene.com/elenoura.com sind weiterhin Competitor, nicht J9s
+eigener Funnel. Auvane zeigt bei direktem Zugriff eine Bot-Pruefung
+(403), die 9 SKUs aus der products.json sind daher nicht bestaetigt.
+Offene Compliance-Frage an Jeannine, in Spalte F im Sheet vermerkt: die
+FI-Ad-Copy "AD 4" enthaelt die Heilaussage "pyyhkisi pois fibroni 4
+viikossa" (loescht meine Fibromyalgie in 4 Wochen) und "Suunniteltu
+reumatologin kanssa" (mit einer Rheumatologin entwickelt), beides vom
+eigenen Funnel nicht gedeckt, hohes Meta-Risiko. Zusaetzlich Page
+"Confort Fibromyalgie France" (13.579 Likes, vorher unrelated
+elvamode.nl Fashion-Ads) als Brand-Verdacht Repurposing im Sheet
+vermerkt.
 
 **Welle 49 Teil 2, Supplements-Sweep IT/ES (09.12.2026): 0 Kandidaten.
 SE und UK/IE noch offen.** IT in allen drei Bedingungen erschoepft (11,

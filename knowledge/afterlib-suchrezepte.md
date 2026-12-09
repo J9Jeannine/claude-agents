@@ -3775,3 +3775,23 @@ Ads und Funnel tot (404, 96.749-Byte-Fingerprint), faktisch NEIN.
 
 Neue tote Funnel/Domains: ylvis.shop/posturetoe (404-Fingerprint),
 medinityrelief.com (Proxy 502/NXDOMAIN-Verdacht).
+
+**Welle 37 Teil 2, Gadgets-Refresh SE/FI/FR/IT (09.12.2026): 0 neue
+Kandidaten.** Bestaetigt die Erschoepfung aus Welle 23/27/30/34/36 auch
+fuer Gadgets, gleichmaessig ueber alle vier Maerkte, keine Schieflage zu
+einem einzelnen Markt (Abschnitt 29.6).
+
+Wichtiger Nischen-Fund: **Hoerverstaerker/Hoergeraet** taucht als
+wiederkehrende Near-Miss-Nische in mehreren Maerkten auf, jeweils knapp
+am 3-Ad-Minimum oder am Fenster gescheitert: halsiva HoerTydligt (SE,
+Dauerlaeufer), luminlife.se HearBoost (SE, 1 Ad, 89.562), fionre mh541
+(FI, 1 Ad, 20.978), norevaliss Lysena, hyvlife EaseHear, veloruna
+HearXtreme, proditif (alle ausserhalb Fenster). Noch keine Zeile, aber
+sobald EIN Betreiber 3+ Bild-Ads ueber 10k im Fenster schafft, sofort
+Kandidat. Nachmessen um den 15.12.2026.
+
+Zwei neue Brand-Funde: sofelaofficiel.com (FR, NMES-Fussmassage,
+Markenshop seit 11/2023, 5.338 Likes), ortolex.com (IT/CH, Hallux-Schiene
+Valgux, 16.063 Likes). CalmiFresh (SE, Juckreiz, svenska-reliving.com)
+hatte 4 Bild-Ads im Saisonfenster, aber Funnel tot (404, 96.749-Byte-
+Fingerprint), kein Ersatzbetreiber gefunden.

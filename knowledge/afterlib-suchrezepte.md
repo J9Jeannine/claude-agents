@@ -4519,3 +4519,36 @@ lumidam-beauty.com/de/b169vsrv2 heisst "Visora", sehr nah am eigenen
 FI-Produkt Visiora, Verwechslungsgefahr in kuenftigen Berichten.
 Bestaetigt Welle 49/52: Supplement-Funnelish ist EU-weit fast leer,
 Sehkraft-Nachfrage wird ueber Gadgets/aeusserliche Produkte bedient.
+
+**Welle 56, Nischen-Sweep "Schlaf von innen" (Melatonin-Alternativen,
+Einschlaf-/Durchschlaf-Supplements, keine Gadgets wie Schlafmasken/
+Lichtwecker/Erdungslaken), alle 10 Sprachmaerkte (09.12.2026): 0
+Kandidaten.** Methodik wie Welle 49/51/52/55, B1/B2 je Markt,
+zusaetzlich in IT/ES/FI ein gelockerter B2 ohne Reach/Format und ein
+Frischlauf (45, FI 90 Tage) nach Abschnitt 29.5. FR, DK und UK/IE
+vollstaendig gelesen (hasMore false). Zwei EU-weite Watchlist-
+Grenzfaelle, beide ohne 3 Ads ueber 10k im Fenster:
+- **Deep Reset** (Magnesium-Komplex "uden melatonin"), laeuft unter
+  dem Pfadmuster `/deepreset/adv` bei mehreren Betreibern: DK
+  discount.nervena.com (1 Ad 28.686, Start 23.12.2025, inaktiv seit
+  08.09.2026), SE halsoguiden.com (1 Ad 35.108), IE
+  discount.eirevita.com (alle unter 10k). Kuenftig mit Link-Filter auf
+  das Pfadmuster das ganze Netz in einem Aufruf pruefen.
+- **SchlafHarmonie** (DE, heilpraktikerzentrum-berlin.de), 4 Bild-Ads
+  ueber 10k (28.267/17.705/17.651/10.655), aber Start 22.08. bis
+  19.09.2026, lastSeen 15.10.2026, also ausserhalb aller drei Fenster.
+  Gleiche Domain wie die bekannte NEIN-Dachmarke Magengesund/Veda
+  Naturals, Brand-Verdacht.
+Weitere Nebenfunde ohne Kandidatenstatus: UniRo FI (beaunelle.com, nur
+1 Ad 15.618, Netzwerk seit 10.09.2026 tot), Magvelia FI
+(lutanova.com, 1 Ad, euReach null), Soberra ES/FI (= Frimod, bereits
+im Sheet Zeile 17 als JA, Dedupe). IT-Nebenfund fuer einen spaeteren
+Abnehm-Sweep: "Notturna/NotteSnella"-Netzwerk, 5 Nutrizionista-
+Persona-Domains (nutrizionistaranieri.com bis
+slimpharmacosmetics.com), Abend-Abnehmtablette nicht Schlaf, inaktiv
+seit 26.10.2026. Lehre fuer Keywords: breite Begriffe wie "magnesium"
+oder "nachts wach" ziehen vor allem Prostata-/Reflux-/Lungen-Funnels
+heran, enge Begriffe wie "melatonin", "einschlafen", "uden melatonin"
+treffen besser. Bestaetigt Welle 49/52/55: Supplement-Funnelish ist
+EU-weit fast leer. FR/DK/UK/IE muessen fuer diese Nische nicht erneut
+gesweept werden, solange keine neuen Signale auftauchen.

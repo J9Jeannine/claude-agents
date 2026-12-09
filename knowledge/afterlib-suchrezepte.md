@@ -5449,3 +5449,33 @@ geprueft.
 Fazit: Rotlicht/Infrarot ist aktuell keine ergiebige Gadgets-Subnische.
 Eine Wiederholung lohnt erst nach einigen Wochen neuer Inventar-
 Akkumulation, nicht als naechster Schritt.
+
+### Welle 81 (09.12.2026): Gadgets-Subnische EMS-Muskelstimulation EU-weit
+
+Zweite dedizierte Gadgets-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK,
+UK/IE) und Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide
+**0 Kandidaten**, je Land einzeln, mehrere Gegenproben (Sprache statt
+Land, Frischelauf ohne Reach-Grenze, Pfadsuche `link contains`), alle
+`hasMore: false`. EMS ist wie Rotlicht (Welle 80) aktuell leer: ausserhalb
+der Dachmarke ReliveX und der schon bekannten Nackengeraete-Familie
+(ReliVia/CerviPulse/Cervilux/Nexiva/Nexora/NeuroNeck) gibt es keine
+aktive Bild-Ad ueber 10k.
+
+**Neuer Dedupe-Beleg:** Nexora (kamillu.com, IE) und Nexiva (hombela.com,
+SE) tragen wortgleiche Copy ("ambulance"-Angle), gehoeren zur selben
+Geraetefamilie wie ReliVia/CerviPulse/NeuroNeck. Beleg ist die Copy,
+nicht die (laut Welle 78 widerlegte) 404-Byte-Signatur.
+
+**Watchlist:** Relix™ Nackenstuetze (dolvaira.com, NL/BE), Start
+04.12.2026, noch nur 43 Reach. Nachmessen um den 15.12.2026.
+
+**CoreAktiv/AbsActief EMS-Bauchguertel** (softnordic.eu FI/NO,
+zynvora-shop.com FI), Saison-Launch Ende November 2025, aber nur Video
+bis 25.342, staerkste Bild-Ad nur 4.230. Lohnt nur bei Relaunch mit
+Bild-Ads.
+
+Fazit: EMS ist wie Rotlicht aktuell keine ergiebige Gadgets-Subnische.
+Beide Gadgets-Sweeps (Welle 80, 81) zeigen dasselbe Muster wie die
+Beauty-Subnischen: der Grossteil des Funnelish-Bestands ist seit
+Fruehjahr/Sommer/10.09.2026 inaktiv, aktuell aktiv ist fast nur
+Dachmarken-Material.

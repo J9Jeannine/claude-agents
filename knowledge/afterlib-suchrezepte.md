@@ -7774,3 +7774,54 @@ lfd. Nr. 120 als Competitor-Funnel von J9s eigenem Produkt DrankVrij
 
 Die DE-Saisonstichprobe Nov/Dez 2025 mit Page-Anlage 08-12/2025 ist damit
 abschliessend geprueft. Nicht erneut als Saison-Quelle fuehren.
+
+### Welle 144 (09.12.2026): Blaehbauch/Voellegefuehl EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Abgrenzung zu Welle 60 (Verdauung/Darm) beachtet, dort
+schon bekannte Faelle (GastroPure, Serenwell, BioGut, NordFlow, ColonEase)
+nur nachgemessen, nicht neu geprueft.
+
+**Kernbefund:** Blaehbauch/Voellegefuehl laeuft EU-weit fast nie als eigenes
+Produkt, sondern als Nebenhook in drei Familien: Lymph-Drainage-Tropfen
+(LymFlow, Lymvida, Serenflow, Lymphoria, GastroPure teils Lymph-Angle),
+Reflux/Sodbrennen (Veda-Naturals-Netz, Brand) und Candida/weisse Zunge
+(rubelena, clevyva, nordicbewell). Die wenigen echten Blaehbauch-Supplements
+(OregaLife, DigestPure, flora-blähbauch, Vedi Digest, GastroPure, BIO
+COMPLETE/Serenwell, Livion) laufen fast ausschliesslich als Video oder sind
+Dauerlaeufer mit totem Funnel/Shop, inaktiv seit 08/2026.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** keine Bild-Ad ueber 10k im Fenster.
+Watchlist (nur Video, bei Relaunch mit Bild-Ads neu pruefen): LymFlow
+(gromen.nl), Lymvida (ariavon.com), OregaLife (sunuris.com), DigestPure
+(kinabeautynjewelry.com, Mehrprodukt-Shop mit SwimClear/Bustura/VlekVrij/
+Moldrix/Kneevive).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** staerkste Grenzfaelle
+GastroPure (bodynity.com, SE, bis 69.825 Reach, aber Funnel tot/bodynity
+komplett abgeschaltet, Dauerlaeufer seit 01/2025) und BIO COMPLETE
+(serenwell.com, FI/DK, Funnel lebt, aber im Fenster nur 22.421/29.240,
+aelteste Ad 05.10.2025 vor dem Fenster, Shop inzwischen 402). Livion
+(bodynity.com, SE, Leber-Angle mit Blaehbauch-Nebenhook) Dauerlaeufer seit
+09/2025, Funnel tot. ColonEase (tjdeals.co, IT) Watchlist, Verstopfung statt
+Blaehbauch, Nachmessen 16.12.2026. PT/PL/EL/RO/CZ/HU bestaetigen erneut
+keinen eigensprachigen Funnelish-Bestand (Linie Welle 24/25/26 fortgesetzt).
+
+**Keyword-Fallen:**
+- "gaz"/"gases"/"gaser" ziehen Heizgeraete bzw. Haushalt/Katzenstreu.
+- "Darm"/"darmen"/"probiotika"/"probióticos"/"intestino" ziehen in mehreren
+  Sprachen Hunde-/Tierprobiotika.
+- "aufgebläht"/"opgeblazen"/"uppsvälld"/"svullen"/"turvotus"/"hinchazón"/
+  "gonfiore" ziehen vor allem Lymph-/Wassereinlagerungs- und Leberkuren-
+  Produkte (Lymfera, Sundvel LightWell, amoresh viktease, Livion,
+  Revitaliver, delphonia livercare).
+- "Völlegefühl" zieht das Sodbrennen-Netz von Veda Naturals.
+- "platt mage"/"vientre plano" ziehen Abnehm-Produkte (FettBort, SlimTrim,
+  GreenSlim, Slimvera).
+- "Bio Complete" ohne Funnelish-Filter trifft hunderte Bio-Kosmetikmarken.
+- Finnische Flexionsformen ("vatsa") muessen vollstaendig angegeben werden
+  (vatsa, vatsan, vatsaa, turvotus, turvotusta, turvotukselle).
+
+Naechste Pruefung dieser Nische nicht vor Mitte Januar 2027 (Detox/Neujahr-
+Saison), dabei gezielt "link contains bodynity.com, serenwell.com" mit
+lastSeen 14 auf Neustart pruefen. PT/PL/EL/RO/CZ/HU dabei nicht einplanen.

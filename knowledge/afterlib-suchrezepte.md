@@ -8532,3 +8532,38 @@ Naechste Wellen wieder als Nischen-Keyword-Sweep.
 
 **Wiedervorlage:** nur bei `lastSeen within 14`-Treffer fuer eine der
 sieben Domains.
+
+### Welle 158 (09.12.2026): Besenreiser/Spider-Veins-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 150 gesehene Websites. Besenreiser laeuft in
+keinem EU-Markt als eigener Funnelish-Funnel mit Bild-Ads ueber 10k im
+Fenster. Es taucht nur in vier Formen auf: als Nebenclaim im gesperrten
+Venen-Netz (Welle 102), als Nebenclaim von Lymph-Leggings-Shops, bei
+Brands/Kliniken, oder als reiner Video-Test ohne Bild-Ad.
+
+**Staerkste Einzelfunde, alle ausgeschlossen:**
+- hebratis.com/zelvani: einzige wirklich Besenreiser-spezifische Creme,
+  aber nur Video (14.891), Start 07.11.2026, inaktiv seit 19.11.2026.
+  Domain bereits in gezeigt.md (Relmora/ZehenFit/KurvenLift).
+- daily-wellness24.com/veniselle (ES-Schwerpunkt, Page "Bio Care", 735
+  aktive Ads seit 09.2026): nur Video, staerkste Ad 31.239 (ES). Hypothese
+  fuer eine kuenftige ES-Suche: dort koennten Bild-Ads laufen.
+- Venalux-Netz IT (5 Betreiber, bis 3,25 Mio. euReach, Krampfadern-
+  Ratgeber statt Besenreiser): reine Videos, inaktiv seit Anfang
+  September. Nicht Teil von Welle 102, neu notiert.
+- Cevoria (frazeks.com, sernalique.com, US/GB, Start Nov/Dez 2026): neuer
+  Ableger des Lorevane-Netzes aus Welle 102.
+
+**Gesperrte Nischen:** Venen-Netz aus Welle 102 (Venaire/Venora/Vascura/
+VeinHeal/Lorevane inkl. neuem Cevoria-Ableger) bewusst nicht erneut
+bewertet.
+
+**Fazit:** Besenreiser als eigene Nische gilt jetzt als erschoepft,
+analog Welle 101/102. Watchlist-Hinweis aus Teil 2: Dermevia
+(try.norgeroots.com/dermevia-es, ES, 119.550 euReach, Nachbarnische
+blaue Flecken/duenne Haut) ausserhalb jedes Fensters, aber als Einstieg
+in eine eigene Subnische "blaue Flecken/duenne Haut" vorgemerkt.
+
+**Wiedervorlage:** nur wenn Bio Care/veniselle in ES Bild-Ads startet
+oder Venalux IT reaktiviert.

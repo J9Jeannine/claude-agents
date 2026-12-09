@@ -8567,3 +8567,38 @@ in eine eigene Subnische "blaue Flecken/duenne Haut" vorgemerkt.
 
 **Wiedervorlage:** nur wenn Bio Care/veniselle in ES Bild-Ads startet
 oder Venalux IT reaktiviert.
+
+### Welle 159 (09.12.2026): blaue Flecken/duenne Haut-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 130 gesehene Websites. Die Nische hat 2026
+gut funktioniert (mindestens 9 Dermevia-Domains, bis 446.730 euReach bei
+shop2cen.com NL), ist aber seit dem netzwerkweiten Stillstand um den
+10.09.2026 komplett tot. Keine Ad in 14 der 14 geprueften Maerkte erfuellt
+eines der drei Fenster aus 29.1.
+
+**Dermevia-Familie (9 Domains) gezielt geprueft:** try.norgeroots.com
+(ES), ellanza.com, yalyabeauty.com, try.brenoro.com (FR), elenoura.com
+(NL), orviene.com (DK), eudala.com (FI), hildas-waren.de, mirioly.com/
+der182 (IT). `lastSeen within 30` ergibt 0 Treffer, letzte Sichtung
+22.10.2026 (Dermevia) bzw. 10.09.2026 (Hauptbestand). Staerkste Einzel-Ad
+shop2cen.com/dermashield (NL) mit 446.730 euReach, Hook "Oma, warum hast
+du so viele blaue Flecken".
+
+**Grenzfall ausserhalb Auftrag:** OceAura (try.evolve-paris.fr, FR/BE,
+Crêpe-Haut-Koerperoel, bis 263.677 euReach, Dauerlaeufer seit Feb/Apr
+2026, kein Fenster erfuellt). evolve-paris.fr bereits als Netzwerk
+bekannt (Dentora/RaciFlamme, gezeigt.md). Hypothese (ungeprueft): die
+Hook-Vorlage "57, Lotion statt Oel, Santorini" (OceAura/FirmGlow/
+Velvaerelift) koennte Vorlage fuer J9s eigenes FI-Produkt Glowina Oil
+sein, kein Dedupe-Check durchgefuehrt.
+
+**Fazit:** Nische in allen 14 Maerkten erschoepft.
+
+**Wiedervorlage:** nur wenn `link contains dermevia, der182, skinrevive,
+hudvarn, hudshield, purelift, peauneuve` mit `lastSeen within 14` wieder
+Treffer liefert, oder kelmavorra.com/d275d (DE, frischer Test seit
+07./08.12.2026, bisher nur 261 euReach) hochskaliert.
+
+**Keyword-Falle:** "piel fina"/"pelle sottile" treffen fast nur
+Faltencremes statt duenner Haut.

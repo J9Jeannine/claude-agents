@@ -4588,3 +4588,21 @@ Ad der Page-Historie aber schon 28.10.2025 also rund eine Woche vor
 dem B3-Fenster, dazu 2 weitere Ads im Januar 2026. Dedupe-Risiko:
 Tinnitus-Nische ist besetzt (Tinnoxa eigenes Produkt, Tinniora laut
 Sheet "no sales").
+
+**Pruefer-Urteil HoerFrid (09.12.2026): NEIN.** Aeltester belegter
+Start ist der 28.10.2025 (5 Ads am selben Tag, Page Lorilyn, staerkste
+8.184 Reach), also vor dem B3-Fenster (ab 31.10.2025). Damit faellt
+der Kandidat allein am Fenster, egal wie Brand oder Dedupe ausfallen.
+0 aktive Ads, lastSeen 28.08. bzw. 11.09.2026, B1 und B2 ebenfalls
+nein. Brand-Frage bleibt unklar (Fake-Personas Lorilyn/John Floyd
+ohne Markensignale im Advertorial-Text, aber halsiva.com/products.json
+zeigt 30 SKUs mit Vendor "Haelsiva", heute per Cloudflare-Bot-
+Challenge 403 nicht erneut pruefbar). In gezeigt.md eingetragen.
+**Offene Methodik-Frage an Jeannine, vom Pruefer aufgeworfen:** gilt
+Bedingung 3 aus Abschnitt 29.1 pro einzelner Ad oder pro Produkt/
+Betreiber insgesamt? Bei der engen Lesart (so bisher angewendet)
+zaehlt die aelteste bekannte Ad des Pfades/der Page, bei einer
+lockeren Lesart (pro Ad) haette HoerFrid 5 Bild-Ads mit Start 05.11.
+bis 03.12.2025 im Fenster gehabt und waere bestenfalls UNKLAR gewesen.
+Bis zur Entscheidung bleibt die enge Lesart (Dauerlaeufer-Pruefung
+pro Produkt/Pfad) der Standard.

@@ -5791,3 +5791,28 @@ mit Ruecken-Nachmessung, Funnelish-Tag-Verzoegerung aus Welle 87).
 
 Fazit: Nagelpflege-von-aussen ist aktuell EU-weit praktisch leer,
 dominiert von der gesperrten Pilz-Nische.
+
+### Welle 92 (09.12.2026): Subnische Zahnaufhellung-Geraete EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln.
+LED-Zahnaufhellungsgeraete laufen im EU/UK-Funnelish-Bestand weder
+frisch noch in der Saison 2025 noch historisch. Reihen sich damit in
+die Gadgets-Subnischen-Reihe Rotlicht/EMS/Fusspflege/Haltungstrainer/
+Mikrostrom ein, die alle leer blieben.
+
+**Ausgeschlossen:** reine Pasten/Stifte/Seren ohne Geraet (ROOTS,
+Elissor, Asuno, allurenia/puurwit, Velodent, Stilso PureWhite, Whitenix
+u.v.m., alle Brand oder inaktiv), sowie als Brand/Shopify: Lumea Smile
+(IT), Luminea+ Smile (ES), Instant Smile (IT), prowhitening.no/
+dentis.no.
+
+**Nebenfund neues Netzwerk selvoralux.com** (Page "Selvora", angelegt
+22.10.2026, Shopify nicht Funnelish): HeatWave™ (NL, Haushalt, kein
+Koerperbezug), LensVea™ Lesebrille (DE/IT, 8.592 euReach, unter 10k),
+DentFree™ Aufhellungsschaum (SE/NO/NL, max. 36.891 euReach, aber
+ausserhalb Fenster). Watchlist, Nachmessen 16.12.2026 (LensVea auf
+10k+Bild, DentFree auf Fensterlage und Funnelish-Tag).
+
+Fazit: Zahnaufhellungs-Geraete sind EU-weit eine reine Brand/Shopify-
+Nische. Vorerst nicht erneut ueber Funnelish suchen.

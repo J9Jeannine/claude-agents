@@ -4053,3 +4053,26 @@ SinusClear IT (3.670), Valmora SE (Video 44.948, Bild max 4.130).
 
 Kein Kandidat erfuellt gleichzeitig Fenster, 3 Bild-Ads ueber 10k,
 lebenden Funnel und Dedupe-Freiheit.
+
+**Welle 44, Netzwerk-Mining serenwell.com (09.12.2026): 0 neue
+Kandidaten.** Netzwerk besteht nur aus einer Domain (serenwell.com),
+drei Pages, 486 Ads gesamt. **Korrektur der Sheet-Notiz zu Hoegoa
+(Zeile 14):** der Betreiber ist seit **Ende August 2026** inaktiv, nicht
+seit Juni (Page Tohtorin Neuvot lief bis Juli mit bis zu 38 aktiven
+Ads). Alle 71 Ads ueber 10k im Netzwerk ausgewertet (hasMore false):
+Oralhoe/Microvia (Zeile 18), EELHOE (Zeile 17) und Hoegoa (Zeile 14,
+NEIN) sind schon bekannt. LungDetox, Gastro/COMPLETE, Lymfera,
+NerveBright und Clario/Ionisator (Zeile 15, NEIN) sind Dauerlaeufer
+oder fallen ausserhalb jedes Fensters. Alle anderen Pfade unter 3 Ads
+ueber 10k. Serenwell.com gilt damit als komplett ausgeschoepft, lohnt
+erst wieder bei neuer Aktivitaet in der Page-Ad-History.
+
+**Neue Erkenntnis:** EELHOE und OceAura sind offenbar White-Label-
+Herstellernamen, keine Serenwell-eigenen Fantasienamen. EELHOE laeuft
+auch bei bellestore.sk und shopavenso.com, OceAura auch bei nuvere.fr.
+Hinweis fuer den Pruefer bei Zeile 17 (EELHOE, offen): der ™-Name ist
+kein exklusives Brand-Signal, beim Nachbau trotzdem eigenen Namen
+waehlen. OceAura laeuft daneben als starker Dauerlaeufer bei
+try.evolve-paris.fr (FR/BE, 20+ Bild-Ads bis 263.677, Start Feb bis
+Apr 2026), aber ausserhalb jedes Fensters, evolve-paris.fr steht schon
+in gezeigt.md.

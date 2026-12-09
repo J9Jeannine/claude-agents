@@ -4722,3 +4722,46 @@ Unbestaetigte Hypothese fuer kuenftige Wellen: vitavanna.com,
 arivanno.com und zynvanna.com koennten derselbe Betreiber sein
 (gleiche Pfadstruktur /FR/ bzw. /SE/, gleiche Personas "Elsa
 Karlsson"/"Astrid Svea").
+
+**Welle 61, Nischen-Sweep "Energie/Fokus" (Muedigkeit, Konzentration,
+Nootropika ohne Diagnosebehauptungen), alle 10 Sprachmaerkte
+(09.12.2026): 0 Kandidaten fuer die Tabelle, 1 Grenzfall an den
+produkt-pruefer.** B2 (lastSeen 14 Tage) ist in allen 10 Maerkten
+ohne echten Nischentreffer. In IT/ES/FI laeuft auf Funnelish derzeit
+kein Nootropikum/Energie-Supplement; der einzige nennenswerte Treffer
+ist ein totes B12-"Hirnnebel"-Netz (zynvannahalsa/valavana/lunavasa,
+Pfade aivoterveys-insider/aivovitamiini, Nusava, nuorentavat-
+terveysvinkit), das die echte US-Marke **Nusava** kopiert (Page
+"Nusava" 7.748 Likes, 26.997 IG, nusava.com) und mit einem Diabetes/
+Metformin-Angle an die gesperrte Nische grenzt. FerraVital (Eisen/
+Ferritin, ultryxis.com FI) kopiert ebenso die US-Marke "Women's
+Wellness Daily"/nivara-shop.com, inaktiv seit 15.09.2026. In DE/AT/CH,
+NL/BE, FR, SE, DK, UK/IE laufen aktuell nur Brands ueber 10k, keine
+Funnelish-Dropshipper (ahead, Turix, Zapply, wellnessnest, reliefsweb
+Soursop, maicona Kortivi = SuperCalm-Klon). Gesperrte Nische B12/
+Gluco fuer Diabetiker tauchte mehrfach auf (hyalora met12, healzura
+vitanerv, zenlichaam metab12, zanondo gluco), nicht verwertbar.
+**Grenzfall an produkt-pruefer weitergegeben: "Hirn-Vitamin" (vanna-
+Netz, SE/NL/DE),** Pfade serivanna.com/hjaernhaelsa-insider/
+hjrnvitamin, hersen-vitamine (NL), zynvannahalsa.com/DE/
+gehirngesundheit-insider/gehirnvitamin (DE, nur Video). Funnelish
+bestaetigt per get_ad. Aeltester belegter Start 17.11.2025, also im
+B3-Fenster, mehrere Bild/dco-Ads ueber 10k mit Start Anfang Dezember
+2025 (39.656/27.850/26.615/22.618, teils per get_ad bestaetigt).
+Gegen den Kandidaten spricht: netzwerkweit seit 10.09.2026 komplett
+inaktiv, der Funnel (serivanna.com) antwortet aktuell gar nicht (Proxy
+502/connect_unreachable, nicht auf der Sperrliste, moeglicherweise
+Host down), die Copy ist krankheitsnah (Nervenschaeden, Gedaechtnis-
+verlust, erfundener "Dr. Henrik Nordstroem"), und das verwandte
+Omega-3-Produkt desselben Netzes (auravanna.com) laeuft schon seit
+07.09.2025 als Dauerlaeufer. Vom Pruefer zu klaeren: ist der Funnel
+wirklich tot, und faehrt ein anderer Betreiber dasselbe B12-Hirn-
+Produkt mit lebendem Funnel (Regel 5b)?
+Weitere Nebenfunde ohne Kandidatenstatus (nur 1 Ad ueber 10k oder
+Netzwerk/Fenster ungeprueft): DopaFlow (velvata.com), NeuroSprout
+(viarazen.com), VitalRing (bewegungsmeister.de, Menopause-Gadget-
+Ring). Keyword-Lehre: breite Begriffe wie "energia/energia/energia",
+"fatica/fatiga", "pomeriggio" und "moe/fatigue" ziehen vor allem
+Fremdnischen mit und ignorieren Akzente ueber Sprachen hinweg;
+treffsicherer waren "aivosumu", "nebbia mentale", "B12" und
+"ferritiini".

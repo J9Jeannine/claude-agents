@@ -2084,3 +2084,21 @@ einer neuen IE/EU-Parallelwelle.
 
 checkout.ultradries.com faehrt UraFree ueber drei Personas-Pages mit starkem
 Video-Pool (Top-Video 86.895, +5.313 in 7 Tagen), fuer Modus ads brauchbar.
+
+# NL/BE Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, abgegrast
+
+NL/BE ist fuer Bedingung 2 (Bild-Ads ueber 10k, ausgelaufen in letzten 14
+Tagen) abgegrast. Nur 4 Domains im nld-Sprachbestand ueberhaupt (zanondo,
+beautogy, curalishealth, danerra), alle bei J9 schon vorhanden oder abgelehnt
+(HearXtreme, Flexi=FlexiVita, QuietMind zu wenig Ads, PuurSkin Dedupe mit
+hautglenz velmira).
+
+**Neue Suchfalle:** menstruatietips.nl, incontinentietips.nl und
+vrouwenzorgeloos.nl sind Affiliate-/Fremdmarken-Listicles ("Top 3/4 beste
+merken", verlinken Amazon mit Affiliate-Tag), kein lokalisierbarer Funnel.
+Per link notContains ausschliessen.
+
+Die grossen NL-Dauerlaeufer endeten fast alle 28.08. bis 11.09.2026 in einer
+gemeinsamen Abschaltwelle (metavolex NovaHair, soravie NeckFlow, orthotal,
+meetnutura SnurkStopper, zovihome, suprey, healo-us AirPhysio, revuna) -
+fuer Bedingung 2 zu alt, als Saisonmaterial nur Hypothese.

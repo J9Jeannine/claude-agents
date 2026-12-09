@@ -7888,3 +7888,59 @@ Saisonfenster 25.10.2025 bis 10.01.2026 EU-weit ueberprueft: keine einzige
 Psoriasis-Bild-Ad ueber 50k in den Zielmaerkten. Naechste Pruefung dieser
 Nische nicht vor Ende Januar 2027, dann gezielt Sootheva und mecindoc auf
 Bild-Ads pruefen.
+
+### Welle 146 (09.12.2026): Bartwuchs/Beard Growth EU-weit, 0 Kandidaten
+
+Erstmals gesucht (maennliche Zielgruppe, bewusst andere Demografie als die
+bisherigen Wellen). Alle 11 Maerkte einzeln, zusaetzlich EU-weite Funnelish-
+Kontrollsuche ohne Laendergrenze.
+
+**Kernbefund:** Bartwuchs bei Maennern hat in AfterLib ueberhaupt keinen
+Funnelish-Bestand, weder im Fenster noch ausserhalb. Die einzigen aktiven
+Werbetreibenden sind etablierte Marken-Shops (MaxBarber, La Douce Barbe,
+Barb'Art, Etern Homme, Marsanya Spectral, Angry Beards, vigoshop/s-mania)
+oder Shopify-COD-Seiten ohne Advertorial, alle nur Video. Weltweit gibt es
+nur einen einzigen Funnelish-Bartwuchs-Funnel (getyourbeard.com, nur US,
+seit 05/2026 inaktiv, fuer EU nicht verwertbar).
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer ohne Datumsgrenze (deu 17, fra
+15, nld 50+ Websites gepruefter kompletter Bestand). Alles war Damenbart-
+Entfernung, Bartschuppen/Bartpilz-Angle oder Brands. MaxBarber (FR,
+1.204.768 euReach gesamt, DHT-Blocker-Bild-Ads 33.855/30.611, seit
+29.09.2026 aktiv) zeigt starke Nachfrage, ist aber Brand/Shopify.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer. Staerkste
+Einzelfunde Etern Homme (ES, 521.174, Video, Brand), BarbPlus/Barba Plus
+(IT, bis 95.593, Video, Brand/kein Funnelish). PT/PL bestaetigen 0 auch ohne
+Funnelish-Filter ueber 10k. EL/RO/CZ/HU nur Grossmarken/Ramsch-Shops.
+
+**Watchlist:**
+- MaxBarber (max-barber.fr): bei DHT-Blocker-Bild-Ads nachmessen ca.
+  23.12.2026, ob ein Dropshipper das Produkt mit Funnelish-Advertorial
+  kopiert. Suchbegriffe dann "kit pousse barbe", "beard roller",
+  "coffret viking" plus Funnelish.
+- "Bartjucken ist ein Pilz"-Klon-Familie (Barbilova/vita-trends,
+  BeardRelief/bellivora SE, Scalpure/prodigyberlin, fenaline/ironbeard,
+  shop-salter/beardcare, fr.lutivia/Stronghold): alle inaktiv, alle unter
+  13k oder ausserhalb der gesuchten Maerkte. Offene Frage fuer Jeannine:
+  faellt "Pilz im Bart" unter die Pilz-Sperre aus Abschnitt 19 (gleiche
+  offene Frage wie Scalpure in Welle 135)?
+- Bart-Filler-Pen-Familie (NL/BE Shopify-Netz): nur Video, Tarnkosmetik
+  statt Wachstums-Painpoint, nur relevant falls Jeannine das als Painpoint
+  zulaesst.
+
+**Keyword-Fallen:**
+- "Bart"/"Bartwuchs"/"Gesichtsbehaarung"/"snor"/"stoppels"/"bovenlip"/
+  "skäggstubb"/"skæg"/"barbering"/"vousy"/"knírek" ziehen fast nur
+  Damenbart-Entfernung (alexeve.de, HairOff, HairAway, Veloura, Valoria,
+  Hairerase, elaracare).
+- "barba" ohne Laenderfilter zieht LatAm-Nachnahme-Shops mit euReach null.
+- "Bart" (DE) im Dezember zieht Weihnachts-Deko (Wichtel, Weihnachtsmann).
+- "barbe" (FR) zieht "barbe à papa" (Zuckerwatte).
+- pageName "Bart" trifft Persona-Namen ("Mike Bartens", "Jared Bartens").
+- "beard"/"barba"/"parta" generell ziehen Barbershops, Trimmer- und
+  Pflegemarken (Braun, Philips, Proraso), kaum den Wachstums-Painpoint.
+
+Empfehlung: Bartwuchs nicht erneut als eigene Funnelish-Welle einplanen,
+es ist ein reiner Markenprodukt-Markt ohne Advertorial-Betreiber. Naechster
+Blick nur gezielt auf MaxBarber-Klone ab 23.12.2026.

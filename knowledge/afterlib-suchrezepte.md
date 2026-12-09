@@ -8180,3 +8180,63 @@ Sprache als auch per Land.
   Treffer), nur "country PT" taugt.
 
 Naechste Pruefung dieser Nische nicht vor 06.01.2027.
+
+### Welle 151 (09.12.2026): Mandelsteine/Tonsillensteine EU-weit, 0 Kandidaten
+
+Erstmals dediziert gesucht, inklusive Nachmessung des Welle-108-Nebenfunds
+Avren. Abgrenzung zu Welle 108 (Mundgeruch/Halitosis) beachtet.
+
+**Kernbefund:** Mandelsteine sind in allen 11 Zielmaerkten keine Funnelish-
+Nische. Der einzige weltweite Funnelish-Bestand (Biomevia/AU, Oramune/
+SE+AU, OralHarmony/DE) ist seit Mai bis September 2026 tot, Funnels
+antworten 404 oder haben euReach null (AU nicht EU). Was aktuell neu
+anlaeuft (Avren SE/NO seit 01.11.2026, Tonsilyx ES seit 03.12.2026), sind
+reine Shopify-Video-Tests mit direkter Produktseite statt Advertorial,
+scheitern also an der Funnelish-Pflicht.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** 0 Treffer. Gesamter Mandelstein-Verkehr
+laeuft ueber Shopify/Dachmarken ohne Funnelish (oral-clean.de, Nèvo
+TonsilClean, relievu.com, hauchklar.de, lyveli.com). hildas-waren.de/
+oralharmony tot (404).
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** 0 Treffer.
+Avren-Nachmessung: ausschliesslich Video, kein Advertorial, Funnel ist
+direkte Shopify-Produktseite, scheitert an Funnelish-Pflicht und
+Video-Regel. FREOS (try-freos.com/pages/adv-cripta, IT) hat zwar ein
+Advertorial, aber keine Technik-Kennung (kein Funnelish) und ist seit
+03.11.2026 ausserhalb des 2-Wochen-Fensters. Oravita (useoravita.com, IT)
+zeigt, dass der Bild-Ad-Angle im Fruehjahr 2026 funktionierte (120.145
+Reach), ist aber Shopify ohne Funnelish und seit 29.07.2026 inaktiv.
+PT/PL/EL/RO/CZ/HU bestaetigen 0 eigensprachigen Bestand.
+
+**Watchlist:**
+- Avren (tryavren.com, SE/NO): relevant nur, wenn Bild-Ads oder ein
+  Advertorial dazukommen. Nachmessen 16.12.2026.
+- Tonsilyx (tonsilyx.com, ES, seit 03.12.2026 neu, IT-Ableger): bisher nur
+  Video/Shopify. Nachmessen 16.12.2026.
+- Oramune-Netzwerk (fjelda.com/SE und enariv.com/AU, identischer Pfad
+  /oramune/artikel bzw. /article, identische Bild-Ads): Netzwerk-
+  Fingerabdruck fuer spaetere Reaktivierungspruefung.
+- Gesamte Nische: Nachmessen 30.12.2026 zusammen mit der Halitosis-
+  Watchlist aus Welle 108.
+
+**Keyword-Fallen:**
+- "Mandeln"/"amandelen"/"mandler"/"mandel" bedeuten auch die Nuss/Lebens-
+  mittel-Brands. Immer "Mandelsteine"/"Tonsillenstein"/"tonsillsten"/
+  "amandelstenen"/"mandelsten" statt "Mandeln" allein verwenden.
+- "caseum"/"caséum" trifft Weingueter (Tenuta di Caseo), Kataloge und
+  Gesichtspflege-Ads ("boules blanches").
+- "bolitas blancas" (ES) trifft Hautpflege und Bettwaesche.
+- Englisches "tonsil" zieht in jedem Land dieselben EU-weiten Brand-Ads
+  (tryoracare, neutralea, useriverwell) nach oben, kein Beweis fuer einen
+  lokalen Markt.
+- "tonsillitter" (DK) trifft ein Mandelentzuendungs-Probiotikum, nicht den
+  Mandelstein-Spray.
+- Halitosis-Begriffe ziehen den stillgelegten EverFresh-/Candida-Bestand
+  und Tierbedarf (Hunde-Zahnpflege), nicht mit Mandelstein-Angle mischen.
+- "propjes in je keel"/"witte bolletjes" (NL) treffen Raeusper-Ads
+  (LungClear/Marivo-Familie) bzw. Lebensmittel, nicht Mandelsteine.
+- DAK-Gesundheit und andere Krankenkassen-Aufklaerungsinhalte (ueber 1 Mio.
+  Reach) sind kein Produkt, verzerren aber Reach-Sortierungen.
+
+Naechste Pruefung dieser Nische zusammen mit Welle 108 am 30.12.2026.

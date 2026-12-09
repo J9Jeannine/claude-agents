@@ -8630,3 +8630,28 @@ ansetzen.
 
 **Wiedervorlage:** nur wenn ein Funnelish-Betreiber eine Kojic- oder
 Arbutin-Achselcreme mit Bild-Ads startet, am ehesten in ES oder SE.
+
+### Welle 161 (09.12.2026): Winterdepression/Lichttherapie-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 400 gesehene Websites/Pages (ohne
+Datumsgrenze, deckt damit automatisch alle drei Fenster aus 29.1 ab).
+Lichttherapie-/Tageslichtlampen gegen Winterdepression (SAD) existieren
+in AfterLib in KEINEM der 14 Maerkte als Funnelish-Nische, auch nicht
+ausserhalb der Fenster. Die Nische laeuft ausschliesslich ueber Marken
+(Beurer DE, Luminette FR, AYO NL, NorthRay FI) oder winzige Shopify-
+Produktseiten unter 10k Reach.
+
+**Keyword-Falle:** "Lichttherapie"/"luminothérapie"/"lichttherapie"
+treffen im Funnelish-Bestand fast ausschliesslich LED-Gesichtsmasken,
+Rotlicht-Bandagen oder Nagelpilz-Lichtgeraete (gesperrte Nische).
+
+**Grenzfaelle (Supplement statt Lampe, alle ausgeschlossen):** DopaFlow
+(velvata.com, DE/AT, "mehr emotionale Balance im Winter", nur 1 Bild-Ad
+ueber 10k mit 30.848, Rest unter 530, inaktiv seit 09/2026), Moodora-NL
+(bodynity.com, 13.489, ausserhalb B3), ApothekenReport (AT, ShinyHair-
+Dachmarke, 5.835).
+
+**Fazit:** Nische in allen 14 Maerkten ohne Funnelish-Struktur, nicht
+bedienbar. Fuer kuenftige Wellen nicht erneut ansetzen, ausser ein
+Funnelish-Betreiber startet eine Tageslichtlampe mit Advertorial.

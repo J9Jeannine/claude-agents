@@ -5644,3 +5644,24 @@ gesperrte/Haustier-/Mode-Nischen. Kein Treffer erfuellt Abschnitt 6b
 Funnelish, nur Video), Evoraly Vision (evoralygroup.com, Lutein-
 Supplement, Dachmarken-Verdacht, nur Video). Beide um den 16.12.2026
 nachmessen.
+
+### Welle 88 (09.12.2026): Subnische Mikrostrom-Gesichtsgeraete EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Die
+Subnische ist im Funnelish-Bestand praktisch leer: Treffer sind fast
+nur Oele/Cremes/RF-Geraete, keine echten Mikrostrom-Geraete-Funnel im
+Fenster.
+
+**Einziger echter Treffer:** robertolabs.com (Roberto™ LED+Microcurrent),
+Dauerlaeufer seit Jan/Maerz 2025, EU-weit bis 1,08 Mio. historischer
+Reach, komplett inaktiv seit 09/2026, Brand-Verdacht (™-Name). Faellt
+bei Relaunch unter Modus saison.
+
+**Nebenfund fuer kuenftige DE-Welle:** trysynea.com/Glowpads Pro
+(DE/AT/CH), Start 26.12.2025, 103.561 Bild-Ad, inaktiv seit 06.09.2026,
+kein Funnelish belegt, Brand-Verdacht. Nicht geprueft, nur als Hinweis.
+
+Fazit: Mikrostrom ist wie Rotlicht/EMS/Haltungstrainer aktuell leer.
+Eine Wiederholung lohnt erst nach neuem Inventar (fruehestens Anfang
+Januar 2027 wegen der Funnelish-Tag-Verzoegerung aus Welle 87).

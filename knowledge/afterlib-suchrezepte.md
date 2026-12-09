@@ -2269,3 +2269,31 @@ beim CONNECT heisst Host nicht erreichbar.
 
 Hinweis: "adText contains" fuer Produktnamen ist unzuverlaessig, "TheraPulse"
 trifft acht verschiedene Produkte.
+
+# FR/BE-FR Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, Bedingung 1+2 erschoepft
+
+language fra + Bedingung-2-Filter (lastSeen 14 Tage, Start vor 18.11., Reach
+ab 10k, nur Bild): 9 Websites, hasMore false, das ist der vollstaendige
+Bestand. Davon sind nur 2 wirklich ausgelaufen und nicht Dauerlaeufer:
+try.morgeskin.com (Marke MorgeSkin) und luvra.it.com/maxorien (maennliches
+Intim-Accessoire, Sextoy, keine Nische, Naehe zur Potenz-Sperre). Der Rest
+sind Dauerlaeufer (holystrom, evolve-paris/Oceaura, nordicbewell, mecindoc,
+castalux/Microvia) oder Brand (ahead-nutrition, reveline.fr).
+
+BE-FR hat keine eigenstaendige Domain, dieselben 5 Websites tauchen bei
+country BE wieder auf. Bestaetigt den FR/BE-FR-Bedingung-1-Befund.
+
+Franzoesischer Markt testet ueberwiegend per Video: 14 Video-Websites gegen 9
+Bild-Websites im selben Fenster.
+
+Neu fuer die Ausschlussliste: luvra.it.com/maxorien (Sextoy), ahead-
+nutrition.com (Marke/Lebensmittel, taucht in jedem fra-Lauf oben auf, kuenftig
+per link notContains ausschliessen).
+
+FR/BE-FR damit fuer Bedingung 1 und 2 erschoepft, Bedingung 3 fuer FR noch
+offen (nur BE-FR/NL-Seite via zenicx bereits erschoepft).
+
+Lead knapp ausserhalb des Fensters (26 statt 14 Tage): secure.mecindoc.com
+Intim-Juckreiz-Creme, 61.669, Start 03.09.2026, zuletzt gesehen 13.11.2026,
+Hypothese gleicher Angle wie FreshHush/nordicbewell-Verbund, nicht weiter
+verfolgt.

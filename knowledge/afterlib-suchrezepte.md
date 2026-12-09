@@ -6706,3 +6706,27 @@ bleibt auf bestehender Watchlist, nachmessen 15.12.2026.
 Fazit: Karpaltunnel/Handgelenk ist EU-weit eine Brand-/Shopify-Nische mit
 nur zwei stillgelegten Funnelish-Betreibern (Neroo Flow, Treatwave), kein
 aktueller Kandidat.
+
+### Welle 114 (09.12.2026): Reisekrankheit/Kinetose/Uebelkeit EU-weit
+
+**0 Kandidaten.** Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2
+(IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU) beide leer, ohne Datumsgrenze
+gemessen (zeigt den gesamten Funnelish-Bestand, nicht nur ein Fenster).
+**Die Nische hat EU-weit keinen einzigen Funnelish-Funnel**, weder aktiv
+noch archiviert. Gegenprobe ohne Funnelish-Filter zeigt reichlich
+Werbung, aber ausschliesslich von Marken/Apotheken/Handel: sea-band.de,
+etos.nl, reformhaus.de, lestroischenes.com/Petit Chêne, conceiveplus.eu,
+natuurgezond.nl/Wapiti. Einziger Funnelish-Treffer ueberhaupt ist
+MigraOff/healthylabco (Roll-on, nur AU/CA/GB/NZ/US, euReach null, Video,
+inaktiv seit 10.09.2026, Page 20.350 Likes, Brand-Verdacht), kein EU-Markt.
+
+**Methodenfalle notiert:** adText/Keyword-Suche mit "car sickness",
+"bilsjuka", "køresyge" holt vor allem Hunde-Autositze herein, fuer diese
+Nische ungeeignet.
+
+**Watchlist:** Nische ist saisonal (Fruehjahr/Sommer), erneut pruefen ab
+Februar 2027.
+
+Fazit: Reisekrankheit/Kinetose ist EU-weit eine reine Marken-/Handels-
+nische ohne jeden Dropshipping-Funnel, aktuell und saisonal unpassend
+fuer Dezember.

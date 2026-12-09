@@ -1913,3 +1913,24 @@ DentuLock. Nur als Video gelaufen, euReach 488/242, nicht weiter verfolgt.
 Poligrip®) mit Gesundheitsschaden-Behauptungen herab ("zinkbedingte
 Nervenschaeden, Klagen gegen Pharmakonzerne"). Das ist ein Abmahnrisiko, auch
 wenn das eigene Produkt keine Brand ist.
+
+# IT Bedingung-2-Vertiefung, 09.12.2026: 0 Kandidaten, IT fuer Bedingung 1+2 erschoepft
+
+Gesamter live gesehener IT-Funnelish-Bild-Bestand ueber 10k mit lastSeen
+innerhalb 14 Tagen sind nur 6 Domains (livebetter.eu, ecolino.it,
+rotafixitalia.com, trydepura.it, tryasuno.com, snoli.it), alle schon
+abgelehnt oder im Sheet (Elitary Derma). Bedingung 1 und 2 damit erschoepft.
+
+**Italienisches Fake-Arzt-Netzwerk gefunden** (Muster "Nutrizionista"/"Dott.ssa"):
+nutrizionistaranieri, jessicabaroni, nadiagreco, elisaferrara, magdaborrelli,
+chiaraliguori, silvialocatelli, elisabettamonti, nutrizionistabianchini,
+esteticamonteleone. Produkte Notturna, SnellaMed, Folixan, Ambra d'Oliva,
+Reach bis 1,6 Mio, aber alle Pages 0 aktive Ads, lastSeen 10.2026. Fast nur
+Abnehm-Supplements/Seren, fuer Bedingung 3 nur bedingt brauchbar, noch nicht
+einzeln auf das Fenster geprueft.
+
+**Leads fuer einen IT-Saison-Lauf (Bedingung 3), noch nicht geprueft:**
+orthotal.com/Orthocintura (Ischias, nur Video, 793.596, Start 05.12.2025,
+Page "Beschwerdelos" 7.197 Likes), fioreluxe.com/Elycura (Sehkraft, Bild,
+657.732, aber Start 07.2025, vor dem Fenster), ortolex.com (dco, 1.134.508,
+Start 09.2025 vor dem Fenster, Page 16.063 Likes, Brand-Verdacht).

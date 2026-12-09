@@ -61,6 +61,16 @@ der Reach-Sortierung, das ist am 07.12.2026 belegt worden.
 3. **Keine Brand durchwinken.** Im Zweifel Nein, mit Begründung.
 4. **Nichts eintragen ohne Freigabe.** Keine Sheets, keine Collections, keine
    Drive-Uploads, bevor Jeannine zusagt.
+   **Ausnahme ab 09.12.2026, ihr Wortlaut:** "die Sachen, die du findest,
+   einfach ins Sheet reinpacken... der Pruefagent ueberprueft alles, was
+   fertig ist, kommt ins Sheet und dann entscheide ich, wenn es im Sheet ist,
+   ob ich es nehme oder nicht." Jeder Kandidat mit Urteil TESTEN oder UNKLAR
+   vom `produkt-pruefer` kommt **sofort und ohne Chat-Rueckfrage** ins Blatt
+   `Produktfunde`, Spalte A immer `offen`. Offene Fragen (Brand-Verdacht,
+   Dedupe-Zweifel, Preis) gehoeren in die Zelle PRODUKT UND NISCHE oder in
+   `Hinweise`, nicht in eine Rueckfrage im Chat. Sie entscheidet per Dropdown
+   im Sheet (JA/NEIN/offen), nicht vorher im Chat. Nur ein klares NEIN vom
+   Pruefer kommt nicht ins Sheet.
 5. **Widersprich mit Daten**, wenn ein Vorschlag von ihr den Kriterien
    widerspricht. Nicht einfach zustimmen.
 6. Keine Gedankenstriche in der Ausgabe.

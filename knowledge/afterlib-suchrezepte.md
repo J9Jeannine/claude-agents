@@ -4809,3 +4809,26 @@ aktive Ads, nur Video), castalux.com/fr-mrv (Hals FR/BE, nur Video).
 Bestaetigt Welle 49/52/55/56/58/60/61: Supplement-Funnelish ist
 EU-weit fast leer. Wiedervorlage fruehestens Januar 2027 bei einer
 Erkaeltungswelle.
+
+### Welle 63 (09.12.2026): Nische Nervensystem/Stress, letzte der 9 Subnischen aus Welle 49
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI), beide
+getrennt gestartet, beide 0 Kandidaten.
+
+Teil 1: essentialzenlife.com/myvial.de als 61-SKU-Supplement-Dachmarke
+identifiziert, Funnels ohnehin tot (keine weitere Pruefung noetig).
+maicona.com als Betreiber bestaetigt fuer ReliVia (steht schon im Sheet)
+und Kortivi (SuperCalm-Klon, bereits aus Welle 58 bekannt). hverdagskomfort.dk
+= Frimod-Dedupe (Sheet Zeile 16, JA).
+
+Teil 2: Soberra/Frimod (Sheet Zeile 16/17, JA) bleibt der einzige echte
+Stress-Nischen-Treffer EU-weit. NerveBright (IT) und TervaHermo (FI) als
+Nicht-Kandidaten vermerkt (Brands bzw. unter Reach-Schwelle).
+
+Damit sind jetzt alle 9 in Welle 49 identifizierten Supplement-Subnischen
+(Gelenke, Haar/Nagel/Haut, Augen, Schlaf, Gewicht, Verdauung, Energie,
+Immunsystem, Nervensystem/Stress) einzeln EU-weit durchsucht. Ergebnis
+durchgehend 0 bis sehr wenige Kandidaten, kein neuer TESTEN/UNKLAR-Fund in
+dieser gesamten Rotation. Naechster Schritt laut Auftrag: Suche ohne
+Nischen-Keyword-Einschraenkung (reiner Bedingung-3-Datumsfilter) oder
+Gadgets-Refresh, siehe Welle 64.

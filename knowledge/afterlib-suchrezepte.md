@@ -2721,3 +2721,34 @@ ultradries nur Video oder Brand).
 
 Norva-Netzwerk fuer alle drei Bedingungen erschoepft, Stand 09.12.2026. Der
 Grenzfall "Norva-Hausschuh" aus dem Gadgets-Lauf ist damit final NEIN.
+
+# glowyft.co/.com vollstaendig gemined, 09.12.2026: 0 Kandidaten
+
+glowyft.co leitet per 301 auf glowyft.com. 16 Shopify-SKUs, Vendor "Glowyft",
+kein Titel enthaelt den Shopnamen (PurePath, DentalPulse, ShortStyle,
+TrimBelly, GlowSmile, PawGuard, PhysioPro, VitaSkin, CuddlyKoala, Femina,
+IonDrops, LuxeLash, LumiWhyte, SleepDoc AirFlow), kein Abo. Betreibernetzwerk
+nach Abschnitt 28. Die beworbenen Funnel-Produkte (Reviora, SmokeFree,
+HearXtreme, Livion, ClearVision) stehen NICHT im Shopify-Katalog, laufen nur
+ueber Funnelish-Codes (Produktkuerzel+Laendercode+Datum, z.B. HXDE1203225 =
+HearXtreme DE 03.12.2025). Netzwerk seit 15.09.2026 komplett still
+(activeDuplicates 0 ueberall).
+
+Reviora (Anti-Aging): Erststart 16.10.2025 bei tankade.com (SE, Page
+BlommaGlow), vor dem Fenster, alle Funnel tot (glowyft .co/.com und tankade
+alle 404). Nicht wieder vorschlagen. SmokeFree (Rauchstopp-Spray) laeuft seit
+10/2024 bei goobody.com und seit 09/2025 bei vitalicht.com, Nische bei J9
+belegt (Smokola/ZeroSmoke/NicoZen). HearXtreme (Ohrspray) laeuft seit
+19.09.2025 bei beautogy.com. Beide kein Saison-Launch.
+
+Ad-Pool-Hinweis fuer ClearLenz (Produktfunde Z.3), appUrls NICHT per get_ad
+bestaetigt, vor Eintrag pruefen: ClearVision (glowyft.co) ist dasselbe
+Produkt, FI-Funnel lebt (www.glowyft.co/CVF11118225/adv2, 200), 5 FI-Ads
+(60.774/52.255/50.345/30.454/29.386) und 2 DE-Ads (49.988/29.728), alle
+inaktiv.
+
+Suchtipp: glowyft-Produkte ueber das Code-Token im Pfad finden (z.B.
+/RVF1113225), "anywhere contains Reviora" mischt die echte Marke reviora.nl
+dazu (Rugbrace).
+
+glowyft.co/.com fuer alle drei Bedingungen erschoepft.

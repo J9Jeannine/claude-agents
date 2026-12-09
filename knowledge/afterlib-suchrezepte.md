@@ -2351,3 +2351,37 @@ weiterlaufen, muessen per activeDuplicates 0 von echt ausgelaufenen Ads
 getrennt werden, sonst taeuscht die reine lastSeen-Filterung.
 
 Candidate Silkara geht an den produkt-pruefer, siehe Pruefer-Lauf.
+
+# DE/AT/CH Bedingung-3-Saison, 09.12.2026: 0 Kandidaten, zwei tote Grenzfaelle
+
+DE country exact: 28 Websites, hasMore false. AT: 9 Websites, hasMore false,
+alle Brand/Dachmarke/Dedupe/zu wenig Ads. CH ohne Reach-Grenze: 30 Websites,
+hasMore true, hoechster euReach im Fenster nur 9.397, viele euReach null,
+damit 0 CH-exklusive Bild-Ads ueber 10k im Fenster, CH ist mit der 10k-Regel
+im Saisonfenster strukturell leer.
+
+Zwei Grenzfaelle mit Fenster+Reach bestanden, aber totem Funnel:
+- NovaSpine Pro (Lendenkissen, gesundheit-ratgeber.info, aelteste Ad
+  08.11.2025, Ads bis 373.691): gesundheit-ratgeber.info 404 (96.749 Byte),
+  Wurzel 404 (180.262 Byte Parkseite). Ersatzbetreiber nova-spine.com (CH) hat
+  nur 1 Ad mit 121 euReach und leitet per JS auf eine Parkseite um, auch tot.
+- lumidam/b085hrtcpsls (Blutdruck, Page EvaCare, aelteste Ad 19.12.2025,
+  64.486 euReach): Funnel 404, kein Ersatzbetreiber gesucht (kein
+  Produktname bekannt).
+
+Neues Netzwerk: azeluna.com ist ein Multi-SKU-Betreiber (dermaunder,
+respiclear, movivra, easybreath), alle DE-Produkte sind Dubletten zu
+bekannten J9-Nischen (DermaUnder=Silvaya-Nische/EELHOE, RespiClear=InhaleMax/
+PureBreathe, Movivra=SciaRelief-Muster). Fuer Modus neu in DE als abgegrast
+markieren. Wichtig: azeluna.com OHNE www liefert 404 (106.666 Byte), MIT www
+200, vor einem Tot-Urteil immer beide Varianten pruefen.
+
+Neue Dauerlaeufer-Liste DE (aelteste Ad vor dem Fenster): bewegungsmeister
+VitalRing (06.06.2025), GumEase (07.02.2025), GrinEase (13.08.2025), izumax
+HertzHeal (20.08.2025), gleane bodylift (01.08.2025), haarausfallhilfe
+(30.04.2024).
+
+Technischer Hinweis: link contains matcht ganze Pfad-Tokens, "vitalring"
+trifft "vitalring12" nicht, Domain-Filter und Token-Varianten getrennt setzen.
+
+DE/AT/CH ist damit fuer alle drei Bedingungen erschoepft (Stand 09.12.2026).

@@ -5935,3 +5935,38 @@ OrmoSana™, earsy.co Earsy™ Lift.
 Neustart mit 3+ Bild-Ads Kandidat, Nische heikel wegen Kinder,
 Nachmessen 16./30.12.2026), earsy.co (nur falls Abschnitt-13-Lesart
 sich aendert), erneuter Sweep nur DE/NL/BE/SE/DK/FR am 30.12.2026.
+
+### Welle 96 (09.12.2026): Beauty-Subnische Akne/Pickel EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln.
+Akne/Pickel ist EU-weit zum Stand 09.12.2026 ohne einen einzigen
+aktiven Funnelish-Funnel. Vollerhebung per `link contains` (acne, akne,
+pimple, blemish, clearskin etc.) ergab EU-weit nur rund 10-30 Websites,
+alle inaktiv.
+
+**Ausgeschlossen:** Acne-Scar-Repair-Stick-Familie (lumidam-beauty.com/
+dermatoliskavalet.com/ohanabloom, AT/SE, max. 64.432 euReach, alle
+inaktiv seit Sommer 2026), alexeve.de "Testosteron-Akne" (Brand, schon
+bekannt), morgeskin (Brand, schon NEIN), ClearSkin-Netzwerk (thedutchglow.com
+u.a., tatsaechlich Nagelpilz-Copy unter Akne-Pfadnamen getarnt, gesperrte
+Nische).
+
+**Nebenfund ClearSkin-Netzwerk `/clearskin/adv`** (NL/SE/DK, Pages Mona
+Arvidsson, Puur Welzijn, Dr. Lars Andersson u.a.): staerkste Ad
+255.662 euReach, alle Start Okt. 2025, alle inaktiv seit 09/2026,
+moeglicher Season-Launch-Kandidat falls Relaunch, aber ausserhalb des
+Nov/Dez-Fensters.
+
+**Methodenbefund:** "spots" (UK/IE) und breite Oberbegriffe sind
+unbrauchbar als alleiniges Keyword (trifft "dark spots" etc.), gleicher
+Fall wie "uñas" (Welle 91) und "gene" (Welle 93). Die Link-Suche
+`link contains clearskin` findet ein ganzes Netzwerk in einem Aufruf.
+
+**Watchlist:** Akne-Nische IT/ES/NO und ClearSkin-Netzwerk, Nachmessen
+16./30.12.2026 (Funnelish-Tag-Verzoegerung). Acne-Scar-Repair-Stick,
+Saison-Nachmessen 16.01.2027.
+
+Fazit: Akne/Pickel ist EU-weit aktuell eine reine Brand-Nische ohne
+laufenden Funnelish-Bestand. Damit sind jetzt alle 9 Beauty-Subnischen
+durchsucht.

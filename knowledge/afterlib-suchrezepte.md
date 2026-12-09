@@ -5184,3 +5184,37 @@ Treffsicher sind zusammengesetzte Begriffe wie "Aknenarben",
 Damit sind jetzt drei Beauty-Subnischen (Pigmentflecken, Cellulite,
 Dehnungsstreifen/Narben) dediziert durchsucht, alle erschoepft fuer die
 aktuellen Fenster, aber alle mit nuetzlicher Netzwerk-Aufklaerung.
+
+### Welle 74 (09.12.2026): Page-Gegenprobe v2, neu angelegte Pages mit aktiven Ads
+
+Andere Methode als Welle 59 (die nach 7-Tage-Reach-Zuwachs sortierte).
+Diesmal: Pages gesucht, die seit dem 25.09.2026 angelegt wurden und schon
+mindestens 1 aktive Ad haben, EU-weit. **0 neue Kandidaten.** Der komplette
+Bestand an Bild-Ads ueber 10.000 von solchen jungen Pages sind nur 6
+Domains, alle schon bekannt, gesperrt oder Dachmarke (Rotafix, Maxorien,
+EcoHeat/curalishealth, Psorelle/Gluena, Norveda, levenoras).
+
+**Methodik-Fund, wichtig fuer kuenftige Wellen:** Das Ad-Feld `pageCreated`
+in `search_ads` funktioniert deutlich besser als `search_pages` mit
+Anlagedatum-Filter. Die Page-Suche findet nur Pages, deren Technik schon
+auf Page-Ebene als Funnelish markiert ist, bei jungen Pages fehlt das oft
+(z.B. 0 Treffer fuer SE). Die Ad-Suche prueft Funnelish auf der Ziel-
+Website der Ad und bringt den kompletten Bestand in einem Aufruf. Festes
+Rezept fuer einen "Jungpage-Sweep": `pageCreated after <Datum>` +
+`technology funnelish` + Bildformat + `reach >= 10000`.
+
+**Neuer Betreiber in erlaubter Nische, aber kein Markt fuer uns:** Ayazure
+Vital (Page 1401558906382331, ayazure-vital.ch) faehrt Flussklar
+(Wassereinlagerungen, bereits auf der Watchlist) und Erecano (Potenz,
+gesperrt), aber nur in CH mit euReach null. Watchlist-Update: am 15.12.2026
+pruefen, ob Flussklar auch in DE/AT mit EU-Reach startet.
+
+**Norveda-Page-Fabrik:** am 08.10.2026 um 22:11 Uhr wurden 4 Pages (Mann
+Gesundheit, Bernd Kuehn, Gesund ab 40, Ralf Behrens) innerhalb von 23
+Sekunden angelegt, alle fuer norveda.shop (Potenz, gesperrt). Weitere
+Fabrik-Signatur fuer kuenftiges Wiedererkennen.
+
+**Fazit der Hypothese:** neue Funnelish-Pages aus Okt./Nov. 2026 sind EU-
+weit fast nur Ableger bekannter Netze, Dachmarken oder gesperrte Nischen.
+Kein unbekannter neuer Betreiber in erlaubter Nische und EU-Markt
+gefunden.

@@ -3860,3 +3860,16 @@ Empfehlung bestaetigt: EL/RO/CZ/HU und PT/PL nicht mehr als eigene volle
 Wellen einplanen, nur noch monatlicher Wachposten-Check ueber `country
 exact`. RO erst wieder vollstaendig pruefen, wenn `country exact RO`
 Starts nach dem 29.08.2026 zeigt.
+
+**Welle 40 Teil 1, zweite Rotation NL/BE (09.12.2026): 0 neue
+Kandidaten.** Frischer nld-Bestand (created 21 Tage, Bildformate, Reach
+ab 10k) jetzt nur noch 10 Websites, hasMore false, davon 9 schon aus
+Welle 29 bekannt, einzige neue Domain zachtethee.nl (Lebensmittel, keine
+Nische). Bedingung 2 (lastSeen 5 Tage) 15 Websites, alle bekannt.
+nld-Sprach-Tag bestaetigt aktuell (neueste Starts 04./05.12.2026).
+
+Fuer die Ad-Nachsuche vorgemerkt: ClearLenz (Zeile 3) hat eine weitere
+Ad bei 37.210 Reach (noch nicht per get_ad bestaetigt). Watchlist-Zusatz:
+careteq.co/velluna (NL/BE, 3.771 Reach, waechst, Nische ungeklaert),
+wohlseinmarkt.de/otv414 (Tinnitus, 2.198, inaktiv). Naechster Refresh
+fruehestens 15.12.2026, zusammen mit den bestehenden Watchlist-Terminen.

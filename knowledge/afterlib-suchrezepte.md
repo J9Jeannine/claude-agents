@@ -4982,3 +4982,18 @@ Vier offene Leads einzeln nachgeprueft, alle vier ohne neuen Kandidaten:
 
 Fazit: alle vier Wiedervorlage-Leads aus Welle 64/65 sind jetzt abschliessend
 geklaert. Einziger neuer offener Faden ist die Page "Gut Wellness Report".
+
+### Welle 67 (09.12.2026): Page "Gut Wellness Report" (836688216196176)
+
+0 Kandidaten. Die Page gehoert zur US-Dachmarke Everly(R) (try.shopeverly.shop/
+shopeverly.shop, 77 SKUs, u.a. Darm/Abnehm/Parasitenkur-Angle mit Hook "What
+if your body's biggest weight loss blocker... is living inside you?") mit
+Ableger Cavora(R) (cavorashop.com, 10 SKUs, Berberine-A1C-Tropfen, gesperrte
+Nische Blutzucker). Alle aktiven Ads laufen nur in US/CA, euReach durchgehend
+null. Einzige Bild-Ad ueber 10.000 ist seit 10.09.2026 inaktiv. Anlagetag
+24.10.2025 01:29 UTC ist Zufall, kein Teil des orviene-Netzes aus Welle 66
+(dort ~10:34 UTC). Everly und Cavora auf die Dachmarken-Nein-Liste, siehe
+gezeigt.md.
+
+Damit ist die Page-Fabrik-Spur vom 24.10.2025 vollstaendig abgearbeitet,
+kein offener Faden mehr aus Welle 64 bis 67.

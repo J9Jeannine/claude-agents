@@ -2503,3 +2503,25 @@ Bild-Ads. Details siehe Sheet-Eintrag.
   019bbd77-fc05 (33.728), 019bbd77-9242 (23.967, nur AT), 019bbce7-c64c-7560
   (22.239), 019bbd77-fb34 (15.935), 019bbd77-9240 (15.294), 019bbce7-5e16
   (12.435), 019bbce7-c64c-75ee (12.278)
+
+# UK/GB Bedingung-3-Saison, 09.12.2026: 0 Kandidaten, UK fuer alle drei Bedingungen erschoepft
+
+GB exact, nur Bildformate, created 01.11. bis 31.12.2025: 112 Websites,
+hasMore false, vollstaendig, fast alle euReach null, activeDuplicates 0. GB
+mit Reach ab 10k: 20 Websites, hasMore false. IE ohne GB mit Reach ab 10k (der
+einzige Weg zu einer EU-Reach-Zahl fuer GB-Saisonlaeufe): 17 Websites, hasMore
+false. Kein Produkt erfuellt gleichzeitig Fenster, Nische, lebenden Funnel,
+Dedupe-Freiheit und EU-Parallel-Beleg nach Abschnitt 24.
+
+Tote Domains neu: dublicare.com und kamillu.com (NXDOMAIN). dublin-vitals/
+allyourvitals-Netzwerk (Dr. Fiona McAllister, siehe UK-Bedingung-2-Fund) auch
+hier tot.
+
+Neue Dauerlaeufer: Trimora (seit Oktober 2025), LidLift (seit Oktober 2024),
+PelviTone (seit Maerz 2025), SciatiCalm (Brand seit 2022), ClearBreath (seit
+September 2025).
+
+AlkoStop Dedupe bestaetigt: Funnel Sheet NLBE Z.120.
+
+UK/GB ist damit fuer alle drei Bedingungen des kombinierten Fensters
+erschoepft, Stand 09.12.2026.

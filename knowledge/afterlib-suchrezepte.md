@@ -7064,3 +7064,31 @@ unbrauchbar; "elbow" (englisch) zieht Nagelknipser-Produkte. Muster
 passt zu Welle 113 (Karpaltunnel). Watchlist: Padel-Ellenbogenbandage,
 falls ein Funnelish-Betreiber den Angle mit Bild-Ads nachbaut. Naechste
 Welle dieser Nische nicht vor Januar 2027.
+
+**Welle 128 (09.12.2026): Netzwerk-Mining castalux.com komplett, 0
+Kandidaten.** castalux.com faehrt nur FR/BE, in keinem anderen EU-Markt
+eigener Bestand. 31 Produktpfade/Produkte vollstaendig durchsucht, keine
+Dachmarke sondern ein Betreibernetzwerk (eigene ™-Namen pro Produkt,
+Domainwurzel 404 "Parked Domain", fuenf Fake-Persona-Pages: "Prévention
+avec Carole", "Lugn & Livskraft", "Thérapies de Mamie", "Det Naturliga
+Steget", "Naturlig Vagledning", Schwesterdomain luvaluxe.com). Seit
+08.-10.09.2026 fast komplett still, Traffic fiel August 53.252 auf
+Oktober 9.017, davon 43% Brasilien (Hypothese: Umzug Richtung BR). Nur
+noch 2 aktive Pfade: Microvia (fr-mic, schon JA Produktfunde Z.18) und
+Marivo (fr-mrv, schon NEIN gezeigt.md). Alle anderen Produkte ausge-
+schlossen: Dedupe (Nexiva/Nexora = ReliVia/CerviPulse-Familie, Arterion,
+Tinnix, Ozempil, Alko Stop schon bei J9), gesperrte Nische (Diabecheck,
+Ceylan, DermaFlow = Blutzucker/Diabetes), Haushalt/Elektronik/Garten
+(ClimaFrais, EcoHeat, VoltSaver, FreeCast/SmartHome, FreshZone/Clareo,
+BurnRoot), oder unter 10k/nur Video/ausserhalb aller Fenster (TheraPulse,
+Pluune, Fluvélia, Revair, SinusGuard, Velmira, OrthoFlow, VeinCalm,
+ÉquiLibre, VesiCalm, NerveMag, ThermoSoulage). Hinweis: skandinavische
+Ableger derselben Produkte laufen unter anderen Domains (hombela.com,
+luscira.com, tauriya.com, luchique.nl). FreshZone/Clareo hatte echten
+Saisonstart (azeluna.com DE/AT, 232.998, Dezember 2025), faellt aber
+unter Haushalt/Abschnitt 27 raus, Watchlist falls Jeannine das aendern
+will. VesiCalm (Blase, 5 Bild-Ads bis 56.213, Juli 2026, Funnel lebt)
+koennte als Ad-Pool zu Elurica/FloSecure (Zeile 6) passen, noch nicht
+per Produktabgleich geprueft. castalux.com ist damit als Modus-neu-Quelle
+vollstaendig abgegrast, Suchrezepte Z.1721 bestaetigt. Naechste Pruefung
+erst bei neuen Ad-Starts auf der Carole-Page.

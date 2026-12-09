@@ -5392,3 +5392,33 @@ Funnel Sheet NLBE Z.143), aber der verlinkte Funnel zeigt weiterhin das
 alte Nagelpilz-Advertorial (gesperrte Nische). Ad und Funnel passen
 nicht zusammen, nur 1 Bild-Ad ueber 10k (25.683). Nur als moeglicher
 Ad-Pool fuer FrizzVrij interessant, kein neues Produkt.
+
+### Welle 79 (09.12.2026): Nischen-Sweep Augenringe/dunkle Schatten EU-weit
+
+Siebte Beauty-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und
+Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**,
+je Land einzeln, vollstaendiger Bestand (hasMore false bzw. Rest ohne
+Nischenbezug). Die Nische ist wie Wimpern/Brauen seit dem 10.09.2026
+praktisch tot, was noch laeuft ist Brand (Morge, DefyAge, Nordic Tallow,
+hellointima/Nuvaskin).
+
+**FreshGaze-Netzwerk bestaetigt und erweitert** (Traenensaecke/Augenringe,
+bereits dokumentiert): gleicher Pfad /freshgaze/adv-34 und gleiche Copy
+auf linda-leben.com, larana-life.com, elanora-trends.com,
+hildas-waren.de und vitalicht.com. Im B3-Fenster 3 dco-Ads ueber 10k auf
+hildas-waren.de (108.208 am 27.11., 57.501 am 08.11., 18.065 am
+12.12.2025), aber aelteste Ad des Produkts bereits 07.10.2025 (54.311,
+linda-leben.de), also vor dem Fenster. Nach strenger Lesart Dauerlaeufer,
+nach pro-Ad-Lesart waere B3 erfuellt. Alles seit 10.09.2026 inaktiv.
+Diese Zuordnung steht ueber gleichen Pfad und gleiche Copy, nicht ueber
+die inzwischen widerlegte 404-Byte-Signatur (siehe Welle 78).
+
+**Weitere Grenzfaelle, alle Dauerlaeufer vor dem Fenster oder unter 10k,
+alle inaktiv seit 10.09.2026:** clevyva.com/puff (FR, aelteste Ad
+21.10.2025), GlödBlick (halsiva.com, SE, 22.10.2025), eudala.com/Veloura
+(FI, Sommer 2026, Mehrprodukt-Betreiber neben Dentivra),
+hemlyx.com/Celyn (FI, seit 2024).
+
+Sieben Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
+Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss, Wimpern/Brauen,
+Augenringe), alle erschoepft fuer die aktuellen Fenster.

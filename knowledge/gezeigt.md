@@ -148,3 +148,5 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | DentuLock Prothesenhaftstreifen thermoplastisch | xn--glna-1ra.com/Glüna, norgeroots.com, zenicx.com | DE, AT, NL/BE, ES | NEIN, Dedupe = Microvia/Oralhoe/Protara (Produktfunde Z.18), Bestell-Links alle 404 |
 | ZehenFit (hebratis.com, Hallux-Korrektor) | hebratis.com | DE/AT | NEIN, toter Funnel (404), 4 andere Betreiber ohne Ersatz geprueft |
 | KurvenLift (hebratis.com, Anti-Cellulite-Leggings) | hebratis.com | DE/AT | NEIN, toter Funnel (404), kein Ersatz, offene Frage Mode-ohne-Painpoint |
+| Soleva (trysoleva.co, Fusschmerz-Geraet) | trysoleva.co | EU-weit EN | NEIN, toter Funnel (402), kein Ersatz-Betreiber |
+| Wellness Nest/ShilaSource (wellnessnest.co, Shilajit) | wellnessnest.co | EU-weit EN | NEIN, Marke (18 SKUs, Abo-Reserve), Potenz-Angle |

@@ -2133,10 +2133,15 @@ fuehren. Diese vier Maerkte haben zum 09.12.2026 keinen eigenen aktiven
 landessprachigen Funnelish-Bestand, lohnen also keinen eigenen Suchlauf, bis
 Messung D wieder aktive Ads zeigt.
 
-Zwei englische Bild-Ads mit Saisonstart ohne lokalen Funnel fuer diese vier
-Maerkte, als Hinweis fuer einen EN/EU-Lauf: trysoleva.co (Fusschmerz, 17.752,
-Start 13.11.2025) und wellnessnest.co (Energie Ü40, 34.319, Start 27.12.2025).
-Nicht per get_ad nachgeprueft, nicht deduplizert.
+**09.12.2026 nachgeprueft, beide NEIN:** trysoleva.co ist tot (HTTP 402 "Store
+unavailable" auf allen Pfaden inkl. Domainwurzel, alle Ads aus seit
+10.09.2026, keine aktive Page-Ad, kein Ersatz-Betreiber mit lebendem Funnel
+gefunden trotz Suche). wellnessnest.co ist eine Marke (18 SKUs unter "Wellness
+Nest"/"AgeAura", Abo-Reserve-Staffeln 3/6/12 Monate, 12+ Pages, Trustpilot/
+Social-Proof-Ads, Shilajit-Nische seit 2023, mehrere Ads mit Potenz/
+Testosteron-Angle), die Lead-Ad ist zudem seit 03.09.2026 aus. Fenster aus
+29.1 ist bei beiden nach der strengen Lesart nicht erfuellt (Dauerlaeufer).
+Beide nicht erneut vorschlagen.
 
 # hebratis.com/norgeroots.com/lismontano.com-Netzwerk-Mining, 09.12.2026: 0 Kandidaten fuer die Tabelle
 

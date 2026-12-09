@@ -4010,3 +4010,46 @@ erst wieder mit einer neuen EU-weiten englischen Welle, fruehestens
 0 Kandidaten. Damit ist die gesamte zweite Rotation des
 Bedingung-1-Refresh (DE/AT/CH, NL/BE, SE/FI, FR/IT, UK/IE, DK, ES)
 durch, ueberall 0 neue Kandidaten.**
+
+**Welle 43, Netzwerk-Mining Zahnblende-Verbund + tjdeals.co
+(09.12.2026): 0 neue Kandidaten.**
+
+Page "Active Wellness" bespielt **9 Domains, nicht 3**:
+sernalique.com (AfterLib-Hauptdomain, 113 SKUs), eternicals.com
+(250+ SKUs), plutovisa.com, eldito.com, hebratis.com (bekannt),
+frazeks.com, teverib.com, stanlime.com, nazarive.com. Die
+Zahnblende laeuft dort unter fuenf Namen (Velodent, Veloren, Elvori,
+Orelisse, **neu: Valmora SE**), wortgleiche Copy, also ein Produkt.
+Ueber alle 9 Domains (link-Filter, hasMore false) nur Video im
+28-Tage-Fenster, 0 Bild-Ads ueber 1.000 Reach. Die zwei Bild-Ads mit
+Reach ueber 10k (Velodent, 15.914/11.753) laufen seit Oktober als
+Dauerlaeufer und fallen in kein Fenster. Methodik-Hinweis: diese
+Domains sind nur ueber den link-Filter zusammen pruefbar, nicht ueber
+die Kataloge, Katalogbreite sagt nichts ueber laufende Werbung.
+
+tjdeals.co/Pages "Fans Club", "Beauty Tips", **neu: "The Glow Club"**:
+volles Sortiment (137 Ads, lastSeen 30 Tage, hasMore false) umfasst
+Microvia-IT (Zeile 18, Ad-Pool), Dentelux (Video), QuickSeal
+(Haushalt), QuietMind (Pflaster, Alkohol-Angle, unter 10k), GlucoGrip
+(Blutzucker, gesperrt), ColonEase-IT (Verstopfung, unter 10k,
+wachsend), SinusClear-IT (unter 10k), FlashKey, PureBreathe (404),
+IceFreeX (Auto), WrinkleFix. Keine Bild-Ads ueber 10k im
+Saisonfenster. Alte Bild-Ads ueber 10k (ZwellingAway, SciatiCare,
+AlphaPatch gesperrt, u.a.) liefen alle vor dem Fenster aus. Methodik:
+www.tjdeals.co hat keinen DNS-Eintrag, Funnel immer ohne www pruefen
+(umgekehrt zu castalux.com, dort nur mit www). "The Glow Club" zeigt
+eine grosse Luecke zwischen Page-Ad-Zaehler (93 aktiv) und
+AfterLib-Suchindex (0 bis 4 erfasst), vermutlich laedt die
+Meta-Werbebibliothek hier nicht vollstaendig, aus dieser Umgebung
+nicht aufloesbar.
+
+Ad-Pool-Bestaetigung (kein neuer Kandidat): Microvia IT (Zeile 18) hat
+vier per get_ad bestaetigte Bild-Ads ueber 10k auf Page "Beauty Tips"
+(19.970/13.825/13.659/13.246, activeDuplicates 0), IT-Funnel selbst
+tot (404), FR-Funnel lebt nur mit www (castalux.com/fr-mic/adv).
+
+Watchlist, Nachmessen 15.12.2026: ColonEase IT (4.113, wachsend),
+SinusClear IT (3.670), Valmora SE (Video 44.948, Bild max 4.130).
+
+Kein Kandidat erfuellt gleichzeitig Fenster, 3 Bild-Ads ueber 10k,
+lebenden Funnel und Dedupe-Freiheit.

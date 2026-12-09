@@ -5017,3 +5017,31 @@ strukturell nicht messbar, seit Welle 25 unveraendert.
 Neue Brands fuer die Nein-Liste: Zephta (Haarausfall-Quiz, seit 2020) und
 Cupids (Deo-Marke). Naechster Wachposten fuer diese 6 Maerkte fruehestens
 09.01.2027.
+
+### Welle 69 (09.12.2026): vierte Rotation Bedingung-1-Refresh grosse EU-Maerkte
+
+Dritte Rotation war Welle 53 (ebenfalls 09.12.2026, derselbe Tag). **Ergebnis:
+0 neue Kandidaten in allen 8 Maerkten** (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE,
+IT, ES). Jeder Lauf kam mit `hasMore: false` zurueck, also kompletter
+frischer Bildbestand ueber 10k gesichtet.
+
+**Methodik-Lehre:** Die Zahlen fuer careteq.co/Tryggid-SE (20.068 Reach,
++16.101 in 7 Tagen) stimmen exakt mit Welle 53 ueberein, weil beide Wellen
+am selben Tag liefen. Eine B1-Rotation sollte nicht am selben Tag wie die
+vorherige laufen, sonst misst sie keine Veraenderung. Der naechste Refresh
+dieser 8 Maerkte ist erst ab 15.12.2026 sinnvoll (Watchlist-Termin aus
+Welle 53).
+
+**Tryggid-Update:** hat am 09.12.2026 genau 1 Bild-Ad ueber 10.000, scheitert
+damit weiterhin an der 3-Bild-Ads-Regel. Am 15.12. pruefen, ob weitere
+Bild-Ads dazugekommen sind.
+
+**Neue Brands fuer die Nein-Liste (IT):** Velociety (Mode/Spielzeug,
+velocietyofficial.com/spiderheroes.com) und Organic Ceutical (Haarpflege,
+organic-ceutical.it), siehe gezeigt.md.
+
+Fazit: nach jetzt 4 Geo-Rotationen der grossen Maerkte, 4 Rotationen der
+kleinen Maerkte, 9 Supplement-Nischen-Sweeps, einem nischenfreien B3-Sweep
+und einem Gadgets-Refresh ist das Funnelish-Inventar EU-weit durchgehend
+erschoepft. Weitere B1-Rotationen lohnen erst mit zeitlichem Abstand
+(fruehestens 15.12. bzw. 09.01.2027 je Marktgruppe).

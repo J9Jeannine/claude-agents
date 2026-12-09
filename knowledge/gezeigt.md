@@ -174,3 +174,5 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Everly(R) Darm/Abnehm/Parasitenkur, Cavora(R) Blutzucker-Tropfen (Page "Gut Wellness Report") | try.shopeverly.shop, shopeverly.shop, cavorashop.com | US-Markt, kein EU-Reach | NEIN, Dachmarke Everly(R) (77 SKUs) mit Ableger Cavora(R) (10 SKUs, gesperrte Nische Blutzucker). Nur US/CA-Ads, euReach null, einzige Bild-Ad ueber 10k inaktiv seit 10.09.2026. Anlagetag 24.10.2025 ist Zufall, kein Teil des orviene-Netzes. Endgueltig, nicht mehr als Lead fuehren |
 | Zephta Haarausfall-Quiz | secure.zephta.com | EL (EU-weit englisch) | NEIN, Brand (Page seit 21.04.2020, 30.014 Likes) |
 | Cupids Deodorant | cupids.com | EL (EU-weit englisch) | NEIN, Brand (100 aktive Unique Ads, Deo ohne Painpoint) |
+| Velociety Racing-Jacken/Spiderheroes-Helme | velocietyofficial.com, spiderheroes.com | IT | NEIN, Mode/Spielzeug ohne Painpoint (Page 1194672480388054, +552.983 Reach in 7 Tagen) |
+| Organic Ceutical Haarpflege | organic-ceutical.it | IT | NEIN, Brand (Page 142252155627909, 7.016 Likes, 28.413 IG-Follower, seit 2023, Shopify-Produktseiten) |

@@ -5422,3 +5422,30 @@ hemlyx.com/Celyn (FI, seit 2024).
 Sieben Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
 Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss, Wimpern/Brauen,
 Augenringe), alle erschoepft fuer die aktuellen Fenster.
+
+### Welle 80 (09.12.2026): Gadgets-Subnische Rotlicht/Infrarot-Therapiegeraete EU-weit
+
+Erste dedizierte Gadgets-Subnische (parallel zur Beauty-Aufteilung).
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln,
+vollstaendiger Bestand. Die Nische ist in allen 20 Maerkten leer: 0
+frische Bild-Ads ueber 10k, der gesamte frische Funnelish-Bestand zu
+Rotlicht/Infrarot-Keywords (Rezept "created within 28 Tage") sind nur
+19 Websites, keine davon mit einer Bild-Ad ueber 10k.
+
+**Dedupe-Hinweis statt Kandidat:** Cervaris/NiskaVire (unser eigenes
+Produkt, Produktfunde Z.4) hat in DK eine frische Konkurrenz-Ad
+gefunden (orviene.com/cervaris-dk, Start 28.11.2026, 13.191 euReach).
+Kein neuer Kandidat, aber Material fuer einen `/ads-suchen`-Lauf.
+
+**Tote Betreiber bestaetigt:** medinityrelief.com und acoryn.com
+antworten nicht mehr (curl 000), salter-store.com gibt HTTP 402
+(geschlossener Shop). zenicx.com/NL-infrabeam/artikel gibt jetzt 404.
+InfraBeam™ bleibt Dauerlaeufer seit 24.06.2025, also vor dem B3-Fenster.
+HealRay (try-healray.com/healray.de, 331 aktive Ads, eigene Domain nach
+Produktnamen) als Brand-Verdacht notiert, noch nicht abschliessend
+geprueft.
+
+Fazit: Rotlicht/Infrarot ist aktuell keine ergiebige Gadgets-Subnische.
+Eine Wiederholung lohnt erst nach einigen Wochen neuer Inventar-
+Akkumulation, nicht als naechster Schritt.

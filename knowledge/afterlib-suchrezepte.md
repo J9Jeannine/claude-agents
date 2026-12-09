@@ -6303,3 +6303,44 @@ Fazit: Zahnfleischpflege/Parodontose ist EU-weit aktuell eine reine
 Brand-Nische mit stillgelegtem Dropshipping-Bestand, kein Kandidat
 erfuellt die Mindestzahl Bild-Ads ueber 10.000 euReach in einem der
 drei Fenster.
+
+### Welle 105 (09.12.2026): Schnarchen/Snoring-Nische EU-weit
+
+Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und Teil 2 (IT, ES, FI, NO,
+PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**, je Land einzeln. Als
+Lead aus den Wellen 103/104 direkt geprueft: das SnoreFree-Netz
+(prodigyberlin.de, allyourvitals.com, mira-andersson.com, prodigy-
+stockholm, dublin-vitals, vita-heritage, vitalnord) testet seit Ende
+November 2026 neu (26.11.-07.12.2026), skaliert aber nicht: aktuell 0
+aktive Ads, Reach unter 300. Die aelteste Ad des Netzes stammt vom
+07.09.2025, keine Ad erreichte je 30.000 bis 50.000 euReach im
+relevanten Zeitfenster, B1/B2/B3 alle verfehlt.
+
+**SnoreGone** (favelins.com/sng, NL): waere stark gewesen (B3-Launch
+24.11.2025, Bild-Ads 328.403/148.572/58.384, Funnel lebt), ist aber
+**bereits im Funnel Sheet** (Tab NLBE, Zeile 118, woertlicher
+URL-Treffer), also Dedupe, kein neuer Kandidat.
+
+Weitere tote Funnels: halsiva SnarkStopp/newsnarkstopp (SE, 404),
+luvra.it.com snoreease (FR, 404), lunavasa.com/IT (404, generische
+Funnelish-Standardseite nach Welle-78-Regel). Dauerlaeufer seit 2025
+ausserhalb des Fensters: hildas-waren SnoreZero (DE), pharmaxtra.com
+SnoreZero (ES), din.healio.se Airflow (FI, 1,3 Mio. euReach, aber seit
+2024).
+
+**Nebenfund mit Skalierungs-Dynamik:** ein Schnarchkissen-Netz mit
+identischem Hook laeuft frisch in SE/DK/IE/EN (drompod.de/eu,
+renform.store, nordsomn.se/danmark, nordicstretch.com), staerkste Ad
+nordicstretch 1.071.037 euReach. Komplett Shopify (/pages/, kein
+Funnelish) und bisher ausschliesslich Video, daher kein Kandidat,
+aber beobachtenswert, da der Angle "trotz Nasenpflaster und Sprays
+getestet" gerade in Skandinavien skaliert.
+
+**Watchlist:** SnoreFree-Netz, Schnarchkissen-Netz (drompod/renform/
+nordsomn), schnarchspezialisten.de (DE), snoozeless.nl (NL, Video
+261.029): Nachmessen 16./23.12.2026 wegen Funnelish-Tag-Verzoegerung.
+Revuxa.com-NO-Snore-Artikel: Nachmessen 16.12.2026.
+
+Fazit: Schnarchen ist EU-weit aktuell eine Brand-/Shopify-dominierte
+Nische; der einzige qualifizierte Funnelish-Kandidat (SnoreGone) ist
+bereits ein bekannter Dupe.

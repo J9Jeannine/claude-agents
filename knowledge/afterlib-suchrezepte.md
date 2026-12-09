@@ -5534,3 +5534,33 @@ bekannt.
 Gadgets-Subnischen jetzt dediziert durchsucht: Rotlicht/Infrarot (Welle
 80), EMS (Welle 81), Fusspflege-Geraete (Welle 83), alle erschoepft fuer
 die aktuellen Fenster.
+
+### Welle 84 (09.12.2026): Beauty-Subnische Lippenvolumen/Lip-Plumper EU-weit
+
+Achte Beauty-Subnische. Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE) und
+Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide **0 Kandidaten**,
+je Land einzeln. Die Nische ist wie die vorigen seit etwa 10.09.2026
+praktisch still, aktiv laeuft nur Brand-Material (mellow NOIR, reveline,
+try-glamory, fenvio, DefyAge).
+
+**Plumpify™-Familie vollstaendig kartiert** (mindestens 5 Betreiber):
+kylariblog.com/lip-de, nourifine.com/Plumpify, sunvanna.nl, murato.store/
+LipLift, fleuvia.com/lip_aura, fioreluxe.com, astridpedersen.com/
+plumpify-ww, aromaevasion.com (als Elycura™). Gemeinsame Copy ("7 von
+100 ... Botox-Effekt") und teils gemeinsamer Pfad /product/1qyP4x/.
+Aelteste Ad 05.03.2025, also Dauerlaeufer vor dem B3-Fenster, alle
+inaktiv. Beleg ist die Copy, nicht die (laut Welle 78 widerlegte)
+404-Byte-Signatur: nourifine.com/Plumpify/Adv gab 404 mit genau den
+96.749 Byte, wurde aber korrekt NICHT als Netzwerk-Beleg verwendet.
+
+**Grenzfall:** bewegungsmeister.de/GumEase13 (Lip-Gloss im GumEase-Netz),
+formal im B3-Fenster (Start 03.11.2025), aber nur 1 Bild-Ad ueber 10k
+statt 3.
+
+**Watchlist:** Norelle™ (nativa-glow.com, NL/BE), Start 04.12.2026, noch
+nur Video/41 Reach, Shark-Tank-Angle (Abmahnrisiko beachten). Nachmessen
+um den 16.12.2026.
+
+Acht Beauty-Subnischen jetzt dediziert durchsucht (Pigmentflecken,
+Cellulite, Dehnungsstreifen, Haarausfall, Zahnweiss, Wimpern/Brauen,
+Augenringe, Lippenvolumen), alle erschoepft fuer die aktuellen Fenster.

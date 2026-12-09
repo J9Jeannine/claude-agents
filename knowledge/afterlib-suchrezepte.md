@@ -2102,3 +2102,23 @@ Die grossen NL-Dauerlaeufer endeten fast alle 28.08. bis 11.09.2026 in einer
 gemeinsamen Abschaltwelle (metavolex NovaHair, soravie NeckFlow, orthotal,
 meetnutura SnurkStopper, zovihome, suprey, healo-us AirPhysio, revuna) -
 fuer Bedingung 2 zu alt, als Saisonmaterial nur Hypothese.
+
+# DE/AT/CH Bedingung-2-Durchgang, 09.12.2026: 0 Kandidaten, DE-Bild-Bestand komplett erschoepft
+
+Kompletter DE-Bedingung-2-Bild-Bestand (49 Websites, hasMore false): 0
+Kandidaten, Rest Marken/Dachmarken/gesperrte Nischen/Dedupe. AT liefert keine
+neuen Domains gegenueber DE. CH hat nur euReach-null-Treffer ohne EU-Parallel-
+Ad. Messung D zeigt: der deutschsprachige Funnelish-Bestand selbst ist gross
+(hasMore true), nur das 14-Tage-Fenster ist duenn.
+
+**MorgeSkin ist eine Marke** (mehrere Pages bis 17.988 Likes, eigener Shop),
+nicht mehr als Kandidat vorschlagen.
+
+**Hyaflexa (hebratis.com) = unser eigenes Hylon/Hygaflexa** (Funnel Sheet FI
+Code 37/72, FRCA Code 50), taucht bei DE-Bedingung-2-Suchen wiederholt auf,
+gehoert auf die staendige Ausschlussliste.
+
+**Korrektur:** norgeroots.com/hyaflexa/a1 antwortet wieder mit HTTP 200,
+entgegen der frueheren Notiz "norgeroots bis auf /NicoZen komplett tot". Die
+Domain scheint pfadabhaengig mal 404 mal 200 zu liefern, immer live pruefen,
+nicht den alten Befund uebernehmen.

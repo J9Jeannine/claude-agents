@@ -2008,3 +2008,17 @@ Shopify, Advertorial-Fassade ueber Page "Magazine Vivre Sans Douleurs".
 **Lead fuer Bedingung 2/3, noch nicht geprueft:** Oceaura (try.evolve-paris.fr/
 oceaura/adv, Hautstraffung), Bild-Ad 263.677, Start 29.04.2026, laeuft noch.
 Page "Brigitte Mercier" 8.890 Likes. Brand-Test und P1-P5 fehlen noch.
+
+# SE/FI Bedingung-1-Refresh, 09.12.2026: 0 Kandidaten
+
+SE und FI sind fuer Bedingung 1 (Bild-Funnel, frisch, aktiv) erschoepft.
+mooinatuurlijk.com/a193-se-leak/z ist derselbe Funnel wie Elurica/FloSecure
+(Produktfunde Z.6), kuenftige Sucher sollen ihn nicht erneut als neu melden.
+careteq.co faehrt jetzt zusaetzlich Tryggid (Notfall-ID-Anhaenger, SE) neben
+LifeSaver, aber nur 1 Ad ueber 10k (Minimum verfehlt).
+
+**Leads fuer FI Bedingung 2/3, noch nicht geprueft:** healio.se/airflow-FI
+(1,31 Mio Reach, inaktiv), orthotal (615.987), sorialy/Healvix (246.337,
+Vorsicht: Healvix stand in einem frueheren Lauf auf Research-Team "No",
+vor erneuter Pruefung abgleichen), vitalfithealth/LiverLux. Alle zuletzt
+gesehen bis 15.10.2026, also inaktiv, kommen nur fuer Modus saison in Frage.

@@ -2771,3 +2771,20 @@ Zusaetzlich gefunden: Zeile 17 (EELHOE) hatte einen Spaltenversatz, die
 Beschreibung stand in Spalte I (Funnel 3) statt in Spalte F (Beschreibung).
 Immer pruefen, dass F die Beschreibung traegt und G-I nur Funnel-Links oder
 leer sind, bevor eine Zeile als fertig gilt.
+
+## Nachtrag 09.12.2026: auch aeltere Zeilen (2-11) betroffen, jetzt komplett geprueft
+
+Jeannine meldete nach der ersten Korrektur: "immer noch nicht alle". Pruefung des
+gesamten Blatts (Zeile 2 bis 21, Spalten G-I) ergab zwei weitere betroffene
+Zeilen aus der Zeit vor diesem 20-Produkte-Auftrag: Zeile 8 (LungClear/Respira,
+alle 3 Funnel-Zellen reiner Text) und Zeile 11 (FlexiVita, alle 3 Funnel-Zellen
+reiner Text). Korrigiert, teils nur mit Domain ohne Pfad (zenicx.com, aestevi.com,
+zanondo.com, sundhedsblog.com), da der urspruengliche Pfad in der Zelle nicht
+vermerkt war und nicht erfunden werden darf (Regel 2).
+
+**Nach jeder Sheet-Korrektur das ganze Blatt pruefen, nicht nur die zuletzt
+bearbeiteten Zeilen.** Pruefmethode: `get_spreadsheet` mit `includeGridData`
+auf die Spalten G:I, dann per jq/Python auf `userEnteredValue.stringValue`
+filtern (jede nicht-leere Zelle ohne `formulaValue` ist ein Fehler). Stand
+09.12.2026 nach dieser Korrektur: 37 Funnel-Links in Zeile 2-21, alle als
+`HYPERLINK()`-Formel bestaetigt, 0 reine Textzellen uebrig.

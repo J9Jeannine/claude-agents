@@ -7492,3 +7492,59 @@ Klaerung bleibt HörTydligt kein Kandidat.
 
 Naechste Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/CZ/HU
 dabei nicht einplanen.
+
+### Welle 138 (09.12.2026): Warzen/Hautwucherungen-Entferner EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU).
+
+**Kernbefund:** Die Nische hat einen grossen historischen Bestand unter dem
+Namen WartClean (bzw. Klonen WartX, WartAway, WartErase, TagGone, Dermavix,
+WartRelief), der bei mindestens 9 Betreibern parallel lief (SE saventiq,
+zamireth, shopnordiva, revuxa; NL/BE frostoni, chevanti; IT mirioly; DK
+nervena, beautite; DE/FR medinelle, ellanza, glowliftessence, najitiful).
+Fast alle Funnel sind heute tot (HTTP 404 mit dem bekannten 96.749-Byte-
+Fingerabdruck, oder antworten gar nicht). Die aelteste Ad der Familie ist
+vom 13.09.2025 (zamireth), also klarer Dauerlaeufer nach strenger Lesart von
+Abschnitt 29.1. Nische ist intern bereits belegt (J9 Success Sheet Z.61
+"Warts/wartclear").
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** einziger lebender Funnel mit hohem Reach
+ist das Netzwerk-uebergreifende Produkt "jeden Morgen die Warze im Gesicht"
+(clevyva.com FR, zanondo.com, vyensa.com, amoresh.com, frostoni.com,
+elaracare.de, glowyft.co, ninavora.dk). clevyva.com/wart (FR) hat 6 Bild-Ads
+mit 53k bis 356k Reach, Start im Saisonfenster (03.11. bis 28.12.2025), aber
+die aelteste Ad der Familie (clevyva selbst) ist vom 06.10.2025, also
+Dauerlaeufer, und der Funnel ist heute 404. **Offene Frage fuer Jeannine
+(nicht selbst entschieden):** nach der lockeren pro-Ad-Lesart von Bedingung 3
+waere clevyva.com/wart (FR) ein Kandidat gewesen (6 Bild-Ads ueber 10k im
+Saisonfenster); nach der strengen Lesart (Dauerlaeufer-Pruefung) nicht. Haengt
+mit der schon mehrfach aufgeworfenen Methodenfrage "Bedingung 3 pro Ad oder
+pro Produkt" zusammen. Ein noch lebender Ersatz-Funnel desselben Produkts
+(ninavora.dk/Cutalya/adv, FR/BE, HTTP 200) hat nur 3 Ads mit 27k bis 60k,
+Start 28.02.2026, ausserhalb des Fensters. Page "Dr. Monique Fontaine" im
+clevyva-Netz hat ueber 10k Likes, Brand-Signal zusaetzlich zur Dauerlaeufer-
+Frage.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** RenHud (DK,
+hverdagskomfort.dk, lebender Funnel, 7 Ads bis 193k) startete erst Jan 2026
+und ist Dauerlaeufer (aelteste Ad 17.10.2025), ausserhalb des Fensters.
+SteelWeg (ES, vitalia-lab.com) lebt noch (neuer Test seit 30.11.2026), aber
+nur 3.872 Reach, Watchlist bestaetigt. PT/PL/EL/RO/CZ/HU bestaetigen erneut
+0 eigensprachigen Funnelish-Bestand (Linie Welle 24/25/98 fortgesetzt).
+
+**Watchlist:**
+- SteelWeg (vitalia-lab.com/steelweg, ES/BE): Nachmessen 15.12.2026, bisher
+  nur 3.872 Reach, Vermutung verzoegertes Funnelish-Tag (wie Welle 87).
+
+**Keyword-Fallen:**
+- "Muttermale"/"moedervlekken"/"ouderdomsvlekken" (DE/NL) ziehen Pigmentflecken-
+  und Nagelpilz-Ads mit.
+- IT "nei" (Muttermale, auch Allerweltswort) und "porri" ziehen Hallux-valgus-,
+  Haarausfall- und Lungentee-Funnel.
+- ES "lunares" zieht LatAm-Shops mit euReach null.
+- Eine Linksuche ueber den Pfad "/steelweg" ohne volle URL zieht weitere
+  shoptuca-Pfade mit.
+
+Naechste Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/CZ/HU
+dabei nicht einplanen.

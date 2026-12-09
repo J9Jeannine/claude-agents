@@ -4076,3 +4076,43 @@ waehlen. OceAura laeuft daneben als starker Dauerlaeufer bei
 try.evolve-paris.fr (FR/BE, 20+ Bild-Ads bis 263.677, Start Feb bis
 Apr 2026), aber ausserhalb jedes Fensters, evolve-paris.fr steht schon
 in gezeigt.md.
+
+**Welle 45, Netzwerk-Mining vitalexperte.com/dasgesundheitsblatt.com
+(09.12.2026): 0 neue Kandidaten.** Netzwerk besteht aus 5 Domains
+(vitalexperte.com, shop.dasgesundheitsblatt.com, novyqentra.com,
+shop.freudecare.com, offer.vitalexperte.com), Markt DE/AT/CH plus AU,
+18 Produktpfade ab 10k auf vitalexperte/dasgesundheitsblatt, 9 weitere
+auf freudecare/novyqentra. Technology beider Haupt-Pages traegt sowohl
+funnelish als auch shopify. Gesperrte Nischen ausgeschlossen: Endurox
+und PowerMax (Potenz), Zenso Q/Cinnara/DiabeCheck (Blutzucker). Bereits
+belegt oder dedupe: Respiraer1/Optivara (schon lokalisiert, FI-Tab),
+Nicotex/QuitEase (Nische Rauchstopp dreifach belegt, Start vor Fenster),
+SciatiCalm (laeuft schon seit 11.05.2025 bei stilso.com, Nische Ischias
+schon belegt durch SciaRelief, Funnel zudem 404), DermaUnder (Nische
+Hautfalten schon belegt durch Silvaya/Elitary Derma/EELHOE, Funnel 404),
+CircuPure (Start 07.09.2025, vor Fenster), Neurivane (Ads passen in
+kein Fenster). DriveAlert542 (Radarwarner, Nische Auto, vermutlich
+rechtlich heikel in DE, Funnel antwortet nicht) und Focusa
+(Nachtfahrbrille, nur 1 Bild-Ad ueber 10k) ebenfalls raus. Einziger
+Bedingung-2-Treffer: VisionPro Q (24.609, bereits Watchlist in
+gezeigt.md, nur 1 Bild-Ad ueber 10k). InhaleMax bleibt UNKLAR wie am
+07.12. notiert, aber mit neuer Erkenntnis: hat jetzt einen echten
+Funnelish-Funnel unter shop.dasgesundheitsblatt.com/inhalemax-w3/adv
+(200, funnelish 8, loest den fruehren GemPages-Einwand), trotzdem kein
+Kandidat, da frisch nur Video-Ads laufen und 3 Bild-Ads ueber 10k
+fehlen. shop.freudecare.com antwortet auf allen geprueften Pfaden nicht
+mehr (curl 000), Zweig wirkt abgeschaltet. Netzwerk hat viele
+Personas ohne Dachmarke (Kit and Min, Anna & Carla, Monika & Juergen,
+Eva & David, Matt Advance ISR, Klinische Studien Aktuell, Health Focus
+Magazine, Gela's Finds, Piper's Blog, Sabine & Thomas, Gesundheit
+Aktuell, EasyLiving, Australian Health Advisory, Grow Old Grow Healthy,
+Candy's Corner, Dasgesundheitsblatt, Helga Von Meyer, Matilda James),
+bestaetigt den Charakter als reines Betreibernetzwerk. Netzwerk gilt
+fuer Bedingung 1, 2 und 3 als ausgeschoepft, Nachmessen fruehestens am
+15.12.2026 zusammen mit VisionPro Q, Nodulief und CircuPure Q.
+
+**Hinweis fuer den Pruefer:** DermaUnder (5 Bild-Ads 14.845 bis
+370.860, inaktiv seit 10.09.2026, Funnel tot) ist ein moeglicher
+Ad-Pool fuer die Hautfalten-Zeilen Silvaya/Elitary Derma, die Ads sind
+aber nicht per get_ad bestaetigt und nicht ohne Nachpruefung zu
+verwenden.

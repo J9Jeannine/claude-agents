@@ -5996,3 +5996,32 @@ und Silvaya-Ads (SE, beide seit 08.12. im Sheet).
 FR/NL/BE nicht vor 15.12.2026 (zweites 0-Ergebnis am selben Tag nach
 Welle 69), SE/IT/ES nicht vor 16.12.2026. FR-Bedingung-2 wurde in Teil 1
 wegen Lesegrenze nicht gefahren, beim naechsten Lauf nachholen.
+
+### Welle 98 (09.12.2026): fuenfte Rotation Bedingung-1-Refresh restliche Maerkte
+
+Teil 1 (UK/IE, DK, FI, NO) und Teil 2 (PT, PL, EL, RO, CZ, HU), beide
+**0 Kandidaten**. Damit ist die fuenfte Rotation (Welle 97+98) komplett
+leer, EU-weit in allen 16 Maerkten.
+
+**PT/PL/EL/RO/CZ/HU bestaetigen Welle 68 identisch:** kein eigener
+landessprachiger Funnelish-Bestand, alle Treffer ueber 10k sind
+englische EU-weite Ads. RO-Index seit Welle 25 unveraendert eingefroren
+(neuester `country exact RO`-Treffer weiterhin 29.08.2026).
+
+**UK/NO strukturell ohne EU-Reach** (euReach immer null fuer reine
+UK/NO-Ads, siehe Abschnitt 24). DK/FI-Bestand ab 1.000 Reach ist
+komplett nur 4 bzw. 2 Websites, fuer B1/B2 ausgeschoepft.
+
+**Dedupe-Bestaetigungen:** FlexiVita (UK, healthsciencejournal.co.uk)
+= Hylon2 (wie Welle 97). stilso Silkara (DK) = FrizzVrij-Dublette.
+mooinatuurlijk/b504 (NO) = Silvaya-Dublette.
+
+**Nebenfund Ad-Pool:** frische Cervaris-Ad (DK, schon im Sheet).
+
+**Watchlist:** naechster Refresh fuer DK/FI/NO/UK/IE nicht vor
+16.12.2026, fuer PT/PL/EL/RO/CZ/HU nicht vor 09.01.2027. Aqeron
+(mooinatuurlijk/eluricia, NO, Tinnitus) weiter beobachten, Nachmessen
+16.12.2026.
+
+Fazit: die fuenfte Bedingung-1-Rotation ist EU-weit vollstaendig
+durchgelaufen und komplett leer.

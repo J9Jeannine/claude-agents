@@ -4642,3 +4642,40 @@ oder tot:
 Fazit: die Nische ist EU-weit entweder Dedupe (Ozempil), Brand
 (SuperCalm), tot oder ausserhalb der Fenster. Eine Wiederholung lohnt
 sich fruehestens im Januar 2027 mit den Neujahrs-Abnehmkampagnen.
+
+**Welle 59, EU-weite Page-Gegenprobe nach Reach-Zuwachs (statt
+Keyword-Nischensuche), alle 10 Sprachmaerkte (09.12.2026): 0
+Kandidaten.** Methodik: `search_pages` mit `technology funnelish`, je
+Markt ein eigener `language`-Filter, Likes-/Follower-Obergrenze
+10.000 bis 15.000, sortiert nach Reach-Zuwachs 7 Tage, Top 15 bis 20
+pro Sprache. Bestaetigtes Muster wie schon bei Welle 54 (FGN): der
+hohe Reach-Zuwachs bei funnelish-getaggten Pages mit wenig Likes
+kommt EU-weit fast immer aus Black-Friday-Markenwerbung auf Shopify-
+Produktseiten, nicht aus Advertorial-Funneln. Neue Marken-Fronten
+identifiziert (kein Kandidat, zur Wiedererkennung notiert): Apotheke
+Kompakt/apotheken.gesundheits-blatt.de = ShinyHair, Isabella Lopez/
+Jennifer Anderson = tryasuno (Asuno), Elisabeth Andersson/
+sleepwellnessreviews.com = Grounding of Sweden, Susan Parker =
+bedground, Laura Neumann = norveda, Hello Intima Magazine = Nuvaskin,
+Prevention avec Carole = castalux, Well Well Wellness = humehealth-
+Netz (gleicher Visits-Wert wie Matt Evans), Karin Andersson/
+info.norvia-home.com+info.norgoodhome.com+info.norwellhome.com =
+SnowPlus (Haushalt, Schneeschaufel). Qnuss (DE/UK), Koanna, Amaframe,
+Dore & Rose, Hears, goda.co/Over 40 & Fabulous, Brut.Audience, Velkar
+Shaving, Ulgago, Loeah/lunascycle, Kinevo/Nord Peak, Iconica: alle
+echte Brands mit eigenem Shop, kein Advertorial.
+**Grenzfall auf die Watchlist, kein Kandidat:** OrthoVital Pro
+(Ischias/Ruecken-Geraet, Orthevia-Netz shoporthevia.com/
+ortheviashop/ortheviaglobal, 3 Pages Orthevia/Orthevia Comfort/
+Orthevia Relief). Bild-Ads ueber 10k starteten Juni/Juli 2026
+(61.878/43.792/15.914/15.880), also ausserhalb aller drei Fenster,
+frische Ads der letzten 28 Tage alle unter 10k (staerkste 1.514).
+Brand-Verdacht (3 Domains tragen den Markennamen, dieselbe Page
+faehrt parallel eine gesperrte Nagelpilz-Kampagne, Orthevia Nagel-
+Patches stehen bereits als NEIN in gezeigt.md). Dedupe: Ischias/
+Ruecken-Nische ist schon besetzt (SciaRelief NEIN im Sheet,
+TheraSpine gezeigt.md). Methodik-Hinweis fuer kuenftige Page-
+Gegenproben: Likes allein filtert Marken nicht heraus, Instagram-
+Follower als zweiten Filter ergaenzen; der language-Filter bei Pages
+trifft jede Page mit irgendeiner Ad in der Sprache, trennt Maerkte
+also kaum, dadurch ueberschneiden sich die Ergebnislisten stark.

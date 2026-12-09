@@ -873,3 +873,61 @@ eBook oder Behandlungsplan im Katalog sind Dachmarken-Signale. ZYVO hat
 Ersatzbezuege und Nachfuellungen, ReliveX hat "The Core Reset Guide" und einen
 "90-Day Treatment Plan". Ein Betreibernetzwerk verkauft jedes Produkt einzeln.
 
+## 29. Grosser Auftrag "20 Produkte", Jeannines Wortlaut am 09.12.2026
+
+Sie hat per `/goal` festgelegt: "Die Agentin soll 20 weitere Produkte suchen...
+Ein Nein, finde ich nicht, gibt es nicht. Es gibt 20 weitere Produkte...
+Fokussiere dich nicht nur auf einen Markt... es muss in jedem Markt irgendwas
+geben."
+
+Das gilt ab sofort fuer jeden Lauf dieser Art, nicht nur fuer diesen einen
+Auftrag.
+
+### 29.1 Kombiniertes Fenster, `neu` und `saison` zusammen gedacht
+
+Eine Ad zaehlt, wenn **eine** dieser drei Bedingungen zutrifft:
+
+1. Gestartet in den letzten 3 Wochen und noch aktiv (`activeDuplicates`>=1).
+2. Gestartet vor laengerer Zeit, aber erst in den letzten 2 Wochen ausgelaufen
+   (`lastSeenAt` innerhalb der letzten 2 Wochen), dabei hohe Reach, auch wenn
+   `activeDuplicates` jetzt 0 ist.
+3. Saison-Fenster weiterhin gueltig: Launch November/Dezember 2025 mit hoher
+   Reach, egal ob heute aktiv.
+
+### 29.2 Reach
+
+Minimum bleibt **10.000 euReach** (Abschnitt 25, unveraendert). Richtwert fuer
+"stark" bei dieser Suche: 30.000 bis 50.000+ pro Ad. Aus der Saison 2025
+zaehlt eine Ad mit rund 50.000 euReach oder rund 100.000 Views als viral genug.
+
+### 29.3 Keine Videos
+
+Fuer diesen Auftragstyp gilt: **keine Videos**, auch keine textfreien. Nur
+Bild-Ads kommen in die Tabelle. Das ist strenger als die normale Ausnahme in
+Abschnitt 5 (textfreies Video erlaubt) und schlaegt sie fuer diesen Auftragstyp.
+
+### 29.4 Funnel und Ad muessen wirklich abrufbar sein
+
+- Funnel-Pfad kein 404, keine Parkseite, kein totes Zertifikat (Abschnitt 21).
+- Die Ad selbst muss in AfterLib noch anzeigbar sein, nicht "diese Anzeige ist
+  nicht mehr verfuegbar".
+
+### 29.5 Kein Abbruch bei null Treffern
+
+"Finde ich nicht" ist fuer diesen Auftragstyp keine gueltige Antwort. Liefert
+ein Markt nichts, wird die Filterkombination hinterfragt (siehe Abschnitt 11,
+letzter Absatz: "liefert ein Markt nichts, ist zuerst die Filterkombination
+verdaechtig, nicht der Markt"), dann mit gelockerten Nebenfiltern (Fenster,
+Format-Mischung pruefen, Keyword-Varianten) weitergesucht, bevor der Markt als
+leer gemeldet wird. Ziel ist eine feste Gesamtzahl an Produkten ueber alle
+beteiligten Sucher-Laeufe zusammen, nicht pro einzelnem Lauf.
+
+### 29.6 Marktbreite ist Pflicht
+
+Nicht auf einen Markt (z. B. NL/BE) konzentrieren. Alle europaeischen Maerkte
+aus Abschnitt 3 Punkt 6 kommen vor. Faellt das Gesamtergebnis eines solchen
+Auftrags auffaellig auf einen Markt (z. B. fast alles NL/BE), ist das ein
+Signal, dass an der Suche etwas nicht stimmt, kein echtes Marktbild. Der
+`produkt-pruefer` hinterfragt das ausdruecklich im Bericht, wenn er es sieht,
+und sagt, welche Maerkte in dem Lauf fehlten oder zu kurz kamen.
+

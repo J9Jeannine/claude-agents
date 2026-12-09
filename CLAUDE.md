@@ -95,6 +95,13 @@ Kandidaten liefert, entfaellt der Pruefer-Schritt fuer diesen Lauf.
    Sheet ist eine per `get_ad` bestaetigte `appUrl`, nie ein Platzhalter und
    nie eine selbst gebaute URL (siehe Regel 2).
 
+## Grosser Auftrag "20 Produkte" ab 09.12.2026
+
+Siehe `knowledge/j9-produkt-kriterien.md` Abschnitt 29 fuer die Details
+(kombiniertes Fenster, Reach-Richtwert, keine Videos, kein Abbruch bei null
+Treffern, Marktbreite-Pflicht). Jeder `produkt-sucher`- und `produkt-pruefer`-
+Lauf dieses Auftragstyps liest Abschnitt 29 zuerst.
+
 ## Grenzen dieser Session
 
 Diese Umgebung hat Zugriff auf AfterLib, GetHookd, Google Drive/Sheets/Docs,

@@ -3185,3 +3185,34 @@ Kandidat. Neue Grenzfall-Notiz: nuvia.dk/revalen ist ein Potenz-Angle
 **Empfehlung:** DK ist fuer dan in allen drei Bedingungen erschoepft. Ein
 erneuter DK-Lauf lohnt sich erst nach neuen Starts im Netzwerk oder im
 Gesamtmarkt.
+
+## Welle 25 Teil 5, DE vita-trends.com-Verifizierung, 09.12.2026
+
+**OptiRoll (vita-trends.com) ist kein Kandidat.** Schon abgelehnt (Research-
+Team Z.63 "No", gezeigt.md Z.141) und Dauerlaeufer nach strenger Lesart:
+aelteste Ad vom 15.12.2024, seitdem durchgehende Wellen. Die 3 Dezember-2025-
+Bild-Ads ueber 10k (43.289/27.582/25.378) sind nur eine weitere Welle, kein
+Launch. Alle Ads `activeDuplicates` 0, `lastSeenAt` spaetestens 10.09.2026.
+
+**HaemorFrei (Produktfunde Zeile 19) hat einen bestaetigten Ad-Pool-Zuwachs
+erhalten:** 3 weitere per get_ad bestaetigte Bild-Ads (21.122/19.059/16.861,
+Start 12.-14.12.2025) in Ad8-Ad10 und Spalte T eingetragen, D19 auf
+14.12.2025 aktualisiert. Gesamtbestand vita-trends.com/haemorfrei: 19
+Bild-Ads, 14 davon im Saisonfenster, 10 jetzt im Sheet. **Wichtiger Befund:**
+Das Produkt laeuft auf vita-trends.com nachweislich seit 01.02.2025 (aelteste
+Bild-Ad 07.05.2025) und waere als NEUES Produkt nach strenger Lesart ein
+Dauerlaeufer. Fuer Zeile 19 aendert das nichts (Jeannine hat schon JA
+gesetzt), aber bei kuenftigen Dedupe-Fragen gegen dieses Produkt beachten.
+
+**Zusatzdurchgang DE/AT/CH (Bedingung 3, Reach ab 30k, unbekannte Domains):**
+0 neue Kandidaten. gelenkmagazin.de/reaktive-arthritis (223.227 Bild-Ad,
+Start im Fenster) ist eine weitere Veda-Naturals-Front (9x "Veda Naturals®"
+im Text, verlinkt heilpraktikerzentrum-berlin.de), nur 2 Bild-Ads ueber 10k,
+NEIN. apotheke-franziskus.info und kylariblog.com/vsp-de (Dedupe ClearLenz
+Z.3) sind Dauerlaeufer seit 28.09. bzw. 06.08.2025. zelevoria.com/optw2
+(OptiWatt Stromsparer) ist Haushalt ohne Painpoint.
+
+**Korrektur:** vita-trends.com-Domainwurzel gibt 402 (Shop geschlossen), die
+Funnel-Pfade auf den Subdomains `rabatt.` und `secure.` laden aber weiter
+mit HTTP 200. Der bisherige Wissensbasis-Eintrag "Korrektur zu
+vita-trends.com" war fuer die Funnel-Pfade zu eng formuliert.

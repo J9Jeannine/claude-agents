@@ -84,6 +84,16 @@ Kandidaten liefert, entfaellt der Pruefer-Schritt fuer diesen Lauf.
 6. Keine Gedankenstriche in der Ausgabe.
 7. Alle Schritte auf einmal und nummeriert. Keine Wiederholungen, keine
    unnötigen Optionen.
+8. **Ergebnisse gehoeren ins Sheet, nicht in lange Chat-Texte, ab 09.12.2026,
+   ihr Wortlaut:** "Alles, was du in diesen Chat schreibst, bringst mir
+   nichts... pack das rein in den Agenten, dass ihr naechstes Mal nicht die
+   gleichen Fehler gibt." Sobald `produkt-pruefer` ein Urteil liefert, kommt
+   jede TESTEN/UNKLAR-Zeile mit allen Ad-Links sofort ins Blatt
+   `Produktfunde` (siehe Regel 4). Im Chat danach nur eine kurze Zeile, wie
+   viele Zeilen neu im Sheet stehen, keine erneute Aufzaehlung der Produkte,
+   Zahlen oder Begruendungen, die schon im Sheet stehen. Jeder Ad-Link im
+   Sheet ist eine per `get_ad` bestaetigte `appUrl`, nie ein Platzhalter und
+   nie eine selbst gebaute URL (siehe Regel 2).
 
 ## Grenzen dieser Session
 

@@ -1722,3 +1722,17 @@ zum Verbund ist eine Hypothese. **castalux.com ist als Quelle fuer Modus
 `neu` abgegrast:** J9 hat daraus schon tinnix, ozempil, joypretty, microvia,
 ceylon, nervemag, neurivane und Arterion. Heute laufen dort nur noch
 Microvia und Marivo (beide Video oder schon bekannt).
+
+## ceravix/puraglory/kelia-Verbund, gemessen 09.12.2026
+
+**kelia.nl ist tot:** www liefert ein Zertifikat nur fuer `*.funnelish.com`,
+ohne www eine Bot-Challenge. **puraglory.com** gehoert zum selben Verbund wie
+glowicia.com und ebellita.com (alle drei ueber Page "Audrey Morris"
+bespielt), Wurzel 404 mit 180.262 Byte. **AlkoStop™ auf puraglory.com ist
+die Quelle unseres eigenen Winners DrankVrij™** (Funnel Sheet NLBE Zeile
+122, Code 120).
+
+**Wichtige Zaehl-Lektion:** AfterLib kann dieselbe Meta-Ad (gleiche
+`adLibraryId`) unter zwei verschiedenen AfterLib-Ad-IDs fuehren. Beim
+Zaehlen auf das 3-Ads-Minimum immer nach `adLibraryId` deduplizieren, sonst
+wird ein Pool faelschlich als ausreichend gezaehlt.

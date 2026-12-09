@@ -3591,3 +3591,32 @@ metalkneees (Knieschoner, seit 29.10.2026 aus), shop.kaszen.com/lumaeva
 Fuer die Ausschlussliste ergaenzt: glucora-lab.com (Blutzucker, Page
 "Adriana Medina"), tuvee.shop/velora-norden.store (Geschenk-Shop "Velora"),
 laipanofficial.com (Taschen).
+
+**Welle 32 Teil 2, Ultradries/UraFree-Kopie-Netzwerk-Mining ueber
+ES/IT/PT/PL/EL/RO/CZ/HU/NL/BE/SE/NO (09.12.2026): 0 neue Kandidaten.**
+Die Produktidee "auslaufsichere Inkontinenz-Unterwaesche" ist im
+EU-Funnelish-Bestand ausserhalb von Ultradries (Marke) und stilso UraFree
+(Dauerlaeufer) seit September 2026 tot, Abschlussdurchgang (Funnelish,
+lastSeen 14 Tage, 20 Leak-Begriffe, onePer) ergab hasMore false, also
+vollstaendig gesehen. Neue Kopie-Betreiber erst wieder suchen, wenn eine
+neue Ultradries-Welle in EU-Sprachen auftaucht.
+
+Netzwerk-Erweiterung: **berlyheal.com (NL/DE) und swedhealth.com (SE)**
+gehoeren zum selben Lokalisierungsnetz wie glevaraa/axisheal/helsiheal
+(gleiche Pfadcodes, gleiche Personas Kerstin Schneider/Dr. Andrea
+Hoffmann). Das ganze Netz ist seit 29.11.2026 ohne Aktivitaet.
+
+Zwei neue Brand-Funde fuer die Ausschlussliste: incontinentietips.nl und
+menstruatietips.nl sind Funnelish-Listicle-Fronten der Marke Maysa
+(maysaunderwear.nl). Zusaetzlich geprueft und als Marke/kein-Funnelish
+ausgeschlossen: vitaldry.nl, liviaflow.nl, nuvuraunderwear.nl.
+
+**Nebenfund fuer eine kuenftige Ad-Nachsuche (kein neuer Kandidat, nicht
+verifiziert):** hebratis.com/vitaguard-de/adv (DE/AT, Page
+"Lebensharmonie"), Bild-Ad 245.470 euReach, activeDuplicates 3, lastSeen
+08.12.2026, Hook woertlich "Blasenschwäche in nur 11 Minuten stoppen!",
+derselbe Angle wie Elurica/FloSecure (Produktfunde Zeile 6, JA, SE-Hook
+"Stoppa urinläckage på 11 minuter"). Moeglicherweise Ad-Pool-Material fuer
+Zeile 6, noch nicht per get_ad gegen das SE-Produkt abgeglichen. Bisherige
+hebratis-Mining-Notiz vermutete hier UrinaFix oder Vatyla, das muss bei
+einer Verifizierung mitgeprueft werden.

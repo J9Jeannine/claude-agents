@@ -4289,3 +4289,21 @@ vetnoms.com ist Hunde-Probiotika (Tierbedarf), Seite 2 noch offen
 auf Funnelish ohne Brand sind nach Teil 1 und 2 in DE, NL, FR, IT und
 ES jeweils fast leer, der Supplement-Schwerpunkt bringt das 20er-Ziel
 voraussichtlich kaum voran.
+
+**Welle 49 Teil 3, Supplements-Sweep SE/UK/IE (09.12.2026): 0
+Kandidaten. Welle 49 damit insgesamt abgeschlossen, 0 Kandidaten.** SE
+B1 10, B2 3, B3 50 Websites (plus Supplement-Keywordlauf), alle hasMore
+false. UK/IE B1 8, B2 15, B3 mit Supplement-Keywords 20 Websites, alle
+hasMore false, dazu Country-Gegenprobe GB/IE. Fazit: Supplement-
+Funnelish ohne Brand ist EU-weit fast leer, frische Tests laufen fast
+nur als Video, die Saison-Bildlaeufer 2025 sind Dauerlaeufer oder haben
+tote Domains. Neue Nein-Hinweise: carevira.com tot (NXDOMAIN), Flora
+ist Kopie von allfemme Flora+ (Brand); Dauerlaeufer bodynity Livion
+(auch eirevita Livion IE), glimmerald OxiPure, unamae Roedbetor/Moringa,
+serivanna OmegaMax, wellnessnest Shilajit (seit 2023); velura-k ist ein
+Netzwerk mit LungFlow, VitalSpray, VitalErect, JointFix, HeartEase,
+AirVita; healthsciencejournal.co.uk (Dr. Sharon Davidson/Health Science
+Journal) ist ein GB-Netz mit FlexiVita (seit 04/2026), FlowGut, Aurica,
+Affinera, LidLift, alle euReach null. ES Bedingung 3 Seite 2 bleibt
+offen (Cursor eyJncCI6MTV9), lohnt aber angesichts des Gesamtbilds
+vermutlich nicht mehr.

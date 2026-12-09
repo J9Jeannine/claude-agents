@@ -7436,3 +7436,59 @@ der Welle-130-Regel ohnehin nie ueber 10.000 euReach zaehlt.
 
 Naechste reguläre Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/
 CZ/HU dabei gar nicht erst einplanen.
+
+### Welle 137 (09.12.2026): Ohrenschmalz-Entferner/Ohrenreinigung EU-weit, 0 Kandidaten
+
+Alle 11 Maerkte separat geprueft (DE/AT/CH, NL/BE, FR, SE, FI, DK, ES, IT, PT,
+PL, EL, RO, CZ, HU). Abgrenzung zu Welle 38 (Hoerverstaerker) und Welle 111
+(Tinnitus) beachtet, Hoerspray/Tinnitus-Dupes (HearXtreme, Tinniora, Hearvia,
+EarSync, EchoPure, Audivara) nicht neu gezaehlt.
+
+**Kernbefund:** Die Nische ist EU-weit fast reines Video-UGC ("So reinigen
+Millionen Menschen ihre Ohren"). Der staerkste Saisonbeleg ist das Produkt
+CleanEar/Aurix, das unter vielen Namen bei vielen Wegwerfdomains lief
+(kayafeel FR 309.688, luminlife NL 156.328, femabel NL 62.243, tankade SE
+301.928), aber ausnahmslos als Video. Bild-Ads ueber 10k existieren in der
+Nische praktisch nicht. Der gesamte Bestand ist seit dem Netzwerk-Stillstand
+vom 28.08. bis 10.09.2026 inaktiv, dieselbe Linie wie Welle 104/106/108/111.
+
+**Teil 1 (DE/AT/CH, NL/BE, FR):** keine einzige Bild-Ad ueber 10k im Fenster.
+kelia.nl/cleanears (Bild, 19.449) startete bereits 13.08.2025, ausserhalb
+jedes Fensters. CH nur Video (mynuvira.ch/earclear-pp3, euReach null, Watchlist
+bei Neustart mit Bild-Ads). **Hinweis zur Pruefung:** kizoora.com/oorhelder
+(NL) wurde vom Sucher als moegliche eigene J9-Domain vermutet (Hypothese, nicht
+geprueft) - bitte gegen die Liste eigener Domains abgleichen.
+
+**Teil 2 (SE, FI, DK, ES, IT, PT, PL, EL, RO, CZ, HU):** grosster Bestand in
+SE (Aurix/CleanEar/ClearSuction/ClearCanal-Kreis, alle Video, alle inaktiv,
+mehrere Funnel tot). PT/PL/EL/RO/CZ/HU bestaetigen erneut keinen
+eigensprachigen Funnelish-Bestand (Linie Welle 24/25 fortgesetzt). Voldic
+(voldic.com) ist eine Brand mit Markennennung in der Ad-Copy, laeuft nur in
+US/AU/CA/GB (euReach null), EU-Ads seit 10.09.2026 inaktiv.
+
+**Offene Frage fuer Jeannine (nicht selbst entschieden):** Grenzfall
+HörTydligt™ (halsiva.com, SE), Produkt ueberschneidet sich mit Tinnitus/
+Hoerverlust-Angle (Welle 38/111). Hat 40 Bild-Ads mit diesem Funnel-Link,
+davon nach der strengen Lesart von Abschnitt 29.1 nur 1 Ad ueber 50k im
+Saisonfenster (81.850, Start 12.11.2025), aelteste Ad der Familie aber schon
+05.08.2025, also Dauerlaeufer. Nach der lockeren pro-Ad-Lesart haette es 4
+Bild-Ads ueber 10k im Saisonfenster (87.222/25.09., 85.483/12.09.,
+81.850/12.11., 43.487/19.11.2025, alle 2025). Gleicher Betreiber wie HoerFrid
+(Page "Lorilyn"), das schon NEIN ist. Faellt mit der offenen Methodenfrage
+"Bedingung 3 pro Ad oder pro Produkt" zusammen (siehe fruehere Wellen). Ohne
+Klaerung bleibt HörTydligt kein Kandidat.
+
+**Keyword-Fallen:**
+- "Ohren"/"oren"/"Wattestäbchen" (DE/NL) ziehen Hunde-Ohrprodukte und
+  Potenz-Ads (norveda, gesperrt).
+- "oreilles" (FR) zieht Tinnitus und Pferdeprodukte.
+- "Gehörgang" (DE) zieht Hoergeraete (Claria, Brand-Verdacht).
+- "tops" (SV) zieht Modeshops.
+- "orecchie tappate"/"cotton fioc" (IT) ziehen einen Nasen-Funnel.
+- "uszy" (PL), "earwax"/"ear cleaner" ziehen in jedem Land nur Voldic bzw.
+  die Brand groundingwell.
+- Spanisch/Portugiesisch ohne Laenderfilter liefern nur LatAm-Shops mit
+  euReach null.
+
+Naechste Pruefung dieser Nische nicht vor Januar 2027, PT/PL/EL/RO/CZ/HU
+dabei nicht einplanen.

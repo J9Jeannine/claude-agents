@@ -5712,3 +5712,46 @@ koennten erst dann sichtbar werden).
 Fazit: Ruecken-ohne-Geraet ist EU-weit aktuell leer, Rueckenwinkel laufen
 nur noch als Geraet/Gurtel (inaktiv) oder als Nervenschmerz/Neuropathie
 (NerveBright, Diabetes-Naehe).
+
+### Welle 90 (09.12.2026): Subnische Schwitzen/Hyperhidrose EU-weit
+
+Erste Bearbeitung dieser Nische ueberhaupt (vorher kein Treffer im
+gesamten Wissensbestand). Teil 1 (DE/AT/CH, NL/BE, FR, SE, DK, UK/IE)
+und Teil 2 (IT, ES, FI, NO, PT, PL, EL, RO, CZ, HU), beide **0
+Kandidaten**, je Land einzeln.
+
+**Wichtigster Methodenbefund:** breite Schwitz-Keywords (schwitzen,
+zweten, svettas, sudore) ziehen in jeder Sprache fast nur Klimageraete
+und Wechseljahre/Hitzewallungen-Copy. Erst enge Fachbegriffe
+(Hyperhidrose, Achsel-/Hand-/Fussschweiss, Antitranspirant,
+Iontophorese, mains moites, sweaty palms) zeigen den wahren, sehr
+kleinen Bestand.
+
+**Einziger echter Hyperhidrose-Funnel EU-weit:** SweatFree
+(hildals-waren.de/sweatfree/adv, DE, Page "Dr. Krämer Lungenpraxis"),
+aber staerkste Ad nur 2.061 euReach, Video/DCO, Start 29.10.2025,
+inaktiv seit 10.09.2026, 0 aktive Kopien. Scheitert klar am Reach.
+
+**Ausgeschlossen als Brand/Eigenmarke:** freisocken.de (DE, Schweiss-
+Socken, aktiv, Bild-Ads bis 158.986 euReach, aber Eigenmarke-Shopify-
+Shop, juengste Bild-Ad ausserhalb des 3-Wochen-Fensters), Etiaxil (FR,
+Apothekenmarke), odaban.de/Lycia/Wild/Deoss/Cupids (IT/ES/alle Maerkte,
+alle Brands, bis 3,77 Mio. euReach aber Video). Ausgeschlossen als
+Nischenfremd: Klimageraete-Domains (ClimaFlow, BreezaMax u.a.,
+Haushalt), Intertrigo/Hautfalten (EELHOE/Silvaya/Elitary-Derma-Familie,
+schon bekannt), Inkontinenz (Dryelle trotz Namens), Wechseljahre/
+Hitzewallungen (VitalRing-Dedupe, GroundingWell-Brand).
+
+**Nebenfund fuer Ad-Pool (kein neues Produkt):** Elitary Derma
+(Produktfunde Zeile 2, offen) hat eine frische IT-Bild-Ad, Start
+04.12.2026, 18.205 euReach, Ad https://app.afterlib.com/ads/01a246f8-e9ac-7add-b6ce-927e32880fd1,
+Funnel https://derma.elitary.net/LISTICLE_1 (200 OK).
+
+**Watchlist:** Hyperhidrose ist vermutlich saisonal (alle Sommertreffer
+Juni-August 2026), Nachmessen erst 30.04.2027 sinnvoll statt im
+Dezember. Ein kurzer Fachbegriff-Nachlauf zusammen mit der Ruecken-
+Nachmessung am 30.12.2026 (Funnelish-Tag-Verzoegerung) ist trotzdem
+sinnvoll.
+
+Fazit: Hyperhidrose ist aktuell EU-weit praktisch leer und eine reine
+Brand-Nische, keine Dropshipping-Nische.

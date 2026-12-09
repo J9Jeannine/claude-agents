@@ -3742,3 +3742,21 @@ Neues SE-Mehrprodukt-Netzwerk gefunden: **azaralofficial.com** (Pages
 gegen EELHOE/Silvaya/Elitary Derma, alle Ads inaktiv), rdfri (tot), silkltt
 (Haarentfernung), klara/home (Brille), GutShield (Verdauung), glowvera.
 Keine Zeile, da entweder Dedupe oder ausserhalb Fenster oder Dauerlaeufer.
+
+**Welle 36 Teil 2, Beauty-Nischen-Sweep DE/NL (09.12.2026): 0 neue
+Kandidaten, NL Liste 2 Fenster 3 noch nicht vollstaendig (Seite 2 offen).**
+Rund 130 Websites gesehen, nichts erfuellt Fenster + 3-Ad-Minimum +
+lebender Funnel + kein Dedupe gleichzeitig.
+
+Grenzfall WartClean (Warzen-Creme, SE/NL/IT): aelteste Bild-Ad 24.11.2025
+(im Saisonfenster, widerspricht der bisherigen Dauerlaeufer-Einstufung in
+der Wissensbasis), aber ALLE 5 geprueften Betreiber-Funnel tot (saventiq
+DNS weg, frostoni/chevanti/mirioly 404, cozluxe Shop 402). Kein Kandidat,
+Widerspruch zur alten Notiz ist fuer das Ergebnis irrelevant, aber zur
+Kenntnis: Verwandte Nische DermFrost (gezeigt.md).
+
+Neue Intertrigo-Ad-Pool-Funde (noch NICHT per get_ad bestaetigt, vor
+Eintrag pruefen): sunuris.com/fr/dermazone/sp (FR/BE, 4 Ads 11k-57k),
+vevaro.nl/dermease/adv45 (NL, 3 Ads 14k-99k), zusaetzlich uppercure
+ComfortStick, elenoura BreastBarrier, lumonarr DermaUnder (NL). Dedupe-
+Ziel: EELHOE (Zeile 17)/Silvaya (Zeile 5)/Elitary Derma (Zeile 2).

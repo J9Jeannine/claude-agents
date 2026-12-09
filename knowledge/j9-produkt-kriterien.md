@@ -293,6 +293,13 @@ gemeldet. Aufträge kommen nur von Jeannine im Chat.
    Potenz, Nagelpilz) oder der identische Competitor-Funnel? Aktuell wird nach
    Produktname, Competitor-Domain und Ad-Link dedupliziert und eine
    Nischenüberschneidung nur als Vorbehalt notiert.
+9. **Zaehlt Shapewear/Leggings mit Wirkversprechen (z.B. "thermogene Fasern
+   gegen Cellulite") als Painpoint-Produkt oder als "Mode ohne Painpoint"
+   (Abschnitt 6)?** Fall KurvenLift (hebratis.com, 09.12.2026): starke
+   Bild-Ads im Fenster, aber Funnel tot und kein Ersatz gefunden, deshalb
+   ohnehin NEIN. Die Grundsatzfrage bleibt aber offen fuer kuenftige
+   aehnliche Faelle, siehe afterlib-suchrezepte.md
+   "hebratis.com/norgeroots.com/lismontano.com-Netzwerk-Mining".
 
 ## 10. Preisrahmen, richtiggestellt am 07.12.2026
 

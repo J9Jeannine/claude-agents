@@ -5970,3 +5970,29 @@ Saison-Nachmessen 16.01.2027.
 Fazit: Akne/Pickel ist EU-weit aktuell eine reine Brand-Nische ohne
 laufenden Funnelish-Bestand. Damit sind jetzt alle 9 Beauty-Subnischen
 durchsucht.
+
+### Welle 97 (09.12.2026): fuenfte Rotation Bedingung-1-Refresh grosse Maerkte
+
+Teil 1 (DE/AT/CH, FR, NL/BE) und Teil 2 (SE, IT, ES), beide **0
+Kandidaten**. Bestand ist ausgeschoepft, Laender-Gegenproben ohne
+Sprachfilter brachten keine zusaetzliche lokale Seite (bestaetigt
+Welle 53/69).
+
+**Dedupe bestaetigt:** Hyaflexa™ (hebratis.com) und FlexiVita™
+(zanondo.com/flexi) sind dieselbe Knie-Hyaluron-Creme wie unser Hylon2
+(Funnel Sheet FI!76, FRCA!52). Beide Domains auf die Dedupe-Liste.
+
+**Methodenbefund Bedingung 2 (Zombie-Ads):** eine Ad, die gerade
+auslaeuft, waehrend alle anderen Bild-Ads desselben Produkts schon vor
+Monaten endeten, ist kein frisch ausgelaufener Funnel, sondern ein
+Nachzuegler (Beispiel SmaertFrid/halsiva.com: euReach seit 28.10.2026
+unveraendert trotz activeDuplicates 1). Bei Bedingung 2 immer das
+lastSeen ALLER Bild-Ads ueber 10k pruefen, nicht nur der staerksten.
+
+**Nebenfunde Ad-Pool fuer bestehende Sheet-Zeilen:** frische Elurica-
+und Silvaya-Ads (SE, beide seit 08.12. im Sheet).
+
+**Watchlist:** Tryggid (15.12.), naechster Bedingung-1-Refresh DE/AT/
+FR/NL/BE nicht vor 15.12.2026 (zweites 0-Ergebnis am selben Tag nach
+Welle 69), SE/IT/ES nicht vor 16.12.2026. FR-Bedingung-2 wurde in Teil 1
+wegen Lesegrenze nicht gefahren, beim naechsten Lauf nachholen.

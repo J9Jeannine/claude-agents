@@ -2072,3 +2072,15 @@ Fuer DK bleiben nur noch Bedingung 2 und 3 offen, Seite 2 der Messung D ist
 ungelesen (Spitze vitalaura 1,66 Mio., healio, emiliakollektiv, komforten,
 vistella, sundhedsblog, hverdagskomfort, alle inaktiv seit 10.09.2026 oder
 frueher).
+
+# UK/GB Bedingung-1-Refresh, 09.12.2026: 0 Kandidaten, Reach-Null bestaetigt
+
+Kompletter frischer GB-Bild-Bestand (21 Tage): 40 Websites, hasMore false,
+genau 1 davon ueber 10k (UraFree/ultradries.com, EU-weit kumuliert, schon
+gezeigt). Gegenprobe: 60 von 60 rein britischen Bild-Ads haben euReach null,
+bestaetigt die euReach-null-Regel fuer UK ohne EU-Parallel-Ad. IE liefert
+ebenfalls nur ultradries ueber 10k. UK lohnt fuer Bedingung 1 erst wieder bei
+einer neuen IE/EU-Parallelwelle.
+
+checkout.ultradries.com faehrt UraFree ueber drei Personas-Pages mit starkem
+Video-Pool (Top-Video 86.895, +5.313 in 7 Tagen), fuer Modus ads brauchbar.

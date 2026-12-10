@@ -8787,3 +8787,57 @@ Beinmassagegeraet (ES, Angle ist allgemeiner Beinschmerz nicht Krampf,
 
 **Fazit:** Nische EU-weit ohne eigenen Funnelish-Angle. Nicht erneut
 ansetzen ohne neue Datenlage.
+
+### Welle 167 (10.12.2026): Sinusitis/Nasennebenhoehlen-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 11 Maerkte einzeln gesucht, zusammen rund 170 gesehene
+Ads/Websites. Sinusitis/Nasennebenhoehlen haben in KEINEM der 11
+Zielmaerkte einen Funnelish-Funnel in einem der drei Fenster. Abgrenzung
+zu Welle 141 (Nasendilatator/Nasenverstopfung) wurde eingehalten,
+Treffer dort wurden nur notiert, nicht gewertet.
+
+**Staerkste Einzelfunde, alle ausgeschlossen:**
+- AirCure Nasenreiniger (prodigyberlin.de/aircure, femabel.com/clearflow,
+  DE/FR): nur 1 Ad ueber 10.000 euReach, DCO nicht reines Bild, damit
+  die B3-Pflicht von 3 Ads ueber 10.000 nicht erfuellt.
+- ReliefRay/FiruTech/ClearSinus Rotlicht-Sinusgeraete: nur Video-Ads.
+- ThermoRelief/ThermoSoulage/ThermoMask, beheizte Sinus-Waermemaske,
+  vierfach vertrieben und damit das staerkste Produkt im gesamten
+  Funnelish-Bestand der Nische: elaracare.de/thermorelief/adv (DE/AT,
+  29.916 euReach, Video, Start 20.04.2026), eloirahealth.com/thm (IE,
+  20.282, Bild, Start 26.02.2026), castalux.com/fr-thermosoulage/adv
+  (FR/BE, 13.223, Bild, Start 01.04.2026), unamae.com/thermorelief-mask
+  (SE, 2.334 bzw. 2.854). Alle vier activeDuplicates 0, alle Teil des
+  netzwerkweiten Stillstands ab 10.09.2026, alle gestartet 2026 (nicht
+  Nov/Dez 2025), keine Ad aktuell aktiv oder erst vor 2 Wochen ausgelaufen.
+- SinusClear IT (tjdeals.co): 3.670 euReach, inaktiv seit 15.11.2026,
+  stand schon auf der Watchlist zum Nachmessen, weiter zu klein.
+- Aeriva (ceravix.com, IT), AeroSinus (fi.noreliashop.com/follica, FI),
+  NasalClear (discount.nervena.com, DK): alle unter 4.000 euReach oder
+  nur Video.
+- Brand/Shopify ohne Funnelish: nuvira.se (Sinus One/Pro, bis 306.968
+  euReach), elza-paris.com, Puressentiel, Lignosus (de.lignosus.com,
+  ca.lignosus.com, 69.199 bzw. 70.811, Pilz-Supplement-Marke).
+
+**Keyword-Fallen:** "sinus" (DE, FR, RO, NL) trifft Wechselrichter
+("reiner Sinus") und das Fahrrad Winora Sinus. "bihålor" (SE) und
+"bihuler" (NO) ziehen Luftreiniger und Milbengeraete (Clario, bereits
+Z.15 im Sheet). "lavaggi nasali" (IT) zieht Nasenverstopfung/Schnarchen
+(Welle 105/141). "senos nasales" (ES) liefert im Funnelish-Bestand
+nichts. "Cool Breath" als Page-Name ist keine Sinus-Page.
+
+**Watchlist, kein Kandidat:** ThermoRelief/ThermoSoulage/ThermoMask
+erst bei einem Neustart des Netzwerks nachmessen. AirCure
+(prodigyberlin.de/aircure) auf einen Winter-2026-Neustart mit mehr
+Bild-Ads pruefen. Ein Nebenfund aus Teil 1 (danerra.com/puurskin, NL/BE,
+2 frische Bild-Ads, Start 19.10.2026, damit schon laenger als 3 Wochen
+aktiv und ausserhalb von Fenster B1) wurde nicht weiter verfolgt, da er
+nach eigener Einordnung des Sucher-Agenten in keines der drei Fenster
+faellt; bei einer spaeteren Sinusitis-Nachsuche gegenpruefen, falls er
+dann noch aktiv ist.
+
+**Fazit:** Nische EU-weit fast vollstaendig in Brand-/Video-Hand, der
+einzige relevante Funnelish-Funnel (ThermoRelief-Familie) liegt seit
+10.09.2026 netzwerkweit auf Eis. Nicht vor einem erkennbaren Neustart
+erneut ansetzen.

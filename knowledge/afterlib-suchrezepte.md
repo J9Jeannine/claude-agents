@@ -9229,3 +9229,51 @@ bereits bekannten Brand freisocken.de. Watchlist: nur falls ein neuer
 Ein-Produkt-Betreiber den freisocken-Angle mit Bild-Ads in einem
 anderen Markt nachbaut. Nicht vor Fruehjahr 2027 erneut ansetzen
 (Wander-/Laufsaison ist der natuerliche Anlass).
+
+### Welle 175 (10.12.2026): Nackenkissen/Reisekissen-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht, zusammen rund 375 gesehene
+Websites. Nackenkissen/Reisekissen (U-Kissen, Auto/Flugzeug/Zug) haben
+in KEINEM der 14 Maerkte einen Funnelish-Funnel. Abgrenzung zu Welle 56
+(Schlaf-von-innen), Welle 114 (Reisekrankheit-Gadget) und NeuroNeck
+Pro (Tinnitus-Nackenband) eingehalten.
+
+**Kernbefund:** Die Nische ist EU-weit stark nachgefragt (einzelne Ads
+bis 7,62 Mio. euReach), laeuft aber ausschliesslich ueber Shopify-
+Produktseiten, Marken und Haendler, fast nur Video. Der einzige echte
+Funnelish-Reisekissen-Treffer im GESAMTEN Bestand ist go.dealsdaddy.co/
+travel-pillow (nur US, 783 euReach, Video, Stand 05/2024).
+
+**Staerkste ausgeschlossene Funde:**
+- ZYVO Rest Pillow (schlafkissen-testsieger.de, DE): 1.720.022 euReach
+  (Saison-Ad), Dachmarke (14 SKUs), bereits in gezeigt.md NEIN.
+- Saker Memory-Foam-Nackenkissen (funnel.sakerwerkzeuge.de, DE/AT/CH/
+  BE): 1.784.511 euReach, Werkzeugmarke (®-Name), nur Video.
+- Healthfix Nacken (gesundheits-news.com, DE): 176.525 euReach,
+  Dachmarke (22 SKUs), bereits gezeigt.md NEIN.
+- ReseStödet (purerest.se, SE): 1.101.314 euReach, keine Brand-Signale,
+  aber Video/Shopify.
+- FlyHugz (flyhugz.com, SE): 143.308 euReach, waechst (+75.913 in 7
+  Tagen), aber Brand (11.265 Likes).
+- Relix (dolvaira.com, NL/BE): einziger echte Bild-Ad-Test der ganzen
+  Nische mit Funnelish-Advertorial, aber nach 1 Tag gestoppt (max. 43
+  euReach, Start 04./05.12.2026).
+
+**Keyword-Fallen:** "Reise"/"voyage"/"reizen"/"resor"/"flyg" ziehen
+Reisetaschen, Roaming-WLAN, Prostata-/Inkontinenz-/Herz-Advertorials
+mit "Reise" in der Story. "Kissen"/"coussin"/"kussen"/"cuscino"/
+"cojín" ziehen Knie-/Sitz-/Steissbein-Kissen, Kinder-Haltungskissen
+(vivluna, bereits NEIN) und Intimkissen. "Nacken"/"nek"/"cou"/"collare"
+ziehen Nackengeraete (CerviPulse, ReliVia, NeckFlow) statt Kissen und
+Hunde-Zeckenhalsbaender. "cuscino per sedile auto" zieht Ruecken-
+Autokissen (Elegato). "nackkudde" mischt Reisekissen mit Traktions-
+geraeten.
+
+**Watchlist:** ReseStödet (SE) und FlyHugz (SE) falls ein Nicht-Brand-
+Betreiber den Angle kopiert. Relix (NL/BE) und CloudCozy (BE,
+shoptuca.com) bei einem Neustart nachmessen (~17.12.2026).
+
+**Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand, reine
+Marken-/Shopify-Domaene. Nicht vor Fruehjahr 2027 erneut ansetzen
+(Reisesaison ist der natuerliche Anlass, wie bei Welle 114).

@@ -922,6 +922,14 @@ geben."
 Das gilt ab sofort fuer jeden Lauf dieser Art, nicht nur fuer diesen einen
 Auftrag.
 
+**Ueberholt am 10.12.2026, ihr Wortlaut:** "es soll kein automatischen such
+lop egebnen der 254/7 sducht, nur wenn cih frage." Dieser Abschnitt gilt nur
+noch fuer das Verhalten **innerhalb** eines Laufs, den Jeannine angefragt hat
+(Filterlogik, kein Abbruch bei null Treffern innerhalb dieses Laufs,
+Marktbreite). Er ist **keine** Erlaubnis mehr, nach Abschluss eines Laufs von
+selbst die naechste Welle zu starten. Siehe CLAUDE.md, Abschnitt "Kein
+automatischer Such-Loop".
+
 ### 29.1 Kombiniertes Fenster, `neu` und `saison` zusammen gedacht
 
 Eine Ad zaehlt, wenn **eine** dieser drei Bedingungen zutrifft:

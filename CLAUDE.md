@@ -95,12 +95,37 @@ Kandidaten liefert, entfaellt der Pruefer-Schritt fuer diesen Lauf.
    Sheet ist eine per `get_ad` bestaetigte `appUrl`, nie ein Platzhalter und
    nie eine selbst gebaute URL (siehe Regel 2).
 
+## Kein automatischer Such-Loop, ab 10.12.2026, ihr Wortlaut
+
+"es soll kein automatischen such lop egebnen der 254/7 sducht, nur wenn cih
+frage." Das hebt jede fruehere Anweisung auf, Wellen von selbst und ohne
+Anfrage endlos weiterzustarten (auch die aelteste `/goal`-Anweisung "ein Nein
+gibt es nicht, suche weiter" aus Abschnitt 29 der Kriterien). Ab sofort gilt:
+
+1. Die Hauptsession startet **keine** neue Suchwelle (`produkt-sucher`),
+   solange Jeannine nicht im aktuellen Chat danach gefragt hat. Kein
+   automatisches Wiederanlaufen nach einer abgeschlossenen Welle, kein
+   ScheduleWakeup/Autonomous-Loop, der von selbst die naechste Welle startet.
+2. Ist eine Welle bereits gestartet und laeuft noch, wird sie zu Ende
+   gefuehrt und dokumentiert (Wissensbasis, Sheet, Task-Status), aber danach
+   wird **nicht** automatisch die naechste Welle angehaengt.
+3. Die automatische `produkt-pruefer`-Kette nach einem `produkt-sucher`-Treffer
+   (Abschnitt "Automatische Kette ab 09.12.2026") bleibt bestehen, weil sie
+   nur den **begonnenen** Fund fertig bearbeitet, keine neue Suche anstoesst.
+4. Fragt Jeannine explizit nach einer neuen Suche (siehe "Wenn Jeannine im
+   Chat schreibt"), gilt das wie gewohnt fuer genau diesen einen Auftrag,
+   nicht als Freigabe fuer einen Dauerlauf danach.
+
 ## Grosser Auftrag "20 Produkte" ab 09.12.2026
 
 Siehe `knowledge/j9-produkt-kriterien.md` Abschnitt 29 fuer die Details
 (kombiniertes Fenster, Reach-Richtwert, keine Videos, kein Abbruch bei null
 Treffern, Marktbreite-Pflicht). Jeder `produkt-sucher`- und `produkt-pruefer`-
-Lauf dieses Auftragstyps liest Abschnitt 29 zuerst.
+Lauf dieses Auftragstyps liest Abschnitt 29 zuerst. **Abschnitt 29.5 ("kein
+Abbruch bei null Treffern") gilt weiter fuer die Filterung innerhalb eines
+angefragten Laufs, nicht mehr als Freibrief, nach Abschluss eines Laufs von
+selbst die naechste Welle zu starten (siehe "Kein automatischer Such-Loop"
+oben).
 
 ## Grenzen dieser Session
 

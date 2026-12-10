@@ -9277,3 +9277,53 @@ shoptuca.com) bei einem Neustart nachmessen (~17.12.2026).
 **Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand, reine
 Marken-/Shopify-Domaene. Nicht vor Fruehjahr 2027 erneut ansetzen
 (Reisesaison ist der natuerliche Anlass, wie bei Welle 114).
+
+### Welle 176 (10.12.2026): Lesebrille/Sehschwaeche-Gadget (Presbyopie) EU-weit, 0 neue Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht. Lesebrillen-Alternativen/
+Sehhilfen gegen Presbyopie sind auf Funnelish EU-weit monoproduktiv:
+die selbstanpassende/fokussierbare Brille ("eine Brille fuer alle
+Staerken"), bereits bekannt als ClearLenz in `Produktfunde` Zeile 3
+(Status offen). Dieselbe Brille laeuft unter mindestens 15 Namen bei
+ebenso vielen Betreibern (ClearSight, ClearVision, KlarSyn/halsiva,
+SynKlar, VisionMax, VisionPro, Optinova, OptiSyn, Norallo Smart
+Glasses, Clarite, LensVea, OptiFlex/femalyze, Klara/azaral, ClairVue,
+"Adaptive Focal Synchronization"/glowyft). Die Nachtfahrbrille
+(HeadlightGlasses/vitalaura, GlareGuard/luvanelle, KlarSyn/stilso) ist
+Duplikat von Zeile 9. Lupenbrillen, Drehrad-Brillen und Lochbrillen
+haben in keinem der 14 Maerkte Funnelish-Bestand ueber 10.000 euReach.
+
+**Fuer die bestehende Zeile 3 (ClearLenz) gefunden, noch NICHT
+verifiziert:**
+- Neue Bild-Ad ueber 10k, per get_ad bestaetigt: levenoras.com/clear/
+  628/nl, 10.344 euReach, Start 04.12.2026, activeDuplicates 1.
+- Zwei leere Funnel-Slots der Zeile 3: mehrere lebende Funnel desselben
+  Produkts unter verschiedenen Domains gefunden (eluricia.com/de/
+  b332nglsss/adv, selvoralux.com/lensvea-de/post, elaracare.de/
+  optiflex/adv, azeluna.com/clearlenz/salespage, elenoura.com/
+  lensora-nl/advertorial, solovea.com/lensvea-nl bzw. -fr, kayafeel.com/
+  clairvue/salespage), alle HTTP 200 mit Funnelish im Quelltext, aber
+  OHNE Brand-Test (products.json). Vor einer Eintragung als Funnel 2/3
+  muss der produkt-pruefer diese Domains auf Brand pruefen.
+- Ad-Pool-Hinweis SE (nicht per get_ad bestaetigt): halsiva.com/
+  newklarsyn, 22.819 euReach, Start 22.11.2025 (Saisonfenster).
+
+**Keyword-Fallen:** "lunette" (FR) trifft den WC-Sitz. "scherp
+zien" (NL) trifft die Marke Morge Skin. "förstoring"/"forstørrelse"
+(SE/DK) treffen Penisvergroesserung (gesperrte Nische). "lup"/"lupp"
+(DK/SE) treffen Hoergeraete-Vergleichsportale und Kindermikroskope.
+"lentes"/"lenti" (ES/IT) treffen Augentropfen statt Brillen. "läsa på
+nära håll"/"suddig syn"/"klar syn" ziehen Lutein-Supplements (Welle 55/
+139). Englisches "glasses"/"glas" zieht EU-weite Fremdnischen
+("glass"-Treffer). Toter-Funnel-Fingerabdruck 96.749 Byte erneut
+bestaetigt (zanondo.com, clevyva.com, avaniqueshop.com, glowyft.co).
+
+**Watchlist:** LensVea/Solovea-Netzwerk (140 aktive Ads auf der Page)
+am 16.12.2026 nachmessen, bleibt aber ClearLenz-Duplikat.
+
+**Fazit:** Nische EU-weit monoproduktiv, kein neuer Kandidat. Die
+Erweiterung von Zeile 3 (neue Ad + Funnel-Alternativen) braucht einen
+eigenen Pruefer-Lauf vor der Sheet-Eintragung. Presbyopie-Brillen nicht
+erneut als eigene Welle ansetzen, solange kein zweites eigenstaendiges
+Produkt auftaucht.

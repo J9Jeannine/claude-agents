@@ -8708,3 +8708,29 @@ ein Mundspray/Lutschtabletten mit Advertorial.
 (mouth tape, in-flow.fr FR) ist eine eigene, noch nie durchsuchte
 Subnische, Brand-Verdacht (4.382 Likes, 235 aktive Ads), bisher nur
 Video. Als naechste Welle vorgemerkt.
+
+### Welle 164 (09.12.2026): Mundpflaster/Mundatmung-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 230 gesehene Websites. Mundpflaster gegen
+Mundatmung (mouth tape) hat in KEINEM der 14 Maerkte einen Funnelish-
+Bestand, in keinem der drei Fenster. Die Nische ist reine Shopify-
+Markenware (DK staerkster Markt mit 7 Marken: nattelyst.dk, feelair.dk,
+nosefix.dk, funktionelterapi.dk, healthsky.dk, relievepro.dk, easy-
+breath.dk; ES mit Gudslip 3,48 Mio. euReach; FR mit in-flow.fr, bereits
+Welle 163 als Brand vermerkt, 242 aktive Ads, Technologien Shopify/
+Pagefly/Klaviyo/Loox, kein Funnelish).
+
+**Keyword-Falle:** Mundpflaster-Begriffe ("mouth tape", "muntejp",
+"suuteippi") ziehen im Funnelish-Bestand Schnarch-/Kiefer-/Nasen-
+Advertorials, die Mundpflaster nur als gescheiterte Alternative nennen.
+In PT/PL/GR/CZ/HU erscheint ausschliesslich die Brand groundingwell.com
+(Erdungslaken) als einziger Treffer, reiner Fehlgriff.
+
+**Watchlist (Nebenfund, kein Kandidat):** Kinder-Mundatmungs-
+Haltungskissen skaliert gerade als Video/Shopify: monsori.nl (109.267,
+aktiv), lulabini.de (404.557), nuagery.com FR (71.756, inaktiv).
+
+**Fazit:** Nische in allen 14 Maerkten ohne Funnelish-Struktur. Nicht
+erneut ansetzen, hoechstens Wachposten ueber `link contains` auf
+Mundpflaster-Pfade.

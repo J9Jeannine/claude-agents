@@ -8678,3 +8678,33 @@ nischen. "kluvna toppar" ist der einzige SE-Begriff mit echten Treffern.
 
 **Fazit:** Nische in allen 14 Maerkten ohne Funnelish-Struktur. Naechste
 Pruefung fruehestens Januar 2027 oder bei Reaktivierung von veraholm.
+
+### Welle 163 (09.12.2026): Mundtrockenheit-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 500 gesehene Websites/Treffer (ohne
+Datumsgrenze, deckt alle drei Fenster aus 29.1 ab). Mundtrockenheit/
+Xerostomie hat in KEINEM der 14 Maerkte einen Funnelish-Bestand. Die
+Nische liegt vollstaendig in Pharma- und Markenhand (GUM, TePe, ApaCare,
+VITIS, Curasept, XeroLacer, Xylimelts, EKULF), nie Funnelish. In
+Funnelish-Ads kommt trockener Mund nur als Nebensymptom vor (Schnarchen,
+Rauchstopp, Prothese, Blase/Inkontinenz, Sinus).
+
+**Einziger thematisch naher Fund:** NordGum (sundhedsfakta.dk, DK),
+Sjögren-Hook, aber Angle ist Zahnfleisch/Karies, nur 1 Ad ueber 10k
+(32.063), ausserhalb aller Fenster (Start 11.04.2026, inaktiv seit
+05.09.2026).
+
+**Keyword-Fallen:** "torr mun"/"tør mund"/"muntorrhet" treffen
+Nebenwirkungstexte in Blasen-/Inkontinenz-Advertorials. "bocca secca"/
+"boca seca" treffen Schnarchen/Nasenverstopfung. "saliv"/"spyt"/"saliva"
+treffen Prothesenhaftmittel. "Sjögren" trifft Fremdmarken.
+
+**Fazit:** Nische in allen 14 Maerkten ohne Funnelish-Struktur, nicht
+bedienbar. Nicht erneut ansetzen, ausser ein Funnelish-Betreiber startet
+ein Mundspray/Lutschtabletten mit Advertorial.
+
+**Angrenzender Hinweis aus Teil 1:** Mundpflaster gegen Mundatmung
+(mouth tape, in-flow.fr FR) ist eine eigene, noch nie durchsuchte
+Subnische, Brand-Verdacht (4.382 Likes, 235 aktive Ads), bisher nur
+Video. Als naechste Welle vorgemerkt.

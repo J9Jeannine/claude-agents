@@ -8734,3 +8734,33 @@ aktiv), lulabini.de (404.557), nuagery.com FR (71.756, inaktiv).
 **Fazit:** Nische in allen 14 Maerkten ohne Funnelish-Struktur. Nicht
 erneut ansetzen, hoechstens Wachposten ueber `link contains` auf
 Mundpflaster-Pfade.
+
+### Welle 165 (10.12.2026): Zahnstein/Zahnbelag-Geraete-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 130 gesehene Websites. Zahnstein-/Plaque-
+Entferner-Geraete (Ultraschall) haben in keinem der 14 Maerkte einen
+Funnelish-Funnel in einem der drei Fenster. Zahnstein-Geraete fuer
+Menschen laufen nur ueber Shopify-Video-Produktseiten (lyra-officiel.fr
+1,2 Mio. euReach, dentaclean.se 764.186, onneksi.com IT). Der Funnelish-
+Bestand zum Keyword "Zahnstein" ist zu ueber 80% Tierbedarf (Vetsonic,
+dentapet, freshbite, BarkGuard und weitere, Abschnitt 6).
+
+**Einziger relevanter Funnelish-Fund:** PlaqueFree™ Enzym-Schaum (kein
+Geraet), Netzwerk rubelena.com (DE/AT/CH) + beter-leven.com/crysensa.com
+(NL/BE), bis 477.832 euReach, aber seit dem netzwerkweiten Stillstand ab
+10.09.2026 komplett tot (aelterster Start 11.06.2026, kein Fenster
+erfuellt). Frischer Ableger Vespera™ (cleanhealthjournal.com, FR,
+29./30.11.2026, 20 Bild-Ads, max. 1.414 euReach, noch zu klein) ist
+dieselbe Dedupe-Familie.
+
+**Keyword-Fallen:** "Zahnstein"/"tandsteen"/"tartre"/"sarro" ziehen
+ueberwiegend Tierbedarf. "tartre" zieht zusaetzlich Haushalt (WC,
+Kalk). "plack"/"ultraljud" (SE) treffen Arterien-/Blutdruck-Claims.
+AfterLibs `link contains` trifft nur ganze Tokens, "plaque" findet
+"/plaquefree/" nicht.
+
+**Fazit:** Nische in allen 14 Maerkten ohne nutzbaren Funnelish-Bestand.
+Watchlist: PlaqueFree-Neustart, Vespera-Skalierung, dentaclean.se falls
+Funnelish-Advertorial kommt (nachmessen ca. 30.12.2026). Nicht vor
+Januar 2027 erneut ansetzen.

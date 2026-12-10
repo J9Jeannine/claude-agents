@@ -9022,3 +9022,56 @@ EU-weit, ohne lokale Sprache.
 Marken-/Supplement-Domaene, Geraete-Familie seit 10.09.2026 im
 Stillstand. Nicht erneut ansetzen ohne einen neuen Funnelish-Betreiber
 mit Advertorial.
+
+### Welle 171 (10.12.2026): Mitesser/Komedonensauger-Gadget (Pore Vacuum) EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht, zusammen rund 250 gesehene
+Websites. Pore-Vacuum/Komedonensauger haben in KEINEM der 14 Maerkte
+einen Funnelish-Funnel. Abgrenzung zu Welle 96 (Akne/Pickel, Creme/
+Spray-Angle) und Welle 88 (Mikrostrom-Gesicht) eingehalten.
+
+**Kernbefund:** Pore-Vacuum-Geraete laufen EU-weit mit sehr hohem Reach,
+aber ausschliesslich ueber Shopify-Produktseiten/eigene Lander ohne
+Funnelish-Tag, fast nur Video. Der einzige echte Funnelish-Treffer der
+gesamten Nische ist PureExtract (amoresh.com, BE) mit 1 euReach, ein
+abgebrochener Test. Die Mitesser-Nachfrage wird bei Funnelish fast nur
+ueber Gruentee-Maskensticks bedient (Grevea, GreenMask, GlowUp,
+GreenLuxe, oozydream), nicht ueber Geraete.
+
+**Staerkste ausgeschlossene Funde:**
+- Aspirateur points noirs (landing.miss-deals.com, FR): 261.841 euReach,
+  Start 30.09.2026, aktiv, +16.928 in 7 Tagen, aber kein Funnelish-Tag,
+  nur 2 Video-Ads, Page "Miss Deals" 5.652 Likes/26 aktive Ads
+  (Mehrprodukt-Dealshop, Brand-Verdacht). Staerkster aktiver Fund der
+  Nische, Watchlist.
+- Porify mee-eter verwijderaar (heroka.nl/herokacosmetics.com/
+  givenza.dk, NL/BE/FI/DK): 5.277.027 euReach, Start 15.12.2025, aber
+  Brand (Heroka, 8.219 Likes, 105 aktive Ads), kein Funnelish, nur
+  Video.
+- Lumeva "Adieu points noirs" (my-lumeva.com, FR): 5.320.745 euReach,
+  Brand-Shop, nur Video, kein Funnelish.
+- coozyland.com rechargeable pore vacuum (EU-weit EN): 461.970 euReach,
+  Brand (33.067 Likes), nur Video.
+- Grevea/GreenMask/GlowUp Gruentee-Maskensticks (diystar.vip,
+  vitalaura.dk): bis 200.931 euReach, aber Creme/Stick statt Geraet,
+  reiner Welle-96-Angle, inaktiv seit 09/2026.
+
+**Keyword-Fallen:** "vacuum"/"aspirateur"/"vacuüm"/"aspirador"/
+"odkurzacz"/"porszívó" treffen fast nur Haushalts-/Auto-/Roboter-/
+Milbenstaubsauger. "Poren"/"pores"/"poriën"/"poros" treffen
+Zahnprothesen-Reiniger, Kollagenmasken, Foundation, Selbstbraeuner.
+"points noirs" trifft "noir" in Fremdkontexten (Likoer, Uhren).
+"Hautunreinheiten"/"imperfections" treffen Warzen-/Hautanhaengsel-
+Funnel (DermFrost, clevyva, medinelle) und Autositzbezuege. "imu" (FI)
+trifft Ohrenschmalz-Sauger. "vacuum massage" trifft Schroepfgeraete
+(ReliefCup).
+
+**Watchlist:** landing.miss-deals.com aspirateur points noirs (FR) ab
+16.12.2026 nachmessen, ob Funnelish-Tag nachgezogen wird oder mehr
+Bild-Ads kommen. Porify-Netz (heroka.nl) nur relevant, wenn ein
+Nicht-Brand-Betreiber dasselbe Geraet per Advertorial faehrt.
+
+**Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand, reine
+Marken-/Shopify-Domaene mit Video-Ads. Nicht erneut ansetzen ohne einen
+neuen Funnelish-Betreiber mit Advertorial.

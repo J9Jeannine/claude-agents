@@ -9420,3 +9420,36 @@ LensVea-IT-Ad (01a231ad, 2.729 euReach) bestaetigt die Watchlist aus Welle
 
 **Fazit:** Nische in DE/NL/FR und den kleinen Maerkten nicht vor Januar 2027
 neu pruefen, eher per Shopify-Sweep statt Funnelish-Suche denkbar.
+
+### Welle 179 (10.12.2026): Nagelkauen-Stopp-Nische EU-weit, 0 Kandidaten
+
+**Maerkte:** Teil 1 DE/AT/CH, NL/BE, FR. Teil 2 SE, FI, DK, ES, IT, PT, PL, EL,
+RO, CZ, HU. Jeder Markt als eigener AfterLib-Aufruf.
+
+**Kernbefund:** Nagelkauen-Stopp hat in keinem der 14 Zielmaerkte einen
+Funnelish-Bestand, auch nicht ausserhalb des Fensters (Kontrollmessungen ohne
+Datums-/Reach-Grenze blieben leer). Die Nische existiert auf Meta, aber
+ausschliesslich als Shopify-Produktseite/Brand-Schmuck: drehbare
+Anti-Stress-Ringe (Vielring, AURA/nordus.se, LE MOSCH, Calm by Astrid,
+Calmoria, Claira, Zam Zam Paris, Celene Paris, Paloma), Gelnagel-/Faux-Ongles-
+Brands (Glowdip, Ongles Lab, Glaam Nails, Gleessy, Maniko, The Care Gel,
+Nailster) oder Bitterlack/Sticker (NordlSeek, Ordelo), fast alle inaktiv und
+reine Videos. Kein Advertorial mit Painpoint-Story irgendwo gefunden.
+
+**Keyword-Fallen:**
+- "an den Naegeln"/"naglar"/"kynnet" ziehen fast nur Nagelpilz (gesperrt).
+- "kauen" zieht Kaugummi-Vitamine (nicapur).
+- NL "nagels bijten" zieht Katzen-Nagelknipser/Tierbetten.
+- FR "ronger" zieht Gelnagel-Brands.
+- ES-Fehltreffer: norgeroots.com FesterBiss ist Zahnprothesenhaftung, nicht
+  Nagelkauen.
+- In SE/DK laeuft die Nische fast nur als "Anti-Stress-Ring", nicht als
+  Bitterlack.
+
+**Watchlist:** nordus.se/AURA-Linie (SE, 89.530 euReach archiviert) und
+LE MOSCH (DK, 44.365 euReach, aktiv aber ausserhalb 3-Wochen-Fenster und
+Brand) nachmessen ~30.12.2026, zusammen mit der Nagelpflege-Watchlist aus
+Welle 91, falls ein Funnelish-Betreiber den Ring-Angle uebernimmt.
+
+**Fazit:** Solange Funnelish Pflicht ist (Kriterien 6b), ist die Nische fuer
+J9 leer. Deckt sich mit Welle 91 (Nagelpflege-von-aussen, praktisch leer).

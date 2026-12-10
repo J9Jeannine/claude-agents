@@ -9127,3 +9127,56 @@ Funnelish-Klon nachmessen (`link contains` mit "Zahnungsroller"/
 **Fazit:** Nische EU-weit ohne jeden Funnelish-Bestand, vollstaendig
 Marken-/Shopify-Domaene. Nicht erneut ansetzen ohne Hinweis auf einen
 neuen Funnelish-Betreiber.
+
+### Welle 173 (10.12.2026): Senkfuss/Fussgewoelbe-Einlagen-Gadget EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht, zusammen rund 280 gesehene
+Websites. Orthopaedische Einlagen/Fussgewoelbe-Stuetzen gegen Senkfuss/
+Plattfuss haben in KEINEM der 14 Maerkte einen Funnelish-Funnel, der
+3 Bild-Ads ueber 10.000 euReach in einem der drei Fenster erfuellt.
+Abgrenzung zu Welle 83 (Fusspflege-Geraete/Hallux) und Welle 126
+(Fersensporn/Plantarfasziitis) eingehalten.
+
+**Kernbefund:** Die Gewoelbe-Einlage lief bei Funnelish-Betreibern 2024
+und Anfang 2025 als Video-Advertorial (Akusoli/renova-care, PediSupport/
+fivella, komforten) und ist heute Archiv. Was aktuell noch laeuft, sind
+entweder Dachmarken (ReliveX, ZYVO, komforten, Koprez mit 137.563
+Likes), reine Schuh-Shops oder US/CA-Brands (peak-footwear, musabela,
+serenivida.co). In SE/DK/ES laufen Einlagen fast immer mit Fersensporn-
+oder Hallux-Angle statt Senkfuss und gehoeren damit zu Welle 126/83.
+
+**Staerkste ausgeschlossene Funde:**
+- MediSole Comfort Insoles (frilume.com, SE, Angle "Problem sitzt in den
+  Fuessen"): nur 2 Bild-Ads im Fenster (24.646/17.775 euReach, Start
+  04./12.11.2025) statt 3, aelteste Ad vom 26.09.2025 also vor dem
+  Fenster, landingPageUrl eine direkte Sales-Page ohne Advertorial,
+  Domain seit 10.12.2026 mit TLS-Handshake-Fehler. Andere Betreiber
+  (hildas-waren.de/medisole DE, tankade.com SE, belifier.com/medisole-dk
+  DK) alle unter 10.000 bzw. Netzwerk schon in Welle 154 gemined.
+- SoleStride (norina-life.com/DK, larana-life.com/FR): Hoechstwert nur
+  8.950 euReach, unter der Grenze, Funnel ohne Antwort (Timeout).
+- OrthoFlex/PodoFlex-Familie (dag-rabatter.com SE, offer.ouramend.com
+  ES, elevategear.eu NL, miraona.com NL, bergxperten.de DE): fast nur
+  Video, bis 13.101.836 euReach bei bergxperten, aber inaktiv und
+  Brand-Verdacht; ouramend/PodoFlex schon aus Welle 126 bekannt.
+- Komforten FotSupporten (din.komforten.se, SE/FI/DK): bis 3,47 Mio.
+  euReach, aber Dachmarke (Abschnitt 12), nur Video.
+- bergxperten.de/orthocare (DE): 13.101.836 euReach, aber direkte
+  /products/-Seite, inaktiv, Brand-Verdacht.
+
+**Keyword-Fallen:** DE "Einlagen" findet Inkontinenz-Einlagen.
+"Fußschmerzen"/"voetpijn"/"jalkasi"/"fodsmerter"/"dolor de pies"/
+"dolore ai piedi" ziehen Neuropathie-Geraete, Venen, Lymphe, Nagelpilz
+(gesperrt) und Knie-Supplements. FR "orthopédique(s)" findet Kissen,
+ISG-Guertel und Schuhe. "Sohlen"/"såler"/"ortopediska"/"ortopædiske"
+ziehen orthopaedische Schuhmarken. "OrthoFlex" ist doppelt vergeben:
+bei dag-rabatter/ouramend/elevategear sind es Einlagen, bei drvitalex.com
+ein Ruecken-Vibrationsgeraet (Dachmarke, aktiv, nicht diese Nische).
+"plantillas" zieht SereniVida (Lateinamerika, kein EU-Reach).
+
+**Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand im Fenster,
+Gewoelbe-Angle entweder Archiv (2024/Anfang 2025) oder Dachmarke.
+Watchlist: dag-rabatter.com/orthoflex/adv (SE, lebender Advertorial-
+Funnel, aber nur Video, auf Bild-Ads nachmessen), MediSole bei einem
+Betreiberwechsel. Nicht erneut ansetzen ohne neuen Anlass.

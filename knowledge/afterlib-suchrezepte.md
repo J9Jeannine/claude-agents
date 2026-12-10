@@ -9383,3 +9383,40 @@ euReach, Start 04.12.2026) und Silvaya (Zeile 5, JA) eine frische SE-Ad
 **Fazit:** Niche fruehestens zur Insektensaison Mai/Juni 2027 neu pruefen.
 PT/PL/EL/RO/CZ/HU: 0 Treffer in allen 12 Aufrufen (Sprache + Land einzeln),
 deckt sich mit Wellen 24 bis 26 und 130 bis 135.
+
+### Welle 178 (10.12.2026): Blaulichtbrille/Bildschirm-Augenbelastung EU-weit, 0 Kandidaten
+
+**Maerkte:** Teil 1 DE/AT/CH, NL/BE, FR. Teil 2 SE, FI, DK, ES, IT, PT, PL, EL,
+RO, CZ, HU. Jeder Markt als eigener AfterLib-Aufruf.
+
+**Kernbefund:** Die Blaulicht/Bildschirm-Angle (Computer-Augenbelastung,
+trockene/muede Augen vom Bildschirm) ist in keinem der 14 Zielmaerkte ein
+eigener Funnelish-Markt. Was mit "Bildschirm" oder "Blaulicht" wirbt, ist
+fast immer ein Nebenmerkmal der selbstanpassenden Presbyopie-Brille
+(ClearLenz-Familie, Sheet Zeile 3: glowyft.co, norallo.com, LensVea auf
+selvoralux.com/solovea.com, KlaraSyn auf tjdeals.co, comprasdehoy.com/LecturaM4)
+oder gehoert zu Massagegeraeten (optisoothe.com, Lunei, bereits NEIN laut
+gezeigt.md). LumiSight (favelins.com, NL/BE) und OptiSoothe sind reine
+Video-Brand-Funnel, beide seit 2025/2026 inaktiv.
+
+**Nebenfund zu ClearLenz (Zeile 3, kein neuer Kandidat):** Ad1 (01a221d6,
+levenoras.com/clear/628/nl) ist per get_ad bestaetigt: Bild, 40.278 euReach,
+Start 27.11.2026. Das Sheet wurde entsprechend aktualisiert (vorher 37.210
+vermerkt). Eine zweite, schwaechere Ad auf derselben Funnel-URL (01a248ec,
+10.344 euReach, Start 04.12.2026, aus Welle 176) bringt keinen Zugewinn und
+wurde nur in den Hinweisen vermerkt, da alle 10 Ad-Slots belegt sind. Eine
+LensVea-IT-Ad (01a231ad, 2.729 euReach) bestaetigt die Watchlist aus Welle
+176, bleibt aber unter 10k.
+
+**Keyword-Fallen:**
+- Bildschirm/scherm/ecran/skaerm/pantalla ziehen ueberwiegend Fremdnischen:
+  Potenz (gesperrt), Traenensaecke (Brand), Kinderspielzeug/LED-Tafeln,
+  Handy-Angebote, Krampfadern-Geraet (karlundlina VaricoseKlar), Erdungslaken
+  (groundingwell, Brand), Nackenmassager.
+- "blue light" (international) zieht Haar-Lichttherapiegeraete.
+- "screen time" zieht groundingwell und andere Fremdnischen.
+- PL/EL/RO/CZ/HU: 0 Treffer auch hier, deckt sich mit Wellen 24 bis 26, 139
+  und 177.
+
+**Fazit:** Nische in DE/NL/FR und den kleinen Maerkten nicht vor Januar 2027
+neu pruefen, eher per Shopify-Sweep statt Funnelish-Suche denkbar.

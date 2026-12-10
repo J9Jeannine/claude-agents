@@ -8906,9 +8906,12 @@ Hallux-Schienen.
 6 Domains) bei einem Reach-Wachstum nachmessen. vivluna.com/sleepfit
 Kinder-Houdingskussen (NL/BE, Mundatmung bei Kindern ohne Apnoe-Angle,
 3 Bild-Ads 39.373/29.047/16.926 euReach, activeDuplicates 1, lastSeen
-09.12.2026) ist kein Apnoe-Fund, aber ein moeglicher Ansatz fuer eine
-spaetere Kinderschlaf-/Mundatmung-Nische, noch nicht auf Funnelish/Brand
-geprueft.
+09.12.2026) ist kein Apnoe-Fund. Vor einer eigenen Kinderschlaf-Welle
+pruefen: vivluna.com ist bereits als Dachmarke abgelehnt (Betreibernetz
+vivluna.com, Zeile 1085 ff., 6 SKUs unter gemeinsamem vendor "VIVLUNA",
+Eloria™-Urteil Nein, dort schon "vivluna SleepFit = NEIN" bei Welle 55
+notiert, Zeile 4397). Die Bild-Ads hier sind frischer, aber das
+Brand-Urteil bleibt dasselbe Netz, kein neuer Pruefauftrag noetig.
 
 **Fazit:** Schlafapnoe ist EU-weit kein eigener Funnelish-Markt, sondern
 nur ein Nebenclaim im laengst erschoepften Schnarch-Bestand. Nicht

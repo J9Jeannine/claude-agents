@@ -8966,3 +8966,59 @@ die Faszienrolle-Dachmarke (styleholz, bereits bekannt).
 **Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand, reine
 Marken-/Shopify-Domaene. Nicht erneut ansetzen ohne einen neuen
 Funnelish-Betreiber mit Advertorial.
+
+### Welle 170 (10.12.2026): Lymphdrainage-Geraete-Gadget EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht. Lymphdrainage-Geraete
+(Pressotherapie-/Kompressionsstiefel, EMS-Lymph, Lymph-Massager) haben
+in KEINEM der 14 Zielmaerkte einen Funnelish-Funnel, der 3 Bild-Ads
+ueber 10.000 euReach in einem der drei Fenster erfuellt. Abgrenzung zu
+Welle 102 (Venen-Netzwerk) und Welle 158 (Besenreiser) eingehalten: nur
+expliziter Lymphe-/Lymphoedem-Angle gewertet, Venen-Copy nur notiert.
+
+**Kernbefund:** Pressotherapie/Kompressionsstiefel sind EU-weit eine
+reine Marken- und Shopify-Nische ohne Funnelish-Bestand (JOLT Recovery,
+Pulsio, Airecover, Fitem, Reboots, Bootech, Hyperice, Nooro, Postur
+Tech, naxir alle als Brand/US-GB ausgeschlossen). Die ehemals
+existierende Funnelish-Familie "Beinmassager mit Lymphoedem-Angle"
+(postur-tech.com/co, soothenix.com, prorelieve.fr, voluglow.nl
+ComfyLeg, santevoshop.com/Santevo, karlundlina.de) ist seit spaetestens
+10.09.2026 netzwerkweit inaktiv (sehr viele Ads lastSeen zwischen
+26.08. und 11.09.2026). Der Lymph-Angle lebt in der EU fast nur als
+Supplement/Creme/Tropfen (LymphEaze, Lymfera, LymphaFlow, SwellClear,
+Lymflotion), nicht als Geraet.
+
+**Staerkste ausgeschlossene Funde:**
+- Santevo (santevoshop.com/bienetrefacile.com, FR): staerkste Bild-Ads
+  nur 25.491 und 9.808 euReach (Start August 2025), der Rest Video
+  (bis 133.241), 0 aktive Ads seit 29.08.2026, aelteste Ad 19.05.2025
+  also Dauerlaeufer, neuere Ads wechseln auf Neuropathie (Diabetes-Naehe).
+- ReliveX (relivex.nl, NL): 2.373.125 euReach, aber Dachmarke nach
+  Abschnitt 28 ("Core Reset Guide", "90-Day Treatment Plan"), NEIN.
+- GroundingWell (Erdungsmatte/-laken, EU-weit): einziger durchgehend
+  frischer Treffer in der 14-Tage-Gegenprobe in SE/FI/DK/ES/IT, aber
+  Brand (138.317 Likes, 613 aktive Ads), fast nur Video.
+- Luftkompressions-Beinmassagegeraet Vivolis (shopchillvio.com, ES):
+  nur 1 Ad (13.938 euReach), Mehrproduktshop, Kreislauf-/Schwellungs-
+  statt Lymph-Angle, ausserhalb aller Fenster.
+- SwellClear (vitalaura.dk, DK/mynurovita.com EU-weit): Supplement,
+  Funnel tot (NXDOMAIN), bis zu 1.664.524 euReach aber inaktiv.
+- Nooro Leg Air Massager, Lymflotion (beltwell-us.com): Brand-Verdacht,
+  nur Video.
+
+**Keyword-Fallen:** "lymphatic drainage"/"lymphedema" ziehen fast immer
+GroundingWell. "edema"/"svullnad"/"turvotus"/"hævelse"/"otok" treffen
+Blaehbauch-, Schilddruesen-, Prostata-, Neuropathie-, Gelenk- und
+Knie-Funnel. "edema test" trifft Nooro. "swollen legs"/"gambe
+gonfie"/"svullna ben" treffen Venen-Cremes, Schuhe (naturastep,
+trynorva) und Cellulite-Cremes. "drenaje linfático" trifft LATAM-Detox-
+Oele ohne euReach. "Lymphdrainage" steht in Supplement-Copy oft nur als
+gescheiterte Alternative, kein Alleinbeleg fuer ein Geraet. In
+PL/GR/RO/HU ist der Bestand zu diesen Begriffen rein englisch und
+EU-weit, ohne lokale Sprache.
+
+**Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand, reine
+Marken-/Supplement-Domaene, Geraete-Familie seit 10.09.2026 im
+Stillstand. Nicht erneut ansetzen ohne einen neuen Funnelish-Betreiber
+mit Advertorial.

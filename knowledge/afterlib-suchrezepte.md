@@ -8841,3 +8841,76 @@ dann noch aktiv ist.
 einzige relevante Funnelish-Funnel (ThermoRelief-Familie) liegt seit
 10.09.2026 netzwerkweit auf Eis. Nicht vor einem erkennbaren Neustart
 erneut ansetzen.
+
+### Welle 168 (10.12.2026): Schlafapnoe/Sleep-Apnea-Gadget-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht, zusammen rund 160 gesehene
+Websites. Schlafapnoe hat in KEINEM Zielmarkt einen eigenstaendigen
+Funnelish-Funnel. Abgrenzung zu Welle 105 (Schnarchen) und Welle 141
+(Nasendilatator) wurde eingehalten: nur Funde mit explizitem Apnoe-/
+CPAP-Wort oder Kieferschiene als Hauptprodukt wurden geprueft.
+
+**Kernbefund:** Was "Apnoe"/"apnée"/"apnea"/"CPAP" im Text nennt, ist
+durchgehend Schnarch-Bestand (SnoreEase/SnoreFree/SnoreCure/SnoreGuard/
+SnurkStop/SleepPulse-Familie, siehe Welle 105), der CPAP nur als
+gescheiterte Alternative im Hook erwaehnt. Ein eigener Apnoe-Funnel mit
+3 Bild-Ads ueber 10.000 euReach in einem der drei Fenster existiert in
+keinem der 14 Maerkte. Fast der gesamte Bestand ist seit 10.09.2026
+netzwerkweit inaktiv; `lastSeen within 14` ergab in DE/NL/FR/SE/FI/DK/
+ES/IT ueberall 0 bis wenige Treffer, keiner davon ein Apnoe-Produkt mit
+Bild-Ads ueber 10k.
+
+**Staerkste ausgeschlossene Funde:**
+- DrSnooze Kieferschiene (doktoreins.com, SE): staerkste Bild-Ad nur
+  39.133 euReach, Start 09.10.2025, also vor Fenster 3; die Videos im
+  Fenster (bis 203.369) zaehlen nach Abschnitt 29.3 nicht.
+- Sofela AirFlow (sofelaofficiel.com, FR): 5.800.285 euReach, aber nur
+  Video, Dauerlaeufer seit 17.03.2024, Brand-Verdacht (Mehr-SKU-Shop).
+- spencer-foster.co/important und vitamor.fr/snoreguard (FR): staerkste
+  Bild-Ads 372.873 bzw. 168.546, aber Start Juli/Sept 2025, vor jedem
+  Fenster, inaktiv seit 10.09.2026, beide mit Heilversprechen-Flag
+  ("VAINCU definitivement", "met fin ... a l'apnee obstructive").
+- ebellita.com/adv-snoreease (DE) und SnoreCure-Familie (jholine.nl,
+  vyensa.com): Dedupe mit Produktfunde Z.21/gezeigt.md Z.144, Starts vor
+  Fenster 3, Heilversprechen-Flag ("CPAP gehort der Vergangenheit an").
+- AirFlow (din.healio.se, SE/FI/DK/IT): Dauerlaeufer seit 2023/24, reiner
+  Schnarch-Angle trotz Apnoe-Wort im Namen.
+- SleepEase Pro NEMS-Halsmuskelstimulator (`/slp995/eas` auf 6 Domains:
+  swedhealth, helsiheal, axisheal, oroheal, glevaraa, berlyheal): staerkste
+  Ad nur 7.134 euReach, unter 10k, aber explizites Heilversprechen
+  ("CPAP botar inte somnapne. Det har gor det.").
+- RespiraNotte/SnoreSense (IT/DK), BreatheRest (SE), PulseAir (FI/SE,
+  schon Welle 140 gemined), SnoreFree-Armband und SnoreAway (SE/DK, schon
+  Welle 105 SnoreFree-Netz): alle unter der 3-Ads-Pflicht oder vor dem
+  Fenster.
+
+**Heilversprechen-Flags gesehen, nicht gemeldet:** mehrfach "CPAP gehoert
+der Vergangenheit an" / "zeg vaarwel tegen CPAP" / "dites adieu au CPAP" /
+"permanent loese soevnapnoe ... ved roden" / "certifie par l'Assurance
+Maladie" (buvela, FR/IE) als direkte Heilungsbehauptung gegen eine
+Diagnose. Fuer eine spaetere Nachsuche: diese Nische ist Heilversprechen-
+anfaellig wie Diabetes/Neuropathie, aber nicht in Abschnitt 19 gesperrt.
+
+**Keyword-Fallen:** "CPAP"/"apnée"/"apneu" stehen fast immer als
+gescheiterte Alternative in Schnarch-Copy, kein Alleinbeleg fuer ein
+Apnoe-Produkt. "Unterkiefer"/"mâchoire"/"kaak" ziehen Zahnprothesen-
+Funnel. "Atemnot"/"essoufflé" ziehen Lungen-Advertorials. "Rückenlage"/
+"Seitenschläfer"/"slaaphouding" ziehen Schlaf-/Nackenkissen statt
+Positionstrainer. "apnø"/"søvnapnø" (DK) zieht Abnehm-Copy und
+Nackenkissen. "apnea" (ES/IT) zieht Lungen-/Raucher-Funnel und
+Nasenspray-Advertorials aus Welle 141. "férula"/"mentonera" (ES) ziehen
+Hallux-Schienen.
+
+**Watchlist, kein Kandidat:** SleepEase Pro NEMS (`/slp995/eas`,
+6 Domains) bei einem Reach-Wachstum nachmessen. vivluna.com/sleepfit
+Kinder-Houdingskussen (NL/BE, Mundatmung bei Kindern ohne Apnoe-Angle,
+3 Bild-Ads 39.373/29.047/16.926 euReach, activeDuplicates 1, lastSeen
+09.12.2026) ist kein Apnoe-Fund, aber ein moeglicher Ansatz fuer eine
+spaetere Kinderschlaf-/Mundatmung-Nische, noch nicht auf Funnelish/Brand
+geprueft.
+
+**Fazit:** Schlafapnoe ist EU-weit kein eigener Funnelish-Markt, sondern
+nur ein Nebenclaim im laengst erschoepften Schnarch-Bestand. Nicht
+erneut ansetzen ohne neuen Anlass (z.B. einen frischen CPAP-Alternativen-
+Launch).

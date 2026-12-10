@@ -9327,3 +9327,59 @@ Erweiterung von Zeile 3 (neue Ad + Funnel-Alternativen) braucht einen
 eigenen Pruefer-Lauf vor der Sheet-Eintragung. Presbyopie-Brillen nicht
 erneut als eigene Welle ansetzen, solange kein zweites eigenstaendiges
 Produkt auftaucht.
+
+### Welle 177 (10.12.2026): Juckreiz/Hautjucken-Gadget-Nische EU-weit, 0 Kandidaten
+
+**Maerkte:** Teil 1 DE/AT/CH, NL/BE, FR. Teil 2 SE, FI, DK, ES, IT, PT, PL, EL,
+RO, CZ, HU. Jeder Markt als eigener AfterLib-Aufruf.
+
+**Kernbefund:** Allgemeiner Juckreiz (ohne Pilz-, Intim- oder
+Haemorrhoiden-Angle) hat in keinem der 14 Zielmaerkte einen eigenstaendigen
+Funnelish-Bestand. Elektronische Stichheiler und Kuehlroller laufen nur ueber
+Brands/Handel (heatit.de, Autan/rossmann.de), sind zudem Sommerprodukte und im
+Dezember ohnehin ohne Ads. Was in den Treffern mit "Juckreiz" wirbt, gehoert
+fast immer zu bereits bekannten Nachbarnischen: Haemorrhoiden (HemoCalm,
+HemoRelief, Orviana hvx, holystrom Formule H), Intertrigo/Hautfalten-Familie
+Silvaya/Elitary Derma/EELHOE (Hudfrid, Hudvakt, Lenora, maicona VitaSkin,
+ninavora Protegia, ceravix Clareva, olethra CalmiPeau, sunuris DermaZone),
+Pilz (gesperrt, FungiCalm, FungiDerm, gesundheits-redaktion.de), Intimbereich
+(norveda.shop, mecindoc, melisima FreshHush, femdisc, SensiFresh, Intimro,
+Derman Intimo), Tierbedarf (Pfoten Welt, mijngezondehond, Veyric, Vetnoms,
+Dogy Now), Kopfhaut/Psoriasis (Hoegoa, dasgesundheitsjournal juckfre, elenoura
+Psorielle, prodigyberlin Scalpure) oder Haushalt/Milben-Luftreiniger (SKOELD,
+Clario Air Ionizer, AllerGuard, AllerShield).
+
+**Nebenfund zu bekannten Produkten (kein neuer Kandidat):** Elitary Derma
+(Zeile 2) hat eine frische IT-Ad (derma.elitary.net/LISTICLE_1, 23.000
+euReach, Start 04.12.2026) und Silvaya (Zeile 5, JA) eine frische SE-Ad
+(mooinatuurlijk.com/se/b504sknfldtrtmnt/adv, 35.640 euReach, Start
+12.11.2026) laut `search_ads`. Beide Ads stehen schon in diesem Dokument
+(Zeile ~7740/7741), kein Handlungsbedarf.
+
+**Watchlist (nachmessen ~17.12.2026):**
+- Curalyn (milaweber.com/Curalyn/sp, CH, erlaubtes Betreibernetzwerk laut
+  Abschnitt 28): nur Video, euReach null (nur CH), nachsehen ob Bild-Ads in
+  einem EU-Land laufen.
+- veloruna.com/dermacalm (FR, Ekzem-Juckreiz): 1 Bild-Ad, kein Kandidat bei
+  nur einer Ad.
+- wohlseinmarkt.de/ggl406/adv (NL/BE, jeukende huid): vermutlich clv408-Familie
+  aus Welle 135.
+
+**Keyword-Fallen:**
+- Juckreiz/jeuk/demangeaison ziehen fast nur Tier-, Intim-, Haemorrhoiden-,
+  Pilz- und Intertrigo-Funnel.
+- FR "piqure" zieht vor allem Blutzucker-Messgeraete (gesperrte Nische).
+- SE/DK "klada"/"kliar"/"kloe" ziehen Haemorrhoiden, Intertrigo, Intimcremes
+  und Milben-Luftreiniger.
+- FI "kutina" zieht Pilz, Kopfhaut, Ekzem und Hund (bestaetigt Welle 147).
+- ES "picor"/"comezon" ziehen fast nur Hunde-Probiotika und LatAm-Intimprodukte
+  mit euReach null.
+- IT "prurito" faengt nach dem vesciche/vescica-Prinzip vor allem Anal- und
+  Intimjucken (Haemorrhoiden, Intertrigo), nicht Hautjucken allgemein.
+- Stichheiler-/Insektenstich-Begriffe (myggbett, insektstik, picadura de
+  mosquito, puntura di zanzara, hyttysenpisto) brachten in keinem Markt einen
+  Treffer, da Dezember nicht Insektensaison ist.
+
+**Fazit:** Niche fruehestens zur Insektensaison Mai/Juni 2027 neu pruefen.
+PT/PL/EL/RO/CZ/HU: 0 Treffer in allen 12 Aufrufen (Sprache + Land einzeln),
+deckt sich mit Wellen 24 bis 26 und 130 bis 135.

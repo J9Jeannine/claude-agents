@@ -9075,3 +9075,55 @@ Nicht-Brand-Betreiber dasselbe Geraet per Advertorial faehrt.
 **Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand, reine
 Marken-/Shopify-Domaene mit Video-Ads. Nicht erneut ansetzen ohne einen
 neuen Funnelish-Betreiber mit Advertorial.
+
+### Welle 172 (10.12.2026): Zahnen/Beissring-Baby-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht, zusammen rund 200 gesehene
+Websites, dazu ein sprachuebergreifender Gesamtcheck. Zahnen bei Babys
+hat in KEINEM der 14 Maerkte, in KEINER Sprache und in KEINEM der drei
+Fenster einen Funnelish-Funnel. Abgrenzung zu Welle 103 (Schwangerschaft/
+Postpartum, betrifft die Mutter) eingehalten.
+
+**Kernbefund:** Die Nische ist EU-weit sehr nachgefragt (einzelne Ads bis
+4,29 Mio. euReach), existiert aber im gesamten Funnelish-Bestand von
+AfterLib ueberhaupt nicht, in keiner der getesteten 13 Sprachen. Alles
+laeuft ausschliesslich ueber Shopify-/WooCommerce-Produktseiten direkter
+Babymarken, fast nur Video.
+
+**Staerkste ausgeschlossene Funde (alle ohne Funnelish):**
+- babulino.de Zahnungsroller (DE): 986.713 euReach, Shopify, inaktiv.
+- myneeko.com "Bebe Zen Roller" (FR): 1.581.472 euReach, Video, Listicle,
+  Page 2.719 Likes, inaktiv.
+- Silikon-Beisshandschuh (it.bynekko.com, IT): 4.291.310 euReach, Video,
+  WooCommerce, seit 2023.
+- Bernstein-Babykissen (mommies.hu, HU): 875.925 euReach, Brand (30.746
+  Likes), Video.
+- Fogzaskesztyu Beisshandschuh (lindalime.com, HU): bis 438.006 euReach,
+  Mehrprodukt-Shop (56.784 Likes), Dauerlaeufer.
+- Baby Teether Gloves (thefamilysplace.com, EU-weit EN): 277.039
+  euReach, Brand (13.358 Likes), Video.
+- Weitere reine Marken ohne Funnelish: Osanit, Dentinox, Kamistad,
+  Löwenkind, Jordan (NL), Pototam (FR, aktiv, 2,0 Mio.), Calmosine,
+  Boiron Camilia, Gifrer, Novalac, MAM, Nattou, Kimelou, babynatura,
+  Moonie (PL), Puntja (CZ), Frootimals (ES), Oli&Carol (IT), BIBS,
+  Moonkie, Snoozip.
+
+**Keyword-Fallen:** "Zahnen"/"zahnen" trifft akzentfrei "Zähnen" und
+zieht Erwachsenen-Zahnfleisch-/Prothesen-/Bleaching-Funnel (GumEase,
+GrinEase, FesterBiss, denthera, dentium). "mordedor"/"mordisco" (ES)
+treffen Prothesen-Copy und Hundekauartikel. "teething" trifft
+Katzengras-Sticks und Kinder-Magnesium. "tandjes" (NL) trifft
+Lippenstift-Advertorials mit "babyshower" und Hundezahn-Ads. "dentition"/
+"dents de lait" (FR) treffen Erwachsenen-Prothesen. "Zahnungsbeschwerden"
+zieht Hunde-Kauspielzeug. Seitennamen mit "Mama"/"Kind"/"bébé" ziehen
+Kinderkleidung, Spielzeug, Parasitenkuren statt Zahnungsprodukte.
+
+**Watchlist:** Zahnungsroller-Familie (babulino, little-wonder/MyCalmly,
+Neeko, PureLuxure, bis 1,58 Mio. euReach, alle Shopify) auf einen
+Funnelish-Klon nachmessen (`link contains` mit "Zahnungsroller"/
+"tandjesroller"/"roller dentition" + technology funnelish).
+
+**Fazit:** Nische EU-weit ohne jeden Funnelish-Bestand, vollstaendig
+Marken-/Shopify-Domaene. Nicht erneut ansetzen ohne Hinweis auf einen
+neuen Funnelish-Betreiber.

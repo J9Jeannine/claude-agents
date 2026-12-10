@@ -8764,3 +8764,26 @@ AfterLibs `link contains` trifft nur ganze Tokens, "plaque" findet
 Watchlist: PlaqueFree-Neustart, Vespera-Skalierung, dentaclean.se falls
 Funnelish-Advertorial kommt (nachmessen ca. 30.12.2026). Nicht vor
 Januar 2027 erneut ansetzen.
+
+### Welle 166 (10.12.2026): Wadenkraempfe/naechtliche Beinkraempfe-Nische EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, zusammen rund 430 gesehene Ads/Websites. Wadenkraempfe/
+naechtliche Beinkraempfe haben in KEINEM der 17 Maerkte (alle Zielmaerkte
+ausser UK/NO) einen Funnelish-Funnel in einem der drei Fenster, in
+keiner Produktform (Magnesium-Spray/-Gel, EMS-Geraet, Kompressionssocke
+mit Krampf-Angle).
+
+**Keyword-Falle:** "Krampf"/"kramp"/"crampe" treffen fast ausschliesslich
+Verdauung (Verstopfung), Statin-Copy und Neuropathie. Neuropathie-Copy
+ist oft Diabetes-nah und damit teilweise gesperrt (Abschnitt 19). Passt
+zur Nachbarnische Restless Legs (Welle 121, EU-weit ebenfalls 0).
+
+**Staerkste Einzelfunde, alle ausgeschlossen:** myhealthbeam
+Kompressionssocken mit Krampf-Hook (NL, "Wakker van krampen?", nur 2.749
+euReach, Video, inaktiv, Brand-Verdacht 33.297 Likes), shopchillvio
+Beinmassagegeraet (ES, Angle ist allgemeiner Beinschmerz nicht Krampf,
+13.938, inaktiv).
+
+**Fazit:** Nische EU-weit ohne eigenen Funnelish-Angle. Nicht erneut
+ansetzen ohne neue Datenlage.

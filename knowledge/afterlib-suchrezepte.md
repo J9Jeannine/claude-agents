@@ -9180,3 +9180,52 @@ Gewoelbe-Angle entweder Archiv (2024/Anfang 2025) oder Dachmarke.
 Watchlist: dag-rabatter.com/orthoflex/adv (SE, lebender Advertorial-
 Funnel, aber nur Video, auf Bild-Ads nachmessen), MediSole bei einem
 Betreiberwechsel. Nicht erneut ansetzen ohne neuen Anlass.
+
+### Welle 174 (10.12.2026): Blasenbildung/Fersenblase-Nische (Blister-Schutz) EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht, zusammen rund 270 gesehene
+Websites. Blasenschutz/Anti-Blister-Socken gegen Blasenbildung an
+Fuessen/Fersen haben in KEINEM der 14 Maerkte einen nutzbaren Funnelish-
+Funnel. Abgrenzung zu Welle 126 (Fersensporn), Welle 83 (Fusspflege-
+Geraete) und Welle 173 (Senkfuss-Einlagen) eingehalten.
+
+**Kernbefund:** In allen 14 Maerkten gibt es genau einen Funnelish-
+Betreiber mit Blasen-Angle: freisocken.de (DE/AT/CH), bereits in
+gezeigt.md Zeile 15 als NEIN/Brand dokumentiert (3 SKUs, gemeinsamer
+Vendor "Freisocken", Page 484 Likes, 146 aktive Ads). In NL, FR und
+allen 11 kleineren Maerkten gibt es NULL Funnelish-Funde zu Fussblasen.
+Die Nische laeuft EU-weit sonst ausschliesslich ueber Sport-/Pflaster-
+Marken auf Shopify (Compeed, Wrightsock, CEP, Compressport, Nordic
+Socks, Dolccia, HeyStride, GladaStrumpor, Calcetinos Dynamic, AGGS
+Gripsocks), fast nur Video.
+
+**Staerkste ausgeschlossene Funde:**
+- freisocken.de (DE/AT/CH): staerkste Bild/DCO-Ads bis 159.543 euReach,
+  Hook "Die meisten Wanderer denken, Blasen gehoeren einfach dazu.",
+  Advertorial-Pfade /pages/10-grunde-warum-du-blasenfrei-ankommst
+  u.a., aber Brand (Dedupe gezeigt.md Z.15), Fenster 1 nicht erfuellt.
+- HeyStride Anti-Blister Socks (getheystride.com, EU-weit EN): 75.075
+  euReach, kein Funnelish, ausserhalb aller Fenster.
+- Dolccia Zehenschutz (dolccia.com, ES): Brand (46.080 Likes), 3,38
+  Mio. euReach, kein Funnelish.
+- AGGS Gripsocks (aggs.store, IT): Sportmarke mit Serie-A-Testimonial,
+  kein Funnelish, 130.519 euReach aktiv.
+- laglappen.nl/be/fr: Fersen-Reparaturpatches fuer Schuhe, nischenfremd
+  (kein Blasenschutz am Fuss), kein Funnelish.
+
+**Keyword-Fallen:** "Blase"/"blåsa"/"rakko"/"vesciche" treffen oft die
+Harnblase (Inkontinenz/Prostata) statt den Fuss; ital. "vesciche"
+(Blasen) und "vescica" (Harnblase) liegen gefaehrlich nah beieinander.
+"Blister" trifft Tablettenblister. "ampoule" (FR) trifft Gluehbirnen.
+"schuren"/"wrijving"/"frottement"/"Scheuerstellen"/"rozaduras"/"skav"
+treffen Intertrigo-Sticks gegen Hautfalten-Reibung statt Fussblasen.
+"heel"/"hielbeschermer"/"talons"/"gnaver" treffen Fersensporn (Welle
+126). "hydrocolloid" trifft Pickel-Patches statt Blasenpflaster.
+"talones" (ES) trifft Neuropathie-Fersenkissen.
+
+**Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand ausser der
+bereits bekannten Brand freisocken.de. Watchlist: nur falls ein neuer
+Ein-Produkt-Betreiber den freisocken-Angle mit Bild-Ads in einem
+anderen Markt nachbaut. Nicht vor Fruehjahr 2027 erneut ansetzen
+(Wander-/Laufsaison ist der natuerliche Anlass).

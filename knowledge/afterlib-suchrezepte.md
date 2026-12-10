@@ -8917,3 +8917,52 @@ Brand-Urteil bleibt dasselbe Netz, kein neuer Pruefauftrag noetig.
 nur ein Nebenclaim im laengst erschoepften Schnarch-Bestand. Nicht
 erneut ansetzen ohne neuen Anlass (z.B. einen frischen CPAP-Alternativen-
 Launch).
+
+### Welle 169 (10.12.2026): Massagepistole/Percussion-Massager-Gadget EU-weit, 0 Kandidaten
+
+Beide Teile (DE/AT/CH+NL/BE+FR und SE/FI/DK/ES/IT/PT/PL/EL/RO/CZ/HU)
+abgeschlossen, 14 Maerkte einzeln gesucht, zusammen rund 430 gesehene
+Ads/Websites. Massagepistolen/Percussion-Massager haben in KEINEM der
+14 Zielmaerkte einen Funnelish-Funnel in einem der drei Fenster.
+Abgrenzung zu EMS (Welle 81), Ruecken-ohne-Geraet (Welle 89) und
+Haltungstrainer (Welle 85) eingehalten; FITGUN/FGN (Welle 54) wurde wie
+vorgegeben nicht erneut geprueft.
+
+**Kernbefund:** Die Nische ist EU-weit eine reine Marken-/Shopify-Nische
+ohne Funnelish-Dropshipping-Bestand, aehnlich wie EMS (Welle 81).
+Sprachuebergreifend gibt es im gesamten Funnelish-Bestand nur EIN
+echtes Percussion-Geraet (Paris Picks, FR) und zwei weitere 2024er
+Dauerleichen (mediflash.nl/sanorex.nl, NL), alle ausgeschlossen.
+
+**Staerkste ausgeschlossene Funde:**
+- Paris Picks (parispicks.com, FR): 19.870 euReach, Start 31.12.2025,
+  nur 1 Video-Ad statt 3 Bild-Ads, Preisanker "99€ -> 9€", 59 Likes,
+  inaktiv seit 25.04.2026. Einziger echter Funnelish-Percussion-Funnel
+  EU-weit.
+- MysticThrob "massagepistool 2.0" (mediflash.nl, NL) und identische
+  Copy auf sanorex.nl: beide aus 2024, Video 135.986 bzw. 11.277
+  euReach, inaktiv seit 3+ Monaten, Page mit 21.077 Likes (Brand-Signal).
+- TheraPoint/SpineSoothe (frilume.com/din.healio.se, SE): 135.921 bzw.
+  273.204 euReach, aber Liegemassagegeraet/Nacken-Trigger, keine
+  Pistole, beide Video, einer Dauerlaeufer seit 12.12.2023.
+- Reine Marken ohne Funnelish, EU-weit aktiv: Pulsio (pulsio.eu, FR,
+  2.530.729 euReach, 15.608 Likes), JOLT Recovery (getjolt.fr, 13.989
+  Likes), AVA Advanced Recovery (avacr7.com, ES, MiniGun-Bild-Ad 25.000
+  euReach aktiv), Theratex (lefaya.de, DE, 261.590 euReach), Blackroll,
+  SKG, Orthomechanik OrthoGun, Dynamic Bike Care Therminator.
+
+**Keyword-Fallen:** "massage gun"/"Massagepistole"/"pistolas de masaje"
+stehen in Funnelish-Copy fast immer als gescheiterte Alternative
+("Heating pad. Massage gun. Stretching pillow."), kein Alleinbeleg
+(betroffen: MagicPro/myvitality, Halipax, Hyperblade/Cervitrax,
+EaseNordic Axon, Qelara, Nekora/monsori.nl, Koprez). "percussion"/
+"perkussion" ziehen Schlagzeug-Samples. "pistola"/"pistole"/"pistol" im
+Link-Pfad ziehen Werkzeug (Nagelpistole, Lackierpistole, Bohrmaschine).
+"triggerpunkt"/"muskelspänningar"/"masaje profundo"/"contratture" ziehen
+Nacken-/Magnesium-/Fibromyalgie-Funnel und Neuropathie (Diabetes-Naehe).
+NL "gun" trifft das Verb "gunnen" (Salons/Headspas). "Faszien" trifft
+die Faszienrolle-Dachmarke (styleholz, bereits bekannt).
+
+**Fazit:** Nische EU-weit ohne nutzbaren Funnelish-Bestand, reine
+Marken-/Shopify-Domaene. Nicht erneut ansetzen ohne einen neuen
+Funnelish-Betreiber mit Advertorial.

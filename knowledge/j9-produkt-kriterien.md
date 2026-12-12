@@ -979,3 +979,49 @@ Signal, dass an der Suche etwas nicht stimmt, kein echtes Marktbild. Der
 `produkt-pruefer` hinterfragt das ausdruecklich im Bericht, wenn er es sieht,
 und sagt, welche Maerkte in dem Lauf fehlten oder zu kurz kamen.
 
+## 30. Harte Ausschluesse, die nie mit Warnhinweis durchgewunken werden duerfen, Jeannines Wortlaut am 12.12.2026
+
+Anlass: Am 12.12.2026 wurden Vitabalance (Blutzucker-Armband) und HemoFri
+(Haemorrhoiden-Spray, praktisch dasselbe Produkt wie unser HaemorFrei) trotz
+Warnhinweis in der Zelle ins Blatt `Produktfunde` eingetragen. Das war falsch.
+Ein Warnhinweis in der Spalte reicht bei diesen drei Regeln **nicht aus**,
+die Kandidaten duerfen gar nicht erst vorgeschlagen oder eingetragen werden.
+
+**30.1 Reach-Minimum ist 10.000 euReach, ohne Ausnahme, es sei denn Jeannine
+nennt ausdruecklich eine konkrete Ausnahme-Domain fuer einen einzelnen
+Sonderauftrag.** Eine solche Ausnahme hat sie bisher genau einmal gemacht, am
+12.12.2026, nur fuer die zwei namentlich genannten Domains maicona.com und
+meloina.com, nur fuer deren Sondercheck ("was haben die in den letzten 5
+Tagen gepostet"), nicht als Dauerregel und nicht fuer andere Domains. Jeder
+normale Sucher-Lauf (Modus neu, Modus saison, der grosse 20-Produkte-Auftrag)
+gilt weiter mit dem Minimum aus Abschnitt 25/29.2: 10.000 euReach. Eine
+Ausnahme muss von Jeannine selbst und ausdruecklich benannt werden, der Agent
+erfindet sie nie selbst und uebertraegt sie nie auf andere Domains.
+
+**30.2 Gesperrte Nischen (Abschnitt 19: Nagelpilz, Potenz/Viagra/erektile
+Dysfunktion, Blutzucker/Diabetes) sind absolut.** Ein Produkt aus einer
+gesperrten Nische wird nicht vorgeschlagen, nicht mit Warnhinweis ins Sheet
+eingetragen und nicht einmal unter einer Sonder-Freigabe wie "trag alles ein,
+was du findest" gezeigt. Diese Woerter ("alles", "auch wenn nicht aktiv")
+heben die Nischensperre nicht auf, sie heben nur das Reach- und
+Aktivitaets-Minimum auf. Trifft ein Fund eine gesperrte Nische, wird er
+intern als ausgeschlossen vermerkt und taucht im Bericht an Jeannine nur in
+der Ausgeschlossen-Liste auf, nie als Zeile im Sheet und nie als Kandidat im
+Chat.
+
+**30.3 Dedupe heisst: dasselbe Produkt wird nie ein zweites Mal gezeigt,
+auch nicht mit dem Vermerk "moegliches Duplikat".** Eine aehnliche Variante
+(andere Formulierung, anderes Geraet fuer denselben Zweck, ein anderer
+Betreiber mit eigenem Dreh) darf gezeigt werden. Dasselbe Produkt unter
+neuem Markennamen (gleicher Wirkstoff/gleiches Geraet, gleicher Painpoint,
+erkennbar identischer Funnel-Aufbau) gilt als Dedupe und wird **nicht**
+gezeigt, auch nicht als Grenzfall. Im Zweifel beim `produkt-pruefer`
+nachfragen oder in der Ausgeschlossen-Liste vermerken, nicht im Chat oder
+Sheet als Kandidat praesentieren.
+
+**30.4 Diese drei Regeln (30.1 bis 30.3) gelten unabhaengig davon, wer die
+Sheet-Zeile schreibt.** Auch eine Sonder-Anweisung von Jeannine im Chat ("pack
+das rein, auch wenn...") hebt 30.2 und 30.3 nicht auf, nur 30.1 kann sie im
+Einzelfall fuer einzeln benannte Domains lockern. Im Zweifel nachfragen,
+welche der drei Regeln gemeint ist, nicht raten.
+

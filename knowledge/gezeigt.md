@@ -179,3 +179,19 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Dentora bzw. Oravive, FlexFit-Zahnprothese zum Selbstanpassen (Zahnblende-Netz, elyma.de) | elyma.de/oravive, try.evolve-paris.fr/oravive, yliva.de/oravive | DE/AT, FR/BE | NEIN (Pruefer, 09.12.2026), Hauptgrund ist Dedupe: J9 hat genau diese Competitor-URL schon am 09.01.2026 als eigenen Funnel TandFix (kizoora.com) nachgebaut, Funnel Sheet Tab NLBE Z.80. Betreibernetzwerk elyma.de (250 SKUs, u.a. Velodent/Rauvera/NerveBright/Soberra/Lymvia), keine Brand. Zusaetzlich nach strenger Lesart Dauerlaeufer: aelteste Ad produktweit 28.08.2025 (evolve-paris.fr), auf elyma.de selbst 06.10.2025, beides vor dem B3-Fenster 01.11.2025. Nach lockerer pro-Ad-Lesart waere B3 erfuellt (8 Bild-Ads ueber 10k im Fenster 04.11. bis 16.12.2025), aendert am Urteil wegen Dedupe nichts. Offene Frage an Jeannine bleibt unentschieden, siehe afterlib-suchrezepte.md Welle 57/76 |
 | hellointima.com Wimpernserum-Listicle (5 meilleurs sérums cils) | hellointima.com | FR/BE | NEIN, Front der Brand Nuvaskin (nuvaskin.co, Shopify-Produktseite, "2x Victoires de la Beauté", Trustpilot 3000+ Bewertungen), aktive Ads fuehren direkt auf den Shop. Endgueltig, nicht mehr als Lead fuehren |
 | Polymira bzw. Dentivra, Prothesen-Unterfuetterung | ceravix.com/polymira, eudala.com/dentivra | ES/IT/FR, FI | NEIN, bestaetigt dasselbe Produkt (Copy wortgleich IT/FI/NL uebersetzt, dritter Betreiber beter-leven.com dazu), gehoert zur Microvia/DentuLock/Protara-Dedupe-Familie (Produktfunde Z.18), Research-Team Z.303 bereits abgelehnt. Keine aktive Bild-Ad ueber 10k. Endgueltig, nicht mehr als Lead fuehren |
+
+## 2026-12-14, Runde 3 (DE, NL/BE, FR, FI)
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| PuurSkin Foundation Stick, Anti-Aging Foundation reife Haut | danerra.com | NL/BE | UNKLAR, ins Sheet Z.35. Keine Brand (29 Likes, 0 IG). 3 aktive Bild-Ads ueber 10k. Modus neu verfehlt (Ads 8 Wochen alt). Foundation Stick zweimal in Pipeline gesehen |
+| Dryelle Incontinentiepleisters | kelia.nl | NL/BE | NEIN, alle Ads geloescht/inaktiv seit Aug 2026. 8 Ad-IDs vom Sucher existieren nicht in AfterLib. Produkt komplett tot |
+| DryControl Incontinentiepleisters | revitasana.com | NL/BE | Brand-Check bestaetigt: keine Brand (41 Likes, 0 IG). Bereits in Sheet Z.34 |
+| Freisocken Coolmax 2.0 (erneut) | freisocken.de | DE/AT | NEIN, Brand (wiederholt). Bereits am 07.12. als NEIN/Brand gezeigt. Sucher hat Dedupe mit gezeigt.md nicht geprueft |
+| Morgeskin Tallow Balm (erneut) | morgeskin.com | DE/AT | NEIN, Brand (wiederholt). Hauptpage 17.991 Likes, zweite Page 10.520 Likes. Sucher hat Sub-Page (1.755 Likes) benutzt um Brand-Schwelle zu umgehen. Bereits am 07.12. als NEIN/Brand gezeigt |
+| VitalungExtra Lungen-Supplement | gesundimaltermagazin.de | DE | NEIN, gleiche Nische wie LungClear/Respira (JA). Massiver Video-Funnel |
+| Healthfix Sitzkissen (erneut) | gohealthfix.com | DE | NEIN, Dachmarke (22 SKUs), bereits am 08.12. als NEIN gezeigt |
+| Nagelreparatur nach Gel-Naegeln | gesundheits-redaktion.de | DE | NEIN, 147 aktive Ads aber nur 1 Bild-Ad ueber 10k. Watchlist |
+| Botanical Boost Men Haarwuchs | hellohair.com | DE | NEIN, nur 5 aktive Ads, staerkste 17.633. Zu wenig Volumen |
+| FI-Markt komplett | diverse | FI | 0 Kandidaten. Kein aktiver Funnelish-Betreiber mit 3+ Ads ueber 10k. Alle gestoppt Aug-Nov 2026 |
+| FR-Markt Runde 3 | diverse | FR | 0 Kandidaten. Markt erschoepft |

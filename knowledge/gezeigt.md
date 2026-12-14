@@ -195,3 +195,20 @@ letzten 7 Tagen schon drinstand. Nach jedem Bericht die Zeilen ergänzen.
 | Botanical Boost Men Haarwuchs | hellohair.com | DE | NEIN, nur 5 aktive Ads, staerkste 17.633. Zu wenig Volumen |
 | FI-Markt komplett | diverse | FI | 0 Kandidaten. Kein aktiver Funnelish-Betreiber mit 3+ Ads ueber 10k. Alle gestoppt Aug-Nov 2026 |
 | FR-Markt Runde 3 | diverse | FR | 0 Kandidaten. Markt erschoepft |
+
+## 2026-12-14, Runde 4 (DE, FR, NL/BE, 10-Tage-Fenster 04.12. bis 14.12.)
+
+Jeannine hat nach neuen Produkten der letzten 10 Tage in DE, FR und NL/BE gefragt. Ergebnis: 0 Kandidaten in allen drei Maerkten.
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| DE-Markt komplett | diverse | DE | 0 Kandidaten. Markt Video-dominiert, keine frische Bild-Ad erreicht 10k in 10 Tagen. Ahead (Brand 22k Likes), Essential.beauty (Brand 3k Likes), Freisocken (Brand) dominieren |
+| DermFrost Warzen/Hautanhaengsel-Spray | de.xn--glna-1ra.com | DE/AT | Watchlist. 125 aktive Ads, staerkste Bild-Ad 6.059 euReach (+5.407/Woche). Page 7 Likes, keine Brand. Nachmessen ca. 20.12. ob 10k erreicht |
+| PureBreathe Kraeuterinhalator | prodigyberlin.de | DE | Watchlist. 194 Ads, 34 Likes, aber nur Video mit Text fuer DE |
+| Balensa Leber-Entgiftung | balensa.co | DE | Watchlist. 72 Ads, 0 Likes, aber nur Video, erst 2 euReach |
+| FR-Markt komplett | diverse | FR | 0 Kandidaten. Nur 15 aktive FR Funnelish Bild-Ads insgesamt (hasMore: false). Markt bestaetigt erschoepft |
+| Bedground Erdungslaken FR | journal.bedground.com | FR | Watchlist. Nur 1 FR-Bild-Ad ueber 10k (10.243). 96 unique Ads auf Page, aber fast alles kanadisches Video. orthoterres.com-Rebrand |
+| shoplunavara.com Verstopfung | shoplunavara.com | FR | Watchlist. 143 aktive Ads, aber staerkste FR-Bild-Ad nur 1.332 euReach |
+| NL/BE-Markt komplett | diverse | NL/BE | 0 Kandidaten. Nur 3 Websites im 10-Tage-Fenster, keine erfuellt Kriterien. Historischer Bestand 25+ Websites, aber alle inaktiv |
+| Incontinentietips.nl Vergleichs-Advertorial | incontinentietips.nl | NL | Watchlist. 16 aktive Ads, 1 Bild-Ad 26.521. Aber Vergleichs-Advertorial ueber 4 Marken, kein Single-Product. Launch April 2026, nicht neu |
+| Selvora HeatWave Heizgeraet | selvoralux.com | NL | Ausgeschlossen. Haushalt ohne Koerperbezug, Launch 10.11. nicht im 10-Tage-Fenster |

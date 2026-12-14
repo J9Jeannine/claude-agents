@@ -993,3 +993,79 @@ Signal, dass an der Suche etwas nicht stimmt, kein echtes Marktbild. Der
 `produkt-pruefer` hinterfragt das ausdruecklich im Bericht, wenn er es sieht,
 und sagt, welche Maerkte in dem Lauf fehlten oder zu kurz kamen.
 
+## 30. Gelockerte Regeln ab 14.12.2026
+
+Jeannine am 14.12.2026, woertlich: "du kannst die Kriterien, die ganzen Regeln,
+die wir haben, lockern, weil es kann nicht sein, dass es keiner gibt. Also
+locker halt bitte die Regeln." Und: "wenn du es nicht klar beweisen kannst,
+dass es eine Brand ist, dann gib mir das Produkt trotzdem." Und: "aber trotzdem
+mindestens 10k Reach. und gucke Aktuelles. Also jetzt wirklich von den letzten
+2, 3 Wochen."
+
+Ab sofort gelten diese Lockerungen fuer alle Laeufe der Kategorie A (neues
+Produkt). Sie ersetzen die strengere Fassung in den jeweiligen Abschnitten,
+wo sie abweichen.
+
+### 30.1 Brand-Erkennung: nur klare, beweisbare Brands
+
+**Schlaegt die strenge Fassung aus Abschnitt 5 (Grenzfaelle) und Abschnitt 188
+(im Zweifel Nein).** Die neue Regel:
+
+- **Klare Brands bleiben NEIN:** Haushaltsmarken (Nike, L'Oréal, Maybelline,
+  Garnier, Sephora, dm, Rossmann), Pharma-Marken mit Apothekenvertrieb,
+  Unternehmen mit ueber 50.000 Page Likes ODER ueber 20.000 IG Followern,
+  Marken mit eigener TV-/Medienpraesenz, Amazon/Retail-Vertrieb.
+- **Alles andere: im Zweifel REIN, nicht raus.** Page Likes 10.000 bis 50.000
+  allein sind KEIN ausreichender Beweis fuer eine Brand. IG Followers 5.000 bis
+  20.000 allein sind KEIN ausreichender Beweis. Erst in Kombination mit
+  mehreren der folgenden Signale wird es eine Brand: eigenes Abo-Modell,
+  Sortiment mit einheitlichem Markennamen in den Titeln (Dachmarke nach
+  Abschnitt 12/28), Retail-/Apothekenvertrieb, Gruendergeschichte mit echtem
+  Namen und Karriereseite, Trustpilot mit langer Historie und tausenden Reviews.
+- **Ein Ein-Produkt-Funnel auf einer Fake-Persona-Page ist fast nie eine Brand**,
+  auch wenn die Likes bei 10k bis 30k liegen. Das sind Scaling-Pages.
+
+### 30.2 Funnelish ist nicht mehr Pflicht
+
+**Schlaegt Abschnitt 6b vollstaendig.** Funnelish bleibt ein positives Signal,
+aber ein Kandidat OHNE Funnelish wird nicht mehr automatisch abgelehnt. Statt
+des Funnelish-Filters wird der Funnel-Aufbau geprueft:
+
+- Hat der Funnel ein Advertorial / Lander mit Text? Dann ist er nachbaubar,
+  egal ob auf Funnelish, Shopify, PageFly oder einer anderen Plattform.
+- Der Sucher laesst den `technology: funnelish` Filter in AfterLib weg und
+  sucht breiter.
+- Der Pruefer notiert weiterhin, welche Technologie der Funnel verwendet, als
+  Information fuer Jeannine.
+
+### 30.3 Video-Format ist erlaubt
+
+**Schlaegt die Einschraenkungen aus Abschnitt 5, 20 und 29.3.** Video-Ads
+sind in allen Maerkten erlaubt, nicht nur in FI. Der Pruefer notiert weiterhin
+das Format (Image/Video/DCO) und ob ein Video Text/Voiceover enthaelt, als
+Information fuer Jeannine.
+
+Image-Ads bleiben bevorzugt und werden zuerst gelistet. Video-Ads kommen
+danach, mit dem Vermerk "Video" und ob Text/Sprache enthalten ist.
+
+### 30.4 Minimum 3 Ads ueber 10k wird gelockert
+
+**Schlaegt Abschnitt 15.** Statt 3 aktive Ads ueber 10k Reach reicht jetzt:
+
+- Mindestens **1 Ad ueber 10.000 euReach** (hart, nicht verhandelbar).
+- Wenn nur 1 bis 2 Ads ueber 10k vorliegen, wird der Kandidat trotzdem
+  gemeldet mit dem Vermerk "duenne Ad-Breite" als Hinweis, kein Ausschluss.
+
+### 30.5 Was NICHT gelockert wird
+
+Diese Regeln bleiben hart und unveraendert:
+
+1. **10.000 euReach Minimum** (Abschnitt 25). Bleibt.
+2. **Gesperrte Nischen** (Abschnitt 19): Nagelpilz, Potenz, Blutzucker. Bleiben.
+3. **Aktualitaet**: Ads aus den letzten 2 bis 3 Wochen, aktiv.
+4. **Klare Brands** (siehe 30.1 oben). Bleiben.
+5. **Nische Beauty & Health mit Painpoint** (Abschnitt 9). Bleibt.
+6. **Funnel muss erreichbar sein** (Abschnitt 21). Bleibt.
+7. **Eigene Domains ausgeschlossen** (noveliska.com, valltrexo.com, kizora).
+8. **Dedupe-Regel** (Abschnitt 7) bleibt unveraendert.
+

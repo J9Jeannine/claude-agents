@@ -12,6 +12,12 @@ siehe Punkt 5) zaehlen fuer eine Zeile. Das ist am 08.12.2026 zweimal falsch
 gemacht worden (NeuroNeck Pro wurde trotz reinem Untertitel-Video ins Sheet
 gesetzt und wieder entfernt). Siehe Abschnitt 27 und Abschnitt 5.
 
+**Ausnahme ab 14.12.2026 (Jeannine im Chat):** Im **finnischen Markt (FI)**
+sind auch Video-Ads erlaubt, solange der Funnel Funnelish-Technologie
+verwendet. Produkte, die bereits auf Finnisch beworben werden, duerfen auch
+mit Video-Ads ins Hauptsheet, nicht nur mit Bild-Ads. Alle anderen Kriterien
+(keine Brand, Funnelish-Pflicht, Reach usw.) gelten unveraendert.
+
 ## 1. Was wir machen (Geschäftsmodell)
 
 Wir suchen **laufende Competitor-Funnels** (Advertorial + Lander) von

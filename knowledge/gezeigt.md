@@ -239,3 +239,36 @@ Jeannine hat nach neuen Produkten der letzten 10 Tage in DE, FR und NL/BE gefrag
 | Soya Paris (FR) | ? | FR | NEIN, Brand (43.428 IG > 20k per 30.1) |
 | Glowora (NL, erneut) | glowora.nl | NL | NEIN, Brand (31.972 IG > 20k per 30.1). Bereits am 07.12. als NEIN/Brand gezeigt |
 | DE/AT/CH komplett | diverse | DE | 0 Kandidaten. Markt komplett Video/Brands auch unter gelockerten Regeln |
+
+## 2026-12-15, Runde 6 (IT/ES/PT + Ads-Nachsuche + Markt-Erschoepfung DE/FR/NL-BE/Nordics)
+
+### Markt-Erschoepfung (0 Kandidaten je Markt)
+
+| Markt | Ergebnis |
+|---|---|
+| DE | 0 Kandidaten. Brands + Weihnachtskampagnen dominieren |
+| FR | 0 Kandidaten. Nur 20 frische Image Funnelish Ads in 21 Tagen insgesamt |
+| NL/BE | 0 Kandidaten. 275 Websites analysiert, alle ausgeschlossen |
+| Nordics (DK/SE/FI/NO) | 0 Kandidaten. 10/15 aktive Funnelish-Domains auf Ausschlussliste |
+| PT | 0 Kandidaten. Markt komplett leer in AfterLib |
+| Silmiora FI (Ads-Suche) | 0 Ads ueber 10k Reach im finnischen AMD-Markt |
+
+### IT/ES/PT Kandidaten
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| Soleria Lymphdrainage-Tropfen | soleria-store.com (Page 1252504604594323, 2.357 Likes, 4.357 IG) | IT | TESTEN, ins Sheet Z.51. 858 aktive Ads, Perf 97/100, Shopify, kein Funnelish. Ad-Body als Advertorial mit Fake-Apothekerin. Nische aehnlich LymphaFlow/Lymphoria aber kein IT-Competitor. 10 Ads (top 239.381) |
+| Nursiv Kompressionsstruempfe | nursiv.com / it.nursiv.com (Page 836953896170124, 1.259 Likes) | IT, CH | TESTEN, ins Sheet Z.52. Funnelish bestaetigt, Advertorial vorhanden. it.nursiv.com (Funnelish-Subdomain) moeglicherweise 404. 5 Ads (top 136.984). Neues Segment Kompressionsstruempfe |
+| Hair Biolabs Haarausfall-Serum | hairbiolabs.com / descubre.hairbiolabs.com (Page 102472332491714, 2.290 Likes, 9.992 IG + Page 806894382512277 El Diario Capilar) | ES | UNKLAR, ins Sheet Z.53. Advertorial-Subdomain moeglicherweise 404. Page 4,5 Jahre alt, professioneller Tech-Stack, aber unter 30.1-Schwellen. 10 Ads (top 94.127) |
+| RedMoringa Moringa-Supplement | redmoringa.it (Page 112082748552143, 1.108 Likes) | IT | NEIN, Brand. Page 7 Jahre alt (seit 2019), Eigenmarke redmoringa.it. Nur 1 aktive Ad ueber 10k |
+| Greenvitalitys Bambus-Kniebandage | greenvitalitys.com (Page 61570960312261) | IT | NEIN, ausgelaufen. Nur 1 aktive Ad ueber 10k, Traffic -81%, 7-Tage-Reach +0 |
+| Core Armour Kompressions-T-Shirt | mycorearmour.com (Page 61556636997085, 2.213 Likes) | ES | NEIN, kein Advertorial/Funnelish, nur 3 aktive Ads ueber 10k, 29,99 EUR unter Preisrahmen |
+
+### Ads-Nachsuche fuer bestehende Produkte
+
+| Produkt | Sheet-Zeile | Neue Ads | Top euReach |
+|---|---|---|---|
+| Vital+ Einlegesohlen FR | Z.29 | 10 Image-Ads | 3.103.577 |
+| Lumoria V2 Kompressionsshirt FR | Z.30 | 10 Image-Ads | 1.493.840 |
+| SafeOptics Nachtfahrtbrille SE | Z.32 | 10 Image/DCO-Ads | 324.287 |
+| Clearskin PDRN Kollagen SE | Z.38 | 9 Image/DCO-Ads | 733.403 |

@@ -212,3 +212,30 @@ Jeannine hat nach neuen Produkten der letzten 10 Tage in DE, FR und NL/BE gefrag
 | NL/BE-Markt komplett | diverse | NL/BE | 0 Kandidaten. Nur 3 Websites im 10-Tage-Fenster, keine erfuellt Kriterien. Historischer Bestand 25+ Websites, aber alle inaktiv |
 | Incontinentietips.nl Vergleichs-Advertorial | incontinentietips.nl | NL | Watchlist. 16 aktive Ads, 1 Bild-Ad 26.521. Aber Vergleichs-Advertorial ueber 4 Marken, kein Single-Product. Launch April 2026, nicht neu |
 | Selvora HeatWave Heizgeraet | selvoralux.com | NL | Ausgeschlossen. Haushalt ohne Koerperbezug, Launch 10.11. nicht im 10-Tage-Fenster |
+
+## 2026-12-15, Runde 5 (gelockerte Regeln Abschnitt 30, FR/NL-BE/Nordics/Sued/DE)
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| Nervea Nackenkissen | nervicare? | FR | TESTEN, ins Sheet Z.28 |
+| Vital+ Einlegesohlen | ? | FR | TESTEN, ins Sheet Z.29 |
+| Lumoria V2 Kompressionsshirt | ? | FR | TESTEN, ins Sheet Z.30 |
+| Nuku Nasenpflaster | getnuku.com | FI | UNKLAR, bereits im Sheet Z.31 (Runde 3). Dachmarken-Signal + Medizinprodukt-Registrierung |
+| SafeOptics Nachtfahrtbrille | safeoptics.se | SE | UNKLAR, bereits im Sheet Z.32 (Runde 3). Nachtrag: 9/10 Top-Ads Video, Nische existiert im J9 Success Sheet (Z.92/207/209) |
+| Clearskin PDRN Kollagen-Gesichtsmasken | clearskin.se | SE | UNKLAR, ins Sheet Z.38. 792 Ads/14 Produkte/8 Laender, aber 1.568 Likes/7.425 IG unter Schwellen. storynews.se als Fake-Magazin (Kein-Brand-Signal) |
+| Aureva/Lumyra Stimmgabel 128 Hz | aureva.es | ES | UNKLAR, ins Sheet Z.33. Esoterisches Wellness-Gadget ohne wissenschaftlichen Wirkmechanismus. 10+ Bild-Ads ueber 10k |
+| Monera/Calduccio beheizte Mantella | monera.it | IT | UNKLAR im Sheet, Pruefer empfiehlt NEIN. Komfort-/Geschenk ohne Gesundheits-Painpoint, 194-Produkt-Mega-Store, nur Video, kein Textfunnel, 79,99 EUR |
+| VenaFlex/TheraPie Fussmassagegeraet | venaflex.es | ES | TESTEN, ins Sheet Z.35. Fascitis plantar, Listicle-Funnel (13 razones), 49,99 EUR, 4 Fake-Persona-Pages. Staerkstes TESTEN der Runde |
+| Zomesi/Nucalia Nackenmassage 3-in-1 | zomesi.com | IT | UNKLAR, ins Sheet Z.36. Produkt ausverkauft, 99 EUR ueber Preisrahmen, Nacken-Nische dreifach belegt, Nucalia nicht Hauptprodukt der Page (Vogellampe dominiert) |
+| GenuLibera/GenuEsqueleto Kniebandage | genulibera.com | ES | UNKLAR, ins Sheet Z.37. Nur Video-Ads (0 Bild), roher Shop mit Template-Text, Knie-Nische dreifach belegt, 49,99 EUR |
+| Snoozeless Neusstrips | snoozeless.nl | NL | UNKLAR, ins Sheet Z.42. War Runde 1 (07.12.) NEIN/Brand, jetzt unter 30.1 unter Schwellen |
+| Restfulness Slaappleisters | ? | NL | UNKLAR, ins Sheet Z.43 |
+| Monsori Nekora/Lumbora | ? | NL | UNKLAR, ins Sheet Z.44 |
+| Lorenge Haarausfall | ? | NL | UNKLAR, ins Sheet Z.45 |
+| Serenium/OrthoSleep Nackenkissen | serenium.co | IT/ES/PT | NEIN, Brand (35.019 IG > 20k Schwelle per 30.1). Multi-Markt-Netzwerk, Millionenspend |
+| Dolccia Kniepflaster | dolccia.com | ES | NEIN, Brand (51.107 IG > 20k Schwelle per 30.1) |
+| Watery.dk tragbare Dampsauna | watery.dk | DK | NEIN, Retailer (Page 10 Jahre alt, 10.000+ Produkte, Speedo/Arena/Nike, 107k Besuche/Monat) |
+| Mademoiselle Eclat (FR) | ? | FR | NEIN, Brand (54.889 Likes > 50k per 30.1) |
+| Soya Paris (FR) | ? | FR | NEIN, Brand (43.428 IG > 20k per 30.1) |
+| Glowora (NL, erneut) | glowora.nl | NL | NEIN, Brand (31.972 IG > 20k per 30.1). Bereits am 07.12. als NEIN/Brand gezeigt |
+| DE/AT/CH komplett | diverse | DE | 0 Kandidaten. Markt komplett Video/Brands auch unter gelockerten Regeln |

@@ -272,3 +272,64 @@ Jeannine hat nach neuen Produkten der letzten 10 Tage in DE, FR und NL/BE gefrag
 | Lumoria V2 Kompressionsshirt FR | Z.30 | 10 Image-Ads | 1.493.840 |
 | SafeOptics Nachtfahrtbrille SE | Z.32 | 10 Image/DCO-Ads | 324.287 |
 | Clearskin PDRN Kollagen SE | Z.38 | 9 Image/DCO-Ads | 733.403 |
+
+### Competitor-Nischen-Suche + Pruefer (Kollagen, Knie, Fibro+Dental)
+
+Domain-Check 39 Competitor-Domains: 12 aktiv, 27 inaktiv. Details im Sheet Z.57.
+
+#### Fibro+Dental Pruefer (Z.58-66)
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| Magazin-Gesundheit Spinalkanalstenose | magazin-gesundheit.com | DE | TESTEN, ins Sheet Z.58 |
+| Neurosense+ Neuropathie | gesund-im-alter.com | DE, AT | TESTEN, ins Sheet Z.59 |
+| Serena Ischias | my-serena.com | FR, BE, CH, GB | TESTEN, ins Sheet Z.60 |
+| CuroSleep Massagegeraet | curosleep.com | DE | UNKLAR, ins Sheet Z.61. Gadget, 466k Visits, Brand-Status unklar |
+| DinaBase7 Zahnprothesen-Haftgel | dentalmedizin-aktuell.de, arando-online.de | DE, AT, NL | UNKLAR, ins Sheet Z.62. Moeglicherweise Markenprodukt |
+| Maudoo Fusspolster | maudoo.com | FR, BE, CH, DE | UNKLAR, ins Sheet Z.63. Nische grenzwertig |
+| Vivelan Gel-Kissen | vivelan.fr | FR, BE, CH | UNKLAR, ins Sheet Z.64. Kein Advertorial |
+| Floryne Lungenreinigung | floryne.fr | FR | UNKLAR, ins Sheet Z.65. Reach niedrig |
+| Lungen Ratgeber COPD | lungen-ratgeber.de, atem-power.de | DE, AT | UNKLAR, ins Sheet Z.66. Domain-Wechsel |
+| Mavosten Neuropathie-Socken | mavosten.it | IT | NEIN, unter Minimum 4 Ads ueber 10k |
+| ReliveX NMES-Geraet | relivex.nl, relivex.de, relivex.be, relivex.fr, relivex.at, relivex.se, relivex.fi, relivex-usa.com | EU-weit | NEIN, Brand (32 Laender, 12 Domains, USA-Expansion) |
+| Alessio Underwear Bambussocken | alessio-underwear.com, alessio-underwear.it, alessio-underwear.us | IT | NEIN, falsches Produkt (Bambussocken, nicht Neuropathie) |
+| Anorelle/Gumora Kompressionsshirt | anorelle.com | FR | NEIN, nur 2 Ads, inaktiv |
+
+#### Kollagen Pruefer (Z.67-74)
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| Elen Lore Kollagen-Schlafmaske | elenlore.com | FR, BE, CH | TESTEN, ins Sheet Z.67. 1.398M Top-Reach |
+| Shopluuma Kollagen-Maske | shopluuma.de | DE, AT, CH | TESTEN, ins Sheet Z.68 |
+| Skin RB LED+Kollagen-Maske | skinrb.com | FR, BE | TESTEN, ins Sheet Z.69 |
+| Glowie PDRN Collagen Wand | glowie.dk | DK, FI | TESTEN, ins Sheet Z.70 |
+| Ailence Seidenpeptid-Serum | ailence.fr | FR | TESTEN, ins Sheet Z.71 |
+| Collavie Bio-Kollagenmaske | collavie.com | FR, BE, CH | UNKLAR, ins Sheet Z.72. IG 18.698 fast an Brand-Schwelle |
+| Ko-Kow Triple Collagene Pack | ko-kow.com | FR, BE, CH | UNKLAR, ins Sheet Z.73. IG 19.878 fast an Brand-Schwelle |
+| Korealys PDRN Stick | korealys-official.com | IT, FR | UNKLAR, ins Sheet Z.74. Exakt am Minimum |
+| Glowora Kollagenmasker | glowora.nl, glowora.de, glowora.fr | NL, DE, FR | NEIN, Brand (IG 31.972 > 20k). Bereits mehrfach gezeigt |
+| Leaf Cosmetics | leaf-cosmetics.com | FR | NEIN, 0 aktive Ads |
+| BioChroma Kollagenmaske | biochroma.fr | FR | NEIN, Brand (IG 27k > 20k) |
+| Elanora Kollagen | elanora.fr, elanora.com | FR | NEIN, Brand (IG 36k > 20k) |
+| WellSkin Kollagen | wellskin.fr | FR | NEIN, nur 3 Ads (unter Minimum 4) |
+| Leviova Kollagen | leviova.fr | FR | NEIN, nur 2 Ads (unter Minimum 4) |
+| Vibe&Heats Kollagen | vibeandheats.com | FR | NEIN, nur 1 aktive Bild-Ad ueber 10k |
+
+#### Knie Pruefer (Z.75-82)
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| Inolyo Patellarband | inolyo.com | FR, BE | TESTEN, ins Sheet Z.75. 3.56M Top-Reach |
+| BambuRelief Kniebandage | bambusrelief.dk | DK, SE, FI | TESTEN, ins Sheet Z.76. 997k, 541 unique Ads |
+| Eliyra/Vitalbote Kniebandage | eliyra.com, vitalbote.de | DE, AT, CH | TESTEN, ins Sheet Z.77. Bester Funnelaufbau (Lander) |
+| Sensa Store StabiFlex | sensa-store.com | IT | TESTEN, ins Sheet Z.78 |
+| Vinozza KnieComfort | vinozza.nl | NL, BE | TESTEN, ins Sheet Z.79 |
+| Nordic Revive KNEELUX PRO | nordicrevive.dk | DK, SE | UNKLAR, ins Sheet Z.80. Gadget, kein Advertorial |
+| Velorina Kniebandage | velorina.de | DE, AT, CH | UNKLAR, ins Sheet Z.81. Moeglicherweise Mischsortiment |
+| FlexiBrace Kniebandage | tryflexibrace.com | SE | UNKLAR, ins Sheet Z.82. Nur SE-Markt |
+| Flytex Kniebandage | flytex.fr | FR | NEIN, Brand (IG 140.908 > 20k) |
+| Neebo FlexiPoint Kniebandage | neebo.it | IT | NEIN, nur 2 Knie-Ads ueber 10k (Hauptprodukt Einlegesohlen) |
+| Naturjournal Bienengiftsalbe | naturjournal.de | DE | NEIN, nur 3 Knie-Ads ueber 10k (Multi-Produkt) |
+| FlexiSoin/Evolve-Paris Knie | try.evolve-paris.fr | FR, NL/BE, FI | NEIN, Dedupe (bereits im Funnel Sheet FI und NLBE) |
+| Vivales VivaKnee | vivales.eu | IT | NEIN, nur 2 aktive Ads ueber 10k |
+| KneeNetic (erneut) | getkneenetic.com | FI, DK, NL/BE | NEIN, Dedupe (bereits am selben Tag in gezeigt.md) |

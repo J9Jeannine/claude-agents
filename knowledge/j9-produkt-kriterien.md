@@ -1038,23 +1038,31 @@ des Funnelish-Filters wird der Funnel-Aufbau geprueft:
 - Der Pruefer notiert weiterhin, welche Technologie der Funnel verwendet, als
   Information fuer Jeannine.
 
-### 30.3 Video-Format ist erlaubt
+### 30.3 Video-Format: NUR Finnisch (FI)
 
-**Schlaegt die Einschraenkungen aus Abschnitt 5, 20 und 29.3.** Video-Ads
-sind in allen Maerkten erlaubt, nicht nur in FI. Der Pruefer notiert weiterhin
-das Format (Image/Video/DCO) und ob ein Video Text/Voiceover enthaelt, als
-Information fuer Jeannine.
+**KORREKTUR 15.12.2026 (Jeannine im Chat):** Abschnitt 30.3 hatte Video
+faelschlicherweise fuer alle Maerkte geoeffnet. Das ist ZURUECKGENOMMEN.
 
-Image-Ads bleiben bevorzugt und werden zuerst gelistet. Video-Ads kommen
-danach, mit dem Vermerk "Video" und ob Text/Sprache enthalten ist.
+Video-Ads sind **ausschliesslich im finnischen Markt (FI)** erlaubt. In
+allen anderen Maerkten (DE, FR, NL/BE, SE, DK, NO, IT, ES, PT, PL usw.)
+zaehlen **nur Image-Ads** (und DCO/Carousel). Video-Ads werden dort
+weder gesucht noch gemeldet, egal wie hoch der Reach ist. Abschnitt 5
+und 20 gelten unveraendert fuer alle Maerkte ausser FI.
 
-### 30.4 Minimum 3 Ads ueber 10k wird gelockert
+Fuer FI gilt weiterhin die Ausnahme ab 14.12.2026 (siehe Header).
 
-**Schlaegt Abschnitt 15.** Statt 3 aktive Ads ueber 10k Reach reicht jetzt:
+### 30.4 Minimum Ads pro Produkt: 4 bis 5
 
-- Mindestens **1 Ad ueber 10.000 euReach** (hart, nicht verhandelbar).
-- Wenn nur 1 bis 2 Ads ueber 10k vorliegen, wird der Kandidat trotzdem
-  gemeldet mit dem Vermerk "duenne Ad-Breite" als Hinweis, kein Ausschluss.
+**KORREKTUR 15.12.2026 (Jeannine im Chat):** 1 Ad reicht nicht.
+Weniger als 4 bis 5 Ads pro Produkt bringen nichts, weil Jeannine
+daraus keine Variationen erstellen kann. Wenn ein Produkt laeuft,
+gibt es meistens auch mehrere Ads dafuer.
+
+- Mindestens **4 bis 5 Ads ueber 10.000 euReach** pro Produkt.
+- Darunter wird der Kandidat NICHT gemeldet, es sei denn es gibt einen
+  sehr starken Grund (Reach > 500k, perfekter Funnel). Dann mit dem
+  Vermerk "nur X Ads, aber ..." und Begruendung.
+- Format der gezaehlten Ads: Image (alle Maerkte) oder Video (nur FI).
 
 ### 30.5 Was NICHT gelockert wird
 

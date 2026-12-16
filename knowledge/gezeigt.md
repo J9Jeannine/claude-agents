@@ -333,3 +333,10 @@ Domain-Check 39 Competitor-Domains: 12 aktiv, 27 inaktiv. Details im Sheet Z.57.
 | FlexiSoin/Evolve-Paris Knie | try.evolve-paris.fr | FR, NL/BE, FI | NEIN, Dedupe (bereits im Funnel Sheet FI und NLBE) |
 | Vivales VivaKnee | vivales.eu | IT | NEIN, nur 2 aktive Ads ueber 10k |
 | KneeNetic (erneut) | getkneenetic.com | FI, DK, NL/BE | NEIN, Dedupe (bereits am selben Tag in gezeigt.md) |
+
+## 2026-12-16, Competitor-Produktextraktion (aktive Competitor-Pages)
+
+| Produkt | Betreiber | Markt | Ergebnis |
+|---|---|---|---|
+| wellbe Kollagen (Gelenke/Arthrose) | news.apotheken-gesundheitstipps.com | DE, AT | TESTEN, ins Sheet Z.83. 20 aktive Image-Ads ueber 10k, Top 1,3M Reach, Winter-Ads Dez 2025/Jan 2026. Kein Brand (3.862 Likes, 16.991 IG). Advertorial + Sales-Page |
+| Carva Balance (Darmgesundheit) | gesundheit-im-alltag.com | DE | UNKLAR, NICHT ins Sheet. Kriterien nicht erfuellt (keine Ads letzte 4 Wochen, keine Winter-Ads). Betreiber fuehrt Potenz-Produkte (gesperrte Nische). 5 aktive Image-Ads ueber 10k aber alle Jul/Aug 2026 |

@@ -340,3 +340,13 @@ Domain-Check 39 Competitor-Domains: 12 aktiv, 27 inaktiv. Details im Sheet Z.57.
 |---|---|---|---|
 | wellbe Kollagen (Gelenke/Arthrose) | news.apotheken-gesundheitstipps.com | DE, AT | TESTEN, ins Sheet Z.83. 20 aktive Image-Ads ueber 10k, Top 1,3M Reach, Winter-Ads Dez 2025/Jan 2026. Kein Brand (3.862 Likes, 16.991 IG). Advertorial + Sales-Page |
 | Carva Balance (Darmgesundheit) | gesundheit-im-alltag.com | DE | UNKLAR, NICHT ins Sheet. Kriterien nicht erfuellt (keine Ads letzte 4 Wochen, keine Winter-Ads). Betreiber fuehrt Potenz-Produkte (gesperrte Nische). 5 aktive Image-Ads ueber 10k aber alle Jul/Aug 2026 |
+
+## 2026-12-16, Neue Produktsuche 12 EU-Maerkte (Modus neu, letzte 2-3 Wochen)
+
+| Produkt | Domain | Markt | Urteil |
+|---|---|---|---|
+| Hoivora 3-in-1 Selkaehierontalaite (Ruecken-Dekompression, Spinalstenose/Ischias) | hoivora.com | FI | TESTEN, ins Sheet Z.86. 6 aktive Image-Ads ueber 10k (Top 120k), steigende Kurve (+32 Ads/Woche). 904 Likes, 0 IG, kein Brand. Shopify-Advertorial (kein Funnelish, per 30.2 OK). Preis 89,90 EUR (ueber Rahmen, aber Gadget). Nur FI-Markt |
+| Drenante Linfatico (Lymphdrainage/Detox) | greengemherbalist.com, naturewellnessonline.com, ecsenaturepharm.com | IT | NEIN. Drei Ausschlussgruende: (1) Direkte Sales-Page ohne Advertorial, (2) nur 2 frische aktive Ads ueber 10k (unter Minimum), (3) Ad-Pool schrumpft massiv (minus 149 in 7 Tagen). COD-Modell, WordPress/Elementor, kein Funnelish |
+| Dietética Europea Cortisol Relax Pro (Grenzfall ES) | dieteticaeuropea.com | ES | Grenzfall, nicht im Sheet. Nur 2 aktive Bild-Ads ueber 10k (155k + 71k), unter Minimum 3. Ashwagandha/Cortisol-Nische in ES von Brands dominiert |
+| AVA Nordic Vibrationsplatta/Bastufilt/Lopband (Grenzfall SE) | avabeauty.se | SE | Grenzfall, nicht im Sheet. 4 Bild-Ads ueber 10k aber auf 3 verschiedene Produkte verteilt, kein Einzelprodukt erreicht Minimum 3. Shopify+PageFly, kein Funnelish |
+| Stillera Tinnitus-Geraet (Grenzfall SE) | shopmonura.com | SE | Grenzfall, nicht im Sheet. Nur 1 aktive Bild-Ad ueber 10k (14k). Funnelish. Ads von Okt 2026 |

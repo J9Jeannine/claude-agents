@@ -350,3 +350,43 @@ Domain-Check 39 Competitor-Domains: 12 aktiv, 27 inaktiv. Details im Sheet Z.57.
 | Dietética Europea Cortisol Relax Pro (Grenzfall ES) | dieteticaeuropea.com | ES | Grenzfall, nicht im Sheet. Nur 2 aktive Bild-Ads ueber 10k (155k + 71k), unter Minimum 3. Ashwagandha/Cortisol-Nische in ES von Brands dominiert |
 | AVA Nordic Vibrationsplatta/Bastufilt/Lopband (Grenzfall SE) | avabeauty.se | SE | Grenzfall, nicht im Sheet. 4 Bild-Ads ueber 10k aber auf 3 verschiedene Produkte verteilt, kein Einzelprodukt erreicht Minimum 3. Shopify+PageFly, kein Funnelish |
 | Stillera Tinnitus-Geraet (Grenzfall SE) | shopmonura.com | SE | Grenzfall, nicht im Sheet. Nur 1 aktive Bild-Ad ueber 10k (14k). Funnelish. Ads von Okt 2026 |
+
+## 2026-12-17, Breite Produktsuche DE/FR/UK (Nischenfokus: Blasenschwaeche, Vagina, Potenz, Haemorrhoiden, Lunge, ohne Funnelish per 30.2)
+
+### FR-Kandidaten (Pruefer-Ergebnis)
+
+| Produkt | Domain | Markt | Urteil |
+|---|---|---|---|
+| Aera Method Brosse Drainante Visage (Lymphdrainage-Gesichtsbuerste, Anti-Aging, Schwellungen) | aeramethod.com | FR, BE, CH | TESTEN, ins Sheet Z.89. 15+ aktive Image-Ads ueber 10k (Top 823k), 240 unique active Ads. 4.290 Likes, 11.020 IG, keine Brand. Shopify (kein Funnelish, per 30.2). Physisches Produkt (Buerste), 34,90 EUR. Eigenes Advertorial muss gebaut werden |
+| Laboratoires Uma / Harmonie Daily (Menopause-Supplement) | umawell.fr | FR, BE, CH | NEIN, Brand. 17 Produkte mit (R)-Symbolen, Haendlersuche ("Ou nous trouver?"), Blog, Ueber-uns-Seite, 3,5 Jahre alte Page, 7 Sprachen, 33 Laender. 4.379 Likes, 10.808 IG (unter Schwellen, aber Kombination der Brand-Signale eindeutig) |
+| Oxalys Kompressionsstruempfe (schwere Beine, Krampfadern, Durchblutung) | buyoxalys.com | FR, BE, CH, IT | TESTEN, ins Sheet Z.90. 15+ aktive Image-Ads ueber 10k (Top 246k), 1.034 unique active Ads, Performance 97/100, +457% Traffic QoQ. 1.526 Likes, 6.829 IG, keine Brand. Shopify (kein Funnelish, per 30.2). Gleiche Nische wie Nursiv (Z.49, IT/CH) aber anderer Betreiber/Markt |
+| Harmova Vaginalflora-Gummies (Probiotik, Intimgesundheit, Vaginose, Geruch) | harmova.com | FR, BE, CH | TESTEN, ins Sheet Z.91. 5 aktive Image-Ads ueber 10k (Top 149k), 274 unique active Ads. 2.787 Likes, 11.955 IG, keine Brand. Shopify (kein Funnelish, per 30.2). Produkte aktuell ausverkauft. Nische Intim-Wellness/Vaginalflora noch nicht besetzt (AllFemme Z.52 hat anderen Angle) |
+
+### FR-Grenzfaelle (vom Sucher, nicht im Sheet)
+
+| Produkt | Domain | Markt | Urteil |
+|---|---|---|---|
+| Lignosus Lungensupplement | fr.lignosus.com | FR | Grenzfall, knapp unter 10k (9.740), 141 unique active Ads. Watchlist |
+| NutriForce Testosteron-Booster | nutriforce.fr | FR | Grenzfall, DCO-Format, 2.650 Likes, 15.088 IG. WordPress/WooCommerce |
+| Lyveli Anti-Mundgeruch-Gummies | lyveli.com | FR | Grenzfall, unter 10k (8.318), 370 unique active Ads. Watchlist |
+
+### DE-Ergebnis: 0 Kandidaten
+
+| Produkt | Domain | Markt | Urteil |
+|---|---|---|---|
+| gesundzuzweit.de Shilajit/Erektionshilfe | gesundzuzweit.de | DE | NEIN, 0 Ads ueber 10k (hoechste 7.781). 38 aktive Ads, Potenz-Nische. Guter Funnelaufbau aber Reach zu niedrig |
+| hormonratgeber.info Testobalance/Wechseljahre-Bauch | hormonratgeber.info | DE | NEIN, 0 Ads ueber 10k (hoechste 5.728) + alle Ads DCO mit Video-Assets, keine Image-Ads. 50 aktive Ads |
+| Naturjournal Multi-Nischen Advertorial-Publisher | naturjournal.de, naturjournal.blog | DE | NEIN, Affiliate-Modell (Maorika Manuka Honig). 142 aktive Ads, 415k Top-Reach. Format-Referenz, kein Produkt-Kandidat |
+| Lanuvi Multi-Nischen Affiliate-Publisher | info.lanuvi.com | DE, FR, IT, NL | NEIN, Affiliate-Modell (SHEKO, Flavona, Brox). 80 aktive Ads. Format-Referenz |
+
+DE-Nischen-Fazit: Blasenschwaeche (TENA/Perifit/HARTMANN), Vagina (null Treffer), Potenz (nur Praxen/Kassen), Haemorrhoiden (HaemorFrei schon JA), Lunge (komplett Pharma).
+
+### UK-Ergebnis: 0 Kandidaten
+
+| Produkt | Domain | Markt | Urteil |
+|---|---|---|---|
+| Solene NAC Detox Complex (Lunge/COPD/Schleimabbau) | shop-solene.com | UK (EU-weit) | UNKLAR, ins Sheet Z.92. Exakt 4 Ads ueber 10k (Minimum, kein Puffer). Produkt sold out. Nur Englisch. Nische Lunge schon 3x vertreten. 408 Likes, 0 IG, keine Brand. 167 unique active Ads, waechst stark |
+| CuraWrap Blasenschwaeche-Guertel | tryfemmehealth.com | UK, DE | Grenzfall, keine Ad ueber 10k (hoechste 4.896). 55 aktive Ads. Auch DE-Ads vorhanden |
+| ClarityAndMe Bromelain Nasenverstopfung | clarityandme.com | UK | Grenzfall, 18.493 Top-Reach aber DCO mit Video. 166 aktive Ads |
+
+UK-Nischen-Fazit: Health-Funnel laufen fast ausschliesslich ueber Video-Ads. Bild-Ads ueber 10k in angefragten Nischen praktisch nicht vorhanden.
